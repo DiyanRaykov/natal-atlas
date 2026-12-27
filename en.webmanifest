@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Natal Atlas",
  "short_name": "Natal Atlas",
- "description": "Natal chart, transits and progressions, and a full report. Also works offline.",
+ "description": "Natal chart, transits and progressions, choosing a date, and a full report. Also works offline.",
  "lang": "en",
  "dir": "ltr",
  "start_url": "./",
@@ -36,6 +36,16 @@
   {
    "name": "Transits today",
    "url": "./#transits",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Choose a date",
+   "url": "./#dates",
    "icons": [
     {
      "src": "icon-192.png",
