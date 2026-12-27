@@ -1,0 +1,39692 @@
+import{i as n}from"./chunk-2GYCVFLN.js";n();var l=`§China||
+9cqn9erShanghai
+a0vmvcqBeijing|Peking
+8onmovqShenzhen
+8q8mmlqGuangzhou|Canton
+9b7lx3pChengdu
+9yqmxioTianjin
+9aympfoWuhan
+8pymnzoDongguan
+9l6maloXi’an|Xian|Xi'an
+9f2n1yoNanjing
+9a5n5soHangzhou
+8pzmm9oFoshan
+984m40nChongqing
+9vjm30nWuzhong
+9q6n6enQingdao
+a63nevnShenyang
+9cyn70nSuzhou
+9csn9fnPuxi
+9csn9imPudong
+ah3nntmHarbin
+9eimxsmHefei
+9y3n9smDalian
+abwnk4mChangchun
+8u0n00mXiamen
+8onmocmBao'an
+9dpn65mWuxi
+9rvmx0lJinan
+9v7mkolTaiyuan
+9mkmnplZhengzhou
+9vomq0lShijiazhuang
+8vkltclKunming
+8okmmylZhongshan
+8pem8wlNanning
+8qvmw4lShantou
+8yen3flFuzhou
+990n9nlNingbo
+97un51lPuyang
+9gpmfqlShiyan
+a04n0alTangshan
+9u8mgqlLüliang
+9e9n57lChangzhou
+9s7mzykZibo
+94cmltkChangsha
+8zum4gkGuiyang
+aboknckÜrümqi
+9q6lwgkLanzhou
+8q7mpukHuizhou
+8hnmejkHaikou
+9nen0qkLinyi
+9xzmsqkBaoding
+9cfn95kMinhang
+9ejm4ikBazhong
+93sn77kWenzhou
+8ppmj8kYunfu
+9jbn2mkHuai'an
+95omttkNanchang
+a3dmi5kHohhot
+99cn6yjShaoxing
+9ezn7rjNantong
+9d9n9hjBaoshan
+9u4n9cjYantai
+8nwmnhjZhuhai
+a2xmd4jBaotou
+9p7m70jQingyang
+9d6n7zjKunshan
+9rzn2ujWeifang
+92xm4zjZunyi
+9m4n36jLianyungang
+8xtmr9jGanzhou
+9c7n8qjSongjiang
+a01mcyjOrdos
+8remv9jJieyang
+abtnnkjJilin
+9d7n8sjJiading
+9llmtajShangqiu
+9bkm2ojNanchong
+a1dmmpjDatong
+9hpmknjNanyang
+8oqmm4jJiangmen
+9enn62jJiangyin
+9hemtqjFuyang
+a36m6bjBayan Nur
+8rpmvyjChaozhou
+8rumlzjQingyuan
+9qjmxcjTai’an
+9rrlqoiXining
+9dxn7eiChangshu
+9gnmx0iHuainan
+9jgmwyiSuzhou^Huaibei
+9e6mvoiLu’an
+9ion5siYancheng
+9g9n53iTaizhou
+ajenj8iDaqing
+9d3n0ziWuhu
+9cpm6iiDazhou
+9g0n3siYangzhou
+8w8meeiGuilin
+8q1mkeiZhaoqing
+9dflysiMianyang
+9bgm94iWanzhou
+8won2liPutian
+9wvm37iYinchuan
+95mn9biTaizhou^Jiaojiang
+97gn5kiYiwu
+8v7n1fiQuanzhou
+96vn4ciJinhua
+99un8tiCixi
+96nmiaiChangde
+9mompjiKaifeng
+a48ndniAnshan
+9lhm5wiBaoji
+9kbn0miSuqian
+8tkmbxiLiuzhou
+9ejn6uiZhangjiagang
+8uyn1diJinjiang
+9k4mtliBozhou
+8wslwaiQujing
+8kzmeniZhanjiang
+a6dngaiFushun
+9mbmkciLuoyang
+948mnniGuankou
+9rpmq1iHandan
+9bbmh4iYichang
+9nwmsriHeze
+8zvlz7iLiupanshui
+8m7mg3iMaoming
+8n2m9tiQinzhou
+9j9moriLuohe
+9f0mjiiXiangyang
+8mqmj0iYangjiang
+9d4n4uiYixing
+9cjn8fiQingpu
+9kjmoaiXuchang
+97ilz2iZigong
+9l0mxsiXuzhou
+986lzuiNeijiang
+95dmk3iHeshan
+9odmvuiJining
+9ctn97hPutuo
+9f8movhXinyang
+9r9mu8hLiaocheng
+9uoml7hJinzhong
+9qimm7hChangzhi
+9m2m1qhTianshui
+9cun9khYangpu
+9lumc7hWeinan
+9bfn7fhJiaxing
+9u7m07hZhongwei
+a48nb3hPanjin
+98imu8hJiujiang
+9qampqhAnyang
+8onmp1hLuohu District
+9bqn9fhFengxiang
+91um0hhBijie
+93bmmbhZhuzhou
+951mzmhShangrao
+9kdmwfhHuaibei
+9con9dhXuhui
+99glwghMeishan
+93omv5hFuzhou^Bashan
+8q8mcfhGuigang
+90pmkuhHengyang
+8ovmdzhYulin
+9abmjnhJingzhou
+9nrmo4hXinxiang
+93bmpshYichun
+9lem9yhXianyang
+8cpmc7hSanya
+8uwmnihShaoguan
+8vnmx2hLongyan
+8zemi1hYongzhou
+9brn5lhHuzhou
+9vdlt3hWuwei
+9hwm5ahHanzhong
+8tsmhxhHezhou
+9q0n3ohZhu Cheng City
+9u2n15hDongying
+969m0vhLuzhou
+8thmukhMeizhou
+97lmm5hYueyang
+9qjmyuhLaiwu
+a4pnfthBenxi
+9jpmmshPingdingshan
+9himy0hBengbu
+a12mx7hSanhe
+93dmlmhXiangtan
+9q9mhshLinfen
+9fhn3uhZhenjiang
+a37n7ohHuludao
+9cqn9ahJing’an
+8vsljghBaoshan^Tengyue
+936n76hRui’an
+8rzmbehLaibin
+9bxmoghXiaogan
+99olyphZiyang
+96gn27gQuzhou
+9mumyjgZaozhuang
+92qmo9gPingxiang
+99bnbggZhoushan
+alingcgQiqihar
+8qrmupgPuning
+9gsmaugAnkang
+9zsmw7gLangfang
+9nwmmkgJiaozuo
+9bmm91gWanxian
+9anm48gGuang’an
+9u7nb7gWeihai
+9cun9egZhabei
+938mr9gXinyu
+95wlyogYibin
+9ddn8dgTaicang
+9bon8xgJinshan
+8xomlzgChenzhou
+9armx5gAnqing
+9symq1gXingtai
+91wlw4gZhaotong
+8zvlqjgPanzhihua
+9fsn0mgChuzhou
+9bzn1wgXuancheng
+99en7rgShangyu
+8yxm29gAnshun
+8r8mh5gWuzhou
+a0yn47gQinhuangdao
+91omhmgShaoyang
+aljnxxgHegang
+9e1n17gMa’anshan
+9yam3jgShizuishan
+9chlxygDeyang
+9v6mnggYangquan
+9hmmorgZhumadian
+9ntmiegChangzhi^Sanmenxia
+9cqn9agChangning
+a3amr3gZhangjiakou
+a6qn9ygFuxin
+8o6ml0gChangsha^Taishan
+9a1mrlgHuangshi
+a4nne5gLiaoyang
+9ctn9hgHongkou
+8sdm47gBaise
+9ttmzugBinzhou
+9namgbgYuncheng
+9u1mv9gDezhou
+9mmmgvgSanmenxia
+9agmr5gE’zhou
+adrnw3gMudanjiang
+984lw8gLeshan
+9odn41gRizhao
+9arm19fSuining
+9pcmrkfPuyang^Puyang Chengguanzhen
+9duna2fChongming
+9p9mphfHebi
+9c7mjofJingmen
+a1hnhjfDandong
+a4fnb1fPanshan
+9qsn5cfJiaozhou
+9e3mmwfSuizhou
+9b6mycfChizhou
+99blu4fYa'an
+a47n8ifJinzhou
+8yxmyqfSanming
+ajoo09fShuangyashan
+9v8mqhfLuancheng
+8qxlv6fMengzi
+a2ynbjfYingkou
+8u3myufZhangzhou
+ad2kj0fShihezi
+8gbmfsfWenchang
+a9wnhifSiping
+8vklq3fChuxiong
+92kmdkfHuaihua
+a3vmm9fUlanqab
+ak0nxzfJiamusi
+a60kjbfKorla
+8e8memfWanning
+9wpml5fXinzhou
+9s6n57fPingdu
+91cmrefJi’an
+968n5ffGuli
+a4ek30fAqsu
+9yemytfTanggu
+9k3mddfShangluo
+8fgmeufQionghai
+9wfmwlfCangzhou
+8lomb4fBeihai
+9uumtcfHengshui
+azdniffDaxing’anling
+9g4m1yfGuangyuan
+98wmpkfXianning
+a5wnltfTonghua
+9d2lxifMianzhu, Deyang, Sichuan
+97mm3yfBanan
+9y5ln1fZhangye
+9znjr3fKashgar
+9jfmqffZhoukou
+9oqm4dfPingliang
+9csn9gfHuangpu
+9pzn3ofZhucheng
+931mj3fLoudi
+8pamsffShanwei
+8tglp6fJianshui
+93ils2eXichang
+98ckwweChéngguān Qū
+9ommlfeJincheng
+9romc5eYan’an
+9sgn1ueShouguang
+97dmxleJingdezhen
+95qn9feJiaojiang
+901n09eNanping
+a95njmeLongshan
+8rxmqkeHeyuan
+98jn0neHuangshan
+a02naxeWafangdian
+9mvmeseYongji
+952n53eLishui
+8qwlxleWenshan City
+a3rmzoeChengde
+8f2m9veBasuo
+96xmeweZhangjiajie
+ao3nnoeBei’an
+9z8mkaeShuozhou
+902n40eNingde
+a0elhoeJiuquan
+9otlymeDingxi
+9mymaneTongchuan
+9q1m38eGuyuan
+a5hn6meChaoyang
+9t3k21eGujangbagh
+aftnzseJixi
+9bzmz6eTongling
+9r2n4neGaomi
+8o6m69eChongzuo
+8numn7eTanzhou
+99bm36eHechuan
+a2tmrmeXuanhua
+9czn9aeDachang
+93mmcgeFenghuang
+9almr3eHuanggang
+9r7n33eAnqiu
+9ubmt1eJizhou
+9bwn9deNanqiao
+acdk4neHuocheng
+978kyxeLhoka
+992mvrdPengze
+ac2mufdXilinhot
+aqpn4odHulunbuir
+99kmrbdDaye
+a7fn2gdChifeng
+9l5mxpdYunlong
+ah5nzwdQitaihe
+9lbmzndPizhou
+8okmmzdShiqi
+9sen6tdLaixi
+a7hng0dTieling
+8ulm88dHechi
+9kymxgdTongshan
+a95nvqdYanji
+8sclm1dLincang
+8vqlzfdXingyi
+8p7mo7dTantou
+agqnd7dBaicheng
+a38n7pdLianshan
+9sdn3ndChangyi
+9lin0rdXinyi
+8uumexdYangshuo
+9rgn1adLinqu
+8pblohdPu'er
+9rjlxddBaiyin
+8mwmfydGaozhou
+8hkmeddXiuying
+9gsmjddDengzhou
+a0bjrmdArtux
+9cjn94dQibao
+aankb9dXinyuan
+9a6mc4dEnshi
+9gtmlfdTanghe
+9ocmwxdZoucheng
+8mhm90dFangchenggang
+8zvm7ydKaili
+8t3mtgdXingning
+9owlupdLinxia Chengguanzhen
+a9bkrqdTurpan
+8ubli5dLongling County
+ac0k5wdGhulja
+98jm6bdFuling
+9bymnfdChengzhong
+al4nffdHulan Ergi
+8prmt8dDonghai
+9h9n67dDongtai
+agmkftdKaramay
+ab5nbndTongliao
+9rclsidNianbo
+9rzn23dChangle
+a3zmm7dJining^Ulanqab
+9fxn6ydRugao
+9k6mzlcSuicheng
+8g8mcecNada
+9ormwjcYanzhou
+9fzmi7cLaohekou
+ajlnopcSuihua
+98vm3ocBeibei
+8q6mo3cShijie
+a8zl3rcHami
+9m1mdrcHuayin
+9nhmkrcJiyuan
+9d3n97cGucun
+9admn4cXiantao
+9ryn14cQingzhou
+9uoml5cYuci
+aepk7zcBole
+8x2lmdcDali
+a0llh1cJiayuguan
+9csn95cChangzheng
+9wylrvcJinchang
+ajkniucFendou
+8rsmx0cHuanggang^Chenghua
+9b5mm6cJingling
+atknq5cHeihe
+9nfmb0cTongchuanshi
+9pqmz3cXintai
+98xmszcWuxue
+a08m4qcWuhai
+9nkmb2cYintai
+9ymna4cJinzhou^Dalian
+8p4mpecLonggang
+94fmx0cYingtan
+99um1zcZitong
+9cylyacLuojiang
+90nlmecLijiang
+aqon4icHailar
+8pgmmlcDaliang
+98xm2lcBachuan
+9z1mz7cHangu
+96mm49cGunan
+8n4lnxcJinghong
+8p8mo3cGongheyong
+96zm5icNanchuan
+987m32cBishan
+9d5n9ccYanghang
+9bim2qcGaoping
+98dl64cNyingchi
+8p3mejcBeiliu
+ac9kmicChangji
+8yzm6ocDuyun
+8ruluycKaiyuan
+a0ymuhcMentougou
+8xqlimcLushui
+97dm35cJijiang
+9clm94cHanfeng
+9mimwscPeicheng
+9agmqzcEzhou
+9vzmq9cZhengding
+97jm25cYongchuan
+8m6mbccHepu
+asunq4cAihui
+91xn5xcFuding
+8pemnrcHumen
+a3hnczcHaicheng
+a63n7icBeipiao
+amxkotcJinshanlu
+9a9m67cGuixi
+9tan56cLaizhou
+98gm45bHuixing
+97om1bbChangyuan
+93blkzbShangri-La
+99cm36bYangcheng
+a1ll70bDunhuang
+8npmmpbJing’an^Tanzhou
+9f9ml7bZaoyang
+a6inn6bBaishan
+9hrmjrbZhenping
+aj1nk2bAnda
+9g1lydbPingwu County
+9aimllbQianjiang
+9fon31bZhenzhou
+98umn7bXindi
+98vm5ebFengcheng
+acnnljbJiutai
+8qqmo6bLicheng
+a65nfabDongling
+9sqn7bbLaiyang
+ai0nb4bUlanhot
+90on5cbSongcheng
+aflnzmbHengshan
+a0umw2bTongzhou
+8r5mw4bAnbu
+8q0loobNing’er
+9memvvbFengcheng^Peicheng
+ajvkagbTacheng
+9a6mhqbZhicheng
+a46n7fbNanpiao
+98im6cbLizhi
+8u2m9vbYizhou
+9cbn8zbXinqiao
+amknu0bYichun^Lianhe
+99bn7ubLianghu
+9dumoobGuangshui
+919n4cbFu’an
+ahxnlwbZhaodong
+acokn4bWujiaqu
+8qbmllbSanshui
+9rcmzbbBoshan
+8nlmiibYangchun
+9wzmrfbDingzhou
+9cxn9cbPengpu
+8r6mwdbChenghua
+aj9njibLongfeng
+a5knabbBeining
+aahns7bDunhua
+a5qnembSujiatun
+aiwniwbHonggang
+9bvn3pbTaozhou
+9vdms2bXinji
+8ntmlabTaishan
+agjnonbAcheng
+adtnvfbHailin
+9c6mc2bYong’an
+99am37bNanjin
+981ma5bQianjiang^Hanjia
+9iemsgbJieshou
+9holdhbYushu
+98zm79bSanhe^Lizhi
+aauniqbGongzhuling
+8shmtkbShuizhai
+a14n4nbShanhaiguan
+9dbn9abYuepu
+a9dno2bHuadian
+8yvm0vbLiuzhi
+afiniqbFuyu
+9dsmzfbChaohu
+9b6m7dbLiangping
+98ekwrbDoilungdêqên
+8pdmtrbJieshi
+961m1zbHejiang
+9cjn8gbXiayang
+934mzvbWuyishan
+9bpn7xbJiashan
+9yzm4laHuinong
+8qwlujaGejiu
+au2ngsaJiagedaqi
+a0rjzmaTumxuk
+8prmmwaShiqiao
+97jm24aShenglilu
+9lnmy8aJiawang
+98kmocaPuqi
+909mfbaWugang
+andncyaZhalantun
+96zm0paFuji
+9ygm3kaDawukou
+8vjlt4aMajie
+8r3mtraHepo
+aflnrkaShangzhi
+ag2nmvaShuangcheng
+97bn5zaDongyang
+8p4mmpaNantou
+8pkmufaJiazi
+9zqm4faWuda
+8nem4kaPingxiang^Chongzuo
+8nomneaSanto António
+8zcmliaLeiyang
+98km45aShuanglonghu
+9wqjukaShache
+9d0n9gaGaojing
+9d3n9gaSongnan
+9e9lywaJiangyou
+8vflhnaTengyue
+8p7mo6aShajing
+94gmvwaJinfeng
+9qvn3naJingzhi
+8pcmpzaDanshui
+9cmmriaMacheng
+a2mk5raĀlā'ĕr
+8npmnfaNossa Senhora de Fátima
+8q0mv1aHuicheng
+9momxbaXiazhen
+8qfmvxaHaimen
+9smmq3aShahecheng
+aejnniaYushu^Jishu
+8vtmmvaLecheng
+9rhn5paNancun
+a43ndjaJiupu
+ajdo0zaBaoshan^Shuangyashan
+8qcmpfaLuoyang^Huizhou
+abgnppaJiaohe
+9almqwaHuangzhou
+98kmk8aXiulin
+9samzaaZhoucun
+8wrlncaXiangcheng
+985m1saLongshui
+akxnv3aLianhe
+ac5mubaXilin Hot
+9a6madaLichuan
+a2dngnaFengcheng^Dandong
+8oqmogaBao'an Centre
+9bun8kaZhujing
+9tsn6haZhaoyuan
+98dkx2aLhasa
+951lyvaXunchang
+99cm8baNanbin
+9dan91aLuodian
+93kmkkaShaoshan
+9ccmd8aWushan
+a1gmw1aShunyi
+a8tnviaLongjing
+93wm1xaGulin
+9i3m65aChenggu
+8q7mn4aDasha
+aqwn7daYakeshi
+96qm2saBaisha
+8rumtcaAnliu
+92xmhjaLengshuijiang
+9tinb1aTianfu
+9s0myeaMingshui
+9smlqfaQiaotou
+99hn8jaYuyao
+agznjzaZhaozhou
+96gm51aWansheng
+9t6mcmaWayaobu
+8pvmqnaPingshan
+afdniraSongyuan
+8ukmnkaMaba
+9dvn97aChengqiao
+afxnd2aTaonan
+8uulsyaHaikou^Anning
+91ymycaShaowu
+8solfuaMengmao
+a85ngkaKaiyuan^Tieling
+8e6mc6aWuzhishan
+9x3m3faXigang
+9atn6jaChóngfú
+8nnmjyaEncheng
+98kn60aZhuji
+9mpmwqaDatun
+9scmtfaQingnian
+9r6mp8aLinshui
+altnokaHailun
+8q7mo9aShilong
+afznzgaDidao
+92kmw0aJianchang
+ahhnnmaHulan
+9clmkqaZhongxiang
+adqnl5aDehui
+97em8gaHanjia
+9bmm90aTaibai
+949m0vaXuyong
+aoonivaNehe
+ardmyyaJalai Nur
+akinrpaTieli
+8p9mlsaShaping
+8v8lsoaAnning
+aline8aLongjiang
+9a5mjraBuhe
+9hin4vaXinghua
+9ngmxjaChengtangcun
+9s5n0yaYidu
+951maraZhonghe
+9p7mrjaPuyang Chengguanzhen
+a0emv5aDaxing
+9b0mcsaYezhou
+9bkm93aPailou
+9zgnataPulandian
+8lmmfpaWuchuan
+a2mmezaSalaqi
+ad4no8aJishu
+8tolsuaYuxi
+935mudaBashan
+9onlreaTongren
+9mim0laGangu Chengguanzhen
+a5vkadaXincheng
+94omctaJishou
+95jly1aShuifu
+8sgmtmaHedong
+8svmt5aHuacheng
+8m5mecaLianjiang
+a0bn11aLinxi
+9r4n1iaXinzhai
+99clr8aKangding
+91lmvpaQincheng
+8twlhuaMenghuan
+9hnm7caXixiang
+a0mmdiaDongsheng
+ak3nnc9Wangkui
+a85nl49Meihekou
+9wjmql9Xinle
+9r0n2s9Linghe
+a2un7c9Xingcheng
+9xjmui9Renqiu
+adco0b9Suifenhe
+9c9mma9Xinshi
+8o5mg79Xinyi^Gaozhou
+afynzw9Chengzihe
+92vmna9Xishan
+9r6n169Yeyuan
+9lnmzs9Guanhu
+9srn5w9Jiudian
+9mmm0k9Xinxing
+a09mu89Fangshan
+8xolnd9Jinniu
+9srn2h9Houzhen
+8mkmcg9Gongguan
+964lzm9Nanxi
+8qdmjw9Lubu
+9f5n8b9Jinsha
+8qkmht9Ducheng
+998nbq9Shenjiamen
+ah3nyq9Boli
+99tn629Xiaoshan
+9mum1j9Xingguo
+aetnp89Wuchang
+915mr69Dunhou
+9xwm1j9Bayan Hot
+8vfn0v9Ximeicun
+9pen1j9Yishui
+965ma49Zhongduo
+9iemlw9Fangcheng
+9sbn2a9Daotian
+agxkgi9Baijiantan
+8wmlnp9Yunnanyi
+aavnf29Shuangliao
+aggnjg9Zhaoyuan^Zhaozhou
+agenha9Dalai
+9r9n269Tangwu
+9q2n329Jiayue
+a1qmuv9Changping
+8uumk59Lianzhou
+9rhn2j9Yingqiu
+9s6n8k9Dongcun
+9gemhr9Danjiangkou
+9bgm989Bai’anba
+8u4lw99Zhongshu
+8m3mf69Huazhou
+8wnm0b9Xingren
+8ujlrs9Longquan
+9t8nc49Yatou
+9ryn1n9Tanfang
+a4kn3o9Lingyuan
+9h3n3s9Gaoyou
+9wdmcu9Yulinshi
+9s5n359Hanting
+930mbb9Tongren^Fenghuang
+9e1mn79Xihe
+9b7ml19Duobao
+9p1mxs9Sishui
+928mj19Gantang
+9mjlzq9Luomen
+9ivmrj9Huaidian
+8mcmco9Baisha^Hepu
+9d0n9c9Miaohang
+al9o2r9Fujin
+8sgmjm9Huaicheng
+8weln59Micheng
+9crmxs9Lucheng
+9jtn629Hede
+9d8mcd9Chengxiang
+97im259Nandajie
+8zdmi09Lengshuitan
+aabnwg9Wangqing
+9r9n4w9Xiazhuang
+8lvm7x9Dongxing
+9eelhu9Gengqing
+9pzn4d9Linjiacun
+9bom919Zhoujiaba
+9r4n2c9Honghe
+95qlyf9Baixi
+98mm619Lidu
+9kvmn79Yuzhou
+94nm0c9Gusong
+9b5mo19Hanchuan
+9lxmzv9Tiefu
+8hlmej9Qiongshan
+931mkl9Xiangxiang
+9aun589Deqing
+90kmv49Xujiang
+agjo2c9Mishan
+aqlnju9Nenjiang
+8oollj9Menglang
+9npn239Shizilu
+9rwn6t9Jiangshan
+a0hn0x9Zhaogezhuang
+8vqm149Anlong
+9chldy9Qamdo
+8rxmik9Nanfeng
+9bmm929Zhonggulou
+9islzg9Longnan
+a86nuc9Helong
+9s3mzy9Nanding
+9lhm689Guozhen
+9v1n7g9Dengzhou^Zhaoyuan
+9owmwz9Qufu
+a0nlfh9Laojunmiao
+8g7mbv9Dacheng
+9i4m4d9Mianyang^Hanzhong
+9i8n6m9Dazhong
+9rvn509Liaolan
+927n719Jinxiang
+9s3n1e9Dongxia
+97cm339Degan
+9g3n449Xiannü
+9run3u9Yinma
+ajbo0a9Lingdong
+9eamin9Nanzhang Chengguanzhen
+8ihme19Xucheng
+a4ok2w9Wensu
+9rhmoz9Hecun
+9pcmwf9Ningyang
+988mir9Jinshi
+9xkml89Yuanping
+927mts9Aoxi
+8yvmb59Liping
+9rkmw99Changqing
+8xdlm89Dali Old Town
+9s8n0l9Xindian
+9mimis9Yima
+9rkn289Qiaoguan
+9trmsj9Nangong
+9xsn8v9Lüshun
+9mrmwi9Anguo
+8pwmm49Shiwan
+9fjm3a9Donghe
+9uwmq49Huaiyang
+8n7miy9Tangping
+97nm3w9Yudong
+95elzg9Changning^Xunchang
+93jmwe9Xiugu
+9nymzp9Feicheng
+9ngmya9Shanting
+949lyb9Junlian
+9lamz59Nianzhuang
+8unlg29Yingjiang
+a0andn9Zhuanghe
+946m4q9Loushanguan
+9ibn3f9Baoying
+a2wnca9Dashiqiao
+a9anm69Panshi
+8m3man9Xichang^Beihai
+9rtn1h9Huanglou
+8xrm6p9Dushan
+979kqw9Rikaze
+9m1mvw9Songlou
+9fdn5d9Taixing
+a0en119Tangjiazhuang
+9qomtb9Yanta
+9tnn7n9Zhuangyuan
+9evmux9Wuyang
+8vsmpi9Xiongzhou
+9qpn4a9Chaigou
+9brmqw9Xinzhou^Macheng
+9yzm3e9Shitanjing
+a9dnwo9Tumen
+97vm349Qinggang
+8scmth9Hengbei
+9qmn1q9Yishan
+amxntw9Youhao
+9ommyr9Pingyi
+97gm7c9Wulong
+9ain669Linping
+8ormod9Xixiang^Bao'an Centre
+9mvmw39Huankou
+afsnxv9Linkou
+99vmua9Huangmei
+9qpmwd9Feicheng^Tai’an
+9cnn7c9Songling
+9jpmsk9Jishui
+addnon9Shulan
+9qxn4q9Baicheng^Gaomi
+9l6my09Damiao
+9sumiv9Jiexiu
+a93ny49Hunchun
+8gzmbe9Sandu
+a0emul9Liangxiang
+9lamze9Zhaodun
+98en999Fenghua
+8g1mbi9Yaxing
+9yqmx09Yangliuqing
+9jwmzs9Qiuji
+9alms69Qingquan
+9mtmvi9Shouxian
+9limbd9Lintong
+9tmk149Kageleke
+9r1n469Kanjia
+9pon5a9Yinzhu
+a8inm39Chaoyang^Huadian
+932mh69Shangmei
+amrnhq9Fuyu^Qiqihar
+8p8mo59Maozhou
+9edn9y9Huilong
+9m1m259Beidao
+9qbmtm9Yanggu
+98im1n9Longgang^Longshui
+9momug9Shancheng
+9m6mwv9Zhangzhai
+9qin079Nanma
+98zn0z9Huicheng^Huangshan
+9s5n6b9Yuanshang
+9k5mwd9Suixi
+a6nnd79Xinmin
+9lwmx19Zhangzhuang
+9fnmi39Gucheng Chengguanzhen
+9ybmy29Xianshuigu
+9ixml39Yunyang
+94lmxl9Huayuan
+976n3v9Lanxi
+av2n9k9Genhe
+97mlwz9Luocheng
+9shn1d9Heguan
+9fsn8n9Juegang
+8vbmov9Shixing
+9plmyy9Dongdu
+98vm589Yanjia
+9kgn4v9Dongkan
+9famrk8Huangchuan
+adfkf88Wusu
+aiinms8Lanxi^Zhaodong
+8tslvc8Miyang
+9rdn4r8Jiangzhuang
+a2cmmb8Beichengqu
+9remia8Xinzhi
+9dbn3w8Licheng^Yixing
+9prmv38Zhoucheng
+9aymor8Caidian
+a1xnef8Xiuyan
+97jm3o8Luohuang
+8nkm7y8Shangsi
+acsk3e8Qarasu
+a8ungq8Changtu
+9m7mwa8Huashan
+9cumns8Anlu
+aionvw8Yilan
+9cem8m8Linjiang
+8qzmdr8Guiping
+a35nim8Kuandian
+8ommow8Shenzhen City Centre
+96jmw38Poyang
+929mjl8Yongfeng
+a48nex8Gongchangling
+9r3n6m8Jimo
+am9nm88Baiquan
+9gbn5q8Jiangyan
+a33med8Shiguai
+99hn578Fuyang^Hangzhou
+9aun798Haining
+8m0mcs8Shankou
+9mjlzz8Pan’an
+9ifmvt8Mengcheng Chengguanzhen
+9skn478Xinhe
+96jm288Shima
+8tslho8Fengping
+9jrm1p8Chengxian Chengguanzhen
+ad6kfu8Xininglu
+975m198Xuantan
+9oqn128Jiehu
+a65noj8Linjiang^Baishan
+8ybn488Tantou^Fuzhou
+a4qngs8Xiaoshi
+8gtmdl8Jinjiang^Xiuying
+99km3c8Yunmen
+9mglzd8Wushan^Gangu Chengguanzhen
+a5tnb78Heishan
+9r7mp58Pengcheng
+94vlyg8Wenjiang
+8txmz98Shima^Zhangzhou
+9h2mzo8Mingguang
+97dn9a8Ninghai
+aecnw88Chaihe
+9g6mot8Minggang
+9lnmvv8Tangzhai
+9h6mbt8Xunyang
+9wcm358Yanghe
+a8jnkp8Dongfeng
+95tlzv8Jiang’an
+ahdne88Zhenlai
+98km478Shuangfengqiao
+a77nq48Songjianghe
+8ttmch8Luorong
+9ilm2v8Lüeyang Chengguanzhen
+94un968Wenling
+9cgn9d8Huajing
+8xhn3l8Fuqing
+99zmsn8Caohe
+9s8n168Gaoliu
+8grmbn8Xinzhou^Nada
+a6sn3d8Pingzhuang
+9ssn1y8Tianliu
+9rclq48Lushar
+9mbmvl8Wanggou
+99kmmt8Fengkou
+8p6mo58Shajing Town
+a7gnlb8Liuhe
+9hdm9e8Hanyin Chengguanzhen
+9jumq48Wacheng Neighborhood
+9rulq18Duoba
+9s3n0o8Shaozhuang
+aivnet8Tailai
+96sm368Lishi
+9oun238Chengyang
+a6wnno8Sanchazi
+9l8myj8Daxu
+9tjk1h8Qaraqash
+99mm2l8Taihe
+92xmi68Lianyuan
+8zumiq8Wuxi^Yongzhou
+9l4n0e8Qipan
+98im1o8Tangxiang
+a8enmq8Huinan
+9ron3y8Beimeng
+8vcn1o8Luoyang^Quanzhou
+aesnyk8Muling
+a4mnk98Huanren
+964mk48Qionghu
+aignyn8Huanan
+9ezn258Xiaolingwei
+95um4f8Ganshui
+9knmza8Yaoji
+99um3c8Qiantang
+9p7mzl8Mengyin
+8wnli18Jietou
+9k1mn98Xiangcheng^Pingdingshan
+9l7myw8Bayiji
+9spn288Shangkou
+9r0n5q8Ligezhuang
+aabnsz8Dashitou
+9ppn3u8Huanghua
+9u6n8u8Qingyang^Yantai
+8tumhs8Babu
+a50n4c8Yebaishou
+9hkmxh8Huaiyuan Chengguanzhen
+9jfmry8Xincheng^Jieshou
+9mtmzw8Bianzhuang
+9ljmz48Suyangshan
+a6unok8Hepingjie
+9lhmxc8Liuxin
+9len038Caoqiao
+8ucli68Longshan^Longling County
+a0nn068Fengrun
+92vn6x8Kunyang
+9s8n4m8Tianzhuang
+8hbmcp8Lingao
+8mhmbo8Shikang
+92jmut8Fenggang
+9lrmzp8Picheng
+9rsn5w8Renzhao
+a0bn308Changli
+8qxlxo8Kaihua
+9camo18Yunmeng Chengguanzhen
+9iam6q8Yangzhou^Chenggu
+ajqnm98Qinggang^Anda
+94dmwi8Dengbu
+9zcmx68Yangcun
+9c5n538Zhicheng^Huzhou
+9mgmwd8Lulou
+8nfm5w8Baihecun
+96ulxz8Guanyin
+8pxly58Mabai
+9d3m2m8Nanlong
+975m2u8Youxi
+9n0n1k8Xiazhuang^Linyi
+9q9n3t8Changcheng
+9rjn1r8Shanwang
+9vrmvt8Botou
+8xtlim8Liuku
+aioo378Baoqing
+9mpmw08Shizhai
+9qsn438Jinggou
+9lsmwl8Fanlou
+8mnmby8Changle^Hepu
+8wblmk8Miaojie
+aehndw8Kaitong
+9n7m318Zhangjiachuan
+8remen8Pingnan
+998kw08Dêqên
+9lqmlz8Songyang
+9n1mvj8Yucheng
+8smmty8Shuikou
+aawnl28Shuangyang
+alzndd8Nianzishan
+9qsmvh8Pingyin
+ah2nq28Bin Xian
+922mj68Qingshuping
+999na18Zhaobaoshan
+a6inf28Hushitai
+9kumy28Zhangji
+9fvmv18Huoqiu Chengguanzhen
+9cun6s8Mudu
+8x2lmn8Fengyi
+8phmfu8Nandu
+9afmc78Longfeng^Enshi
+9nzn3l8Taoluo
+9gnmuz8Yingshang Chengguanzhen
+9qgn3q8Xiangzhou
+8p8m9c8Yongning
+9gdmk58Xinye
+aabnhd8Lishu
+auhnfo8Oroqen Zizhiqi
+965n7d8Xianju
+94bmtm8Jianguang
+acgo088Dongning
+99lm328Dashi
+9vkmoq8Tianchang
+a8qnig8Xifeng
+9gmmx68Datong^Huainan
+9oln3j8Nanhu
+9e2mju8Yicheng
+98pm3h8Xiema
+9mambf8Yanliang
+azcnie8Tahe
+a62nm38Erdaojiang
+9c3lwq8Tianpeng
+9nomlj8Xixiang^Jiyuan
+9kymzz8Yaowan
+a70n1y8Mujiayingzi
+97pm2u8Dingjia
+9dnm2f8Langzhong
+8xgmwb8Liancheng
+98lm488Jiangbei
+9uln698Longgang^Zhaoyuan
+9svn1j8Taitou
+9don148Gushu
+9bcm888Fenshui
+9r9n0w8Wujing
+988n098Wucheng
+9kmm9r8Yuxia
+9hompn8Runan
+9aimif8Zhijiang
+9snn1w8Gucheng
+9mtmxx8Taozhuang
+ad5khu8Sandaohezi
+901lny8Yongbei
+9srn548Dazeshan
+9cfn8a8Zhujiajiao
+9bfn6p8Wuzhen
+8wtn348Jiangkou
+9lrlmg8Maqin County
+93kn198Pucheng
+8grmbe8Baimajing
+9aamb58Tuanbao
+9p9mvm8Wenshang
+al2nlq8Mingshui^Hailun
+9qrn2p8Huiqu
+an4nf28Gannan
+9b9mpf8Pánlóngchéng Jīngjì Kāifāqū
+91bmdk8Hongjiang
+914n0o8Jian’ou
+9lemyl8Tashan
+ajto098Jixian
+9n7ltv8Hezuo
+9m2n2x8Haizhou
+9mymwh8Longgu
+9phmpk8Yigou
+a18nhe8Langtoucun
+8yrm6n8Xiaoweizhai
+a9qnu38Antu
+9snn028Suozhen
+96im1g8Taifu
+9qgn3a8Shiqiaozi
+afqo088Jidong
+939mqj8Fenyi
+98qlz98Chonglong
+ac4nkj8Xinglongshan
+9emlry8Barkam
+9cdlzx8Tongchuan^Mianyang
+9qcn2u8Shibuzi
+9kzm058Lixian
+90dmjf8Hongqiao
+a52ns48Changbai
+96mm218Zhutuo
+9nfmt18Dingtao
+95wm4a8Dongxi
+9obmuf8Juye
+9oimer8Hancheng
+925mj38Santangpu
+9lumws8Jing'an
+aj9kcb8Emin
+95wmao8Longtan
+97pmjk8Shenliu
+9limxp8Maocun
+9bsmpq8Huangpi
+agznt68Shanhecun
+aa9nm18Yantongshan
+9jjn0b8Guiren
+9jmn1o8Zhongxing
+akfntz8Langxiang
+9t6k1s8Bageqi
+al7np38Suiling
+95omlk8Wenxing
+9szn218Yingli
+ab2nqd8Baishishan
+9tun9t8Ninghai^Yantai
+9mkmwh8Zhuzhai
+8qjmfv8Jinji
+90llxj8Weining
+950lyc8Qingfu
+9otmq48Daokou
+8nomde8Yashan
+a3ond48Nantai
+95qmtq8Changleng
+9dln3x8Hutang
+90blnm8Sanchuan
+9qvn0x8Sitou
+8yjlln8Zibihu
+9camcf8Baidi
+9kin338Gaogou
+a4dn958Linghai
+99xm3q8Longshi
+9lamya8Xuzhuang
+9mkmlx8Gongyi
+9idn538Qinnan
+99gm5k8Gelan
+9yfna28Dalianwan
+acznge8Changling
+8wqlkh8Bonan
+9c7mbv8Zhuyi
+9mjm2t8Yongqing
+9ailve8Linqiong
+98wmz08Qishan
+9kamz18Lanshan
+91wmdu8Anjiang
+ao5nvs8Xinqing
+ak6nho8Dorbod
+94imko8Yutan
+9lin1g8Ahu
+ai0npv8Bayan
+9q6n4q8Licha
+9b1m6q8Pingjin
+8uylv18Shilin
+9lzmxx8Liguo
+ab0nrm8Huangnihe
+arsmy78Manzhouli
+95fm0p8Huguo
+9lgmx58Liuji
+9lumwb8Liangzhai
+a5bncw8Liaozhong
+9kemz38Wangji
+97kmk98Nanzhou
+96sm1g8Yunjin
+9dgn928Luojing
+9kpmyb8Fangcun
+8wnlmd8Yongjian
+8wklo38Xiazhuang^Xiangcheng
+9s3n4c8Mingcun
+9jyn038Lingcheng
+8zglk88Jinding
+94wmai8Qingxichang
+8zqllk8Jinhua^Lijiang
+9sjn448Buzhuang
+9hsm8o8Shiquan
+9mwmwo8Yangtun
+8t7lfo8Zhangfeng
+8ybllz8Yousuo
+9mimvi8Zhaozhuang
+9kvmxp7Tangzhang
+9vum3e7Lingwu
+9k1mz57Taoyuan
+9vzmqx7Beisu
+97jmf27Wulingyuan
+9l0n0s7Malingshan
+9snn1f7Hualong
+9ryn6b7Dianbu
+91qlo67Daxing^Lijiang
+9qdn4k7Puji
+9agn617Xingqiao
+a1xn0j7Songlingcun
+9san5z7Yunshan
+9l8mx87Dapeng
+9omn317Sanzhuang
+9tdk177Zhawa
+9s4n1u7Jitai
+9lgmyd7Zizhuang
+9kcmzp7Liangji
+96qn6k7Ānwén
+9lymvy7Dashahe
+990m5g7Duzhou
+8zylpb7Zhongxin
+9m2mx77Weimiao
+9m7mwg7Qishan^Peicheng
+8nnmnd7São Lourenço
+9w3jun7Zepu
+9lnmxu7Liuquan
+8tflh07Zhefang
+99km437Sanhui
+9sin4z7Dianzi
+97ym0p7Panlong
+9lwn047Gangshang
+9jwmzf7Guanshan
+95gm4b7Datong^Gunan
+979m607Shuijiang
+9qqn337Guanzhuang
+9l0myo7Shanji
+991kxi7Lhünzhub
+9h7m357Hanyuan
+9qen537Yanghe^Jiaozhou
+8vkln77Nanjian
+95xm0o7Naxi
+992m6i7Zhenxi
+§Democratic Republic of the Congo||
+6lzf2jqKinshasa
+61mg0cjLubumbashi
+6gyfpjjMbuji-Mayi
+6hmfmaiKananga
+6zgftzhKisangani
+6r3g44gBukavu
+649furgKolwezi
+63ifyafLikasi
+6g6fhsfTshikapa
+6k0fcafKikwit
+6luf2rfMasina
+6y5faqeMbandaka
+6tdg57eGoma
+6hsexeeMatadi
+6okg4yeUvira
+72cg81eBunia
+6hrew9dBoma
+66qfnjdMwene
+6yeg5ddButembo
+75pg0qcIsiro
+6pufw0cKindu
+6gyfs0cKabinda
+6f9fqjcGandajika
+6osf8acBandundu Province
+69qftgcKamina
+772fexcGemena
+6ejfp5cMwene-Ditu
+61cfzpbKipushi
+6hhg53bKalemie
+743fmfbBumba
+6jef1abMbanza-Ngungu
+6zdg5vbBeni
+6hjeudaMoanda
+73zfjsaLisala
+6lzfh7aIlebo
+63jfnmaTshilenge
+6jrf1taInkisi
+68gfvtaBukama
+79hg04aBakwa
+63tfxwaKambove
+74lfgy9Binga
+6o8fpk9Lodja
+6y9g5f9Katwa
+6c9fz09Mulongo
+6k7fef9Idiofa
+6j1fz09Kongolo
+6upg5t9Rutshuru
+6dqg049Manono
+6yig0c9Babamba
+6lpfy39Kasongo
+6lefbo9Bulungu
+6kjfjw9Mweka
+6h7fyr9Kabalo
+6ecg6m9Baudhuinville
+75rfsp9Buta
+6d4fr59Kanyama
+6gqfoz9Miabi
+6y0fam9Bolenge
+6ikf039Kimpese
+71gfpm9Basoko
+6zyg609Hyosha
+79wfic9Gbadolite
+6irg2e8Kalima
+6snfat8Inongo
+6cyg7x8Kituku
+6k4evz8Tshela
+6mufe98Mangai
+6hzexy8Kenge
+6hgg1u8Nyunzu
+6qgf958Nioki
+705frw8Yangambi
+75mfq28Aketi
+6pmf708Mushie
+6qgfaf8Kutu
+6mgff68Dibaya-Lubwe
+6zog5f8Mangina
+6e4fpu8Luputa
+6uzg5d7Kirumba
+6wbg517Kayna
+6x8fi07Boende
+64ifx47Fungurume
+§Turkey||
+a3xg4fqIstanbul
+a0wgf9lAnkara
+a1og4qkBursa
+9wpfzekİzmir
+9sygrujGaziantep
+9vbgzqjDiyarbakır
+9srgm5jAdana
+9xlgmliKayseri
+9v7ge8iKonya
+9sjg9aiAntalya
+a3zg3ohEsenyurt
+a0ig8shEskişehir
+a0wgfagÇankaya
+a3vg3xgKüçükçekmece
+a0vh2ogErzurum
+9wjguggMalatya
+a40g46gBağcılar
+a3wg46fBahçelievler
+a3yg4wfUmraniye
+9s9gk8fMersin
+a1pg4cfNilüfer
+9wxh8ifVan
+a3yg4lfÜsküdar
+a40g48fEsenler
+a3wg57fSancaktepe
+9wmfzdeKarabağlar
+9v9h29eBatman
+9shg9geMuratpaşa
+9t9gvreŞanlıurfa
+9xfgwyeElazığ
+a47g47eSultangazi
+a3qg50eMaltepe
+a3ug3keBeylikdüzü
+9qlgogeAntakya
+a4ogoyeSamsun
+9uegqleKahramanmaraş
+9xfg5peUşak
+9rigcweAlanya
+a3ug4weAtaşehir
+a3sg5beSultanbeyli
+a3yg4eeFatih
+9skgkxdTarsus
+9wufzbdKarşıyaka
+9wofzadKonak
+9wlgijdAksaray
+a42g4jdŞişli
+9uxg4tdDenizli
+a11gexdBatikent
+9uwgucdAdıyaman
+a3ag8gdAdapazarı
+a3cg5rdGebze
+a3vg4adZeytinburnu
+9v1g4odMerkezefendi
+a2ngl3dÇorum
+a0fgqudSivas
+9xog8ucAfyonkarahisar
+9rngohcİskenderun
+a3xgydcTrabzon
+9x9g07cManisa
+a05g1hcBalıkesir
+a3ugt9cOrdu
+9wyfz7cÇiğli
+9szgopcOsmaniye
+a4cg18cÇorlu
+a4eg3ucArnavutköy
+a38g75cİzmit
+a3ggakcDüzce
+a47g3zcBaşakşehir
+a0pgh3bKırıkkale
+9zig7abKütahya
+a36gbtbBolu
+a5sfxsbEdirne
+9taggabKaraman
+9uwgx8bSiverek
+9uwg8vbIsparta
+a0jgf5bGölbaşı
+a3yg3fbBüyükçekmece
+9v5g1cbAydın
+9u7gilbEreğli
+9tegygbViranşehir
+a0egxpbErzincan
+9yrgiwbKırşehir
+9tbh0qbKızıltepe
+a1kfxdbÇanakkale
+9tph56aCizre
+a1cg5zaİnegol
+9r2gi9aSilifke
+9tnh16aMardin
+a1zgpjaTokat
+9y0h0haBingöl
+a3ogunaGiresun
+a4yghuaKastamonu
+a38g6taDerince
+a4ggenaKarabük
+a0bh7kaAğrı
+9q8gnyaSamandağ
+a3ug0faTekirdağ
+a3yh0kaRize
+9vcg2oaNazilli
+9wwg27aSalihli
+a2xgnjaAmasya
+9tgh5yaSilopi
+9vdh4iaSiirt
+9s0gr4aKilis
+a27go8aTurhal
+9r5gnpaArsuz
+a23g1qaBandırma
+9wyg0yaTurgutlu
+a55gcbaZonguldak
+a0whadaIğdır
+a18g2xaMustafakemalpaşa
+9sqguraSuruç
+9s7gbc9Manavgat
+9yvg0p9Soma
+9uzgva9Kâhta
+9sugni9Ceyhan
+9usg859Burdur
+9zygda9Polatlı
+a5hgnq9Bafra
+9teg2t9Muğla
+9yfh8g9Erciş
+a2sh7p9Kars
+9vhgkc9Niğde
+a50g009Lüleburgaz
+a39g6q9Körfez
+a2sghe9Çankırı
+9szh2h9Nusaybin
+a4ogba9Ereğli^Zonguldak
+9u2gni9Kozan
+a0mgko9Yozgat
+9yyh729Patnos
+9y4g1c9Akhisar
+9y7gw69Akçapınar
+a4pg1s9Çerkezköy
+9xlh389Muş
+9stgsz9Nizip
+a3zgs69Fatsa
+a5ogdu9Bartın
+9w5grc9Elbistan
+9udh9i9Hakkâri
+a4agrl9Ünye
+9tyh2u9Midyat
+9xbgkf9Nevşehir
+9v5h0y9Bismil
+a1ig7a9Bilecik
+9segab9Belek
+9wxh5g9Tatvan
+9udhb18Yüksekova
+a2yg5c8Yalova
+a2bg508Gemlik
+9ttgoa8Kadirli
+9zvhag8Doğubayazıt
+9z8fy58Ayvalık
+9uvg058Söke
+a4fh1u8Ardeşen
+9u7h5x8Şırnak
+9w7g1p8Ödemiş
+9vyh1x8Silvan
+9xnh608Ahlat
+9wkgba8Akşehir
+9v6fzq8Kuşadası
+9wgfyc8Urla
+a0lglr8Sorgun
+a1sgfr8Çubuk
+a1rfzo8Biga
+9regp08Kırıkhan
+9rsg4x8Fethiye
+a5yfzn8Kırklareli
+9yofzi8Bergama
+9q8gf88Anamur
+9qrgpl8Reyhanlı
+9scgon8Dörtyol
+a34g6u8Gölcük
+9xjga98Bolvadin
+a1ygnp8Zile
+a3yg4h8Eminönü
+a0vg7g8Bozüyük
+9x9fz78Menemen
+a43g2h8Silivri
+9woh4z7Bitlis
+9xsh6p7Adilcevaz
+9wbgyf7Ergani
+a2zgpl7Erbaa
+9zug5y7Tavşanlı
+a2hg5f7Orhangazi
+9tygch7Seydişehir
+a3jgmi7Merzifon
+a45g2p7Kavaklı
+a4ggq07Çarşamba
+9w2fzy7Torbalı
+a3xg497Merter Keresteciler
+a3xg497Güngören Merter
+§Nigeria||
+7fxe5fpLagos
+7vcejomKano
+7iie6vlIbadan
+7n6egukAbuja
+7baefhjPort Harcourt
+7r9egojKaduna
+7fmebnjBenin City
+7f3eeviOnitsha
+7c7eghhAba
+7uxewkhMaiduguri
+7lme8mhIlorin
+7yaeakhSokoto
+7plekphJos
+7svehghZaria
+7fweguhEnugu
+7dcebzhWarri
+7jte6xgOyo
+7hwe5bgAbeokuta
+7i5eafgAkure
+7qnencgBauchi
+7gee59gAgege
+7y3eh4gKatsina
+7jle8ofOsogbo
+7ise8ofIle-Ife
+7qler1fGombe
+7fxe59fAjegunle
+7d8efjfOwerri
+7bsej5fCalabar
+7gce5pfEbute Ikorodu
+7izedceOkene
+7ixebzeIkare
+7nleuoeYola
+7c1ei1eUyo
+7j6eaieAdo-Ekiti
+7kle7seOgbomoso
+7oqee7eMinna
+7fxe5oeLekki
+7n8ecpeBida
+7jhejoeMakurdi
+7hpe9geOndo
+7dcegteUmuahia
+7k5e60eIseyin
+7bpedfeYenagoa
+7icel0eGboko
+7gye6weIjebu Ode
+7fxe5idObalende
+7j7e96dIlesa
+7gce5adIkeja
+7gde57dAkowonjo
+7gde56dAlimosho
+7edebsdSapele
+7jae9odEfon-Alaaye
+7i0ebjdOwo
+7ceehfcIkot Ekpene
+7gle4zcOta
+7j8e7mcIwo
+7nseumcJimeta
+7epeercAtani
+7fxe59cAliayabiagba
+7vteeicGusau
+7qjewvcMubi
+7ihe7ncIkire
+7h1e65cShagamu
+7e5eigcUgep
+7u4emucChakwama
+7g5e5bcMushin
+7eqef8cNnewi
+7g2e5ccSurulere
+7iqeb2cIse-Ekiti
+7kae9mbIla Orangun
+7m3e5fbSaki
+7g8e5abOshodi
+7f9efnbAwka
+7jqea3bIjero-Ekiti
+7jte81bInisa
+7niefybSuleja
+7jie8cbEde
+7n8e6pbKisi
+7g6e5dbShomolu
+7fue4qbIrewe
+7ise83bGbongan
+7jye7zbEjigbo
+7u0egbbFuntua
+7mke6gbIgboho
+7b6ef2aBuguma
+7jze8zaIkirun
+7fkeijaAbakaliki
+7b6efoaOkrika
+7e3ehsaAmaigbo
+7llejoaLafia
+7xreqoaGashua
+7iie7uaModakeke
+7u0ey1aBama
+7jse8haIlobu
+7mperkaJalingo
+7e7egfaOkigwe
+7kne94aOffa
+7bceixaEsuk Oron
+7h2egkaNsukka
+7xsep2aNguru
+7wlenwaHadejia
+7hde74aIjebu-Igbo
+7gmedlaUromi
+7wle7oaBirnin Kebbi
+7pqeqfaPindiga
+7ufeobaAzare
+7f3eezaNkpor
+7iueajaIkere-Ekiti
+7mleb2aLafiagi
+7fze4taAlasia
+7qweb79Kontagora
+7moeg39Kuje
+7rhetv9Biu
+7j4e7n9Olupona
+7qvejt9Lere
+7jven69Wukari
+7ine559Igbo-Ora
+7ioeb69Emure-Ekiti
+7fqeic9Isieke
+7gxe4w9Ifo
+7jbea99Igede-Ekiti
+7gfeie9Effium
+7hrea89Idanre
+7ujeqs9Potiskum
+7mlehv9Keffi
+7g2e5f9Makoko
+7gae729Epe
+7wdezh9Gamboru
+7j3eda9Ogaminana
+7e9ef29Ihiala
+7jvea49Ipoti
+7ire7b9Lalupon
+7d9eco9Ughelli
+7dgeh79Bende
+7jqe9o9Oke Mesi
+7omej19Kafanchan
+7elek79Ikom
+7eyefm9Agulu
+7u3erp9Daura
+7oaetf9Numan
+7opejb9Kagoro
+7jnebv9Ode
+7eqefi9Igbo-Ukwu
+7jeea09Aramoko-Ekiti
+7iuea29Igbara-Odo
+7ekef19Ozubulu
+7gnegc9Aku
+7kde999Oyan
+7vye869Jega
+7f8eep9Asaba
+7dlehp9Ohafia-Ifigh
+7edei28Afikpo
+7ife7m8Apomu
+7jfe6w8Fiditi
+7j0e5k8Orita-Eruwa
+7giehk8Eha Amufu
+7ureh68Malumfashi
+7wzeeb8Kaura Namoda
+7f5efh8Enugu-Ukwu
+7hreeq8Idah
+7b3eev8Obonoma
+7fded78Agbor
+7fweig8Ezza-Ohu
+7eiefo8Uga
+7e0efq8Nkwerre
+7hnede8Auchi
+7joeeq8Lokoja
+7gqed28Ekpoma
+7jce9e7Ijebu-Jesa
+§Vietnam||
+7s2m47pHo Chi Minh City|Saigon
+8kem20nHanoi
+8jym4ckHaiphong
+7pwm1viCần Thơ
+87qm6wiHuế
+86nm8miDa Nang
+7sem4qiBiên Hòa
+8h0m1tgThanh Hóa
+8dvm1lgVinh
+7scm4ffThuận An
+7w1mbbfNha Trang
+7rvm49fChợ Lớn
+7s1m4ffBình Thạnh
+7s5m4lfThủ Đức
+80ambefQui Nhon
+7qrm5geVũng Tàu
+7sbm4leDĩ An
+7ptlzweRạch Giá
+8l3m2zeBắc Giang
+8irm2yeNam Định
+7x7m84eBuôn Ma Thuột
+8lzm21eThái Nguyên
+8l8m0seViệt Trì
+7rxm4beQuận Mười
+7sim49eThủ Dầu Một
+8kdm1zeĐống Đa
+7szm44eBến Cát
+8kfm26dLong Bien
+8kjm1rdBắc Từ Liêm
+7rwm48dQuận Mười Một
+8kem2adGia Lâm
+80lmb3dAn Nhơn
+8kdm21dHai Bà Trưng
+8fpm1ydNghi Sơn
+7qelwtdPhu Quoc
+8kbm1wdThanh Xuân
+8kfm1wdCầu Giấy
+8kvm2odBắc Ninh
+7rjm5fdPhú Mỹ
+7qvm0wdLong Xuyên
+8kkm0qdBa Vì
+840ma7dQuảng Ngãi
+7rvm49dQuận Sáu
+7qsm3gdMỹ Tho
+8k7m5fdHạ Long
+8cym27dHà Tĩnh
+7v7m98dÐà Lạt
+7sdm5vcXuân Lộc
+8kkm3vcThị Trấn Đông Triều
+8k6m3dcHải Dương
+7r6m5pcThành Phố Bà Rịa
+8lim25cPhổ Yên
+8kqm13cSơn Tây
+7wpmb4cNinh Hòa
+7sdm8acPhan Thiết
+865m8pcĐiện Bàn
+7nim03cCà Mau
+8kgm1zcBa Dinh
+7oom2dcSóc Trăng
+8kjm3ccChí Linh
+7rxm4dcQuận Ba
+7ram3lcTân An
+7qlm1scSa Dec
+7r2m1fcCao Lãnh
+7u4marcPhan Rang-Tháp Chàm
+8l3m2tcViệt Yên
+81vm81cKon Tum
+86nm8jcThanh Khê
+8mpm4kcLạng Sơn
+8khm2ocThuận Thanh
+7rxm4fcQuận Bốn
+8kdm5zcCẩm Phả
+7rwm4bcQuận Năm
+7nwm2ebVĩnh Châu
+8l0m1mbPhúc Yên
+8m3m1gbThị Trấn Đại Từ
+7s0m0cbTân Châu
+7sdm5xbLong Khánh
+7u3m7hbBảo Lộc
+8kjm1xbTây Hồ
+7u1m4wbĐồng Xoài
+859m9bbTam Kỳ
+88qm5ibÐông Hà
+7snm3gbTrảng Bàng
+7umm91bĐưc Trọng
+7rmm7dbLa Gi
+7pnm3ebTrà Vinh
+7qjm15bThốt Nốt
+7ntm1pbBạc Liêu
+7yembobTuy Hòa
+835maobĐức Phổ
+8lklw1bThị Trấn Thuận Châu
+7rhm4bbCần Giuộc
+8c6m3abKỳ Anh
+7tdm2tbHòa Thành
+7v4mb8bCam Ranh
+7nnm0ybGiá Rai
+7uum8lbHuyện Lâm Hà
+7rglzibTịnh Biên
+7qwm2sbCai Lậy
+7qhm2dbVĩnh Long
+8j3m27aPhủ Lý
+8kfm21aHoàn Kiếm
+8kem62aCẩm Phả Mines
+7tfm2qaTây Ninh
+8ajm46aĐồng Hới
+7qnm1qaQuận Đức Thịnh
+868m8daHải Châu
+8ohlwtaLào Cai
+8gtm26aSầm Sơn
+7q3m1eaÔ Môn
+8lom20aThành phố Sông Công
+7xzm8uaBuôn Hồ
+8ldm41aChũ
+7qgm3iaBến Tre
+7trm48aChơn Thành
+8kim23aBồ Đề
+86km8iaHòa Cường
+8l7m1caVĩnh Yên
+8oglzbaBắc Quang
+8jdm2laHưng Yên
+8jtm47aKiến An
+8dum1raNghi Xuân
+7q1m0vaCờ Đỏ
+8k4m2oaMỹ Hào
+882m68aPhong Điền
+80um80aPleiku
+7pzm1qaBình Thủy
+8fjm1oaHoàng Mai
+7s2m4caGò Vấp
+7pzm18aThới Lai
+8lsm7xaMóng Cái
+8dvm1jaYên Vinh
+8bbm3maBa Đồn
+8l9lwoaSơn La
+8jum0maHòa Bình
+8mmm09aTuyên Quang
+7p9m1yaNgã Bảy
+7s0m0naHồng Ngự
+8mclzfaYên Bái
+7quly9aHà Tiên
+7psm1j9Phong Điền^Bình Thủy
+7qem0s9Vĩnh Thạnh
+7qtm4b9Gò Công
+8khm1w9Nghĩa Đô
+87mm709Hương Thủy
+7pzm1y9Bình Minh
+7zembe9Sông Cầu
+8lgm0a9Phú Thọ
+8kam1z9Bạch Mai
+7s0m4a9Tân Bình
+8klm1p9Thượng Cát
+86mm8n9Sơn Trà
+8kcm249Vĩnh Tuy
+7psm1r9Cái Răng
+8l2m219Sóc Sơn
+7vcm759Gia Nghĩa
+8lflu69Dien Bien Phu
+86nm8n9An Hải
+80rm9t9An Khê
+7qim1b9Lai Vung
+8kvm2w9Cung Kiệm
+86im8k9Cẩm Lệ
+8kem1v9Yên Hòa
+8k9m1y9Thanh Liệt
+7shm3t9Củ Chi
+8ozm369Cao Bằng
+87xm6k8Hương Trà
+8kim438Thị Trấn Mạo Khê
+8l4m0o8Cổ Đô^Việt Trì
+7rqm008Châu Đốc
+8k8m1z8Linh Đàm
+7orm3t8Duyên Hải
+84vm9u8Núi Thành
+8m0lyc8Nghĩa Lộ
+8eklzl8Thái Hòa
+8kmm2d8Từ Sơn
+8kfm4l8Thành Phố Uông Bí
+7owm198Long Mỹ
+8kbm2b8Vinhomes Ocean Park
+8kam1t8Dại Mỗ
+7olm1c8Ngã Năm
+7sfm598Trảng Bom
+7rsm018Châu Phong
+7n8lzm8Trần Văn Thời
+8pelzm8Hà Giang
+7qxm538Cần Giờ
+7p8lzy8Xóm Cái Nước
+7nwm0n8Phong Thạnh
+8hsm228Bỉm Sơn
+8itm3e7Thái Bình
+7ssm4n7Tân Uyên
+8kem217Cửa Nam
+7r9m6c7Thị Trấn Phước Bửu
+8jjm4n7Đố Sơn
+8k9m1u7Hà Đông
+7r7m447Cần Đước
+7sdm8s7Mui Ne
+8kcm1q7Vinhomes Smart City
+8kbm237Vinhomes Times City
+§Pakistan||
+9dojmjpLahore
+8v2j25pKarachi
+9khjeumPeshawar
+9dajj1lFaisalabad
+9jcjixlRawalpindi
+9fcjm3kGujranwala
+99wjekjMultan
+8wkj5yjHyderabad
+99uj24iQuetta
+9hnjc4iBannu
+9f5jhvhSargodha
+9g9jn1hSialkot
+97ojf4gBahawalpur
+9a5jizgArifwala
+9efjcygDera Ismail Khan
+9lhjk3gMuzaffarābād
+9mcjiugBattagram
+9c1jlifChunian
+9cvjgwfJhang Sadr
+9jojiwfIslamabad
+9e3jljfShekhupura
+9ghjlsfGujrat
+92yj7afSukkur
+9etjgxfSahiwal
+9b7jj2fSahiwal^Bahawalnagar
+9bljk1fOkara
+94yjbafRahim Yar Khan
+9cgjmtfKasur
+97zjdufJalalpur Pirwala
+99hjc8fDera Ghazi Khan
+9emjjjfPindi Bhattian
+8uvj7leTando Bago
+8wqj6weTando Allahyar
+9jtji3eWah Cantt
+9dpjjaeChak Jhumra
+9dpjhteBhawana
+92kj5heLarkana
+8ywj60eNawabshah
+99tjhteBurewala
+9mmjh0eMingora
+8ybj75eSinjhoro
+9f3jkpdHafizabad
+9e4jiqdChiniot
+9l0jg5dMardan
+8vaj2pdMalir Cantonment
+9eujm6dKamoke
+9kvjjddAbbottabad
+94njatdSaddiqabad
+8wxj7pdMirpur Khas
+9o2jq3dSkardu
+9ecjmacMuridke
+9dpjk5cShahkot
+99cjjhcBahawalnagar
+9avjjvcBahawalnagar^Pakpattan
+8vyj99cKunri
+99jjdrcMuzaffargarh
+8vwj7zcDigri
+94kj64cJacobabad
+939j11cKhuzdar
+9psjmfcGilgit
+9cjjhwcGojra
+93oj6ocShikarpur
+909j4acDadu
+8v4j75cTalhar
+9a5jf3cQadirpur Ran
+984jbicDajal
+96yjdycAhmadpur East
+8vjj1tcHub
+9kkjkecDhirkot
+93yj4ucGarhi Khairo
+92hj70cKhairpur Mir’s
+9hhjktcJhelum
+8xlj6qbTando Adam
+98hjhjbHasilpur
+9bdjhtbKamalia
+8z4j06bArif Wala
+98cjc4bJampur
+9g4jlwbWazirabad
+9jajehbKohat
+9c0jd2bLayyah
+990je1bShujaabad
+9f0jmabEminabad
+9d1jjybJaranwala
+9kfjgtbTordher
+98sjiebChishtian
+989jj6bHarunabad
+9gojm5bJalalpur Jattan
+8wgj9qbUmarkot
+981jezbLodhran
+902j4wbMoro
+95ljcabKhanpur
+9jtjh0bAttock City
+8xzj5kbManjhand
+9akjh0bMian Channun
+9dvjdeaBhakkar
+9f6jnzaNarowal
+9bwj0laChaman
+9ddjkraNankana Sahib
+9gjjk5aMandi Bahauddin
+9gijepaMianwali
+8zij5saDaur
+9fsjmjaDaska Kalan
+9fmjosaShakargarh
+9aajjvaPakpattan
+98sjghaMailsi
+921j56aDokri
+9i3jkvaNew Mirpur City
+9c1jhcaToba Tek Singh
+9aljkpaHaveli Lakha
+93dj4naShahdad Kot
+9kvjfaaCharsadda
+93sj8kaGhotki
+9g8jmjaSambrial
+8uij78aBadin
+9bajc9aTaunsa
+9cojlfaPhool Nagar
+8vsj6eaTando Muhammad Khan
+9c6jl5aPattoki
+8y1j6maShahdadpur
+9fpjgsaJauharabad
+99gjh0aVihari
+9atjhxaChichawatni
+95bj5iaDera Murad Jamali
+8whj5raKotri
+9anjd5aKot Addu
+9e4jjuaSangla Hill
+9h6jl9aKharian
+9fqjgzaKhushāb
+9fmjneaPasrur
+93ej7zaPano Aqil
+9l2jeraShabqadar
+9cljluaKot Radha Kishan
+9hhjidaChakwal
+9bsjkgaRenala Khurd
+9cqjm9aRaja Jang
+9dgjmhaModel Town
+9b7jklaDipalpur
+93fj439Qubo Saeed Khan
+94hj869Kandhkot
+9ksjhb9Swabi
+9cqjis9Dijkot
+9dijjj9Khurarianwala
+91zj6c9Gambat
+92xj7e9Rohri
+9agjfm9Kabirwala
+9gdjlh9Kunjah
+93xj9m9Daharki
+9gojks9Dinga
+94gj729Thul
+9kijfx9Nowshera Kalan
+973jie9Fort Abbas
+938j5p9Ratodero
+9j8jhs9Fatehjang
+9bsjlq9Alahabad
+9gpjit9Khewra
+9hhjh69Talagang
+9d5jml9Kahna Nau
+92nj4w9Kambar
+961jbw9Zahir Pir
+9bejl29Hujra Shah Muqim
+9f7jd59Paharpur
+8y8ir59Turbat
+9knjhq9Topi
+9fnjii9Bhalwal
+93uj979Mirpur Mathelo
+9hejkw9Sarai Alamgir
+9m6jfx9Bat Khela
+8ymj5n8Sakrand
+8wnj6d8Tando Jam
+8xpj628Hala
+8vsip58Gwadar
+9e8jij8Rabwah
+98ajfr8Kahror Pakka
+9idjjm8Gujar Khan
+99wj238Kot Malik Barkhurdar
+9e7jl08Chuhar Kana
+9eajdi8Darya Khan
+9enjcw8Shorkot
+99sjkd8Minchinabad
+9ldjjc8Mansehra
+9ayjl48Basirpur
+9gujlg8Lala Musa
+94aj508Usta Muhammad
+982j4k8Sibi
+9icjgq8Pindi Gheb
+9g3jke8Phalia
+8ydj7j8Sanghar
+97vjiv8Faqirwali
+96wjfa8Yazman
+9eljh58Faruka
+9pljff8Chitral
+9kcjgm8Jahangira
+9kgjil8Haripur
+9kgjea8Jamrud
+9ivjjs8Sharifabad
+9efjeg8Dullewala
+92nj6m8Pir Jo Goth
+9khjff7Pabbi
+9eeji87Lalian
+99ujiz7Qabula
+9bhjh77Pir Mahal
+8uqj9w7Mithi
+9ffjiv7Kot Mumin
+948j9p7Ubauro
+96ujbd7Rajanpur
+9d2j8x7Zhob
+8vkj6q7Matli
+99gjfi7Jahanian
+9k2jkw7Rawalakot
+9qrjgq7Buni
+§India||
+8ezjigpMumbai|Bombay
+95ljujoDelhi|New Delhi
+7y1jvjoBengaluru|Bangalore
+8aajxynHyderabad
+8pzjhnnAhmedabad
+7ydk30mChennai|Madras
+8ookpgmKolkata|Calcutta
+8kwjibmSurat
+8dgjl6kPune
+90sjqjkJaipur
+8zjk37kKanpur
+8ewjiukNavi Mumbai
+90kk4skLucknow
+8krjzokNagpur
+7sljttjCoimbatore
+8p4jqnjIndore
+8fcjiojThāne
+8nyjjdjVadodara
+8qljv0jBhopal
+8b9kbgjRasapūdipalem
+8dqjl0jPimpri-Chinchwad
+8x3kgiiPatna
+7uljzciKallakurichi
+9bvjqpiLudhiana
+8hkjkziNashik
+7pkjx0iMadurai
+7m9jvsiTirunelveli
+91ijwqiAgra
+94xjuriFaridabad
+8nxjcniRājkot
+95hjtuiNajafgarh
+8pckjfiJamshedpur
+97tjq7iGorakhpur
+8dqjl1iPimpri
+8fgjj6iKalyān
+8fejj0iDombivali
+96ijvvhMeerut
+8g2ji9hVirār
+8ffk9bhNowrangapur
+9kpjnthSrinagar
+95njv4hGhāziābād
+8s4kk3hDhanbad
+8h8jpahAurangabad
+8wckalhVaranasi
+9dujo0hAmritsar
+87vk41hVijayawada
+8qukgzhRanchi
+8qdk23hJabalpur
+8wok7chPrayagraj
+8b4kb4hVisakhapatnam
+8yzjithJodhpur
+8yvjx5hGwalior
+7ptjv8hTeni
+8oqkpchHowrah
+8kzk6rhRaipur
+7s2jymhTiruchirappalli
+8vyjqohKota
+8dhjl5hShivaji Nagar
+8b3jqvhSholapur
+9bejtbhChandigarh
+7swjuvhTiruppur
+8yqkyvhGuwahati
+84njophHubballi
+7w6jswhMysuru
+7udjx4hSalem
+952jtzgGurugram
+8ibkifgBhubaneswar
+8fmjiygBhiwandi
+9d1jpygJalandhar
+95uju3gRohini
+7ppjrvgKanayannur
+8fmjidgBhayandar
+965ju5gNarela
+7lljtrgThiruvananthapuram
+93gjwvgAlīgarh
+94tk0ngBareilly
+964jyugMorādābād
+8c0k12gWarangal
+8exjifgDhārāvi
+90dkblgGorakhpur^Deoria
+87ak3igGuntur
+7v5k1rfPuducherry
+8zfk3dfJājmau
+8k5jvzfAmravati
+93ujjnfBikaner
+7pmjrufKochi
+8kxk67fBhilai
+8iukikfCuttack
+8ffjiefBorivli
+8mgjgffBhavnagar
+88tjn4fSāngli
+8ofjanfJamnagar
+9gyjnyfJammu
+8rrkjbfBokāro
+8f8jurfNanded
+7t9jqifKozhikode
+88ejm7fKolhāpur
+825k27fNellore
+8a6jtgfKalaburagi
+8zhjncfAjmer
+9a8jwrfDehradun
+7tijvxfErode
+8rckmjfDurgapur
+8fejj7fUlhasnagar
+95vjupfLoni
+907kpnfSiliguri
+8qejqifUjjain
+8jpjiofBilimora
+95ljuffKarol Bāgh
+8rsklmfĀsansol
+7xwjnyfMangaluru
+861jmyfBelagavi
+999jvffSahāranpur
+7xwjztfVellore
+8pjkpkfBhātpāra
+8j3jn1eMalegaon
+8uwkg4eGaya
+7yek2oeAmbattur
+8kcjpxeJalgaon
+85zjwseKurnool
+8e8k0peRāmgundam
+8ubjkreUdaipur
+8ojkp5eMaheshtala
+9aajs7ePatiāla
+8pfkpheShyamnagar
+827jqxeDavangere
+8jjjtweAkola
+8ockpneRajpur Sonarpur
+8o3k9qeKorba
+8wqjyaeJhānsi
+7mdjx1eThoothukudi
+842jtoeBallari
+8w4klleBhāgalpur
+8s8kxkeAgartala
+894k8geKākināda
+8d4jspeLatur
+8p1kphePānihāti
+899k76eRajamahendravaram
+8k2jnqeDhule
+969jsreRohtak
+8f1jnmeAhilyanagar
+7mojsqeKollam
+8nck88eBilāspur
+8wfjnceBhilwara
+8fnkfjeBrahmapur
+8ykkh7eMuzaffarpur
+8nsjs7dPunāsa
+97vjvudMuzaffarnagar
+7yfk2jdAvadi
+828jyydKadapa
+8akjxtdKukatpally
+8ozkphdKāmārhāti
+92ejvrdMathura
+8hfk0adChānda
+88qjqcdVijayapura
+80pjpxdShivamogga
+92kjsvdAlwar
+93gk1zdShāhjānpur
+8lsjbqdJūnāgadh
+95ijuhdNew Delhi
+7r8jrqdThrissur
+8dvjwydNizāmābād
+7z2ju6dTumkūr
+8fjjt9dParbhani
+96zjqcdHisar
+91fjxsdFīrozābād
+8rxkl8dKulti
+98hjtudKarnāl
+8qmko2dBarddhamān
+7v6k1odGundupālaiyam
+8p4kpsdBārāsat
+8cjk22dMulugu
+8w0khkdBihār Sharīf
+8oxkpedBāli
+961jzjdRāmpur
+8ynkimdDarbhanga
+97njttdPanipat
+7zwk0mdTirupati
+956jvedGreater Noida
+95ejutdNoida
+8rxl1kdAizawl
+8qijhwdGandhinagar
+7qtjwmdDindigul
+7rzjzudThanjavur
+8d8jztdKarīmnagar
+8ptjradDewas
+96jjtydSonīpat
+88djmudIchalkaranji
+99xjo6dBathinda
+8h4jqtdJālna
+95qju2dKirāri Sulemānnagar
+8uak4jdSatna
+8xmkmzdPurnia
+8uxl4ydImphal
+8s8jyqdSaugor
+90akd1dKushinagar
+8nqkfqdRourkela
+8kvk5sdDurg
+82sjvldAnantapur
+8qtjogdRatlām
+7xwk0ddRānipet
+8a7jy8dLal Bahadur Nagar
+8x0kf6dArrah
+8owkpidBaranagar
+8b6kb6dGajuwaka
+90ejzidEtāwah
+8fcjj9cAmbarnath
+8plkpmcNaihāti
+91mjv9cBharatpur
+8wmkj9cBegusarai
+7ykk32cTiruvottiyūr
+8q4jatcGāndhīdhām
+8y2kc4cMau
+92pjoqcSīkar
+8e4k0rcRamagundam
+95tjw2cHāpur
+923k12cFarrukhābād
+7odjs1cAlappuzha
+8wykn9cKatihar
+994jl7cSri Ganganagar
+8u5k5tcRewa
+8ogkoqcUluberiya
+7o9jw4cSivakasi
+7sgjwwcKarur
+871juwcRāichūr
+7y1k2ncPallāvaram
+7tpjt2cOoty
+8xljjocPāli
+7xejw7cHosūr
+8cckbpcVizianagaram
+8p7kpecShrīrāmpur
+8amjxycQuthbullapur
+8p1jiecNadiād
+7kqjv3cNāgercoil
+95tjuncKarāwalnagar
+8pfkjicMango
+8s8k3bcMurwāra
+7xok1ecKanchipuram
+8t8k9ocSingrauli
+8vuk9dcMirzāpur
+8o2kmlcKharagpur
+88fk5acEluru
+8afjy1cRāniganj
+99pjuocYamuna Nagar
+8nokfqcRaurkela Industrial Township
+8brjvccBidar
+8whkk7cMunger
+850jy0cNandyāl
+9b9jthcPanchkula
+8l7jrrcBurhānpur
+8pejcscMorvi
+8onjiocAnand
+852k2ccOngole
+84fjs7cHosapete
+95oju3cNāngloi Jāt
+8amjy6cSecunderabad
+8u1kkucDeoghar
+8xmkffcChāpra
+8mmjs3cKhandwa
+8h0kiecPuri
+8zmjwocMorena
+8wdk93cGyānpur
+94wjwacBulandshahr
+8ztjyvcBhind
+95ujudcBhālswa Jahangirpur
+89xk2mcKhammam
+95ejy9cSambhal
+95zjricBhiwāni
+8erjj3cPanvel
+9acjtccAmbāla
+7tsjvvcKumarapalayam
+86zk5ecMachilīpatnam
+8rkjh2cMahesāna
+88ijwncMahbūbnagar
+8lnkdacSambalpur
+8kgjqjcBhusawal
+8yvk5nbRaebareli
+997jx4bHaridwar
+8s0kixbPhusro
+85fjunbAdoni
+92yjmvbSūjāngarh
+981jofbSirsa
+8x8kg9bDinapur Nizamat
+92lk6nbBahraigh
+7pzjytbKāraikkudi
+95pju4bSultan Pur Majra
+8uhjurbGuna
+8pikphbChandannagar
+8sykp5bBaharampur
+88zjlfbShahuwadi
+7znjy2bMadanapalle
+8wmjvqbShivpuri
+8p5jf1bSurendranagar
+7u9k0ubNeyveli
+8uzl1sbSilchar
+82zjy7bProddatūr
+8pnkpkbHugli
+95jju2bHashtsāl
+96ajxzbAmroha
+8najzabChhindwāra
+7xwk2lbTambaram
+8pbkjabBhetia
+9fnjq5bPathānkot
+8f8jjjbBadlapur
+7uok1lbCuddalore
+9cejudbShimla
+84ujq2bGadag-Betageri
+84vjq3bGadag
+8k3jbhbVerāval
+8k6jikbNavsari
+95pjtqbBahadurgarh
+8nakorbHaldia
+8x5kosbRāiganj
+8vgkovbMalda
+8xjk9pbJaunpur
+956jujbDeoli
+8m9jiqbBharūch
+9dmjqvbHoshiārpur
+97gjs0bJīnd
+7sgk0jbKumbakonam
+9b8jt4bMohali
+8y1k4hbFatehpur
+8ypjqjbTonk
+7z1jnnbUdupi
+874k40bThenali
+92kk44bSītāpur
+7y4k2tbAlandur
+80hjqbbBhadrāvati
+8iljiibVapi
+9bljotbMoga
+8kmk53bRāj-Nāndgaon
+7y0jxgbRobertsonpet
+8zrk3lbUnnāo
+93wjztbBudaun
+8p1kppbMadhyamgram
+7ypjzqbChittoor
+8ruklwbJāmuria
+90lksabJaigaon
+9edjowbBatāla
+8y7k0pbOrai
+8xvkkkbSaharsa
+8rdjw5bVidisha
+986jmhbHanumāngarh
+999jtfbThānesar
+7y5jrebHassan
+8zvjnxbKishangarh
+95hjusbDalūpura
+96ik0kbRudrapur
+89dk07bNalgonda
+8snkh4bHazāribāgh
+8oakmkbMedinīpur
+8w2kqmbBālurghāt
+90ek87bFyzābād
+8x8kg9bDinapore
+8m4j9dbPorbandar
+8wsk35bBānda
+80fjv9bHindupur
+8yijmgbBeāwar
+9jpjorbAnantnag
+8aljxibSerilingampalle
+8mukbobRaigarh
+8ahjy5bMalkajgiri
+8qlkpnbShāntipur
+8qlj9jbBhuj
+8p9kpgbBārākpur
+8xdkgpbHājīpur
+8vbkdebSasarām
+87yk6gbBhimavaram
+8erjqgbBeed
+95wjugbBurāri
+8r1kptbKrishnanagar
+81ijs8bChitradurga
+92cl7nbDibrugarh
+99qjm4bAbohar
+7vzjznbTiruvannamalai
+98sjs8bKaithal
+8lpklhbBalasore
+8pajkhbGodhra
+8x1kz8bShillong
+94cjsubRewāri
+8oykqtbBasirhat City
+8v8k13bChhatarpur
+8svjojbMandsaur
+8rokjdbChas
+8t5jh8bPālanpur
+93nk4ebLakhīmpur
+8j9jilbValsād
+8s7k0obDamoh
+976k0xbHaldwani
+8pgkqabHābra
+7yijx1bKolār
+8cukd2bSrikakulam
+7wsjtmbMandya
+8vdkdwbMadhurampur Dehri
+8pskpnbKānchrāpāra
+8xzl4caDimāpur
+9atjqsaMāler Kotla
+8yukecaSiwān
+8qljheaKalol
+8qjklvaBānkura
+8s9jgdaPātan
+91dk7naGondā City
+905jwcaDhaulpur
+8lmk2raGondiā
+7rxjsxaPalakkad
+90gkeqaBettiah
+946jutaPalwal
+8rmkm1aRānīganj^Jāmuria
+92kjyiaEtah
+95jk1oaPīlibhīt
+7o9jvfaRajapalayam
+8nljf3aBotad
+8zmkcqaDeoria
+8tyjnzaNimach
+8p4kpiaKhardah
+8injx1aYavatmāl
+8ppkpmaHālīsahar
+9bbjrqaKhanna
+8p6kphaTitāgarh
+95sjunaMustafābād
+92ojwtaHāthras
+90cl5oaJorhat
+8uljxuaLalitpur
+845juwaGuntakal
+8osjqaaPithampur
+901kfwaMothīhāri
+7w7jonaKanhangad
+8f0k7uaJagdalpur
+99tjuqaJagādhri
+913kp7aDārjiling
+7sgjttaKurichchi
+8ovkpmaDam Dam
+923k2laHardoī
+8qtkjwaPuruliya
+821jvwaDharmavaram
+95qjupaGokalpur
+8pekpeaBhadreswar
+8z7l1faNagaon
+8p1jkcaVejalpur
+7z0jqhaChikmagalūr
+8khkkcaBhadrak
+8yajs2aSawai Madhopur
+8q8kb4aAmbikāpur
+95qjuraMandoli
+8b5jljaSatara
+94mjo9aChūru
+8zjjt4aGangāpur
+7yjk2vaMadhavaram
+8pfjmaaDohad
+8cnjq9aBarshi
+8gnjy6aĀdilābād
+945jpgaJhunjhunūn
+8mfjc6aJetpur
+8adjy8aUppal Kalan
+87ok50aGudivāda
+8vqjskaBārān
+8p7jvxaNarmadapuram
+8m0jdtaAmreli
+7qujyyaPudukkottai
+873k2daNarasaraopet
+8p4kpfaRishra
+8mxkkxaBaripāda
+9anjn0aMuktsar
+8yfkb2aAzamgarh
+9adjpvaBarnāla
+7yejvkaYelahanka
+8v5jnaaChittorgarh
+92dl8waTinsukia
+8mmjq1aKhargone
+8pakpdaBaidyabāti
+90fk9saBastī
+84vjslaGangavati
+7xjjyoaAmbur
+8t7kjraGiridih
+8jmjycaWardha
+88pk6haTadepalligudem
+951jyuaChanduasi
+91akdlaBagaha
+8l2jvbaAchalpur
+8n0jcoaGondal
+8cijr8aDharashiv
+7ufl1naPort Blair
+86zjqaaBagalkot
+89mk16aSuriāpet
+8q1kqraBangaon
+8pikq8aAshoknagar Kalyangarh
+8tejgiaDeesa
+8r1kphaNavadwīp
+8ldjm8aNandurbar
+8yyk7zaSultānpur
+95gju9aDelhi Cantonment
+9bxjn9aFirozpur
+8w8kawaPandit Deen Dayal Upadhyaya Nagar
+8qgju4aSehore
+8zik3aaKanpur Cantonment
+8prkpkaBānsbāria
+83fjwpaTadpatri
+8zokqhaJalpāiguri
+87nk3taMangalagiri
+82mjq3aRanebennur
+94hjwaaKhurja
+8yikocaKishanganj
+7rxjqxaPonnāni
+909ju0aHindaun
+8wbkk9aJamālpur
+91kjktaNāgaur
+9aajtiaAmbala Sadar
+94djtiaBhiwadi
+8wojq4aBūndi
+88vk10aMiryalaguda
+9kojnjaSoyībug
+8e7jz8aJagtiāl
+98zjwdaRoorkee
+8d3ju8aUdgīr
+8r6jpiaNagda
+8mujweaBetūl
+8w1kg3aJahānābād
+975jzcaKashipur
+8x2kc7aGhazīpur
+87vk3oaAmaravati
+7rwk1saNagapattinam
+8x2kdaaBuxar
+84rjl1aMormugao|Goa
+8ndk0zaSeoni
+8urkedaAurangābād^Madhurampur Dehri
+8j3jz0aHinganghāt
+8jjk6jaDhamtari
+86pk2paChilakalūrupet
+7sojrcaMalappuram
+8rejmsaBānswāra
+8qfk8raChirmiri
+8otjw0aItārsi
+84sjl2aVasco da Gama
+91xkq5aGangtok
+8xbjxyaDatia
+9cqjqhaPhagwāra
+8f7jisaAiroli
+8vykj5aLuckeesarai
+91bjyb9Shikohābād
+939jyh9Kāsganj
+8o0jhq9Khambhāt
+8xbl5f9Kohima
+8b4jp99Pandharpur
+9d6jpe9Kapurthala Town
+8kljfd9Mahuva
+8ibjis9Silvassa
+8jikbx9Balāngīr
+8v5khm9Nawāda
+8kyk6a9Bhilai Charoda
+97tjur9Shāmli
+8mqkdd9Jharsuguda
+95tjul9Sādatpur Gujran
+8iujoe9Chalisgaon
+7v6k0t9Villupuram
+8kgjoi9Amalner
+7unjpp9Tellicherry
+7swjrg9Manjeri
+8l7k6r9Birgaon
+8xjjeb9Bārmer
+95rju49Pūth Kalān
+7sgjtr9Kuniyamuttūr
+950jmx9Sardārshahr
+8pvjh29Sānand
+8w4knf9Sāhibganj
+7ojjyb9Paramagudi
+9b6jte9Zerakpur
+7tmjwd9Tiruchengode
+7xcjuo9Closepet
+85tjv89Emmiganūr
+7x8jye9Vaniyambadi
+7nhjwb9Kovilpatti
+8edjsl9Parli Vaijnāth
+91njzj9Mainpuri
+8jjjsp9Khāmgaon
+914jnk9Makrāna
+7pvjv89Allinagaram
+7xzjz39Gudiyatham
+8orjp69Dhār
+96ujum9Baraut
+8pukpn9Kalyani
+7yxjve9Doddaballapura
+85yk379Chīrāla
+8kmju29Akot
+93rjo89Fatehpur^Chūru
+95ijut9Gharroli
+9aojsr9Rajpura
+8h5k0f9Ballarpur
+9ayjnv9Kot Kapūra
+8ktk199Bhandāra
+956jur9Molārband
+8u5kga9Bagaha^Gaya
+812jyr9Rayachoti
+7n7juu9Kadayanallur
+7qpjtr9Valparai
+7rmjtx9Pollachi
+83gk279Kāvali
+8d8jj49Roha
+8efk0n9Mancherial
+7pgjwz9Avaniyāpuram
+95yjva9Murādnagar
+8m3jir9Ankleshwar
+817jx49Kadiri
+8qpk609Shahdol
+8gijne9Shrirampur^Ahilyanagar
+8w9k1w9Mahobā
+8rnkhk9Rāmgarh
+8miknr9Contai
+9a1jqo9Sangrūr
+8f2jxm9Nirmal
+98ijvs9Deoband
+7lcju59Neyyāttinkara
+8zrk9m9Tāndā
+8qcjv29Kolar^Bhopal
+8tvkhl9Jhumri Telaiya
+7ofjwy9Aruppukkottai
+9b7jno9Farīdkot
+84gjlg9Madgaon
+7syjur9Velampālaiyam
+8v9kjj9Jamūī
+8q7jaj9Anjār
+8e6kdm9Paralakhemundi
+8rykk19Jharia
+7sck1r9Kāraikāl
+8kyk009Kāmthi
+96ujr09Hānsi
+7suk1a9Mayiladuthurai
+8b5kak9Anakapalle
+7ybk2o9Maduravoyal
+8nejx59Sārni
+90pjs29Dausa
+8igkkl9Parādīp Garh
+8grjua9Hingoli
+8wskit9Bāruni
+8eek9d9Jeypore
+97ljx29Bijnor
+8mdjbp9Dhoraji
+7tjjvv9Vīrappanchathiram
+8mmk2r9Bālāghāt
+9hgjoq9Udhampur
+989jxm9Najībābād
+7sojto9Idaiyarpālaiyam
+82bjql9Harihar
+95gjuq9Chilla Soroda Bāngar
+8d3jyx9Sirsilla
+8zmjtz9Karauli
+99bjpg9Mānsa
+8tzkoo9Jangipur
+9b7jry9Gobindgarh
+8rqkh19Saunda
+7xkk2b9Maraimalainagar
+8uajvx9Ashoknagar
+8x2kgb9Phulwari Sharif
+8oojqh9Mhow
+99xjmw9Malout
+8qqjgx9Kadi
+8k4jij9Vijalpor
+87wk719Palakollu
+8rkjip9Himatnagar
+8p5jh89Dholka
+9ayjnv9Kotkapura
+8l9kca9Bargarh
+8exjiz9Kharghar
+97ojuh9Kairāna
+8mmkd49Brajarajnagar
+8cwjxm9Kāmāreddi
+8auk449Palwancha
+8i9jms9Manmād
+808k1e9Srikalahasti
+8ark3y9Kottagūdem
+90tk5k9Nawābganj
+86xjnu9Gokak
+8uqjyz9Tīkamgarh
+7yck1b9Arakkonam
+8ynkn39Arāria
+8z5ksh9Koch Bihār
+8d8jky9Kharakvasla
+8wkk9d9Bhadohi
+8rpkot9Kātoya
+8sskdj9Medininagar
+8hvju99Wāshīm
+8p8kjf9Bagbera
+8laje29Savarkundla
+8s9jwi9Basoda
+88jk6w9Tanuku
+9f0jpg9Gurdaspur
+7pyjs69Edattala
+8dujwd9Bodhan
+927k8b9Balrāmpur
+9l1jmi9Bāramūla
+835jlx9Karwar
+8ukkob9Dhuliān
+87rjoo9Rabkavi-Banhatti
+96ujwg9Mawāna
+8lbjo09Shirpur
+8ogkoy9Budge Budge
+8laje39Kundla
+8rujhj9Visnagar
+916k209Kannauj
+95rjum9Khajoori Khas
+7xzk2y9Neelankarai
+97sjxw9Nagīna
+7u8jpy9Badagara
+9agjln9Fazilka
+7xpjvq9Electronic City Phase I
+897jjn9Ratnagiri
+8l6jb59Keshod
+8p3kpe9Konnagar
+7z8jwt9Chintamani
+7y2k2l9Pammal
+85tjt89Sindhnūr
+8z7kj39Madhubani
+7ptjuv9Bodināyakkanūr
+8dkjl59Khadki
+8pvjej9Dhrāngadhra
+8zzl1s9Tezpur
+7ofjvn9Srivilliputhur
+8yekjb9Benipur
+8awk479Pāloncha
+8rojop9Jaora
+8wvkuk9Tura
+81bk1t9Gūdūr
+93wjrf9Narnaul
+8xrjgo9Balotra
+9bfjsx9Kharar
+88ljua9Yadgir
+8o2ju69Harda
+95rjvq9Pilkhua
+8e1js79Ambājogāi
+959ju49Kāpas Herd
+8y0k7s9Bela
+87sjon9Rabkavi
+960jtz9Bawāna
+92sk229Shāhābād
+7tzk0d9Virudhachalam
+96xjxf9Chāndpur
+7tgjvv9Kāsipālaiyam
+951jvu9Sikandarābād
+7onjwk9Virudunagar
+7qyk0c9Pattukkottai
+8hbjvi9Pusad
+7vzk1a9Tindivanam
+8l1jp68Chopda
+7vgjpc8Taliparamba
+8ayjwx8Sangāreddi
+8gqji58Pālghar
+7rujvd8Dharapuram
+7vljow8Payyanur
+8xajt28Sheopur
+7x5juh8Channapatna
+7tsjq98Koyilandy
+94dk0y8Farīdpur
+8wrkiu8Barauni
+7wsjx98Krishnagiri
+9l9jmv8Sopur
+8f9kbp8Rāyagada
+8b4jvl8Zahirābād
+8e7jjr8Khopoli
+940jna8Ratangarh
+85qk078Mārkāpur
+7pyjs18Kalamassery
+8rqknm8Bolpur
+852jl38Panjim
+8qekq18Rānāghāt
+980jpm8Fatehābād
+866k3j8Bāpatla
+7t1jql8Beypore
+84njrj8Koppal
+82zjzm8Badvel
+95bjvf8Dādri
+7mwjus8Thenkasi
+97gjla8Suratgarh
+8zjk0v8Auraiya
+7r1jvc8Palani
+7sujuz8Nallūr
+7v4jtq8Chamrajnagar
+956jus8Mīthepur
+8kojar8Māngrol
+8bnjtr8Basavakalyan
+956jup8Pul Pehlad
+8onkic8Chāībāsa
+7pmjs18Tripunittura
+8r3jrw8Shājāpur
+7tejtp8Mettupalayam
+99pjqk8Sunām
+8hbkb18Bhawānipatna
+95rjuo8Ziauddin Pur
+87ujp58Jamkhandi
+8fpjuc8Basmat
+955jur8Taj Pul
+7nijsi8Kayamkulam
+7vpjx48Dharmapuri
+94lk1o8Bīsalpur
+88ek6o8Attili
+7p2juo8Cumbum
+7q1ju28Munnar
+97qjtv8Panipat Taraf Makhdum Zadgan
+9aejrj8Nābha
+8wnkiy8Bihāt
+8xukia8Samāstipur
+8iwjv98Kāranja
+8zvkhh8Sītāmarhi
+8vnjl88Rājsamand
+8k1jro8Malkāpur
+8r6jjm8Modāsa
+90sjcy8Jaisalmer
+8j1jrm8Buldāna
+8jekhs8Dhenkānāl
+89djmb8Urun-Islāmpur
+8zjkek8Gopālganj
+8zkkvk8Bongaigaon
+8gdjm58Sangamner
+833jpg8Hāveri
+7rnk0p8Mannargudi
+8ucjrk8Jhālāwār
+9ddjo58Tarn Taran
+8cajz18Siddipet
+8eyk0t8Bellampalli
+8nekh68Barbil
+8eajyn8Koratla
+99njxh8Rishīkesh
+906krb8Goyerkāta
+8epk0r8Mandamarri
+7nhjv08Puliyankudi
+8e5keh8Palāsa
+96yjt28Gohāna
+822jxb8Pulivendla
+7x9k268Chengalpattu
+8h4jp08Wadgaon Kolhati
+92tjmo8Lādnūn
+8ykkkk8Supaul
+8wkkpx8Gangārāmpur
+7o1jyz8Ramanathapuram
+9bjjpn8Jagraon
+8h5jlk8Sinnar
+8h8jmw8Kopargaon
+8zkkso8Alīpur Duār
+89xjvi8Tandur
+97cjvx8Khatauli
+7ybk2j8Vīrarāghavapuram
+8sfkn58Siuri
+8t5jx78Bīna
+8ltjfi8Pālitāna
+91hjqc8Chaumu
+8oijk38Hālol
+898k258Kodār
+8p6jql8Bāngarda Chhota
+87sk3w8Tādepalle
+7wpjy98Tirupattur
+828jz08Chinnachowk
+8q3kmk8Bishnupur
+8e7jxg8Āmūr
+95xk0u8Baheri
+93djp38Nawalgarh
+7pojwz8Ānaiyūr
+7rljrb8Kunnamkulam
+8twjug8Rāghogarh
+98jjqu8Tohāna
+8i0ki38Jatani
+7x7k098Arni
+7zcjvx8Chik Ballāpur
+8yaktz8Dhubri
+8o9jii8Borsad
+874jw48Gadwāl
+87sk1x8Pidugurālla
+8vukig8Sheikhpura
+82mjnw8Sirsi
+87kjmm8Nipāni
+7uzjpc8Kannur
+901jvm8Bāri
+92kjk38Nokha
+86lk1i8Vinukonda
+8takao8Renukūt
+7z0k138Nagari
+7tok1d8Chidambaram
+997jnm8Dabwāli
+90yl6w8Sibsāgar
+988jrg8Narwāna
+8ofj7v8Okha
+8ipjib8Nani Daman
+91fjny8Kuchāman
+8uejng8Nīmbāhera
+8sgjh18Siddhapur
+8xsl3j8Diphu
+7u7jyc8Attur
+82ujth8Rāyadrug
+8x3k118Rāth
+7t3jqn8Cheruvannur
+7u0k0c8Vriddhāchalam
+8wski38Bārh
+8lvjmv8Shāhāda
+8xxjxl8Dabra
+7rfjul8Udumalaippettai
+7yujsg8Tiptūr
+93zjyr8Sahaswān
+87hjwv8Wanparti
+9b4js68Sirhind
+8kojj38Bārdoli
+8wkkio8Mokameh
+8pkknu8Arāmbāgh
+7y9k2j8Poonamalle
+8m3khs8Keonjhargarh
+8hujzr8Bhadravati^Chānda
+7uqk0z8Panruti
+86cjrf8Ilkal
+97zjx98Kīratpur
+92mjvu8Vrindāvan
+7qfjro8Kodungallūr
+7lwjtw8Nedumangād
+8xvkkb8Bangaon^Saharsa
+8prjzy8Narsimhapur
+86nk3r8Ponnur
+9fxjpt8Kathua
+91ol5e8North Lakhimpur
+8wfkg78Masaurhi Buzurg
+7yak2t8Nerkunram
+8jrjt28Shegaon
+8q4jvd8Mandideep
+8jfjpb8Pāchora
+7ttjv48Gobichettipalayam
+98qjum8Gangoh
+919l418Itanagar
+957jut8Jaitpur
+87nk6y8Narasapur
+84sjwb8Dhone
+95kjpf8Rājgarh
+7xljny8Ullal
+8uok2r8Panna
+940k3j8Gola Gokarannāth
+8zfjxw8Gohad
+8hqjzb8Wani
+7rxk188Thiruvarur
+8mejb88Upleta
+88nk4l8Nūzvīd
+8e3jjx8Lonavla
+8jujdc8Una
+8iejq58Sillod
+806jtm8Sīra
+8ijjru8Chikhli
+8odkln8Jhārgrām
+8fpk0r8Kagaznāgār
+8mek7n8Bhātāpāra
+8e4kei8Kāsībugga
+95sjxg8Hasanpur
+8r3kf88Lohārdagā
+94xjwz8Jahāngīrābād
+97hjy98Sherkot
+8s4kjq8Kātrās
+87sk0o8Mācherla
+904kp28Naksalbāri
+7nhjve8Sankarankovil
+7ykjxr8Mulbāgal
+84ak1y8Kandukūr
+7o2jsp8Tiruvalla
+95gjtv8Roshanpura
+86nk3r8Ponnūru
+7vrju78Kollegāl
+95ujue8Mukandpur
+8s4jh38Unjha
+91fk0u8Chhibrāmau
+93ok1i8Tilhar
+8pll1m8Lunglei
+7ybjw48Hoskote
+8k8kj98Byasanagar
+8nfkh78Bada Barabīl
+89ek8a8Sāmalkot
+8v3l0k8Karīmganj
+8dlkbk8Bobbili
+7urjw48Mettur
+87jk2n8Sattenapalle
+7sojqw8Tirūrangādi
+7sjjqy8Tennala
+8p0khv8Chakradharpur
+8m9jom8Sendhwa
+8e2jko8Talegaon Dābhāde
+80qjsu8Hiriyūr
+8ktjur8Anjangaon
+95fjrv8Charkhi Dādri
+93sjzh8Ujhāni
+8oskp88Bankra
+8nmjjz8Dabhoi
+8wtkiq8Teghra
+8tukaj8Obra
+7yik1z8Tiruvallur
+88uk7l8Mandapeta
+7sbjqw8Tirur
+9c1jsl8Ropar
+7t6jx58Nāmakkal
+7xvk0c8Arcot
+92zk4q8Lāharpur
+8q9jg58Viramgām
+8yzkoz8Islāmpur
+8a1jm28Karād
+88hk8d8Yanam
+8u0ji68Ābu Road
+90ykfp8Raxaul
+7sqjqu8Moonniyur
+8n7jo28Barwāni
+7onjsk8Kottayam
+7ocjw78Tiruttangal
+8ogji88Petlād
+8ynk0e8Jālaun
+7tkjvt8Periya Semūr
+8tfkko8Madhupur
+9adjqr8Dhūri
+81sjsx8Challakere
+8t6jx88Etāwa
+8apjk78Chiplūn
+8osk398Mandlā
+8bpkbt8Bhīmunipatnam
+8x6kz88Mawlai-Mawïong
+7y4k2g8Kavanur
+89kk8h8Pithāpuram
+8skkok8Kāndi
+7u7jw88Idappadi
+95vju78Sāhibābād Daulotpur
+7z5jy98Punganūru
+8oyknp8Ghātāl
+95ojun8Jāfarābād
+81cjof8Sāgar
+8mbjfw8Sihor
+95ojtz8Mūndka
+8djjvi8Deglur
+8y0kl38Madhepura
+8cfjn68Bārāmati
+8knk818Mahāsamund
+8tsk7g8Sidhi
+7wqjob8Kāsaragod
+8i2k298Garhchiroli
+7zck0z8Puttūr
+8wfjhq8Jalor
+99rjro8Samāna
+81gjzw8Rāzampeta
+8krjzh8Wāri
+8vykyk8Shella
+7yojyr8Palmaner
+8hejl38Deolāli
+7wvjv28Kanakapura
+8yil5u8Wokha
+8jxk0c8Umred
+8qikpg8Kālna
+7lhjtz8Pallichal
+7sdjwx8Tāndoni
+8e6kbr8Pārvatipuram
+8nrjcq8Kotharia
+7rxjs68Ottapalam
+924jn68Dīdwāna
+95tju38Begampur
+8a9jy48Gaddi Annaram
+8wzkdr8Dumraon
+7t0jux8Nerupperichchal
+88xk2i8Jaggaiahpet
+8t6knu8Rampur Hat
+89yk2p8Khanapuram Haveli
+8yqkvr8Goālpāra
+8a8k9b8Tuni
+93ajof8Laxmangarh
+88ejtg8Shāhpur
+8aojz58Bhongīr
+7xgjow8Puttūr^Mangaluru
+7y2k2s8Ullagaram
+942jll8Sri Dūngargarh
+90gk8c8Ayodhya
+8yhkbd8Mubarakpur
+882k7t8Amalāpuram
+7yzjru8Arsikere
+8bzjmr8Phaltan
+8pyjt48Ashta
+917k3n8Sandīla
+8a6jwe8Vikārābād
+8o5kpn8Baruipur
+8j2kio7Choudwar
+89ljtq7Shāhābād^Kalaburagi
+8w4kky7Sultānganj
+999jni7Mandi Dabwāli
+8y7jzv7Konch
+95kjtx7Bāprola
+80sk127Venkatagiri
+8ipjig7Dabhel
+92ek507Biswān
+85fjtl7Siruguppa
+937jv47Kosi
+8syjvt7Sironj
+8b9jzv7Jangaon
+8vjkeg7Daudnagar
+84fjna7Dandeli
+7y7k2q7Ramapuram
+87djp47Mudhol
+7phjt47Thodupuzha
+7pnjyy7Devakottai
+8w4kf77Arwal
+8x7kpd7Kāliyāganj
+8z2jnl7Nasīrābād
+8x2kg97Khagaul
+7o8jsm7Changanācheri
+87wjt87Shorāpur
+8pfj8n7Māndvi
+8nokey7Rajgangpur
+8htjld7Ozar
+7xxjyo7Peranāmpattu
+8q0keu7Gumlā
+97njzt7Rāmnagar
+7ptjs17Vazhakkala
+8r1jt37Shujālpur
+7pajwm7Tirumangalam
+7z7jwa7Sidlaghatta
+8ssjxl7Khurai
+8wckgw7Hilsa
+9a4jp07Rampura Phul
+8wvkgz7Fatwa
+91ljxc7Tūndla
+7sjjse7Mannārakkāt
+8edjyf7Metpalle
+9bijtb7Naya Gaon
+86ik4j7Repalle
+7w6jrx7Hunsūr
+7vojt07Nanjangūd
+8z2kmf7Forbesganj
+95qju17Nithari
+8e1ka37Sunabeda
+965jxc7Gajraula
+7sqjuv7Vīrapāndi
+8hhjhz7Dāhānu
+7tujx77Rasipuram
+8dgkb57Sālūr
+8vkkc97Bhabhua
+93hjux7Hodal
+8b3k4p7Bhadrāchalam
+94jjzx7Aonla
+7pgjwv7Tirupparangunram
+§Brazil||
+54laagpSão Paulo
+56dak2nRio de Janeiro
+5eoahykBelo Horizonte
+5xyax3kSalvador
+6noawykFortaleza
+6pe99ajManaus
+5q6a6vjBrasília
+4zda35jCuritiba
+6bnb74iRecife
+5noa37iGoiânia
+6tya5aiBelém
+4ml9xpiPorto Alegre
+54uaarhGuarulhos
+675b4qhMaceió
+56da9ahCampinas
+6qzagyhSão Luís
+5d89o7hCampo Grande
+6hxb67gNatal
+6jval4gTeresina
+56sajbgNova Iguaçu
+56pajpgDuque de Caxias
+6e9b76gJoão Pessoa
+54qa86gSorocaba
+547aaogSão Bernardo do Campo
+54naa1gOsasco
+55macjgSão José dos Campos
+5b6a77gRibeirão Preto
+63pb11gAracaju
+54aaaqgSanto André
+6bhb6rfJaboatão dos Guararapes
+5enahnfContagem
+5zxavrfFeira de Santana
+5qo9k6fCuiabá
+5599xwfLondrina
+5hga5wfUberlândia
+69o8yifPorto Velho
+59kajlfJuiz de Fora
+5e3as1fSerra
+6y49y5fMacapá
+5naa38fAparecida de Goiânia
+4tca55fFlorianópolis
+59lap7fCampos dos Goytacazes
+5c6a2ueSão José do Rio Preto
+56oajjeSão João de Meriti
+56sajgeBelford Roxo
+4wya4beJoinville
+56gakaeNiterói
+55la9seJundiaí
+6u7a5neAnanindeua
+75u97heBoa Vista
+66b8nneRio Branco
+53gabbeSantos
+549aayeMauá
+5njai6eMontes Claros
+54x9vqeMaringá
+56va7nePiracicaba
+6b0b42eCaruaru
+5djas3eVila Velha
+547aaieDiadema
+54oa9xeCarapicuíba
+67wariePetrolina
+53zaadeGrajaú
+5ejah8eBetim
+4oz9xueCaxias do Sul
+581a3qeBauru
+54rab9eItaquaquecetuba
+6brb76eOlinda
+4v8a3peBlumenau
+5cya8ceFranca
+6nmawneCaucaia
+5dqarqeCariacica
+53bab4dPraia Grande
+6dxb4cdCampina Grande
+6byb75dPaulista
+5f5a6vdUberaba
+53gab5dSão Vicente
+5f3ahjdRibeirão das Neves
+4z3a3bdSão José dos Pinhais
+4mw9xudCanoas
+54oabpdMogi das Cruzes
+53dabidGuarujá
+561adgdTaubaté
+4hr9umdPelotas
+5ona41dAnápolis
+54pa9sdBarueri
+5qj9k3dVárzea Grande
+5dkarydVitória
+544aa3dJardim Angela
+54mabddSuzano
+65ra5rdPalmas
+4z19oddFoz do Iguaçu
+50ba0odPonta Grossa
+57ca8cdLimeira
+5q3a6bdCeilândia
+4mg9yadViamão
+57gahidVolta Redonda
+56ma8pdSumaré
+54daa1dTaboão da Serra
+57iak2dPetrópolis
+4nk9qjdSanta Maria
+6hkb62dParnamirim
+549aa2dCapao Redondo
+4taa4xdSão José
+6h5a1edParauapebas
+54gaasdSapopemba
+4mu9yddGravataí
+6jlb0adMossoró
+54daakdSacomã
+548aa6dJardim Sao Luis
+5o99o8dRondonópolis
+50o9ridCascavel
+55va8vcIndaiatuba
+4nk9xzcNovo Hamburgo
+54ga9ocCotia
+5spaqkcVitória da Conquista
+5hnanhcGovernador Valadares
+54ba9vcEmbu das Artes
+549aaecCidade Ademar
+56ua8jcAmericana
+6qwahmcSão José de Ribamar
+573akgcMagé
+66xb26cArapiraca
+54vaabcBrasilandia
+54la9ncItapevi
+58ba19cMarília
+56uakycItaboraí
+56fan9cCabo Frio
+67varicJuazeiro
+54caa3cCampo Limpo
+6n8awpcMaracanaú
+56ia8ucHortolândia
+4zra3acColombo
+5e2afbcDivinópolis
+5fxalucIpatinga
+5fxah3cSete Lagoas
+5kk9yjcRio Verde
+5q8a5wcÁguas Lindas de Goiás
+58j9x9cPresidente Prudente
+6dzauscJuazeiro do Norte
+5f3ai7cSanta Luzia
+5pwa6ecSamambaia
+6ina83cImperatriz
+6azb6pcCabo de Santo Agostinho
+6129lucSinop
+54baafcJabaquara
+559acbcJacareí
+56cal2cMaricá
+54waa6cJaraguá
+54nab0cItaquera
+4nc9xxcSão Leopoldo
+5ova6tcLuziânia
+5sxauwcItabuna
+54qab5cItaim Paulista
+58ua6zcSão Carlos
+5y7axjcLauro de Freitas
+6nrarxcSobral
+57ra7wcRio Claro
+4rna3gcSão José^Tubarão
+5pda6qcValparaíso de Goiás
+5q5a70cPlano Piloto
+5q1a6icTaguatinga
+63vb0vcNossa Senhora do Socorro
+6ufa6vcCastanhal
+54iab4cCidade Tiradentes
+584alvcNova Friburgo
+5qma7ncPlanaltina
+6r89o1cSantarém
+5yqaxkcCamaçari
+56ta8bcSanta Bárbara d'Oeste
+4h19vacRio Grande
+4mo9y4cAlvorada
+5c3aptbCachoeiro de Itapemirim
+4wfa3pbJaraguá do Sul
+543aaabCidade Dutra
+4zh9x1bGuarapuava
+54raa7bPirituba
+4ri9ufbPasso Fundo
+54mab7bFerraz de Vasconcelos
+563agwbAngra dos Reis
+569aaqbBragança Paulista
+57qakmbTeresópolis
+4t7a4tbPalhoça
+6jval0bTimon
+5eeahmbIbirité
+5b39zxbAraçatuba
+54daa7bVila Andrade
+59haaobPoços de Caldas
+59ha66bAraraquara
+5obavibPorto Seguro
+57fanibRio das Ostras
+5g5aspbLinhares
+54eaapbSão Caetano do Sul
+56cadqbPindamonhangaba
+55caa5bFrancisco Morato
+4sqa07bLages
+54nab3bLajeado
+57eahbbBarra Mansa
+545aafbPedreira
+58a9nrbDourados
+4qca2vbCriciúma
+4uq9tubChapecó
+609af1bBarreiras
+5ieaasbPatos de Minas
+544a9vbItapecerica da Serra
+6t8a48bAbaetetuba
+54ha6jbItapetininga
+6kiajkbCaxias
+6bqb6ubCamaragibe
+4v9a4ubItajaí
+54faawbSão Mateus
+5swavlbIlhéus
+54wa9obSantana de Parnaíba
+53taa7bParelheiros
+57va9lbMogi Guaçu
+589acebPouso Alegre
+4yxa2rbAraucária
+69cb2mbGaranhuns
+6e9b6ubSanta Rita
+54fab1bIguatemi
+56waj0bQueimados
+4yqa31bFazenda Rio Grande
+54daazbSao Rafael
+56fa5gbBotucatu
+56najfbNilópolis
+6j2a3jbMarabá
+6qzahhbPaço do Lumiar
+5lbatmbTeixeira de Freitas
+558aa7bFranco da Rocha
+55saapbAtibaia
+54vaaebCachoeirinha
+57uanybMacaé
+5nra2jbTrindade
+4uqa45bBrusque
+54qaasbCangaiba
+4z4a57bParanaguá
+54pab2bVila Curuca
+5pha6hbGama
+4v1a4xbBalneário Camboriú
+54haaqbSao Lucas
+6pyanybParnaíba
+56hamebAraruama
+55ea8mbItu
+54qaaabFreguesia do Ó
+54kaavaCidade Lider
+5a5adtaVarginha
+4zaa2faCampo Largo
+4mt9y3aCachoeirinha^Alvorada
+57wa8eaAraras
+54qaayaVila Jacui
+6rsa2iaCametá
+6bgb5zaVitória de Santo Antão
+582a54aJaú
+4ng9udaSanta Cruz do Sul
+4n69xxaSapucaia do Sul
+54jaa4aRio Pequeno
+6obau2aItapipoca
+6dxaujaCrato
+54l9x2aApucarana
+54sab3aJardim Helena
+5eraibaSabará
+5fbai0aVespasiano
+554a72aTatuí
+567ak1aCopacabana
+5q0a6laÁguas Claras
+54faaiaBosque Saúde
+54jab1aJose Bonifacio
+54la88aVotorantim
+5viasnaJequié
+54haahaVila Mariana
+5baa6paSertãozinho
+6tta4xaBarcarena
+567a9gaValinhos
+6p49uzaAltamira
+5b1aifaBarbacena
+5clariaGuarapari
+63r93xaJi Paraná
+56jaieaItaguaí
+5i0ataaSão Mateus^Linhares
+54jaa7aButanta
+4nd9hfaUruguaiana
+54eadvaCaraguatatuba
+6m49kiaItaituba
+4oz9wwaBento Gonçalves
+6v3aa3aBragança
+60aaxaaAlagoinhas
+563a9waItatiba
+5cwa53aBarretos
+6c9b71aIgarassu
+5z59l9aSorriso
+5q3a6raGuará
+4zoa31aAlmirante Tamandaré
+55ka8naSalto
+51d9qqaToledo
+54y9x6aArapongas
+4zca3paPiraquara
+54w9vxaSarandi
+5nla3naSenador Canedo
+54na9qaJandira
+56maehaGuaratinguetá
+5i7a65aAraguari
+54haa1aRaposo Tavares
+553abdaBairro da Penha
+53z9rwaUmuarama
+4zca3daPinhais
+5pha6laSanta Maria^Novo Gama
+54gaaiaIpiranga
+549aabaCampo Grande^Cidade Ademar
+5qua8jaFormosa
+6hxb5vaSão Gonçalo do Amarante
+5baa3zaCatanduva
+55ja9xaVárzea Paulista
+54raagaSantana
+545ab3aRibeirão Pires
+5pta6iaRecanto das Emas
+54raamaVila Medeiros
+5yiaxcaSimões Filho
+5jja6taCatalão
+6lmai3aCodó
+5oiau2aEunápolis
+5fiajxaItabira
+67vaxvaPaulo Afonso
+5te9gbaTangará da Serra
+6pa9doaItacoatiara
+53nab1aCubatão
+54raaxaErmelino Matarazzo
+5cgaajaPassos
+6u8a5qaMarituba
+5ehai7aNova Lima
+5fla9maAraxá
+5cmaidaConselheiro Lafaiete
+57lagjaResende
+6bsb6qaSão Lourenço da Mata
+6ou97maManacapuru
+56kan2aSão Pedro da Aldeia
+56sa91aPaulínia
+4qxa3vaTubarão
+54mab3aGuaianases
+54paalaVila Maria
+60factaLuis Eduardo Magalhães
+6xw9xvaSantana^Macapá
+5b4annaItaperuna
+55c9xkaCambé
+6tc9zsaBreves
+6k9a82aAçailândia
+5kc9wcaJataí
+6aob6maIpojuca
+54haanaVila Prudente
+5esaf2aNova Serrana
+6poa8haParagominas
+5pua6jaRiacho Fundo II
+6n7awjaMaranguape
+5729zzaAssis
+5r3a7raPlanaltina^Formosa
+6e1a63aAraguaína
+54maavaArtur Alvim
+5azaf0aLavras
+5fsallaCoronel Fabriciano
+5bbambaMuriaé
+566a1haOurinhos
+6c1b72aAbreu e Lima
+5pea6kaNovo Gama
+54nabaaPoá
+6m9afmaBacabal
+54uaagaMandaqui
+54maasaVila Matilde
+64cb01aItabaiana
+5bcakqaUbá
+54daaiaCursino
+52uaa1aItanhaém
+5xzauyaSanto Antônio de Jesus
+554aa6aCaieiras
+54maacaPerdizes
+5ava06aBirigui
+5hba2maItuiutaba
+574airaJaperi
+6qp9ieaParintins
+558aalaMairiporã
+5pya6caPôr do Sol
+6d3ac4aBalsas
+63oazfaLagarto
+54haacaItaim Bibi
+5fqar5aColatina
+5keaopaTeófilo Otoni
+54saaj9Tucuruvi
+5389ui9Campo Mourão
+4iz9pp9Bagé
+5kqa4x9Caldas Novas
+5pua7a9São Sebastião
+54maan9Tatuapé
+57lai99Barra do Piraí
+6bwb3g9Santa Cruz do Capibaribe
+58da8d9Leme
+6gcauu9Iguatu
+5e8ag69Itaúna
+67ob4f9Rio Largo
+5euag39Pará de Minas
+5q3a6l9Vicente Pires
+66h90w9Ariquemes
+4xk9sn9Francisco Beltrão
+5h79fv9Corumbá
+55uad19Caçapava
+55ua439Avaré
+4t99us9Erechim
+5ym98x9Vilhena
+63fb0n9São Cristóvão
+56eam19Saquarema
+5eyas59Aracruz
+54uaan9Jaçanã
+5m6a9t9Paracatu
+4o59vo9Lajeado^Santa Cruz do Sul
+57padr9Itajubá
+4md9xg9Guaíba
+554a9s9Cajamar
+6eib0g9Patos
+58zaa09São João da Boa Vista
+5xp9kp9Lucas do Rio Verde
+54jaap9Vila Formosa
+57e9l79Ponta Porã
+55x9u99Paranavaí
+6ct8a49Cruzeiro do Sul
+6b8b589Gravatá
+5dqan99Manhuaçu
+4x59tp9Pato Branco
+54xaet9Ubatuba
+5p9a6v9Cidade Ocidental
+5pd9fs9Cáceres
+6nja209Tucuruí
+550abc9Arujá
+6cyari9Araripina
+54oaav9Ponte Rasa
+5hea9h9Patrocínio
+53ea489Itapeva
+61fa3p9Gurupi
+54jaas9Aricanduva
+54raa59Sao Domingos
+550aa59Perus
+5uial69Guanambi
+5f1amy9Caratinga
+6btaxm9Serra Talhada
+62895b9Cacoal
+6ipaec9Barra do Corda
+5oka9p9Unaí
+4vaa4v9Navegantes
+54jaan9Agua Rasa
+5wvavh9Valença
+5f4agx9Esmeraldas
+6bpa119Redenção
+54baaa9Santo Amaro
+6d0b6s9Goiana
+4uxa4v9Camboriú
+6ntady9Santa Inês
+56vaeo9Lorena
+4r59q99Ijuí
+56uail9Seropédica
+6r0aes9Pinheiro
+4k79lr9Sant'Ana do Livramento
+54laaq9Carrao
+6k7avm9Quixadá
+6ssa4j9Moju
+54a9tw9Cianorte
+54jaae9Jardim Paulista
+6aub2u9Belo Jardim
+4x3a2u9São Bento do Sul
+6c7b639Carpina
+6ecaot9Picos
+5qla759Sobradinho II
+6e8b6z9Bayeux
+62yarh9Jacobina
+54raad9Limão
+58kajz9Três Rios
+6hqb5t9Macaíba
+6jkauv9Quixeramobim
+6amb139Arcoverde
+54gaae9Moema
+4ud9vh9Concórdia
+540adv9São Sebastião^Caraguatatuba
+5fmalj9Timóteo
+6myawq9Pacatuba
+6nnaq59Tianguá
+6nmajk9Chapadinha
+54rab19São Miguel
+54naaf9Santa Cecilia
+54kaak9Mooca
+5hwagl9Curvelo
+54qaae9Casa Verde
+5d9aej9Água Rasa^Divinópolis
+61mavn9Serrinha
+5ezak39João Monlevade
+561a9i9Vinhedo
+4mk9t39Cachoeira do Sul
+5iua3a9Itumbiara
+54na929São Roque
+6on8w89Tefé
+6idb5l9Ceará-Mirim
+5a0a5n9Matão
+5ahacd9Alfenas
+5c99we9Três Lagoas
+5baah29São João del Rei
+59sa1u9Lins
+57pa9k9Mogi Mirim
+5pxa779Jardim Botânico
+55jaa29Campo Limpo Paulista
+6fwa1j9Canaã dos Carajás
+4sl9oo9Santa Rosa
+4re9pa9Santo Ângelo
+4tna4u9Biguaçu
+5cdakw9Viçosa
+6jmar19Crateús
+5bta5c9Bebedouro
+4n29xu9Esteio
+4ura4z9Itapema
+4no9yb9Sapiranga
+54aa8u9Ibiúna
+54oaa99Lapa
+59qaeb9Três Corações
+54xaa19Anhanguera
+5fhai29Lagoa Santa
+52g9ze9Telêmaco Borba
+6dpauu9Barbalha
+57baf39Cruzeiro
+5ddaj59Ouro Preto
+54iaay9Parque Do Carmo
+64yasd9Senhor do Bonfim
+62manq9Irecê
+6lwaut9Canindé
+6n7ax79Eusébio
+6huabu9Grajaú^Imperatriz
+6mo90m9Coari
+4vm9yb9Caçador
+5rga3k9Goianésia
+58wa899Pirassununga
+5ddari9Viana
+515a139Castro
+6uea689Santa Isabel do Pará
+6kaayi9Russas
+6mjaxs8Cascavel^Maracanaú
+5pv9uu8Barra do Garças
+56yaa48Amparo
+4ufa248Rio do Sul
+4v7a408Gaspar
+6pta418Tailândia
+4na9l18Alegrete
+5ytawx8Candeias
+6m98hq8Tabatinga
+5qja798Sobradinho
+5pqa5z8Santo Antônio do Descoberto
+68jaq68Casa Nova
+57oa9y8Itapira
+4pma2i8Araranguá
+5o6a2p8Goianira
+5aza5s8Jaboticabal
+5bwa9h8São Sebastião do Paraíso
+5599xb8Rolândia
+4vaa398Indaial
+5yzaxm8Dias d'Ávila
+587aim8Valença^Japeri
+64tas08Campo Formoso
+5doa0f8Fernandópolis
+54daad8Campo Belo
+6mfax68Pacajus
+6mmax38Horizonte
+5q4ajp8Janaúba
+5ukao98Brumado
+6uoa8y8Capanema
+4ou9xd8Farroupilha
+5l79u18Mineiros
+5daa178Votuporanga
+54zabc8Bairro Parque Nossa Senhora do Carmo
+6sm9ny8Alenquer
+4nr9v18Venâncio Aires
+649a5i8Porto Nacional
+52ga9g8Peruíbe
+6t39kt8Oriximiná
+5d6adt8Formiga
+61wauw8Conceição do Coité
+5ada9g8Mococa
+6raa698Tomé-Açu
+6f8axt8Sousa
+6ow98t8Iranduba
+53ta9z8Embu-Guaçu
+6emb798Cabedelo
+578a4g8Lençóis Paulista
+5alale8Cataguases
+54kaah8Liberdade
+5rnas78Itapetinga
+4nj9x28Montenegro
+6om9fo8Maués
+6qcal18Barreirinhas
+5x7aje8Bom Jesus da Lapa
+6m5any8Piripiri
+6fk9vl8São Félix do Xingu
+5q9a7b8Itapoã
+6pzask8Acaraú
+6c4aso8Ouricuri
+5r0agr8Januária
+54jaab8Pinheiros
+6n6axd8Aquiraz
+62pb008Estância
+5z7as18Itaberaba
+6sja408Igarapé Miri
+6b5b4k8Bezerros
+53rabu8Bertioga
+569a8k8Monte Mor
+6mzawz8Itaitinga
+4qt9yj8Vacaria
+6c9b4p8Surubim
+5939zp8Tupã
+5q6a7a8Paranoá
+4nda138Capão da Canoa
+6u8a608Benevides
+5c6a2g8Mirassol
+6evaww8Cajazeiras
+4nk9y78Campo Bom
+6asb228Pesqueira
+6g8aw28Icó
+5fiaho8Pedro Leopoldo
+6sm9yu8Portel
+6blavc8Salgueiro
+671b4a8Marechal Deodoro
+6pyaqk8Camocim
+6d490x8Humaitá
+6asb668Escada
+4kb9w38Camaquã
+55ca7l8Boituva
+6f7aki8Floriano
+56qa8m8Nova Odessa
+4rg9td8Carazinho
+5aia0w8Penápolis
+6i5b5x8Extremoz
+5by9xa8Andradina
+64tavm8Euclides da Cunha
+6jtaxf8Morada Nova
+5deaje8Mariana
+6mjahg8Coroatá
+6hcas38Tauá
+5vl9k88Nova Mutum
+6g2b0y8Caicó
+68kb3x8União dos Palmares
+6lza1o8Novo Repartimento
+54maag8Republica
+6olags8Itapecuru Mirim
+5ytave8Cruz das Almas
+5nfa7q8Cristalina
+65fb2d8Penedo
+59ka4d8Ibitinga
+54kaaf8Bela Vista
+4qe9kg8São Borja
+6sg9ps8Monte Alegre
+51za748Registro
+6lna3k8Jacundá
+57malj8Cachoeiras de Macacu
+573a8w8Cosmópolis
+6o4apv8Viçosa do Ceará
+5moau78Itamaraju
+6jpay68Limoeiro do Norte
+4z99zb8Irati
+56xaln8Rio Bonito
+4q9a328Içara
+6ska648Acará
+4qg9r38Cruz Alta
+56xa9h8Jaguariúna
+6uoabu8Viseu
+5eea428Frutal
+4lq9p48São Gabriel
+6m4a828Dom Eliseu
+6owaux8Trairi
+5bza7u8Batatais
+5daakt8Ponte Nova
+6hv95q8Manicoré
+533aai8Mongaguá
+6n0ad68Santa Luzia^Bacabal
+6ezb5f8Guarabira
+608atm8Ipirá
+6c2b6a8Paudalho
+6c5b5j8Limoeiro
+6t5a9a8Capitão Poço
+6iib1h8Açu
+6xo8pn8São Gabriel da Cachoeira
+61894c8Rolim de Moura
+5z5awh8Santo Amaro^Feira de Santana
+51s9pu8Marechal Cândido Rondon
+54maal8Belem^Vila Maria
+5luaf68Pirapora
+5qga648Brazlândia
+6m0aaz8Buriticupu
+4uz9xx8Videira
+54maa58Jaguare
+6bgb6j8Moreno
+4xha1n8Mafra
+5anadl8Três Pontas
+65qa498Paraíso do Tocantins
+5cea458Olímpia
+4x59y38União da Vitória
+4xaa018Canoinhas
+5rp9b68Pontes e Lacerda
+69wb558Palmares
+6a2b0s8Buíque
+4mqa0r8Tramandaí
+4zq9pr8Medianeira
+57eakm8Guapimirim
+6nzavr8São Gonçalo do Amarante^Caucaia
+63xawy8Ribeira do Pombal
+56jabc8Extrema
+55ja808Porto Feliz
+66ub3r8São Miguel dos Campos
+5draic8Itabirito
+6qcaml8Tutóia
+6pcaql8Granja
+54laae8Consolação
+4nn9yy8Taquara
+558abm8Santa Isabel
+57ba8z8Artur Nogueira
+6kqa6h8Rondon do Pará
+6meay38Beberibe
+545a897Piedade
+6tha847São Miguel do Guamá
+6eaa1a7Xinguara
+5d1ai67Congonhas
+67xayg7Delmiro Gouveia
+5ppafe7São Francisco
+4x4a4w7São Francisco do Sul
+59ba847Porto Ferreira
+54paaj7Vila Guilherme
+4rka4t7Imbituba
+56uadd7Campos do Jordão
+6so9ls7Óbidos
+5byae87Campo Belo^Lavras
+5zhauz7Santo Estêvão
+5aja5a7Taquaritinga
+5a0a9r7São José do Rio Pardo
+5oka2i7Inhumas
+4np9yt7Parobé
+5uxam17Caetité
+55va9l7Louveira
+65vb3i7Coruripe
+5f6aeb7Bom Despacho
+54gaa97Morumbi
+6q9a217Baião
+4vc9ug7Xanxerê
+55d9y77Ibiporã
+4uca4x7Tijucas
+6p2af07Viana^São Luís
+5eeadi7Lagoa da Prata
+5kra3m7Morrinhos
+6eab657Sapé
+568adh7Tremembé
+5a7alk7Leopoldina
+6bdb2z7Brejo da Madre de Deus
+637ak67Barra
+6d7avp7Brejo Santo
+5ataa97Guaxupé
+62yayg7Tobias Barreto
+6s19k77Juruti
+6vma6a7Vigia
+65092h7Jaru
+55y9ph7Naviraí
+54ga9d7Vargem Grande Paulista
+6jratn7Boa Viagem
+565a817Capivari
+5w09f77Campo Novo do Parecis
+54la8y7Mairinque
+§Mexico||
+8fz68npMexico City|Ciudad de México
+9ga4v0jTijuana
+8fs68ujIztapalapa
+8ex6b7iPuebla
+8gg68uiEcatepec de Morelos
+8j7655iSantiago de Querétaro
+8ko61kiLeón de los Aldama
+9e45oaiCiudad Juárez
+8jk5wtiZapopan|Guadalajara
+8jg5wxiGuadalajara
+8k96z2hMérida
+8g568phGustavo Adolfo Madero
+8xc65chMonterrey
+8fw68zhCiudad Nezahualcoyotl
+9gn4zbhMexicali
+95k5pbhChihuahua
+8kt76rgCancún
+8g468cgNaucalpan de Juárez
+96t5brgHermosillo
+8uw5lpgCuliacán
+8gq62ygMorelia
+8wy5wqgTorreón
+8fs68ggÁlvaro Obregón
+8nj63jgSan Luis Potosí
+8ms5zwgAguascalientes
+8wn63igSaltillo
+8xc65igGuadalupe
+88t66hfAcapulco de Juárez
+8ga68gfTlalnepantla
+8jc5x3fTlaquepaque
+8fr68kfCoyoacán
+88j6pcfTuxtla
+8yg6b0fReynosa
+8fm68kfTlalpan
+8gk68efCuautitlán Izcalli
+8g168lfCuauhtémoc
+8sq5tafVictoria de Durango
+8xw6d6fHeroica Matamoros
+8fl677fToluca
+8gc68afCiudad López Mateos
+8xm65peCiudad Apodaca
+8xo65ceCiudad General Escobedo
+9ej4w4eEnsenada
+8fh68qeXochimilco
+8g068qeVenustiano Carranza
+8fa6gyeVeracruz
+8g96eseXalapa de Enríquez
+92c67keNuevo Laredo
+8g568heAzcapotzalco
+8xi65eeSan Nicolás de los Garza
+8ja5x8eTonalá
+8go68zeOjo de Agua
+8ft68keBenito Juárez
+8fj695eXico
+8fw68qeIztacalco
+8qi5oeeMazatlán
+8jf62geIrapuato
+8fz68geMiguel Hidalgo
+83f6rqeTapachula
+8bz6pueVillahermosa
+8j063zdCelaya
+8el68ddCuernavaca
+8lr5sndTepic
+8ry68mdCiudad Victoria
+8nn63mdSoledad de Graciano Sánchez
+92d5emdCiudad Obregón
+8fo69cdIxtapaluca
+8cf6lodCoatzacoalcos
+8nx6c4dTampico
+8x965zdCiudad Benito Juárez
+8fl68zdTláhuac
+8xb64ydSanta Catarina
+8fy60idUruapan
+8ey6aydCholula
+8gk685dNicolás Romero
+8h068qdZumpango
+8gj68pdCoacalco
+9cz5budNogales
+8x15widGómez Palacio
+8xn5h8cLos Mochis
+8hw69rcPachuca de Soto
+89e6fbcOaxaca
+8t25dlcLa Paz
+8fv68kcColonia del Valle
+8da6dgcTehuacán
+8fp68fcMagdalena Contreras
+8ja5rpcPuerto Vallarta
+8h46wkcCampeche
+8gh68jcBuenavista
+97g63lcCiudad Acuña
+88h6qocSan Cristóbal de las Casas
+8eg68icJiutepec
+90r62acMonclova
+8eg6ercCórdoba
+8pl5epcCabo San Lucas
+8nt6c8cCiudad Madero
+8bw604cCiudad Lázaro Cárdenas
+8dt6sxcCiudad del Carmen
+8ar67mbChilpancingo
+8hi5zvbZamora de Hidalgo
+8j16dabPoza Rica de Hidalgo
+8gn68ibCuautitlán
+9g6517bSan Luis Río Colorado
+8k4646bSan Miguel de Allende
+8fy69abChicoloapan
+8p75z8bGuadalupe^Zacatecas
+8dg72qbChetumal
+8fi69abChalco
+94x5n5bCuauhtémoc^Chihuahua
+8746s2bComitán
+8j562wbSalamanca
+8ft687bDelegación Cuajimalpa de Morelos
+8f45u6bManzanillo
+8c96gzbTuxtepec
+8e9696bCuautla
+8gn68rbSan Pablo de las Salinas
+8fk6akbSan Martin Texmelucan de Labastida
+95q64sbPiedras Negras
+8jb764bPlaya del Carmen
+94b5r1bCiudad Delicias
+8fg5vxbColima
+8qd5y9bFresnillo
+8in668bSan Juan del Río
+8q15faaSan José del Cabo
+8xa654aSan Pedro Garza García
+8p95z2aZacatecas
+8fs681aHuixquilucan
+8n468zaCiudad Valles
+8ed6eaaOrizaba
+8o46c2aMiramar
+8cz67iaIguala de la Independencia
+8fj5vuaCiudad de Villa de Álvarez
+93k5byaHeroica Guaymas
+9175g0aNavojoa
+8c06lcaMinatitlán
+8gq5wmaCiudad Guzmán
+8eg68taYautepec
+8g769caTexcoco de Mora
+90t5qhaHidalgo del Parral
+8h26dkaTeziutlan
+8gh696aTepexpan
+8hs6asaTulancingo
+8f15zoaApatzingán
+9fw4uvaRosarito
+8g568oaColonia Lindavista
+8lc60v9Lagos de Moreno
+8ed68d9Temixco
+8y76bj9Ciudad Río Bravo
+8ex6bo9Amozoc de Mota
+8xo64l9García
+8ju5yk9Tepatitlán de Morelos
+8c06om9Cárdenas
+87n6k29Heroica Ciudad de Juchitán de Zaragoza
+8j05wu9Hacienda Santa Fe
+8ej6ak9Atlixco
+8d46p39Paraiso
+8ek5vg9Tecomán
+8fs6929Los Reyes Acaquilpan
+8p66939Ciudad Mante
+8k86df9Túxpam de Rodríguez Cano
+8fo6b49Tlaxcala
+86y6jl9Salina Cruz
+8g06589Heróica Zitácuaro
+8ij5yj9Ocotlán
+8ii60m9La Piedad de Cabadas
+8ha6829Tepeji del Río de Ocampo
+8wy5wg9Lerdo
+8rp64g9Matehuala
+9d05fq9Agua Prieta
+8k56z89Kanasín
+8iy76i9Cozumel
+8k66299Silao de la Victoria
+8gj68m9Fuentes del Valle
+8wq5js8Guamúchil
+8ke62q8Guanajuato
+8j26508El Pueblito
+8x15ip8Guasave
+8ke6128San Francisco del Rincón
+8fy6958Santa María Chimalhuacán
+8v267f8Linares
+90t6278Frontera
+8x36688Cadereyta Jiménez
+8in62x8Valle de Santiago
+8x266a8Cadereyta
+8fj67j8San Mateo Atenco
+87c6jg8Santo Domingo Tehuantepec
+8vz66p8Montemorelos
+8b061x8Ixtapa-Zihuatanejo
+8ks63n8Dolores Hidalgo
+89b6fa8Santa Cruz Xoxocotlán
+8wy63l8Ramos Arizpe
+8go68n8Tultepec
+9gh4w18Tecate
+8hq5yo8Sahuayo de Morelos
+9d054m8Puerto Peñasco
+8js5wk8San Francisco Tesistán
+8d96jj8San Andrés Tuxtla
+8iw63k8Cortazar
+8fi67d8San Salvador Tizatlalli
+8gp64o8Ciudad Hidalgo
+8hr6ee8Martínez de la Torre
+8f46bb8Villa Vicente Guerrero
+8fu68m8Colonia Nativitas
+9bc58g8Heroica Caborca
+8o76by8Altamira
+8hn6488Acámbaro
+8i16bn8Huauchinango
+9ai5k98Nuevo Casas Grandes
+8g761r8Pátzcuaro
+93e6348Sabinas
+8ev6b08San Bernardino Tlaxcalancingo
+8fk66z8Zinacantepec
+8hg5zt8Jacona de Plancarte
+8x765p8Jardines de la Silla
+8gm68o8Santiago Teyahualco
+8g16eo8Coatepec
+8it6do8Papantla de Olarte
+8mx6698Rioverde
+8bh6ce7Ciudad de Huajuapan de León
+8wx5x97Matamoros
+8jj5zp7Arandas
+8fn6bz7Huamantla
+8hy62y7Uriangato
+8gu68i7Teoloyucan
+8bv6kd7Acayucan
+8dj67b7Taxco de Alarcón
+8h26197Zacapu
+85l6p37Pijijiapan
+8fz68g7Polanco
+§Russia||
+b8vgsioMoscow
+bkig87mSaint Petersburg|St. Petersburg|Leningrad
+b6ukadiNovosibirsk
+bbyikeiYekaterinburg
+bahha8iNizhniy Novgorod
+b8zhogiKazan
+b78imnhChelyabinsk
+b6rjjthOmsk
+b1thrahSamara
+al6gybhRostov-on-Don
+b62i7hhUfa
+b9ol25hKrasnoyarsk
+axjgwvhVoronezh
+apbhbmhVolgograd|Stalingrad
+bf5i89hPerm
+af5gwagKrasnodar
+ax6hfrgSaratov
+bcriy1gTyumen
+b2php3gTolyatti
+bbxhzsfIzhevsk
+b28kclfBarnaul
+b4xhmffUlyanovsk
+azalxpfIrkutsk
+aomobafKhabarovsk
+be3gyrfYaroslavl
+a9ro2bfVladivostok
+a9ehjyfMakhachkala
+baykg2fTomsk
+axti52fOrenburg
+b7rkj6fKemerovo
+b3ckm2fNovokuznetsk
+b5rgyafRyazan’
+airhlgfAstrakhan
+b1shd1fPenza
+b8uhxmfNaberezhnyye Chelny
+b03gxvfLipetsk
+bgshpyfKirov
+bkog8ffKalininskiy
+b9xhj9fCheboksary
+b4kgsifTula
+b5zfgzeKaliningrad|Königsberg
+axpgoieKursk
+af3h4keStavropol
+b1zgjceBryansk
+bbygnqeTver
+b2cifxeMagnitogorsk
+bcch1teIvanovo
+bewiileNizhny Tagil
+axzm6weUlan-Ude
+b9yh08eVladimir
+bxbh0ndArkhangel’sk
+aykmn9dChita
+aukgpmdBelgorod
+b5hgordKaluga
+bklg8odKrasnogvargeisky
+b66gd1dSmolensk
+ab4gycdSochi
+apjhcedVolzhsky
+b4ihdhdSaransk
+bi9gtadCherepovets
+biigysdVologda
+b81ixidKurgan
+a9khc3dVladikavkaz
+b15go8dOrël
+bo6jjydSurgut
+aabhexdGrozny
+c9lgfydMurmansk
+b0ih34dTambov
+bpmgjfdPetrozavodsk
+al8gw3dTaganrog
+behh1pdKostroma
+aufogldKomsomolsk-on-Amur
+bbchl1dYoshkar-Ola
+b30i7fdSterlitamak
+b9xlq9cBratsk
+awbiehcOrsk
+bpaht6cSyktyvkar
+bn9jsncNizhnevartovsk
+b00lwncAngarsk
+b8lgsscMar’ino
+ae9gswcNovorossiysk
+b9agrzcKhimki
+aauh96cNalchik
+bqbnwccYakutsk
+b8khvycNizhnekamsk
+ba8h8qcDzerzhinsk
+awigt5cStaryy Oskol
+atonq9cBlagoveshchensk
+bgkgavcVelikiy Novgorod
+amkgzqcShakhty
+b3skkwcProkop’yevsk
+bf9gvwcRybinsk
+b8qgt1cVykhino-Zhulebino
+b9igracZelenograd
+azxkgocBiysk
+bkhg8ccCentralniy
+bemg2pcPskov
+bkig81cVasyl'evsky Ostrov
+b9egsbcSevernyy
+ayjhkscBalakovo
+af0h27cArmavir
+akfowicYuzhno-Sakhalinsk
+ax0hg3cEngels
+bxcgyncSeverodvinsk
+b79ihpcZlatoust
+b1ohmncSyzran
+b38kxzbAbakan
+bapio1bKamensk-Ural’skiy
+b1eq4nbPetropavlovsk-Kamchatsky
+b8hgs8bYasenevo
+b7ygsbbPodolsk
+b8ogswbLyublino
+bj1i9ubBerezniki
+alzh53bVolgodonsk
+b6xiizbMiass
+alqgzdbNovocherkassk
+aa3hcdbNazran
+ax3k5lbRubtsovsk
+b9bgstbMytishchi
+b2ai7bbSalavat
+b8ygs3bKhoroshëvo-Mnevniki
+b98gsgbBibirevo
+b92gt1bGol’yanovo
+bkgg86bAdmiralteisky
+aboo2kbUssuriysk
+b8ogt9bLyubertsy
+bakh2sbKovrov
+b92grxbStrogino
+b8zgtfbBalashikha
+b8qgt5bZhulebino
+b6zgvqbKolomna
+b8ugrwbKuntsevo
+a90o58bNakhodka
+b8zguubElektrostal’
+b8fgsobBiryulëvo
+b8hgstbOrekhovo-Borisovo
+b8qgsvbNovyye Kuz’minki
+b8qgt0bKuz’minki
+acdh7lbPyatigorsk
+b8fgsgbChertanovo Yuzhnoye
+adxgzebMaykop
+b8ugtmbZheleznodorozhnyy
+cankp0bNorilsk
+b6ihxcbAl’met’yevsk
+b9bgt3bKorolev
+bjzg8zbKolpino
+b8ngrkbOdintsovo
+adzh4iaNevinnomyssk
+bc3iiiaPervouralsk
+abzh6oaKislovodsk
+b4lhpuaDimitrovgrad
+b41gudaNovomoskovsk
+bklg87aPetrogradka
+b8qgs6aRamenki
+b8igsxaZyablikovo
+at5he5aKamyshin
+b9vhjwaNovocheboksarsk
+b6kgryaSerpukhov
+b8igsoaOrekhovo-Borisovo Severnoye
+b8xgt3aIvanovskoye
+b8dh4qaMurom
+aa5hhfaKhasavyurt
+b9ti2qaNeftekamsk
+b8igs5aTyoply Stan
+b8jgslaTsaritsyno
+acuh4taCherkessk
+b8sgt2aVeshnyaki
+b8wgscaPresnenskiy
+b8mgsdaZyuzino
+b8kgruaSolntsevo
+b91gwbaOrekhovo-Zuyevo
+b8mgs4aTroparëvo
+babkveaAchinsk
+axnl6caKyzyl
+b8tgsnaTaganskiy
+b96gutaNoginsk
+b05guzaYelets
+b8lgrqaNovo-Peredelkino
+b8ogs1aOchakovo-Matveyevskoye
+bfoj5laTobolsk
+b9cgthaShchyolkovo
+bnqjhoaNefteyugansk
+b1ihqqaNovokuybyshevsk
+btjjpkaNoyabrsk
+akygygaBataysk
+bb8kftaSeversk
+b7wh9saArzamas
+bafgtyaSergiyev Posad
+b5ukjdaLeninsk-Kuznetsky
+b5ci0jaOktyabrsky
+b73gppaObninsk
+ainhayaElista
+b8mgscaCherëmushki
+aw8idzaNovotroitsk
+a6vhm5aDerbent
+b90gsyaIzmaylovo
+b3zkkqaKiselëvsk
+bkpg8faAkademicheskoe
+baig8uaVelikiye Luki
+b91gssaBogorodskoye
+b9jgt3aPushkino
+aago37aArtëm
+buli15aUkhta
+b90gs1aShchukino
+b8kgswaBrateyevo
+ba4l9waKansk
+bngj7raKhanty-Mansiysk
+b35komaMezhdurechensk
+b8tgsxaRyazanskiy
+b8qgseaNovyye Cherëmushki
+bjri9maSolikamsk
+bfihyaaGlazov
+bf4lt6aUst’-Ilimsk
+b8qgsuaTekstil’shchiki
+b94hms9Zelenodolsk
+amogyx9Novoshakhtinsk
+bawi1g9Sarapul
+bchi1z9Votkinsk
+bjkikb9Serov
+ax7h7x9Balashov
+azegm89Zheleznogorsk
+b8ggtw9Zhukovsky
+b8cgu89Ramenskoye
+bksg879Ozerki
+b8vgt29Novogireyevo
+b98gsc9Vostochnoe Degunino
+c1kjsv9Novyy Urengoy
+bd1iix9Novoural’sk
+ba9l3t9Zheleznogorsk^Krasnoyarsk
+b0zh0g9Michurinsk
+bdkh519Kineshma
+b92grp9Krasnogorsk
+bjvg8g9Pushkin
+bjgpiw9Magadan
+b5ihyo9Bugulma
+b98gss9Yaroslavskiy
+b8xgsq9Lefortovo
+b1khhg9Kuznetsk
+bgnhqz9Kirovo-Chepetsk
+b63kau9Berdsk
+bjig7p9Gatchina
+b8fgsl9Biryulëvo Zapadnoye
+b6nh8c9Sarov
+ajpguc9Yeysk
+b0mhx69Buzuluk
+awggsa9Gubkin
+bboi2b9Chaykovskiy
+b9agsf9Lianozovo
+b97gst9Babushkin
+b0jlvx9Usol’ye-Sibirskoye
+b8mgs89Obruchevo
+b3ahz29Krasnaya Glinka
+bkog899Svetlanovskiy
+b7ugwg9Yegor’yevsk
+b8skft9Yurga
+bkog849Komendantsky aerodrom
+b40kkp9Kisilevsk
+b9skiy9Anzhero-Sudzhensk
+b49in19Troitsk
+akvgxh9Azov
+a94hkc9Kaspiysk
+b8wikm9Ozersk
+acdh729Yessentuki
+bahgq19Klin
+c5jitz9Vorkuta
+b8vgs59Fili
+ag8h0p9Kropotkin
+b9tiss9Shadrinsk
+bmng3v9Vyborg
+b8wgt69Reutov
+b8jgt09Alekseyevka
+b7ngvh9Voskresensk
+acth7u9Mineralnye Vody
+b8lgsi9Nagornyy
+ao8gzu9Kamensk-Shakhtinsky
+b56kjq9Belovo
+b77gs29Chekhov
+bcdimq9Asbest
+apjo589Birobidzhan
+bkcg729Peterhof
+bk8g829Dachnoye
+b36kyr8Minusinsk
+acnh8r8Georgiyevsk
+b8whwk8Yelabuga
+b7vgq18Naro-Fominsk
+bklg8c8Finlyandskiy
+aachd58Sunzha
+b3jkxn8Chernogorsk
+b9vl6r8Zelenogorsk
+bkqg8i8Grazhdanka
+b74in68Kopeysk
+bl5g738Kurortnyy
+aykhjm8Vol’sk
+b3wie88Beloretsk
+b2hi7o8Ishimbay
+aangyw8Adler
+b16hq38Chapayevsk
+b5pi178Tuymazy
+bfficl8Lys’va
+awph4y8Borisoglebsk
+bkeg4t8Sosnovyy Bor
+b9fgs68Dolgoprudnyy
+b8ugsb8Dorogomilovo
+aeehap8Budyonnovsk
+avfnsz8Belogorsk
+b9vj918Ishim
+b9zhas8Kstovo
+b5egqz8Aleksin
+bkvg8b8Parnas
+bdhia98Kungur
+b0kgdk8Klintsy
+bbenig8Neryungri
+b5ohxp8Leninogorsk
+bkqg8b8Sosnovka
+anhgyx8Gukovo
+bfsl0w8Lesosibirsk
+basij78Polevskoy
+b14i7d8Meleuz
+b0ki6z8Kumertau
+afpgtw8Slavyansk-na-Kubani
+ahdgzg8Tikhoretsk
+aw0guz8Rossosh’
+acigwk8Tuapse
+baogvj8Aleksandrov
+b8mgsg8Kotlovka
+b1shdj8Zarechnyy
+b9hh7p8Pavlovo
+ayckio8Gorno-Altaysk
+baxh948Novaya Balakhna
+b8hh0x8Gus’-Khrustal’nyy
+a8yhix8Buynaksk
+bk1ij98Krasnoturinsk
+b4bi2c8Belebey
+baagjd8Rzhev
+b7thso8Chistopol’
+b1lhhe8Zarechnyy^Penza
+bjogh58Tikhvin
+atggxx8Rossosh’^Voronezh
+ba3gqq8gorod Solnetchnogorsk
+bkeg6s8Petrodvorets
+ae0h168Labinsk
+b5skbe8Iskitim
+bbsiii8Revda
+b9ngs38Lobnya
+b7oh558Vyksa
+baigs88Dmitrov
+b0giez8Sibay
+c5qggt8Apatity
+b2dkd68Novoaltaysk
+awpnry8Svobodnyy
+aj3h3e8Sal’sk
+b6igtr8Stupino
+abkhab8Prokhladnyy
+bbxh2z8Shuya
+b41gs78Shchëkino
+bakhaf8Bor
+bbmgrb8Dubna
+b8ygvd8Pavlovskiy Posad
+b95gsj8Sviblovo
+b93gsi8Ostankinskiy
+afdh4r8Mikhaylovsk
+bo6hhl8Kotlas
+bc9ika8Verkhnyaya Pyshma
+cb1kpk8Talnakh
+at2h838Mikhaylovka
+ba2gqp8Solnechnogorsk
+acoo678Arsen’yev
+b3ygu08Uzlovaya
+b97hmc8Volzhsk
+bqzjmw8Kogalym
+aetgtj8Krymsk
+b1nluc8Cheremkhovo
+b2chpj8Zhigulëvsk
+b90gsn8Sokol’niki
+b90gs88Sokol
+b3vgfa8Roslavl’
+bg7gi88Borovichi
+bkng868Chernaya Rechka
+bj7gd08Kirishi
+bpphsx8Ezhva
+avmgxq8Liski
+b7dgja8Vyaz’ma
+b9lkv68Nazarovo
+b7sgs98Klimovsk
+be2ir88Lesnoy
+bk8g8q8Rybatskoye
+bk8g7u8Uritsk
+b8tgsj8Zamoskvorech’ye
+b91gs28Pokrovskoye-Streshnëvo
+b8nkjn8Berëzovskiy
+aedgyr8Belorechensk
+at5mzv8Krasnokamensk
+bkag8f8Kupchino
+b98gse8Altuf’yevskiy
+agqgw78Timashyovsk
+c9vggt8Severomorsk
+b80gsv8Domodedovo
+bdzgk18Vyshniy Volochëk
+aepgro8Anapa
+b32hxo8Buguruslan
+b8tguu8Fryazevo
+b6ygeu7Yartsevo
+bfci6w7Krasnokamsk
+b9ggtp7Fryazino
+b37kfy7Zarinsk
+bqmixn7Nyagan
+bbzgrs7Kimry
+b96gs37Levoberezhnyy
+b8bgsr7Vidnoye
+b5llne7Tulun
+b9hgtc7Ivanteyevka
+aoagyz7Donetsk
+adugtr7Gelendzhik
+b8egtb7Lytkarino
+biyg3h7Kingisepp
+abthhr7Kizlyar
+bfxicl7Chusovoy
+b2ahun7Otradnyy
+b9sikr7Snezhinsk
+b95gse7Novovladykino
+b98gsp7Vatutino
+b9agsb7Vagonoremont
+b8ogsb7Semënovskoye
+b8sgsy7Novokuz’minki
+b97gs67Novokhovrino
+b8ogs47Nikol’skoye
+b95gsd7Likhobory
+b8rgso7Kozhukhovo
+b97gsi7Kozeyevo
+b6dkav7Akademgorodok
+b91gsz7Metrogorodok
+bkpg7x7Untolovo
+b1ikxx7Sayanogorsk
+b87hjx7Kanash
+c6qgfb7Monchegorsk
+b6wig17Satka
+b46hcv7Ruzayevka
+c2tj117Salekhard
+bf9ik77Verkhnyaya Salda
+b2wkml7Osinniki
+bnjjrf7Megion
+bcggl47Torzhok
+b81jxk7Kuybyshev
+bk8g7r7Sosnovaya Polyana
+bkqg977Vsevolozhsk
+bbsm1v7Ust’-Kut
+aeoh0r7Kurganinsk
+bqijv77Raduzhny
+b20gpm7Mtsensk
+anuh1a7Belaya Kalitva
+az2lx67Shelekhov
+azugyy7Gryazi
+bathx27Mozhga
+b8jgt67Dzerzhinsky
+bc3ikw7Beryozovsky
+atjoga7Amursk
+azmgsg7Livny
+axhgn57Kurchatov
+b6qijp7Chebarkul’
+c01jhg7Nadym
+aayhbw7Staryy Malgobek
+byziay7Pechora
+b73ggc7Safonovo
+b0ah4d7Rasskazovo
+baegxe7Kol’chugino
+bkggdu7Volkhov
+bk8g8l7Obukhovo
+b1mgtw7Yefremov
+ai2gwa7Kanevskaya
+adwo4y7Spassk-Dal’niy
+au1gql7Shebekino
+b5rfkm7Chernyakhovsk
+bmpjvj7Strezhevoy
+bkbg837Avtovo
+b3fk5x7Kamen’-na-Obi
+ao4hg97Akhtubinsk
+bjyg7l7Krasnoye Selo
+an1gzb7Krasnyy Sulin
+aflgy97Ust’-Labinsk
+b38knw7Myski
+c1dibt7Usinsk
+az6h9n7Rtishchevo
+bepind7Alapayevsk
+bh2ih87Kachkanar
+b4blru7Sayansk
+bergxt7Tutayev
+af2gwm7Pashkovskiy
+bl2g7w7Sertolovo
+aavhbv7Malgobek
+b2gh457Morshansk
+b70fks7Sovetsk
+ba5knp7Mariinsk
+bb9ich7Krasnoufimsk
+bkng6q7Kronstadt
+bbch8j7Zavolzh’ye
+bwyh1e7Novodvinsk
+b8akrs7Sharypovo
+bobhiz7Koryazhma
+azygcq7Novozybkov
+bkfg6p7Lomonosov
+a9so5s7Partizansk
+bbigq57Konakovo
+bj6gzg7Sokol^Vologda
+b6chhe7Alatyr’
+a89hl07Izberbash
+b7ohwn7Zainsk
+agbo6k7Lesozavodsk
+agbgxl7Korenovsk
+be7ir77Irbit
+av5h4p7Uryupinsk
+b8sik77Kyshtym
+awzied7Gay
+bmrjie7Pyt-Yakh
+a9thei7Urus-Martan
+b3ngjp7Lyudinovo
+ayihnk7Pugachëv
+addh9w7Zelenokumsk
+b8jgt47Dzerzhinskiy
+b7yi6a7Birsk
+as9h997Frolovo
+abihc17Mozdok
+b1rq3y7Yelizovo
+adigyd7Apsheronsk
+a9ro3n7Bol'šoj Kamen'
+brqmok7Mirny
+bbmgvy7Pereslavl’-Zalesskiy
+bjeg9s7Tosno
+bh6g6x7Luga
+b6dgu27Kashira
+b6himj7Korkino
+bxfgyl7Yagry
+bo5jox7Langepas
+bkqg847Kolomyagi
+bl1ivz7Uray
+aungvh7Alexeyevka
+afxh727Svetlograd
+au2gqk7Gorod Shebekino
+ba7htu7Vyatskiye Polyany
+bf8ixb7Tavda
+b47gja7Kirov^Bryansk
+bkmg8a7Sampsonievskiy
+ba8h537Vyazniki
+b59im67Yuzhnoural’sk
+bv7jn07Muravlenko
+bcxh4h7Vichuga
+ag1h3v7Izobil’nyy
+alagyr7Aksay
+b6jlj36Nizhneudinsk
+aiogxf6Leningradskaya
+apxh086Millerovo
+c4jge16Kandalaksha
+adsocq6Dalnegorsk
+bd1h276Furmanov
+bp6jgg6Lyantor
+b50ih46Uchaly
+b9dlg76Tayshet
+bdsgug6Uglich
+b7xh656Kulebaki
+b84grn6Troitsk^Podolsk
+abch8y6Baksan
+bddimk6Rezh
+awkgwy6Novovoronezh
+b77nii6Tynda
+b6fgre6Protvino
+bkyg786Sestroretsk
+b93gsn6Rostokino
+azqhau6Serdobsk
+b9uh8v6Bogorodsk
+afrgrw6Temryuk
+afbh206Novokubansk
+bc3iob6Sukhoy Log
+bi8g216Slantsy
+bbyh0m6Teykovo
+afah8o6Blagodarnyy
+bazi7s6Chernushka
+bbdj066Yalutorovsk
+atggtw6Valuyki
+a9zhbp6Beslan
+b6mh306Kasimov
+b86hgx6Shumerlya
+ajjowm6Korsakov
+acah7p6Goryachevodskiy
+bkng806Staraya Derevnya
+afzh116Gul’kevichi
+b6ehzg6Aznakayevo
+aengu06Abinsk
+afmgwz6Dinskaya
+b5tffb6Baltiysk
+aabhcq6Karabulak
+b6aied6Trëkhgornyy
+b57ht56Nurlat
+avbgwk6Ostrogozhsk
+bqsgj76Kondopoga
+b1vhsn6Kinel’
+bf4gb46Staraya Russa
+b6wi7i6Blagoveshchensk^Ufa
+b18jyh6Slavgorod
+bfxihz6Kushva
+acgh4m6Ust’-Dzheguta
+bdbinv6Artëmovskiy
+b8ggqx6Krasnoznamensk
+azbhe36Petrovsk
+bl3iij6Severoural’sk
+aezgw66Yablonovskiy
+aa0hi76Kizilyurt
+aazh9t6Nartkala
+b9cgqf6Istra
+bv3gjc6Segezha
+b3slrg6Zima
+bgei8p6Dobryanka
+b9pijb6Verkhniy Ufaley
+ahxgu26Primorsko-Akhtarsk
+b03h3a6Kotovsk
+b1qhad6Kamenka
+b6sib16Asha
+axnhhv6Marks
+aafhg26Gudermes
+akpoul6Kholmsk
+b6tgpb6Maloyaroslavets
+bmshgn6Velikiy Ustyug
+b9dgt36Yubileyny
+b4fggg6Desnogorsk
+b6qgwg6Lukhovitsy
+besgl96Udomlya
+bh5hrd6Slobodskoy
+b89gsg6Drozhzhino
+bbqiod6Bogdanovich
+c1fij56Inta
+b3xguh6Donskoy
+b3xgv26Kimovsk
+aoyhf16Znamensk
+awthfx6Privolzhskiy
+bbdh8r6Gorodets
+b95gra6Nakhabino
+b9wl3a6Sosnovoborsk
+bhyi3t6Kudymkar
+b86go36Mozhaysk
+b7rjxo6Barabinsk
+ai6gyj6Pavlovskaya
+b8rgw76Likino-Dulevo
+b85i4e6Dyurtyuli
+bcvgxh6Rostov Veliky
+bobirx6Yugorsk
+aznhzn6Sorochinsk
+awtibz6Mednogorsk
+b7kkht6Topki
+b9zgvy6Kirzhach
+aj9gwh6Starominskaya
+atzmvp6Borzya
+b3dgtw6Bogoroditsk
+b7agpu6Balabanovo
+bxdg8y6Kostomuksha
+bk1iip6Karpinsk
+b8dgxt6Shatura
+b9gl0m6Divnogorsk
+b8ngs16Vostryakovo
+b8sgs96Vorob’yovo
+b8egsg6Annino
+b8bgsy6Petrovskaya
+b8ngs36Nikulino
+b8ogrz6Mikhalkovo
+b8rgs46Matveyevskoye
+b8sgsb6Luzhniki
+b95gsl6Leonovo
+b8qgsd6Leninskiye Gory
+abzgx96Lazarevskoye
+b8ugt06Kuskovo
+b8mgsq6Kur’yanovo
+bkeg8r6Kudrovo
+b8ngso6Kolomenskoye
+b8sgs36Davydkovo
+b8qgs36Amin’yevo
+b8egri6Annino^Novo-Peredelkino
+b8egsn6Zagor’ye
+ajcgy36Kushchyovskaya
+b4zh4g6Sasovo
+b63imc6Yemanzhelinsk
+bg5heg6Shar’ya
+aq1opp6Sovetskaya Gavan’
+c5tghj6Kirovsk
+b8kgsz6Kapotnya
+buoi1p6Sosnogorsk
+aobh476Morozovsk
+ak5gzz6Zernograd
+ah0h776Ipatovo
+b0sget6Unecha
+ag1gu56Krasnoarmeyskaya
+bc5h256Kokhma
+b8bgl86Gagarin
+achh7p6Inozemtsevo
+ayeh5e6Uvarovo
+ax0ibc6Kuvandyk
+b5nflo6Gusev
+b3ajws6Karasuk
+av7h0s6Buturlinovka
+bx1h0x6Isakogorka
+b1eikg6Kartaly
+ae0h496Kochubeyevskoye
+bb6lx96Zheleznogorsk-Ilimskiy
+b8mgtf6Tomilino
+b31hwt6Pokhvistnevo
+ahlo7i6Dalnerechensk
+beigpy5Bezhetsk
+aa9hff5Argun
+bngjfp5Poykovskiy
+adzgwq5Goryachiy Klyuch
+b86gsc5Shcherbinka
+b5okjo5Polysayevo
+azuk9x5Aleysk
+ae7h7g5Aleksandrovskoye
+bbxiq75Kamyshlov
+bsch025Mirnyy
+babi4l5Yanaul
+bg0kaa5Kolpashevo
+a70hlv5Dagestanskiye Ogni
+bbtimd5Zarechnyy^Yekaterinburg
+aechcz5Neftekumsk
+bcnh3y5Rodniki
+ageh2j5Novoaleksandrovsk
+bfyhma5Kotel’nich
+ay4hd15Atkarsk
+ap9h8x5Kalach-na-Donu
+aw4i4r5Sol’-Iletsk
+caqknq5Kayyerkan
+bg4iis5Krasnoural’sk
+b1noqw5Nikolayevsk-on-Amure
+bcckjc5Asino
+c36j0i5Labytnangi
+b97gr45Dedovsk
+b8wgtu5Zarya
+b3anpi5Zeya
+bc2jml5Tara
+atshch5Kotovo
+bhgibv5Gubakha
+au5gzg5Pavlovsk
+b2vox35Okha
+bggh3e5Buy
+bk4g8v5Metallostroy
+b1phna5Oktyabr’sk
+axkgwf5Semiluki
+b8egpy5Kubinka
+b2pkmg5Kaltan
+b6egv35Ozëry
+bdpij95Nev’yansk
+avqhey5Krasnoarmeysk
+a9do3t5Fokino
+b8kmbp5Severobaykal’sk
+b9ugtx5Krasnoarmeysk^Pushkino
+bayj0v5Zavodoukovsk
+aa1hci5Ekazhevo
+b3tgtc5Kireyevsk
+bgzhwz5Omutninsk
+bdmh0p5Nerekhta
+ba7gf15Nelidovo
+b8cgqp5Yushkovo
+b11q415Vilyuchinsk
+addh1b5Mostovskoy
+b7ejr25Tatarsk
+betgil5Bologoye
+b6midm5Ust’-Katav
+b9ngnx5Volokolamsk
+a9vhfi5Shali
+b2wgje5Dyat’kovo
+b4skir5Gur’yevsk
+anfgzg5Zverevo
+bkcga45Kirovsk^Kolpino
+b64gw05Zaraysk
+acmh7g5Zheleznovodsk
+bdag2r5Ostrov
+ag0gzo5Tbilisskaya
+bgtnkc5Aldan
+ac4h975Novopavlovsk
+b3igxv5Skopin
+b9rkhu5Tayga
+bbrhbm5Semënov
+b38hfz5Nikol’sk
+b6rk9r5Ob’
+awgm3u5Gusinoozyorsk
+b6xjn65Kalachinsk
+b4mi4v5Davlekanovo
+b2ph9c5Nizhniy Lomov
+bgwii35Lesnoy^Nizhny Tagil
+aabhcy5Troitskaya
+ascnvg5Raychikhinsk
+b16hpb5Bezenchuk
+bmomr95Lensk
+bogism5Sovetskiy
+awohm35Yershov
+c7aggd5Olenegorsk
+ba4ksp5Bogotol
+catkje5Dudinka
+am0h1d5Semikarakorsk
+b9nhd45Lyskovo
+axfgm05L’govskiy
+b8vgw65Kabanovo
+bp5jkr5Fedorovskiy
+acjh7e5Lermontov
+bd4i625Osa
+bnnh4y5Vel’sk
+adbh3c5Otradnaya
+b54hzx5Bavly
+b1agwq5Lebedyan’
+aekgv55Il’skiy
+b9ahxb5Mendeleyevsk
+b1xgwq5Dankov
+c5zhzi5Narian-Mar
+aelgvg5Severskaya
+b0lko55Tashtagol
+bahhhc5Koz’modem’yansk
+bvjgtu5Onega
+bdjiiu5Kirovgrad
+afogwa5Novotitarovskaya
+bguii95Nizhnyaya Tura
+bbbhks5Medvedevo
+bk1g7p5Gorelovo
+b9wlp25Vikhorevka
+bfci3u5Vereshchagino
+be8hhh5Shakhun’ya
+b89hea5Sergach
+ah8gwc5Bryukhovetskaya
+bpbgzp5Nyandoma
+axggxh5Novaya Usman’
+bmpgh85Lodeynoye Pole
+b5wffx5Svetlyy
+b97gu35Losino-Petrovskiy
+b91gu25Staraya Kupavna
+bjcgix5Pikalëvo
+b37gzc5Ryazhsk
+bdvhzd5Igra
+b5ni5u5Chishmy
+b8ngyr5Roshal’
+bayiky5Sysert’
+b7gkeg5Toguchin
+aj0o915Luchegorsk
+b5akbm5Linëvo
+bi1ic55Kizel
+b6mifd5Bakal
+adfgxu5Khadyzhensk
+aygnqo5Shimanovsk
+b44ha05Kovylkino
+bk2g9m5Otradnoye
+bihguz5Sheksna
+b35i125Abdulino
+b11jya5Yarovoye
+aasham5Terek
+abth3j5Zelenchukskaya
+b4cgpe5Suvorov
+av0gt65Novy Oskol
+abah8y5Dugulubgey
+b9ol2p5Berëzovka
+aa0hg15Kurchaloy
+baagtk5Khot'kovo
+b3qi1t5Priyutovo
+b44gyf5Novomichurinsk
+bpfg9b5Sortavala
+b98gvr5Elektrogorsk
+ap1h725Surovikino
+avygz74Bobrov
+beyi5q4Nytva
+b9kguk4Chernogolovka
+bwzjsi4Gubkinskiy
+b9jgz64Sobinka
+au3h1y4Kalach
+b6phm54Buinsk
+ablh4f4Karachayevsk
+bcbijz4Sredneuralsk
+b4mkbm4Cherepanovo
+aaih784Tyrnyauz
+buzj174Beloyarskiy
+b6bgsh4Pushchino
+b46i4l4Rayevskiy
+b6jjdz4Isil’kul’
+b9ogt54Zavety Il’icha
+b97gse4Slobodka
+b8sgry4Setun’
+b8zgrr4Rublëvo
+bkng854Novaya Derevnya
+aavgyr4Khosta
+b8sgs64Kastanayevo
+b8sgu54Elektrougli
+b8sgry4Bol’shaya Setun’
+b8bgtd4Andreyevskoye
+abbgy74Dagomys
+b8hgrm4Vnukovo
+a8po5o4Vrangel’
+bklg824Krestovskiy ostrov
+acbh734Yessentukskaya
+bgdl014Yeniseysk
+aykgyd4Usman’
+baygy84Yur’yev-Pol’skiy
+b94gu34Monino
+b7rih44Kusa
+b1kgl64Karachev
+b3lhgr4Inza
+awgmad4Petrovsk-Zabaykal’skiy
+b2pghp4Zhukovka
+a9khau4Alagir
+ak1o8x4Bikin
+ambh7u4Kotel’nikovo
+b9bl7n4Borodino
+bn7giw4Podporozh’ye
+bcrgfz4Ostashkov
+bd6hkz4Yaransk
+b0ohu54Neftegorsk
+c5pg8o4Kovdor
+b1xkch4Yuzhnyy
+apkhbj4Gorodishche
+b44gnd4Kozel’sk
+ajqh3w4Proletarsk
+aelgue4Akhtyrskiy
+bmliju4Ivdel’
+ahoh124Novopokrovskaya
+b63ido4Katav-Ivanovsk
+ak7h4t4Orlovskiy
+af5gvr4Yelizavetinskaya
+bjug9i4Nikol’skoye^Kolpino
+audh6j4Novoanninskiy
+b9bi1t4Agidel’
+ay4gqj4Shchigry
+aa4hd54Nesterovskaya
+b8egw44Kurovskoye
+b61gxr4Rybnoye
+ax1h0a4Anna
+bcbhwz4Uva
+bc0iiq4Talitsa
+c5qit74Vorgashor
+b3ikc54Tal’menka
+b9fgrm4Skhodnya
+am6h254Konstantinovsk
+bg1hcc4Manturovo
+axilw34Slyudyanka
+ajjgve4Staroshcherbinovskaya
+b24kze4Shushenskoye
+agmgy64Vyselki
+ax2hbk4Kalininsk
+b7ygua4Bronnitsy
+av3gpc4Stroitel
+aqeopl4Vanino
+bcdit14Talitsa^Tyumen
+bb0hz74Agryz
+bg6h5n4Galich
+bycjw14Tarko-Sale
+bf9isy4Turinsk
+bf2ggd4Valday
+b31hix4Barysh
+b03gf04Starodub
+atunq74Chigiri
+b7firt4Shumikha
+aaao2w4Trudovoye
+atvm3p4Kyakhta
+ackh8k4Nezlobnaya
+b8lgtm4Malakhovka
+b2jhv14Kinel’-Cherkassy
+a9whfs4Avtury
+a9yhb14Ardon
+bnkg7q4Priozërsk
+b8lgt64Kotel’niki
+b82gus4Beloozyorskiy
+alphj94Kharabali
+aeqgvw4Afipskiy
+bltiak4Krasnovishersk
+b29giq4Sel’tso
+b09ku94Abaza
+c5whz84Nar'yan-Mar
+b5cgsq4Yasnogorsk
+aw8h5d4Povorino
+b97gsg4Otradnoye^Bibirevo
+ab1h934Chegem
+bnejto4Izluchinsk
+ai0h1j4Belaya Glina
+ajdh0y4Yegorlykskaya
+b09h6p4Kirsanov
+b6jiuz4Kurtamysh
+b99ikr4Kasli
+avmhce4Zhirnovsk
+bdzho04Sovetsk^Kirov
+bdeh2p4Privolzhsk
+b4cgsa4Kosaya Gora
+b9mg754Nevel’
+b9kh024Raduzhnyy
+cavg9l4Zapolyarnyy
+b8bgr04Aprelevka
+az1lxi4Markova
+b88kj64Kedrovka
+b8nkef4Bolotnoye
+bdkh2c4Volgorechensk
+akzh5z4Zimovniki
+bclinc4Reftinskiy
+aetgw34Enem
+acbh7l4Svobody
+avzmq64Aginskoye
+aelgun4Kholmskiy
+b03idz4Baymak
+bfciko4Nizhnyaya Salda
+axvi8k4Saraktash
+bi8gc04Chudovo
+bj8gi14Boksitogorsk
+aa3hbz4Kantyshevo
+avsiib4Yasnyy
+bjmg8f4Kommunar
+bd6gyp4Gavrilov-Yam
+ca8ggw4Polyarnyy
+acrh6i4Suvorovskaya
+b9thqk4Arsk
+awxh4k4Gribanovskiy
+b6jkhw4Promyshlennaya
+at1hi94Pallasovka
+b4fhmf4Novoul’yanovsk
+bpgjpd4Pokachi
+b51ikx4Plast
+ax9gkc4Ryl’sk
+aaugyt4Kudepsta
+ajoou24Nevel’sk
+aczob54Kavalerovo
+ag9gwe4Medvedovskaya
+au6hlq4Novouzensk
+axkgwj4Pridonskoy
+b6kkaj4Krasnoobsk
+b8thzi4Menzelinsk
+b8ggpb4Tuchkovo
+bfngzl4Danilov
+b93hnc4Vasil’yevo
+ba3htd4Kukmor
+a9zhds4Achkhoy-Martan
+bo6jjg4Belyy Yar
+b37grl4Plavsk
+b9mgyz4Lakinsk
+aqqoxh4Poronaysk
+ba8lav4Ilanskiy
+bf2hz94Balezino
+bdcgsh4Kashin
+b43guo4Severo-Zadonsk
+bsrgjq4Medvezh’yegorsk
+b7wgt14Vostryakovo^Podolsk
+b6tk8d4Kochenëvo
+brvhta4Yemva
+b8tgqe4Zvenigorod
+b51jur4Kupino
+a9zhcq4Surkhakhi
+b9tlks4Chunskiy
+ai3hlk4Kamyzyak
+ahch3c4Krasnogvardeyskoye
+b4wh1k4Shilovo
+bhkgzt4Gryazovets
+b02ght4Trubchevsk
+b4agm64Sukhinichi
+bjsg8j4Pavlovsk^Kolpino
+a6dhmh4Belidzhi
+b8hgqq4Golitsyno
+aszhea4Nikolayevsk
+ay1h354Zherdevka
+aa4hfs4Tsotsin-Yurt
+bepmp84Bodaybo
+bgrgng4Pestovo
+b7qh3n4Melenki
+b9cgwt4Pokrov
+b9dgxm4Petushki
+b45icm4Mezgor'e
+ag1hau4Arzgir
+bnrg464Svetogorsk
+am1gxi4Persianovka
+b4zgua4Venëv
+ahjh8f4Divnoye
+a9fhjo4Semender
+bgtljh4Kodinsk
+avok6b4Gornyak
+b6ofgw4Zelenogradsk
+b7oktj4Uzhur
+b6rica4Sim
+b85ij94Karabash
+badipu4Kataysk
+bafgvi4Karabanovo
+bxtrl34Anadyr
+ax4lxa4Baykal’sk
+catg7y4Nikel
+audgpw4Razumnoye
+bk5g8e4Shushary
+bicibx4Aleksandrovsk
+balgv64Strunino
+ag9h4l4Donskoye
+b8ggrr4Moskovskiy
+aygkim4Mayma
+bcgiyk4Borovskiy
+besi404Ochër
+b3ek8o4Suzun
+ayemvv4Nerchinsk
+b00jza4Kulunda
+amdh4x4Tsimlyansk
+b3hgod4Belëv
+algh064Bagayevskaya
+bbiiix4Degtyarsk
+c15mho4Aykhal
+c2jmk84Udachny
+b9zgtd4Sofrino
+avigt24Chernyanka
+am1oac4Vyazemskiy
+b23kca4Novosilikatnyy
+bbiil04Aramil
+aqahcj4Dubovka
+brgjfc4Nizhnesortymskiy
+b97khb4Yashkino
+avjh9i4Yelan’
+aemgzb4Giaginskaya
+apahdk4Leninsk
+ac3h644Uchkeken
+b11ggx4Pochep
+c55gea4Polyarnyye Zori
+asph0n3Boguchar
+baqgu23Peresvet
+b89gsi3Bobrovo
+bl8g6i3Zelenogorsk^Vasyl'evsky Ostrov
+avjhih3Krasnyy Kut
+afvgyy3Ladozhskaya
+aaqo3g3Zavodskoy
+aw1o5g3Chegdomyn
+atahdl3Petrov Val
+b8ah573Navashino
+b24kaj3Pavlovsk^Barnaul
+b6fh9o3Pervomaysk
+b6uhyi3Dzhalil’
+aa2hgb3Bachi-Yurt
+aygkg43Belokurikha
+b1hlv23Svirsk
+b3kkxv3Ust’-Abakan
+alcgxo3Chaltyr
+bb6h4p3Yuzha
+aksgxw3Kuleshovka
+bd0gt33Kalyazin
+b6wimi3Novosineglazovskiy
+b4tkj93Bachatskiy
+aiogz13Krylovskaya
+b0plyz3Ust’-Ordynskiy
+baaiqt3Dalmatovo
+b4vkjp3Novyy Gorodok
+b6kimq3Roza
+azigdg3Klimovo
+b3tgz63Korablino
+b69gnt3Kondrovo
+afcgsk3Varenikovskaya
+ayah8u3Arkadak
+am5gvz3Matveyev Kurgan
+apbhbu3Krasnoslobodsk
+b3qhu93Sukhodol
+ba4h6l3Gorokhovets
+bi1ikb3Novaya Lyalya
+auwofk3Solnechnyy
+caeggm3Gadzhiyevo
+b7qgvk3Lopatinskiy
+baygbw3Toropets
+c96gf53Murmashi
+b8qhus3Mamadysh
+aukgo23Borisovka
+ay1mub3Shilka
+a56hkl3Akhty
+b3pl1g3Kuragino
+ag3hjk3Lagan’
+awqhi53Stepnoye
+b5ikjy3Gramoteino
+aw9gos3Oboyan’
+auiogn3Solnechnyy^Komsomolsk-on-Amur
+ad6o493Chernigovka
+aeqgrv3Anapskaya
+b6bi8p3Iglino
+b75inc3Gornyak^Chelyabinsk
+bajh1w3Kameshkovo
+a9dhjj3Leninkent
+b6qggn3Verkhnedneprovskiy
+apbhcn3Srednyaya Akhtuba
+ab4hhy3Babayurt
+bg9ggh3Okulovka
+aybkh23Altayskoye
+b7zhuu3Kamskiye Polyany
+bhhgdi3Malaya Vishera
+byggk33Kem’
+aalgz03Sirius
+b0rgju3Navlya
+axqgxd3Somovo
+b9vkpw3Tyazhinskiy
+b5wgnu3Tovarkovo
+bvdib73Vuktyl
+b89gsl3Lopatino
+b2bgga3Kletnya
+acqh8u3Krasnokumskoye
+alpgzu3Donskoy^Novocherkassk
+anrgzm3Likhovskoy
+b5oim33Krasnogorskiy
+aybk753Pospelikha
+bboh853Chkalovsk
+baqiem3Arti
+bfhj6j3Abalak
+bbjg3m3Opochka
+b1vgz03Chaplygin
+b8qgoj3Ruza
+azthln3Khvalynsk
+casge53Zaozërsk
+b6eiea3Yuryuzan’
+baoj5y3Golyshmanovo
+axamvz3Baley
+aw0h153Talovaya
+agcgve3Kalininskaya
+b8kgtp3Udel’naya
+acoo7v3Chuguyevka
+ag7gtg3Petrovskaya^Novorossiysk
+b57kk43Inskoy
+b4agsg3Skuratovskiy
+beim8c3Kirensk
+bl2geh3Syas’stroy
+bcpjl33Znamenskoye
+b9fh1j3Sudogda
+b97hjw3Tsivil’sk
+a9wheq3Goyty
+bemg0p3Pechory
+ba4kk33Yaya
+bg7heb3Vetluzhskiy
+a8nhk43Karabudakhkent
+at7nvk3Zavitinsk
+b1xgzx3Pervomayskiy
+aypi113Novosergiyevka
+ayhm4u3Selenginsk
+b91l613Uyar
+aximt63Pervomayskiy^Chita
+aonhcf3Svetlyy Yar
+bblgs93Taldom
+ag7gvl3Starovelichkovskaya
+bp1gbg3Pitkyaranta
+b5tfij3Gvardeysk
+afwh3e3Solnechnodol’sk
+b5njkk3Tavricheskoye
+bd4io83Bulanash
+b40kup3Sorsk
+b92gt73Vostochnyy
+b4ykdx3Maslyanino
+bfxi8q3Polazna
+b88gqq3Selyatino
+bo5hia3Vychegodskiy
+ai5gw93Staroderevyankovskaya
+b6vhbk3Lukoyanov
+b4ngwf3Mikhaylov
+bdoh523Zavolzhsk
+afcgxi3Vasyurinskaya
+bk9g7g3Strel'na
+bg5ie13Gornozavodsk
+aa6hgh3Oyskhara
+bkzg8p3Kuz’molovskiy
+as2gyq3Kantemirovka
+b9oihk3Nyazepetrovsk
+aavh9e3Nartan
+aqcoun3Uglegorsk
+baegs23Yakhroma
+a93o4j3Livadiya
+b3an4p3Mogocha
+bgkhpd3Lyangasovo
+ay0h1c3Ertil’
+aw6kvo3Ak-Dovurak
+alpgw23Pokrovskoye
+bb5grz3Zaprudnya
+b6vfl73Neman
+b9hhle3Zvenigovo
+b46gnw3Sosenskiy
+azwmx23Chernyshevsk
+babi2l3Kambarka
+bboimm3Beloyarskiy^Yekaterinburg
+aado2x3Uglovoye
+au9gt63Volokonovka
+blsg8b3Vaskelovo
+bndgzu3Konosha
+b6zj4m3Petukhovo
+b9jh873Vorsma
+bddiij3Verkhniy Tagil
+ba9hug3Sosnovka^Nizhnekamsk
+afmgr73Starotitarovskaya
+b0rk1w3Blagoveshchenka
+bdmhf73Uren’
+b6ugq23Zhukov
+bizgnu3Babayevo
+b6kggi3Dorogobuzh
+bcpgmi3Likhoslavl’
+b8dje83Nazyvayevsk
+amfgzo3Kamenolomni
+atylux3Zakamensk
+a5shlr3Kasumkent
+axjher3Svetlyy^Saratov
+aepgwv3Adygeysk
+bx9gkk3Belomorsk
+amigze3Mayskiy
+b4fjnt3Cherlak
+bkjga83Shlissel’burg
+b5li2c3Kandry
+bj5g5x3Volosovo
+bgoicp3Gremyachinsk
+bbeigq3Nizhniye Sergi
+bivg7k3Siverskiy
+b9ujnb3Bol’sherech’ye
+aiogw83Novominskaya
+acchbh3Kurskaya
+aveouw3Aleksandrovsk-Sakhalinskiy
+ca7ggd3Snezhnogorsk
+bubh423Yemetsk
+a9whao3Digora
+b0ygny3Znamenka
+b6hgr43Kremenki
+alhowo3Dolinsk
+b71k4x3Chulym
+b1agdz3Surazh
+bkwg843Pargolovo
+bg8hu13Zuyevka
+b2ukcp3Sibirskiy
+b4zhnp3Cherdakly
+bmfhja3Luza
+b97jgk3Tyukalinsk
+aqyha63Ilovlya
+addo0y3Pogranichnyy
+b2mh6e3Zemetchino
+ajphkx3Narimanov
+b2ggo13Bolkhov
+axfmpm3Karymskoye
+behg643Porkhov
+b6nfg73Pionerskiy
+b01gk23Lokot’
+aathbv3Sagopshi
+aejh2z3Uspenskoye
+b8ikrh3Dubinino
+b8mgti3Kraskovo
+b6mhnn3Tetyushi
+a7rhl23Kayakent
+avxnsm3Seryshevo
+a8shj03Nizhneye Kazanishche
+b9tgs63Nekrasovskiy
+b2hnlh3Magdagachi
+b5yhcm3Pochinki
+ag4gxe3Platnirovskaya
+b94hm13Kozlovka
+batgu63Krasnozavodsk
+ag8h0z3Kavkazskaya
+bhght83Belaya Kholunitsa
+b2ghbx3Mokshan
+bqjnwe3Markha
+b7cgpd3Borovsk
+aaxh913Shalushka
+biggr73Kaduy
+b4gkk53Krasnobrodskiy
+a9mhci3Sunzha^Vladikavkaz
+b9nhjd3Kugesi
+b6yin43Bazhovo
+aw4k8b3Zmeinogorsk
+badh783Mulino
+bbdgou3Redkino
+an0oaw3Khor
+br7hr43Mikun’
+b2lhqi3Pribrezhnyy
+aeao2s3Kamen’-Rybolov
+bd7h7q3Yur’yevets
+b65fh93Gur’yevsk^Kaliningrad
+a9ohc03Nogir
+axyk1g3Mikhaylovskoye
+az2k8j3Shipunovo
+aeahas3Praskoveya
+ax5l253Shagonar
+b8ugvx3Drezna
+biuhx43Kirs
+aeihc23Levokumskoye
+amch1j3Ust’-Donetskiy
+aibh243Peschanokopskoye
+bcnhqw3Urzhum
+ae4gz03Khanskaya
+b58img3Uvel’skiy
+b5oi0i3Urussu
+anvh2o3Tatsinskaya
+adfo2w3Khorol’
+azzgge3Pogar
+aoth013Glubokiy
+b76i3s3Chekmagush
+bc8iyp3Vinzili
+awqifv3Novoorsk
+ayik383Volchikha
+bg6lep3Boguchany
+afmgt93Anastasiyevskaya
+b7ogs83L’vovskiy
+baqh0d3Suzdal’
+busi4e3Nizhniy Odes
+b6win33Starokamyshinsk
+aa5hfj3Mesker-Yurt
+baljp13Muromtsevo
+bfyh9v3Neya
+bjkiz53Mezhdurechenskiy
+bkkgzn3Kharovsk
+bj1g8b3Vyritsa
+bnhgp93Vytegra
+b9xgut3Fryanovo
+bciit33Troitskiy
+bbyig13Bisert’
+aj9h1z3Tselina
+bixg2e3Ivangorod
+b59hfb3Komsomol’skiy
+aczh9j3Soldato-Aleksandrovskoye
+bkrgt13Belozërsk
+adih623Kursavka
+b6mffz3Svetlogorsk
+b8hgti3Oktyabr’skiy
+b8vgtx3Kupavna
+ar6gzj3Chertkovo
+bkug8o2Novoye Devyatkino
+b57go52Vorotynsk
+bfkihu2Baranchinskiy
+bougw72Kargopol’
+bf2inb2Verkhnyaya Sinyachikha
+bcfgiy2Kuvshinovo
+bdnh4k2Navoloki
+ab4h942Chegem Vtoroy
+b1nhkn2Novospasskoye
+asogw32Roven’ki
+af6gx82Starokorsunskaya
+ay9mno2Atamanovka
+b1dhsa2Roschinskiy
+abch8q2Islamey
+c0xjmx2Pangody
+b16kf82Troitskoye
+b44gs72Pervomayskiy^Tula
+b7bk302Kargat
+aj9hma2Krasnyy Yar
+bs7gzx2Plesetsk
+ba7h7y2Volodarsk
+aa9hdu2Samashki
+bqhgdx2Suoyarvi
+b85hig2Vurnary
+b7nk9u2Kolyvan’
+ba1l1f2Yemel’yanovo
+ag5h0c2Kazanskaya
+beui172Kez
+bgihpw2Raduzhnyy^Kirov
+bvhgj62Nadvoitsy
+aa0hg52Mayrtup
+baggpj2Vysokovsk
+b57h9n2Krasnoslobodsk^Saransk
+b1xhs92Alekseyevka^Samara
+b9ehgd2Yadrin
+b2hkd22Beloyarsk
+b75gtf2Mikhnëvo
+ai6h4l2Gorodoviki
+ackh1d2Psebay
+b8kgts2Bykovo
+bcplwn2Novaya Igirma
+bbohmo2Sovetskiy^Yoshkar-Ola
+ae2het2Yuzhno-Sukhokumsk
+b1cike2Lokomotivnyy
+beughh2Bologoye-4
+b73i5r2Kushnarënkovo
+b9wl252Solnechnyy^Krasnoyarsk
+akegy82Samarskoye
+aauh8z2Kenzhe
+b1zhsi2Ust’-Kinel’skiy
+awomeu2Khilok
+afygwk2Staromyshastovskaya
+bfgg882Sol’tsy
+bkmga82Imeni Morozova
+amqgzj2Ayutinskiy
+b67gub2Ozherel’ye
+b93gub2Obukhovo^Noginsk
+bitib22Yayva
+ac3o1o2Pokrovka
+bg4ii52Verkhnyaya Tura
+b8hgvy2Davydovo
+bpogph2Pudozh
+b6ehxn2Nizhnyaya Maktama
+c9cgfq2Kola
+av8gnl2Rakitnoye
+a9dhjv2Al’burikent
+bhggp72Ustyuzhna
+b4ylpz2Kuytun
+arxmxx2Zabaykal’sk
+ab6h8d2Zayukovo
+a9ahjy2Tarki
+b7nkc92Moshkovo
+bklh6s2Tot’ma
+a9qhbz2Mikhaylovskoye^Vladikavkaz
+ag2gus2Staronizhestebliyevskaya
+ay9m862Onokhoy
+b1vh2x2Sosnovka^Tambov
+b78jhx2Lyubinskiy
+azmijm2Bredy
+b7xgve2Konobeyevo
+aranxc2Arkhara
+b1tgka2Belyye Berega
+bkiiiw2Volchansk
+az7hgy2Bazarnyy Karabulak
+axll6p2Kaa-Khem
+a92o0z2Slavyanka
+b9qgt62Pravdinskiy
+acygvy2Novomikhaylovskiy
+b56i1g2Serafimovskiy
+bajmr52Taksimo
+b9ngmn2Shakhovskaya
+b3zk042Krasnozërskoye
+b9gl732Zaozyornyy
+bh0hqz2Vakhrushi
+azjgw52Zadonsk
+b50k7h2Ordynskoye
+bdwhqp2Nolinsk
+acvh8f2Aleksandriyskaya
+azch612Inzhavino
+afogyk2Dvubratskiy
+b9egrq2Novopodrezkovo
+aa4hdi2Assinovskaya
+b3oigi2Verkhneural’sk
+avlh5o2Novonikolayevskiy
+aa2hgk2Alleroy
+bbxniz2Chul’man
+acjh882Lysogorskaya
+basig82Mikhaylovsk^Pervouralsk
+alogzl2Krivyanskaya
+azei802Tyul’gan
+b9vhkk2Mariinskiy Posad
+b41i792Tolbazy
+a9shf22Staryye Atagi
+b60gr92Tarusa
+atxnun2Yekaterinoslavka
+aa6hei2Alkhan-Kala
+aeeh2d2Sovetskaya
+b6sjlu2Kormilovka
+bb4kdk2Mel’nikovo
+at6of62El’ban
+avsgq12Prokhorovka
+b9dgt32Bolshevo
+b48h702Zubova Polyana
+b10kof2Sheregesh
+bo8jja2Solnechniy
+b7bgpo2Yermolino
+aqlous2Shakhtërsk
+axwoxm2Nogliki
+b85il32Argayash
+bc7irp2Pyshma
+b48gt32Bolokhovo
+audmv42Sherlovaya Gora
+ayxh0f2Dobrinka
+ao4h212Sholokhovskiy
+b5mgg62Yel’nya
+aj7h2u2Gigant
+aixhay2Troitskoye^Elista
+acro3b2Yaroslavskiy^Ussuriysk
+b3ynga2Skovorodino
+bnegfl2Olonets
+bkog7r2Lakhtinskiy
+b95gs62Golovinskiy
+bkhg942Koltushi
+bagqat2Klyuchi
+b9rguy2Noginsk-9
+b9wgw02Krasnyy Oktyabr’
+abyh812Zalukokoazhe
+aa4hbv2Dalakovo
+b6mkb32Kol’tsovo
+btsn0r2Nyurba
+b69hyp2Aktyubinskiy
+baagd32Zapadnaya Dvina
+bcoimk2Malysheva
+berghi2Ozerniy
+bv3n9v2Vilyuysk
+b57hm32Isheyevka
+atahmx2Aleksandrov Gay
+afkgv62Novomyshastovskaya
+bq2jsy2Novoagansk
+b2aild2Varna
+ax5i0a2Ilek
+b6njiw2Luzino
+aabhdg2Sernovodsk
+bcah7x2Puchezh
+ai1hkl2Ikryanoye
+b23hd42Bessonovka
+arqh6p2Serafimovich
+babhv32Kizner
+b4tgs22Leninskiy
+bgigao2Pankovka
+as7nw72Progress
+b8ggr92Kokoshkino
+ai1h4h2Gorodovikovsk
+b74kd32Gornyy
+ay1m6o2Zarechnyy^Ulan-Ude
+bedi8f2Zvëzdnyy
+b2slsr2Zalari
+c6qgk02Revda^Murmansk
+b89idt2Mesyagutovo
+bosnuq2Pokrovsk
+b5li3h2Buzdyak
+b7nhr82Alekseyevskoye
+bftgec2Kresttsy
+aw6hq02Staryye Ozinki
+afsguu2Ivanovskaya
+b7siyx2Vargashi
+a9wheb2Gekhi
+b93gs82Koptëvo
+b7zgqf2Kievskiy
+b7dj2t2Makushino
+bkygdq2Novaya Ladoga
+bbglav2Aban
+ay4i2j2Perevolotskiy
+b1th7j2Bashmakovo
+b56hdy2Romodanovo
+b29hrv2Novosemeykino
+abchdd2Znamenskoye^Nazran
+b6ngad2Rudnya
+beng792Dno
+bdvg772Dedovichi
+aftgx32Plastunovskaya
+aavhgq2Shelkovskaya
+bahmuh2Kuanda
+b9fgsa2Vinogradovo
+b15gn92Naryshkino
+bieinu2Sos’va
+bavj3w2Omutinskoye
+abjh802Sarmakovo
+bc1iz12Bogandinskiy
+amwgyz2Sokolovo-Kundryuchenskiy
+b9glfq2Biryusinsk
+awbhnh2Dergachi
+barho42Morki
+bjzgab2Mga
+bari6f2Kuyeda
+ba0le12Nizhnyaya Poyma
+aujm6w2Bichura
+av0ihe2Dombarovskiy
+btjiuy2Igrim
+azuk2s2Rodino
+bqfhpp2Zheshart
+b7ai1g2Bakaly
+aouh622Oblivskaya
+b7kinx2Miasskoye
+b6filx2Pervomayskiy^Chelyabinsk
+bj8hpx2Raduzhnyy^Kirov; 59.48, 49.65
+aiwhmu2Volodarskiy
+bf8ijs2Svobodnyy^Nizhny Tagil
+b86grp2Vatutinki
+b55hf72Chamzinka
+b0sk4s2Zav’yalovo
+af9o6u2Kirovskiy
+bhqibz2Ugleural’skiy
+awkh6t2Kamenka^Tambov
+bekgno2Maksatikha
+azakgc2Smolenskoye
+aflgq02Taman
+azcgio2Suzëmka
+aafhc62Verkhniye Achaluki
+axtmo42Novokruchininskiy
+b8xgqe2Yershovo
+b5dktx2Shira
+b81i2v2Verkhneyarkeyevo
+c19jxp2Urengoy
+b4egsf2Mendeleyevskiy
+b9dgy12Kosterevo
+bldg692Roshchino
+b55ge42Pochinok
+afuh222Grigoropolisskaya
+arvh3x2Vëshenskaya
+b0qkaw2Topchikha
+ac1o2p2Mikhaylovka^Ussuriysk
+ao6h1o2Gornyatskiy
+a9zhfk2Germenchuk
+bb3gt82Bogorodskoye^Sergiyev Posad
+b0fk6q2Mamontovo
+b8wkpb2Tisul’
+awhkyd2Chadan
+b8ghbr2Perevoz
+b98h402Krasnaya Gorbatka
+bbdgdm2Andreapol’
+b25iek2Askarovo
+az5jzx2Klyuchi^Rubtsovsk
+a9xhe12Katyr-Yurt
+baygu22Bogorodskoye^Sergiyev Posad; 56.5, 38.18
+bjog9g2Ul’yanovka
+aehhax2Pokoynoye
+aobobo2Nekrasovka
+bk4g972Imeni Sverdlova
+bxdoxw2Ust-Nera
+aq7opm2Zavety Il’icha^Komsomolsk-on-Amur
+b48h852Torbeyevo
+axqifb2Energetik
+bazgl12Staritsa
+b1bhvm2Borskoye
+b7mhio2Ibresi
+a96o7y2Preobrazheniye
+bx4jt12Purpe
+b4nkic2Salair
+bk5g7j2Novosel’ye
+b6dht42Aksubayevo
+ac0hhr2Pervomayskoye
+afdgxx2Krasnogvardeyskoye^Krasnodar
+bapha62Neklyudovo
+bfai992Novyye Lyady
+bhsnmt2Tommot
+bajg7s2Novosokol’niki
+afrgtz2Trudobelikovskiy
+b0ukxy2Cherëmushki^Abakan
+bnph7x2Oktyabr’skiy^Vologda
+b71k9m2Krivodanovka
+bk3g922Pontonnyy
+af2gs72Gostagayevskaya
+bb0iaw2Oktyabr’skiy^Pervouralsk
+bb0hss2Malmyzh
+av6il12Svetlyy^Orsk
+bcfh062Komsomol’sk
+b6mjfu2Moskalënki
+a75hlo2Mamedkala
+b94i5x2Burayevo
+b1tgxl2Lev Tolstoy
+b5bgvl2Serebryanyye Prudy
+b2vhq82Povolzhskiy
+b2vkxu2Belyy Yar^Abakan
+acgh7d2Vinsady
+apdh042Tarasovskiy
+aoggzu2Masalovka
+b3vgtq2Dubovka^Novomoskovsk
+aonoc92Knyaze-Volkonskoye
+bazgvw2Balakirevo
+a82hl22Pervomayskoye^Derbent
+aech0z2Rodnikovskaya
+aahhh02Aksay^Khasavyurt
+b7njt82Chany
+bc6hoj2Sernur
+c9sgg82Roslyakovo
+azmh332Znamenka^Tambov
+b20l0o2Yermakovskoye
+b4fhdq2Lukhovka
+aa3hel2Alkhan-Yurt
+avbmte2Yasnogorsk^Chita
+ah6hj62Liman
+b1gk8q2Rebrikha
+b3nhb92Insar
+akth162Vesëlyy
+b9igt22Mamontovka
+blpn6i2Olyokminsk
+ahkgzk2Fastovetskaya
+b14h8m2Belinskiy
+av3gnd2Proletarskiy
+afsgvw2Novovelichkovskaya
+b7bhak2Shatki
+aa2hcd2Magas
+a9uhf52Novyye Atagi
+anzhhs2Verkhniy Baskunchak
+aebh8o2Novoselitskoye
+b7ain62Potanino
+b7qitj2Mishkino
+b7gh7q2Ardatov
+ac4h7h2Yutsa
+b8fgsu2Razvilka
+b9rgtc2Lesnoy^Pushkino
+b55h062Spassk-Ryazanskiy
+bbwipm2Yelanskiy
+b6pho72Bolgar
+bqomyu2Suntar
+b1wh8f2Pachelma
+b2rhkh2Kuzovatovo
+auvgxi2Kamenka^Voronezh
+afbgzw2Temirgoyevskaya
+aw7h9f2Samoylovka
+b6chgg2Ardatov^Saransk
+b6ojhs2Mar’yanovka
+bi2k4m2Kargasok
+bcch1i2Novo-Talitsy
+ab9hdv2Naurskaya
+a9vhc72Chermen
+ascnws2Novobureyskiy
+abehbv2Kizlyar^Nazran
+ahcgwe2Pereyaslovskaya
+bfvg4v2Strugi-Krasnyye
+aekgsc2Rayevskaya
+b7jgbk2Demidov
+b93gj82Sychëvka
+bhiikx2Verkhotur’ye
+bjehea2Nikol’sk^Kirov
+bcyl7l2Taseyevo
+au5gp02Oktyabr’skiy^Belgorod
+anwh0w2Koksovyy
+ba4lc62Nizhniy Ingash
+beqhf62Vetluga
+aelgux2Chernomorskiy
+bowg7w2Lakhdenpokh’ya
+bg4ka32Togur
+ah1gvm2Rogovskaya
+b35gh32Dubrovka
+acihbw2Nadezhda
+bipgy82Molochnoye
+b71gpv2Belousovo
+awhmr92Mogoytuy
+bs8i812Troitsko-Pechorsk
+bifik42Lobva
+bgmhnt2Orlov
+b9igr62Andreyevka
+b0gi9a2Mrakovo
+a9mhji2Shamkhal
+b0ehbq2Kolyshley
+azmlx12Meget
+b1egf92Mglin
+b6zibw2Min’yar
+aado2a2Tavrichanka
+b20hey2Gorodishche^Penza
+ab1heg2Kalinovskaya
+baqh0k2Kideksha
+b90hms2Nizhniye Vyazovyye
+b8hjk62Sargatskoye
+bcribg2Suksun
+aobgzx2Staraya Stanitsa
+b8igtw2Il’inskiy
+b1ahfn2Srednyaya Yelyuzan’
+bc5i6f2Barda
+atch072Verkhniy Mamon
+b4xgs82Lipki
+b4shdc2Lyambir’
+as9he32Bykovo^Kamyshin
+bf1gbx2Parfino
+b5rh822Temnikov
+b5xq4m2Mil’kovo
+aamh9z2Argudan
+avjmt22Olovyannaya
+aaahi62Chontaul
+b2vhdn2Lunino
+blxg4s2Kamenka^Vasyl'evsky Ostrov
+b91h7x2Sosnovskoye
+bgzgri2Ves’yegonsk
+b7kkiu2Yagunovskiy
+badjbp2Abatskoye
+ad9gv12Arkhipo-Osipovka
+b9fiuz2Kargapol’ye
+a7xhke2Sergokala
+b8si272Aktanysh
+b8ggao2Velizh
+b8jikv2Novogornyy
+bqonwn2Zhatay
+aefgvs2Smolenskaya
+bl0g7s2Pesochnyy
+b4khii2Karsun
+b9ji4x2Krasnokholmskiy
+b0pgrg2Verkhov’ye
+bu8i0u2Yarega
+acbo352Novoshakhtinskiy
+b4lhs72Koshki
+bamgrp2Novosin’kovo
+b11i422Sharlyk
+a9nhhj2Dylym
+av5hbs2Rudnya^Kamyshin
+askh6b2Kumylzhenskaya
+aezh0s2Mikhaylovskaya
+av9owa2Tymovskoye
+b7sizl2Shchuch’ye
+alph6t1Dubovskoye
+b3whnk1Sengiley
+b9bhoz1Vysokaya Gora
+anihg31Chyorny Yar
+bbmkh71Aleksandrovskoye^Seversk
+a89hk51Gubden
+bh6hpe1Murygino
+b8pgtb1Nekrasovka^Lyubertsy
+ax4iii1Adamovka
+a9rhbn1Arkhonskaya
+abwh351Storozhevaya
+aywmcy1Khorinsk
+al8hin1Yenotayevka
+bs8nw71Namtsy
+bbqh1l1Lezhnevo
+baakd91Kozhevnikovo
+b9ngre1Mendeleyevo
+ax9gvp1Khokhol’skiy
+ajsovx1Aniva
+b79jje1Beregovoy
+b34gu51Tovarkovskiy
+a9chii1Chirkey
+azyh851Tamala
+ae2gsw1Myskhako
+bdrh2k1Krasnoye-na-Volge
+b3zkfe1Zalesovo
+b62glv1Yukhnov
+ay7gxa1Ramon’
+aaahf41Khankala
+av4gn21Krasnaya Yaruga
+bebi5v1Okhansk
+ausgon1Tomarovka
+bnchh41Krasavino
+a96hk41Novyy Khushet
+afxh3d1Novotroitskaya
+b6skl41Krapivinskiy
+b4chka1Mayna
+atwn2u1Priargunsk
+b2wl1z1Karatuzskoye
+b7tiv21Yurgamysh
+acbhad1Sovetskaya^Nalchik
+ab6hdy1Nadterechnoje
+b8mgrd1Vniissok
+ay0gyy1Verkhnyaya Khava
+axtgxu1Volya
+aaehf21Staraya Sunzha
+b51i811Karmaskaly
+b7uh9n1Vyyezdnoye
+b1tgjb1Suponevo
+aefhdl1Zaterechnyy
+b6efim1Polessk
+at6nrq1Tambovka
+aq6o011Obluch’ye
+abvh3v1Kardonikskaya
+ba8hu21Krasnaya Polyana
+b98hns1Osinovo
+avugof1Ivnya
+b9xgz51Stavrovo
+b6njj91Vkhodnoy
+a7vhjg1Levashi
+an9ob61Pereyaslavka
+ay1h601Muchkapskiy
+bg8hoa1Orichi
+acphff1Terekli-Mekteb
+bgckg91Belyy Yar^Seversk
+b6pgnm1Medyn
+av7mto1Yasnaya
+b56h711Yavas
+beai6f1Yugo-Kamskiy
+b3tglj1Duminichi
+acbp561Yuzhno-Kurilsk
+bbvl8j1Dzerzhinskoye
+axegmk1Imeni Karla Libknekhta
+aaohf61Tolstoy-Yurt
+bk8g9x1Dubrovka^Kolpino
+a9ohcb1Kambileyevskoye
+az1myj1Kokuy
+aximol1Darasun
+ausgpk1Severnyy^Belgorod
+b9ljen1Krutinka
+axqh6r1Romanovka
+b7xhpn1Laishevo
+auuhc91Krasnyy Yar^Kamyshin
+b7ukyi1Balakhta
+az5myz1Sretensk
+axqgwr1Podgornoye
+b2zi481Kirgiz-Miyaki
+b52iio1Uyskoye
+aafhcf1Alkhan-Churt
+b2mhrz1Krasnyy Yar^Samara
+bf7i9p1Sylva
+b4qgsh1Gorelki
+bb3gp71Novozavidovskiy
+ba1m6g1Magistral’nyy
+bevlti1Zheleznodorozhnyy^Ust’-Ilimsk
+b1ghew1Sursk
+bhbhx51Vostochnyy^Glazov
+afrh481Ryzdvyanyy
+bk8g741Ol’gino
+beth9p1Makar’yev
+ayvgjt1Sevsk
+a9uhcl1Ali-Yurt
+ad1gzn1Kamennomostskiy
+b9rhj51Novyye Lapsary
+aulm0k1Petropavlovka
+ap8hae1Novyy Rogachik
+aayo2e1Razdol’noye
+bk5g7a1Gorbunki
+b0plvk1Belorechenskiy
+b3ugsj1Sovetsk^Tula
+a9whiq1Novyy Chirkey
+b9rgqx1Povarovo
+aucgpb1Mayskiy^Belgorod
+bc4kit1Svetlyy^Seversk
+b0ulul1Mishelevka
+ax7gx01Maslovka
+b9dgtg1Zagoryanskiy
+bd6gxu1Semibratovo
+aemh2t1Konokovo
+a9phhd1Leninaul
+ax7hck1Lysyye Gory
+aayh9w1Kakhun
+c5fkkk1Igarka
+bkagum1Kirillov
+ayzi971Isyangulovo
+a8mhj81Nizhniy Dzhengutay
+bawh8y1Gidrotorf
+ax7mm01Gornyi
+b14luw1Mikhaylovka^Angarsk
+b7nhzr1Muslyumovo
+ag3h0t1Krasnosel’skiy
+bb1gph1Zavidovo
+broiy81Priob’ye
+ba2gk31Zubtsov
+ae1gte1Kabardinka
+b2nhro1Mirnyy^Samara
+axjhen1Tatishchevo
+ajch991Remontnoye
+bsepbj1Susuman
+b9hgph1Rumyantsevo
+b72imz1Zheleznodorozhnyy^Chelyabinsk
+b4lh0f1Lesnoy^Ryazan’
+b5chhs1Surskoye
+bmpi9k1Nyrob
+aeqh0i1Koshekhabl’
+bcphdg1Krasnye Baki
+b8vhpx1Pestretsy
+b53fhc1Bagrationovsk
+bpchtm1Krasnozatonskiy
+b2bhd61Grabovo
+b21hgh1Sosnovoborsk^Penza
+c3kiyt1Kharp
+bicgm51Chagoda
+atbgut1Veydelevka
+bq8o3v1Churapcha
+adrh1b1Vladimirskaya
+b5affe1Mamonovo
+blniin1Cherëmukhovo
+bdrjh41Tevriz
+ba7h7b1Ilyinogorsk
+aeegsq1Gayduk
+b7zh0h1Kurlovo
+bh9hl81Darovskoy
+a9khbt1Gizel’
+b5rjh41Sherbakul’
+axhgw21Latnaya
+aboh8c1Malka
+b9lhs51Bogatyye Saby
+c3pgdw1Zelenoborskiy
+ai9hdy1Yashkul’
+abbhcw1Elin-Yurt
+bcek7z1Bakchar
+b2dmav1Ust’-Barguzin
+ajjgt01Dolzhanskaya
+axtnrw1Tsiolkovskiy
+b82hra1Rybnaya Sloboda
+bj0ho01Murashi
+agth4i1Bezopasnoye
+b3th7y1Spassk
+bawixg1Isetskoye
+axhgzh1Panino
+a8lhi71Shamil’kala
+azxhyj1Totskoye
+af1h2b1Staraya Stanitsa^Armavir
+aa0ha01Chikola
+acdh7w1Konstantinovskaya
+aa0hf71Chechen-Aul
+bfthwr1Yar
+as7owr1Smirnykh
+ayph191Mordovo
+axrm601Ivolginsk
+bhdh221Vokhtoga
+b50jfc1Poltavka
+abxo2j1Vozdvizhenka
+b0dgnd1Kromy
+bbxggx1Selizharovo
+azmgko1Komarichi
+b45hiw1Veshkayma
+az2gqv1Kolpna
+ahqgxd1Chelbasskaya
+b8ojt71Vengerovo
+b1mhfj1Chaadayevka
+b9zhm91Krasnogorskiy^Novocheboksarsk
+cakgf41Vidyayevo
+avvo4c1Novyy Urgal
+abdh991Baksanenok
+b8cli21Alzamay
+b8tgqw1Nikolina Gora
+axshmu1Gornyy^Balakovo
+bc2l2r1Bol’shaya Murta
+b2fhr81Volzhskiy
+adrhck1Achikulak
+bvmiwo1Berëzovo
+aupguo1Biruch
+bktg8l1Murino
+br8o701Ytyk-Kyuyël’
+adrh1z1Voznesenskaya
+bajhrh1Baltasi
+aduh4c1Ivanovskoye^Nevinnomyssk
+arvntd1Poyarkovo
+bkvg791Tarkhovka
+avyh3n1Novokhopërsk
+b8hgun1Gzhel’
+b8yhce1Bol’shoye Murashkino
+c13jx91Korotchaevo
+bcph9p1Kovernino
+ayvhig1Sennoy
+b7rime1Dolgoderevenskoye
+aayhcb1Voznesenskaya^Nazran
+b6mgxa1Beloomut
+b3wm251Kachug
+a94o3m1Dunay
+at4gto1Urazovo
+b7rixh1Ketovo
+aarhbt1Psedakh
+bbujc51Vikulovo
+bb4gzg1Gavrilov Posad
+boknu61Mokhsogollokh
+aw7glz1Sudzha
+ayvguc1Terbuny
+a9shcz1Galashki
+b1lkvh1Askiz
+b5phnw1Staraya Mayna
+a9whhl1Endirey
+bdgj2b1Yarkovo
+b92hd31Knyaginino
+bach2p1Melekhovo
+bk2hwt1Lesnoy^Glazov
+acso3y1Sibirtsevo
+b24h121Staroyur’yevo
+bgigwq1Poshekhon’ye
+b7jj0p1Lebyazh’ye
+bi4h5h1Soligalich
+b7xies1Verkhniye Kigi
+am2h4q1Romanovskaya
+aalh9n1Psygansu
+b67im41Zaural’skiy
+aflh4q1Pelagiada
+b9ti961Askino
+c7aggu1Vysokiy
+ahsgz31Novoleushkovskaya
+ak8gzj1Kagal’nitskaya
+acvh4q1Psyzh
+b8bhfk1Pil’na
+ai3gx61Krylovskaya^Bataysk
+an6o4e1Leninskoye
+atwma41Krasnyy Chikoy
+ayfh871Turki
+a71hli1Gedzhukh
+adbhhe1Kochubey
+bb4hz81Malaya Purga
+aa7hjz1Sulak
+azrh9f1Bekovo
+b8ggu21Kratovo
+bhenko1Nizhniy Kuranakh
+bs1ocl1Khandyga
+bpinxw1Mayya
+b9kh7i1Tumbotino
+bnnhr41Vizinga
+ahegyz1Novorozhdestvenskaya
+b7sjje1Krutaya Gorka
+b5dk1b1Dovol’noye
+bcjg1k1Pytalovo
+ax4gto1Gorshechnoye
+acwh7p1Andzhiyevskiy
+a8phkg1Manas
+bc4hl21Orshanka
+bi0hxg1Peskovka
+aelgsm1Verkhnebakanskiy
+awchjz1Mokrous
+baoh9f1Bol’shoye Kozino
+aiogvn1Novoderevyankovskaya
+ag4h0y1Girey
+b2nkcw1Borovikha
+akwh9x1Zavetnoye
+be7izu1Nizhnyaya Tavda
+ba6h891Reshetikha
+bcuhha1Sharanga
+bb1gsg1Verbilki
+a5mhmb1Magaramkent
+blzgzq1Vozhega
+azakjg1Krasnogorskoye
+aarh9u1Staryy Cherek
+b22hrx1Petrova Dubrava
+b22hrx1Petra-Dubrava
+b89hat1Vad
+b0wh1b1Dmitriyevka
+bd1if51Shalya
+b2hgqj1Chern’
+ayshj41Shikhany
+badg341Sebezh
+azugow1Glazunovka
+ap3owm1Makarov
+andh1g1Sinegorskiy
+ayskbf1Ust’-Kalmanka
+au1gy41Podgorenskiy
+axthyi1Tashla
+blpl1b1Teya
+ahdh091Ternevskaya
+bdigl61Spirovo
+bhmgjv1Khvoynaya
+af8h0d1Petropavlovskaya
+bexi6b1Ural’skiy
+bfml711Motygino
+azkhqs1Pestravka
+bkmhf71Kichmengskiy Gorodok
+b0xhe31Shemysheyka
+b90h6t1Vacha
+aeoh041Dondukovskaya
+bbihp81Paran’ga
+b57huz1Shentala
+ac3h2f1Pregradnaya
+b9oguw1Stromyn’
+b90ho11Staroye Arakchino
+bfvi4l1Karagay
+acso1w1Lipovtsy
+ahth0e1Kalnibolotskaya
+aaho2o1Vol’no-Nadezhdinskoye
+ay5mmb1Domna
+bm6g3o1Sovetskiy^Vasyl'evsky Ostrov
+b4egu01Gritsovskiy
+agzgxz1Berezanskaya
+blql2f1Severo-Yeniseyskiy
+bnjh611Kuloy
+c60hzn1Iskateley
+aaehao1Zmeyskaya
+b6vilr1Poletayevo
+b39kmd1Abagur
+bd6i1n1Sharkan
+bo3jge1Vysokiy Mys
+bbdihg1Verkhniye Sergi
+b4figx1Mezhozërnyy
+ajxh0e1Mechetinskaya
+ay0gsr1Kshenskiy
+b9igs51Sheremet’yevskiy
+ba2gta1Muranovo
+b04kgu1Pervomayskoye^Biysk
+bbdhla1Semenovka
+b4hjni1Novovarshavka
+b61grw1Zaokskiy
+afdgtx1Troitskaya^Novorossiysk
+aoyhf21Kapustin Yar
+bcqh7w1Sokol’skoye
+aythg01Novyye Burasy
+aygh2b1Tokaryovka
+b18gbs1Krasnaya Gora
+a9lhjf1Tyube
+aa2o631Uglekamensk
+agdh521Trunovskoye
+ay1mdb1Kizhinga
+ba8gs81Dedenëvo
+b3ejl81Russkaya Polyana
+azhmsx1Vershino-Darasunskiy
+b4fhq71Novaya Mayna
+b40gt21Borodinskiy
+a8qhiy1Verkhneye Kazanishche
+b2lhr01Kurumoch
+b39h1w1Sarayi
+aylhb71Yekaterinovka
+b77h0n1Tuma
+aighl21Il’inka
+b7chgp1Poretskoye
+b1lhj51Nikolayevka
+aj4gvd1Novoshcherbinovskaya
+a9ihjd1Korkmaskala
+b9eidu1Bol’sheust’ikinskoye
+b1ehul1Bogatoye
+b6wh851Diveyevo
+b8dhcq1Buturlino
+b3ugpx1Odoyev
+b36i2q1Bizhbulyak
+b4khp81Mullovka
+aurmnj1Dul’durga
+b0oktp1Tashtyp
+ab4h7x1Gundelen
+b22ig91Agapovka
+b0ei721Yermolayevo
+be8h051Nekrasovskoye
+bjipka1Ola
+badi761Verkhniye Tatyshly
+bu9n671Verkhnevilyuysk
+bd8m5h1Markovo
+b7hhy31Sarmanovo
+ac2h5w1Tereze
+blpg3h1Primorsk
+amphbn1Sadovoye
+ax6guk1Nizhnedevitsk
+b4qhwj1Klyavlino
+abih7l1Kamennomostskoye
+ba1gtf1Ashukino
+b0okc31Nagornyy^Barnaul
+ayem421Kamensk
+buei0d1Vodnyy
+aachfr1Dzhalka
+bb0ivj1Shatrovo
+b33giz1Ivot
+atmnxv1Talakan
+c41g8b1Alakurtti
+aq8h1w1Kashary
+b0bgp21Zmiyëvka
+bbvkkn1Zyryanskoye
+adnh341Poputnaya
+aichkx1Krasnyye Barrikady
+az0m701Turuntayevo
+ba0kxv1Kozul’ka
+aylm491Kabansk
+b8ohl61Urmary
+b6hh6s1Voznesenskoye
+b9yh4n1Nikologory
+awogs91Troitskiy^Staryy Oskol
+awtgky1Korenevo
+baxkfs1Timiryazevskoye
+bh2k6d1Parabel’
+b4ugsd1Rozhdestvenskiy
+aa8hht1Mutsalaul
+bsmh6m1Berëznik
+au8gn41Grayvoron
+b9igst1Pirogovskiy
+bnbg4x1Kamennogorsk
+ba3hxs1Alnashi
+b4dhdd1Yalga
+b3bkfw1Sorokino
+am8gya1Rodionovo-Nesvetaiskoye
+aowoae1Nikolayevka^Khabarovsk
+am9gyb1Rodionovo-Nesvetayskaya
+ax9hfb1Sokolovyy
+a70hkv1Madzhalis
+aytglg1Dmitriyev
+b60gyn1Polyany
+b6ain21Yetkul’
+apyhc11Yërzovka
+bkvg8f1Bugry
+b84kjg1Promyshlennovskiy
+b9qhff1Vorotynets
+bn6o2m1Amga
+ayzgwl1Khlevnoye
+blnhis1Dem’yanovo
+b4kjkc1Pavlogradka
+auqnrl1Srednebelaya
+b8pgrv1Zarech’ye
+bciivl1Tugulym
+bb7h2h1Savino
+c39gje1Umba
+az7hof1Ivanteyevka^Balakovo
+bfagr41Krasnyy Kholm
+ae7gwy1Saratovskaya
+ag9h1h1Temizhbekskaya
+bdykco1Molchanovo
+af0grk1Vityazevo
+a7uhj21Khadzhalmakhi
+aecoek1Plastun
+b7il7n1Aginskoye^Kansk
+awomkg1Ulety
+anth291Zhirnov
+b4ngw11Oktyabr’skiy^Novomoskovsk
+aewh4j1Tatarka
+bg4h111Lyubim
+b06k5n1Romanovo
+b2ymcj1Barguzin
+b6tk921Prokudskoye
+bdgit51Baykalovo
+axci2g1Krasnokholm
+b3bhhw1Bazarnyy Syzgan
+adxo4w1Spasskoye
+aqaopl1Oktyabr’skiy^Komsomolsk-on-Amur
+bbwhe71Voskresenskoye
+b5kh5z1Kadom
+a9yhe51Valerik
+b4mjip1Odesskoye
+be2iuu1Turinskaya Sloboda
+b0hhka1Staraya Kulatka
+b4fgqo1Dubna^Tula
+b55htx1Chelno-Vershiny
+b7okir1Pioner
+bdakd41Krivosheino
+bb1h5l1Talitsy
+bktg861Shuvalovo
+bjhg7i1Mariyenburg
+azqgxd1Borinskoye
+a7rhlb1Novokayakent
+b9wi2g1Nikolo-Berëzovka
+c5fjyo1Tazovsky
+bdnij31Tsementnyy
+bchhcp1Sukhobezvodnoye
+aaho2q1Novyy
+atwhaj1Danilovka
+bc6htu1Kil’mez’
+b8qimz1Kunashak
+ba3kko1Izhmorskiy
+bqinny1Berdigestyakh
+b0dhiy1Pavlovka
+b2fgve1Kurkino
+azshlx1Dukhovnitskoye
+b76gzm1Spas-Klepiki
+b7zkj41Borovoy
+b92gr01Pavlovskaya Sloboda
+b5khfz1Atyashevo
+b4ggpb1Ageyevo
+bejgut1Myshkin
+b7ei7y1Yazykovo
+ag2h0l1Novoukrainskoye
+axwm6g1Sokol^Ulan-Ude
+b0ygqh1Zalegoshch’
+bm7g7x1Sosnovo
+b8rifs1Novobelokatay
+b8ege11Ozërnyy
+bceg4c1Pushkinskiye Gory
+akhgz81Kirovskaya
+a8nhhz1Untsukul’
+amtgzf1Talovyy
+b1whrz1Smyshlyayevka
+a7phjl1Ulluaya
+b9plf71Yurty
+bbrhpu1Mari-Turek
+b2zk0y1Khabary
+bqjh761Shenkursk
+av5grc1Korocha
+ba3hs01Shemordan
+b8qgrt1Novoivanovskoye
+b7nk1c1Ubinskoye
+admgtx1Divnomorskoye
+b2whhx1Pavlovka^Saransk
+bc9ii51Bilimbay
+az3ibk1Zilair
+abph9m1Karagach
+b1tkmi1Mundybash
+agrgyt1Novomalorossiyskaya
+b7kixg1Lesnikovo
+bl3g8s1Toksovo
+awlgwu1Kolodeznyy
+ajmgui0Shirochanka
+b8lj8b0Kazanskoye
+b4wmef0Kurumkan
+b2ohra0Berëza
+b4wkyd0Krasnoturansk
+aw4gxj0Davydovka
+azwmhu0Sosnovo-Ozërskoye
+ae0h2r0Besskorbnaya
+b1gkhy0Tselinnoye
+ab9h8k0Kyzburun Pervyy
+bd2gwr0Borisoglebskiy
+an8hc40Malyye Derbety
+bcjkjk0Pervomayskoye^Seversk
+afuh6g0Konstantinovskoye
+b9plkf0Lesogorsk
+b40ig70Mishkino^Magnitogorsk
+acch410Khabez
+b4ajvr0Bagan
+be5i1h0Debësy
+b9jiki0Vishnëvogorsk
+bbthnw0Kuzhener
+amtgw30Kuybyshevo
+b92gvd0Bol’shiye Dvory
+b3hikh0Chesma
+b2gi5i0Sterlibashevo
+b7rihu0Magnitka
+baqi1e0Sigayevo
+acdhbq0Edissiya
+a9jhjf0Shamkhal-Termen
+am4hhs0Tsagan Aman
+b1wgju0Bol’shoye Polpino
+c1kgft0Loukhi
+aetgyf0Velikovechnoye
+b24k6e0Tyumentsevo
+bavjki0Kolosovka
+b4lieq0Tirlyanskiy
+c71qqc0Bilibino
+b7dkbg0Sokur
+a9khf10Duba-Yurt
+b3bgki0Zhizdra
+ahrgyg0Staroleushkovskaya
+asvkqc0Kosh-Agach
+abghbk0Pavlodol’skaya
+a9dhjw0Kyakhulay
+bb4jsv0Kyshtovka
+aypgnm0Fatezh
+aozo7p0Smidovich
+bengxz0Konstantinovskiy
+azigh00Belaya Berëzka
+b5eisw0Tselinnoye^Kurgan
+bo5jjb0Barsovo
+bbmkfa0Samus’
+b55fl50Ozërsk^Kaliningrad
+arunrj0Konstantinovka
+ch5ntz0Tiksi
+bkkg5p0Lebyazh’ye^Vasyl'evsky Ostrov
+be4ge70Demyansk
+ayuh4r0Rzhaksa
+b42h3w0Shatsk
+aglh1z0Rasshevatskaya
+bfbl2f0Strelka
+b5ki1h0Subkhankulovo
+a9hhge0Tsentoroy
+bbriku0Istok
+au6gq00Maslova Pristan’
+b1lhnp0Obsharovka
+aiohl80Starokucherganovka
+a8lhg40Ansalta
+anyob70Korfovskiy
+acvh7v0Levokumka
+b6zhk90Batyrevo
+bksg9b0Romanovka^Krasnogvargeisky
+azjkce0Ust’-Charyshskaya Pristan’
+b5uhv30Cheremshan
+b0wh0n0Zavoronezhskoye
+astgy90Mitrofanovka
+abdhd50Benoy-Yurt
+b9bgtz0Sverdlovskiy
+bhcinp0Vostochnyy^Nizhny Tagil
+axjocw0Berëzovyy
+ai2h8v0Priyutnoye
+b78igb0Berdyaush
+bcchnd0Novyy Toryal
+b6gk9y0Verkh-Tula
+bahg4a0Idritsa
+awmgk80Glushkovo
+bbsh4a0Palekh
+b9ki7c0Starobaltachevo
+b28key0Kosikha
+ba4h550Novovyazniki
+be2gjl0Krasnomayskiy
+acjh8t0Georgiyevskaya
+bkujek0Salym
+aczhbu0Stepnoye^Nalchik
+bd3h4c0Staraya Vichuga
+azcguj0Dolgorukovo
+bstgzi0Savinskiy
+bf2i7v0Kondratovo
+blsi8w0Cherdyn’
+bcnhvd0Syumsi
+bibgsc0Suda
+ajcou00Gornozavodsk^Yuzhno-Sakhalinsk
+abgh9v0Altud
+a9ihi40Dubki
+bbzj6p0Aromashevo
+bchi4k0Yelovo
+biwoxt0Okhotsk
+bbqhw90Vavozh
+b7pgt50Belyye Stolby
+a9mhep0Goy-Chu
+b3fh0h0Ukholovo
+b6ai1z0Sharan
+bjmhxr0Rudnichnyy
+b8ngtl0Korenëvo^Lyubertsy
+b0ugyl0Dobroye
+ay2hrv0Perelyub
+ay2idq0Akyar
+a74hkb0Urkarakh
+bc6hj90Sanchursk
+b0mk1u0Stepnoye Ozero
+bchil40Monetnyy
+b5yjyj0Zdvinsk
+au1og80Khurba
+b3nhcm0Issa
+aech460Barsukovskaya
+ayvl4w0Turan
+b6fffe0Yantarnyy
+bd7hwt0Selty
+bh6g1a0Gdov
+acrh3f0Udobnaya
+b9fgx00Vol’ginskiy
+az6km00Turochak
+axzm8q0Zaigrayevo
+aadhgs0Engel’-Yurt
+bcbihg0Novoutkinsk
+aj0gy70Kislyakovskaya
+b6cjok0Okoneshnikovo
+avtm7j0Mukhorshibir’
+b51kzy0Idrinskoye
+af8h7l0Gofitskoye
+b8zmce0Nizhneangarsk
+bbahai0Linda
+aath9k0Urvan’
+afsh4f0Moskovskoye
+aw0gzx0Khrenovoye
+auyh7l0Preobrazhenskaya
+b90gw00Demikhovo
+bamh4g0Mstera
+awcgpy0Pristen’
+axjk9t0Krasnoshchekovo
+adxh0e0Yaroslavskaya
+aoih5b0Chernyshkovskiy
+aa1hi20Novyy Sulak
+a9mhet0Alkhazurovo
+a95o5o0Vladimiro-Aleksandrovskoye
+bwklme0Tura
+az9kh90Sovetskoye
+aushjs0Piterka
+balgu10Skoropuskovskiy
+aflgrl0Strelka^Novorossiysk
+bm2h920Tarnogskiy Gorodok
+bz4gan0Kalevala
+bh7h6l0Chukhloma
+b7ujfp0Rostovka
+b3wnas0Yerofey Pavlovich
+bddhh20Tonkino
+auzkj90Onguday
+bb3iaq0Sars
+b0ghqz0Krasnoarmeyskoye
+bj2i9g0Usol’ye
+b0xlvh0Sredniy
+b3ll1x0Podgornyy
+b21hu50Krotovka
+a9xhi30Bavtugay
+b27ltj0Kutulik
+b1nlw90Bokhan
+ae8h9f0Chernolesskoye
+a9mhek0Martan-Chu
+asdnwl0Bureya
+bajjxo0Severnoye
+abihh40Kargalinskaya
+aach950Kashkhatau
+ah5gvf0Novodzhereliyevskaya
+b9gl2s0Zykovo
+aqzh7m0Kletskaya
+audgnh0Golovchino
+b0yi8n0Yumaguzino
+bnziqn0Pionerskiy^Khanty-Mansiysk
+ac2h600Pervomayskoye^Kislovodsk
+bcthdc0Vetluzhskiy^Nizhniy Novgorod
+b6jhqp0Bazarnyye Mataki
+b1dkwk0Beya
+acsh8n0Podgornaya
+acyh980Novozavedennoye
+avdhcj0Linëvo^Kamyshin
+axklrq0Kyren
+b5zjsq0Chistoozërnoye
+bcdgx30Petrovsk^Yaroslavl
+bg0hit0Leninskoye^Kirov
+b7gjil0Krasnyy Yar^Omsk
+a9phe00Shalazhi
+a8uhgi0Andi
+ad4gvj0Dzhubga
+bjah020Kadnikov
+b5yjiu0Azovo
+bu5hn90Usogorsk
+c99gfq0Molochnyy
+ay4gxy0Krasnolesnyy
+b0uhg10Russkiy Kameshkir
+b8tgug0Imeni Vorovskogo
+bg4hvb0Falyonki
+awylyo0Vydrino
+bafj030Uporovo
+acxh300Spokoynaya
+b19ky40Mayna^Abakan
+ba7gn00Lotoshino
+b2fgi80Rzhanitsa
+bs3o0d0Borogontsy
+ammgym0Sambek
+aa9o3x0Smolyaninovo
+b69m040Zhigalovo
+aw3h2j0Yelan’-Koleno
+bcvia20Orda
+b2bhn70Shigony
+b2uhyq0Asekeyevo
+b6qgre0Obolensk
+azngc60Zlynka
+ahzgyi0Lenina
+al3gyz0Ol’ginskaya
+baig5l0Pustoshka
+b6tid30Kropachëvo
+b6vklo0Zelenogorskiy
+b6wfk80Slavsk
+aakhcc0Nizhniye Achaluki
+bd6hj40Kiknur
+b7zjo60Nizhnyaya Omka
+acghha0Tarumovka
+b8hiwe0Ikovka
+bgbgc20Proletariy
+b10k6u0Pervomayskiy^Barnaul
+b7ngrb0LMS
+besh3v0Sudislavl’
+b7nim60Roshchino^Chelyabinsk
+aejgw00Novodmitriyevskaya
+ag4h6b0Blagodatnoye
+awhk5b0Veseloyarsk
+av2hfx0Rovnoye
+apihba0Gumrak
+b9nkne0Verkh-Chebula
+aaco3n0Shkotovo
+b8igs20Mosrentgen
+amho060Amurzet
+b0kgui0Stanovoye
+ax1lz90Rechka-Vydrino
+b1hhge0Makhalino
+ajyh4e0Gundorovskiy
+agtgu20Grivenskaya
+bpdi150Ust’-Kulom
+b9fh2b0Andreyevo
+aixgtg0Kamyshevatskaya
+bmrh4t0Verkhovazh’ye
+amdh4s0Krasnoyarskaya
+bbfile0Bobrovskiy
+abehdo0Alpatovo
+b2mgjj0Lyubokhna
+bc5gey0Peno
+a8jhjd0Dorgeli
+b9jgpb0Novopetrovskoye
+b94ia20Karaidel’
+azvgln0Dmitrovsk
+b4hlu70Ust’-Uda
+b6dhgp0Turgenevo
+b3jk370Pankrushikha
+bkbgb00Priladozhskiy
+aewgxz0Ryazanskaya
+bd3ij20Verkh-Neyvinskiy
+b7ehfh0Sechenovo
+b2ygsf0Tëploye
+b5xhy20Karabash^Al’met’yevsk
+b69k9g0Yarkovo^Novosibirsk
+awrmd60Bada
+a9whdk0Bamut
+b8dgwo0Avsyunino
+b4ngyv0Starozhilovo
+bcniyo0Antipino
+afoo6u0Gornyye Klyuchi
+b38hmd0Teren’ga
+b7hgs50Stolbovaya
+backya0Kedrovyy
+belh5c0Ostrovskoye
+bb2ks40Tyukhtet
+bt2mkf0Chernyshevskiy
+a9phf20Chiri-Yurt
+b1zk4e0Bayevo
+agsgwr0Novokorsunskaya
+b7vh7j0Gremyachevo
+bach7l0Novosmolinskiy
+b7vh4y0Doschatoye
+bb8ilq0Dvurechensk
+axignu0Pryamitsyno
+aesgwb0Takhtamukay
+aedhc10Pravokumskoye
+agrh300Ladovskaya Balka
+af0h9m0Sotnikovskoye
+b55gii0Spas-Demensk
+awsi8p0Belyayevka
+a82hir0Gergebil’
+b0nhhu0Neverkino
+b67izb0Polovinnoye
+b38kde0Pervomayskoye^Barnaul
+bg5h3p0Chistyye Bory
+bzshwv0Ust-Tsilma
+axti5t0Nezhinka
+b6thdv0Bol’shoye Boldino
+b0vlve0Tayturka
+ba6i8g0Chad
+afxhfw0Komsomol’skiy^Elista
+akagyi0Novobataysk
+b6rk8z0Chik
+ac7h3y0Ali-Berdukovskiy
+bffhqn0Kumëny
+b1igin0Vygonichi
+b49gtj0Shvartsevskiy
+b93grh0Opalikha
+b4fhde0Nikolayevka^Saransk
+aafo6g0Sergeyevka
+a9io2a0Russkiy
+ba5gh10Olenino
+aw0gws0Uryv-Pokrovka
+a9phgu0Nozhay-Yurt
+b5rfmp0Nesterov
+aulh030Vorontsovka
+aaxhgt0Grebenskaya
+acah6r0Yasnaya Polyana
+b33kmw0Tayzhina
+al8gz80Starocherkasskaya
+b8kgrd0Lesnoy Gorodok
+bi2hox0Pervomayskiy^Kirov
+bssgk20Pindushi
+atvgqb0Novaya Tavolzhanka
+b79ifa0Mezhevoy
+ab9hcp0Nogamerzin-Yurt
+b9li170Karakulino
+bhqj810Turtas
+bktja60Gornopravdinsk
+b3aggm0Seshcha
+avpk7s0Staroaleyskoye
+ab5hdp0Lakkha Nëvre
+bbsicu0Achit
+bd4glv0Kalashnikovo
+aqrh470Bokovskaya
+blag830Agalatovo
+aakheg0Pervomayskaya
+bejk9l0Podgornoye^Seversk
+b6okb20Baryshevo
+b0ch320Pokrovo-Prigorodnoye
+ax5h0i0Sadovoye^Voronezh
+ajfgxc0Shkurinskaya
+b1whr20Rozhdestveno
+aw3kvm0Kyzyl-Mazhalyk
+be1hl60Tuzha
+b1vhdp0Chemodanovka
+§Bangladesh||
+8rvkv5oDhaka
+8o2kz3lChattogram
+8sokv6kGazipur
+8pdkssiKhulna
+8xjkrxhRangpur
+8tpkq4gRajshahi
+8r6kxbfComilla
+8s7kv1fPallabi
+8s5kv0fMirpur Model Thana
+8v6kpxfMohammadpur
+8ojkz1fHāthazāri
+8nol06fBāndarban
+8vgks4eShibganj
+8ttkr7eNatore
+8s3kv1dKafrul
+8sdkv4dTungi
+8s4kv9dBhatara
+8s9kupdSavar
+8sgkw0dNarsingdi
+8t4kw5dNagar Naluākot
+8oyktfdBagerhat
+8slkx3dBrāhmanbāria
+8lkkzlcCox’s Bāzār
+8qdkrtcJessore
+8suktocNāgarpur
+8v6kz7cSylhet
+8uskv5cMymensingh
+8rlkvecNarayanganj
+8sskwtcAshuganj City
+8v1ks9cBogra
+8x7kq8cDinajpur
+8p1l07cKarnaphuli
+8qjkvtcChāndpur
+8rxkv6cMotijheel
+8p2kv1cBarishal
+8xmkqxcSaidpur
+8uwkr3cPār Naogaon
+8spkrwbPābna
+8rykv5bPaltan
+8tdktsbTangail
+8v8ktvbJamālpur
+8tpkqrbPuthia
+8rxkv4bRamna Maidan
+8ubkp7bNawābganj
+8sekrkaKushtia
+8pjkx2aMaijdi
+8rpkvqaSonārgaon
+8p3krfaSātkhira
+8tykt7aSirajganj
+8pmktqaTungipara
+8rlktkaFarīdpur
+8viku2aSherpur
+8owl03aRangamati
+8stkwqaBhairab Bāzār
+8t6kswaShāhzādpur
+8p1kvs9Bhola
+8rxkv39Azimpur
+8twkw69Kishorganj
+8p0kyz9Bibir Hat
+8tqkxx9Habiganj
+8qdkul9Madaripur
+8pxkxw9Feni
+8qkkx49Lākshām
+8t1krf9Ishwardi
+8urktj9Sarishābāri
+8v4kw19Netrakona
+8vnkxw9Sunāmganj
+8vqkrb9Joypur Hāt
+8saku18Mānikganj
+8ybkpr8Thākurgaon
+8qikuz8Pālang
+8y0ksh8Lalmonirhat
+8o5kuz8Patuakhali
+8q0kw58Rāipur
+8pqkwb8Lakshmīpur
+8u1kyx8Maulavi Bāzār
+8q6kwd8Rāmganj
+8qcksm8Narail
+8oqkty8Pirojpur
+8rykv38Dhanmondi
+8ojky17Sandwīp
+8nckzp7Sātkania
+8nykzi7Patiya
+8qiku67Gopālganj
+8q7kzh7Khagrachhari
+§South Korea||
+9udnoqoSeoul
+9ninuflBusan
+9u2nnzkIncheon
+9pnnt7kDaegu
+9qznpuiDaejeon
+9nnnokiGwangju
+9tlnothSuwon
+9oqnv8hUlsan
+9umnochGoyang-si
+9nvntghChangwon
+9u0np6hSeongnam-si
+9rsnq5gCheongju-si
+9u6no6gBucheon-si
+9s9np7fCheonan
+9tdnoafHwaseong-si
+9pinp7fJeonju
+9tonoafAnsan-si
+9tvnolfAnyang-si
+9nvnu0fKimhae
+9q3nvcfPohang
+9j3nngfJeju City
+9uunoxeUijeongbu-si
+9nlnobeMasan
+9qbnsieGumi
+9rnnpleSejong
+9srnp1ePyeongtaek
+9o6nufeYangsan
+9u4nofeGwangmyeong
+9trnrfdWŏnju
+9nrnrsdChinju
+9punondIksan
+9ttnondGunpo
+9v7nqtdChuncheon
+9n3nq5dSuncheon
+9mknqmdYeosu
+9mpnn3dMokpo
+9pintmdGyeongsan-si
+9pynnzdGunsan
+9uanpdcHanam
+9pknuxcGyeongju
+9t7nozcOsan
+9mpntjcGeoje
+9sqnrdcChungju
+9uvntzcGangneung
+9uinnzcGimpo-si
+9tknq0cIcheon-si
+9ugnp6cGuri-si
+9v3noybYangju
+9idnnkbSeogwipo
+9nwnuxbGijang
+9n2nqqbGwangyang
+9rlntkbAndong
+9qcnrwbGimcheon
+9ownokbJeongeup
+9u1nojaSiheungdong
+9tmnqjaYeoju
+9ulnpnaHwado
+9r6ns0aSangju
+9uanunaDonghae City
+9s6nos9Asan
+9ufnpe9Wabu
+9qznno9Boryeong
+9n7nnc9Muan
+9uknpd9Namyangju
+9n6nqf9Kwangyang
+9ronnv9Hongseong
+9santb9Yeongju
+9plnp79Wanju
+9u5nq59Yangp'yŏng
+9odnut9Ungsang
+9mwntb9Sinhyeon
+9txnpi9Gwangju^Seongnam-si
+9odnpv9Nangen
+9w5nt79Sokcho
+9nxnt09Naesŏ
+9rnns49Mungyeong
+9upnr99Hongch’ŏn
+9oqnsy9Changnyeong
+9s6nn99Seosan
+9ofnny9Koch'ang
+9ranp48Gongju
+9mtnt78Kyosai
+9mtnsr8Tongyeong
+9stnpj8Anseong
+9pgnsy8Hwawŏn
+9ttnon8Uiwang
+9tlnq78Pubal
+9wmnsv8Kosong
+9senq08Chinch'ŏn
+9nenor8Hwasun
+9qrnoj8Buyeo
+9qunqd8Okcheon
+9pxnu58Eisen
+9v3nq78Gapyeong
+9j1nnc8Tallang-dong
+9runsu8Yecheon
+9mrnmb8Sinan
+9olntn7Miryang
+9o0nnf7Yeonggwang
+9monny7Yeongam
+§Japan||
+9p5oo1oTokyo
+9ofonxlYokohama
+9mdocekOsaka
+9nqogbkNagoya
+a9nosnjSapporo
+9jcnyaiFukuoka
+9oooo4iKawasaki
+9mdobiiKobe
+9naod3iKyoto
+9pronyiSaitama
+9lko3xhHiroshima
+9wborbhSendai
+9owop8hChiba
+9k1nzhhKitakyushu
+9p0onxhSetagaya
+9m2ocbgSakai
+9vcom8gNiigata
+9meoilgHamamatsu
+9osoo4gŌta
+9h5nz1gKumamoto
+9owon0gAihara
+9m9o81gOkayama
+9otomsgSagamihara
+9p5oojgEdogawe
+9pcoodgAdachi
+9n6okegShizuoka
+9p6oovfHonchō
+9phoo3fKawaguchi
+9dpnynfKagoshima
+9qkopofSuginami
+9pboo3fItabashi
+9p2on0fHachiōji
+9h2nz7fKotō
+9mqoa6fHimeji
+9rlookfUtsunomiya
+9k0o4tfMatsuyama
+9peoomfMatsudo
+9p9oonfIchikawa
+9mbocmfHigashiosaka
+9mgobxfNishinomiya
+9m2o7lfKurashiki
+9ibo1keŌita
+9lso6heFukuyama
+9roofieKanazawa
+9mgoc6eAmagasaki
+9p9ooheKatsushika
+9o7ongeFujisawa
+9pmooueKashiwa
+9oqondeMachida
+9ngogzeToyota
+9jgo5heShinagawa
+9ldo8deTakamatsu
+9ryoh6eToyama
+9o0onzeYokosuka
+9gznwseNagasaki
+9mpocteHirakata
+9oeofweGifu
+9mmocbeToyonaka
+9eoo12eMiyazaki
+9mkocgeSuita
+9n3oh1eOkazaki
+9o2og0eIchinomiya
+9mlohmeToyohashi
+9l2obfeMinato
+9qxom6eTakasaki
+9rtojueNagano
+9mdod8eNara-shi
+9sxorceIwaki
+9l3obheWakayama
+9pronheKawagoe
+9mtocqeTakatsuki
+9p5oo3dShinjuku
+9ppoobdKoshigaya
+9n8odfdŌtsu
+9p6onzdNakano
+9pgonfdTokorozawa
+ablovgdAsahikawa
+9r4omcdMaebashi
+9pboo5dKita
+9j7o6xdKochi
+9twopydKōriyama
+8ytnqodNaha|Okinawa
+9nxoghdKasugai
+a0cop8dAkita
+9n5ofidYokkaichi
+9maob1dAkashi
+9iknykdKurume
+9pcoo6dToshima
+a3eoqxdAomori
+9uvoq7dFukushima
+a0aos3dMorioka
+9ozoo2dMeguro
+9p9ooedSumida
+9mqocldIbaraki
+9ooop4dIchihara
+a62oqydHakodate
+9mhof8dTsu
+9m6ocodYao
+9mloajdKakogawachō-honmachi
+9qzoq5dMito
+9kno9tdTokushima
+9u1olpdNagaoka
+9kcnzqdShimonoseki
+9p3ongdFuchū
+9q6oeedFukui-shi
+9p2oo7dMinato City
+9o5on2dHiratsuka
+9pkooccSōka
+9w7opxcYamagata
+9npol8cFuji
+9i5nwdcSasebo
+9o6on8cChigasaki
+9p2onncChōfu
+9ojondcYamato
+9q8op8cTsukuba
+9qnoj9cMatsumoto
+9oponacBunkyo
+a2iot2cHachinohe
+9mlocrcNeyagawa
+9ibnxycSaga
+9p2oo3cShibuya
+9pyoo7cKasukabe
+9pxontcAgeo
+9mooc0cTakarazuka
+9quon5cŌta^Ashikaga
+9omonccMinamirinkan
+9ogon5cAtsugi
+9paooacArakawa
+9l3o49cKure
+9qwomocIsesaki
+9p7ooacTaito
+9p9onmcNishi-Tokyo-shi
+9lroc1cKishiwada
+9oko5lcMatsue
+9pmoomcNagareyama
+9paop8cYachiyo
+9p9onhcKodaira
+9mmoc4cItami
+9llo4qcHigashihiroshima
+9mwofecSuzuka
+9p5onncKamirenjaku
+9qdon7cKumagaya
+9kyo17cYamaguchi
+9mxod8cUji
+9p3on8cHino
+9p3okxcKofu
+9niolrcNumazu
+9t7ok0cJōetsu
+9nyomkcOdawara
+9n4ogscAnjō
+9omo8vcTottori-shi
+9mqohobToyokawa
+9lsoc7bIzumi
+9p7onabTachikawa
+9p4op0bNarashino
+a8gotcbTomakomai
+9rooqpbHitachi
+9p8opjbSakura
+9kao0lbUbe
+9o3onnbKamakura
+9o9o4tbIzumo
+9p2oombUrayasu
+9kno5gbImabari
+9s3ogmbTakaoka
+9mvogpbNishio
+9p3ooabChūō
+a2roq7bHirosaki
+a9ep11bKushiro
+9quoocbOyama
+9meoixbIwata
+a98oxsbObihiro
+9pionobNiiza
+9o9omqbHadano
+9o7ofibŌgaki
+9e5o03bMiyakonojō
+9plon9bSayama
+9m2ofabMatsusaka
+9r2oo5bTochigi
+9r4ok4bUeda
+9r4oqdbHitachi-Naka
+9r2oqdbKatsuta
+9mqoc6bKawanishi
+9pvoojbNoda
+9n6ogibKariya
+9pbonfbHigashimurayama
+9q7onzbKukichūō
+9p7onobMusashino
+9koo27bShūnan
+9o0ogcbKomaki
+9ofo6dbYonago
+9p0onfbTama
+9pion5bIruma
+9mvok3bFujieda
+9qxondbAshikaga
+9oeog7bKakamigahara
+9q9ophbTsuchiura
+9naodpbKusatsu
+9mhoclbMoriguchi
+8z6nr0bOkinawa
+9pkookbMisato, Saitama
+9qkomwbFukayachō
+9pgonsbAsaka
+9pioo1bShimotoda
+9wqosibIshinomaki
+9ndofnbKuwana
+9mvok8bYaizu
+9qioo4bKoga
+9mrocbbMinoh
+9oaon8aEbina
+9oaoopaKisarazu
+9h8nx8aIsahaya
+9nxofyaInazawa
+a9rot7aEbetsu
+9peomsaŌme
+9peopsaNarita
+9luocoaTondabayashichō
+9mwobnaSandachō
+9nuol2aFujinomiya
+9olon7aZama
+9hrnydaŌmuta
+9pnooyaAbiko
+9mioclaKadoma
+9lmo60aOnomichi
+9m1ocjaMatsubara
+9p6ongaKokubunji
+9kwo3aaIwakuni
+9x7orlaŌsaki
+9nvoguaSeto
+9jgnz1aIizuka
+9p6onjaKoganei
+9xkooeaTsuruoka
+8zanr6aUruma
+9lvod7aKashihara-shi
+9lsofqaIse
+9e6nz8aKirishima
+9ganysaHonmachi
+9kco6baNiihama
+9igo1aaBeppu
+9lpod5aKashiwara
+9mcocyaIkoma
+9gio1raNobeoka
+9mfocqaDaitō
+aboozpaKitami
+9u5ooraAizu-Wakamatsu
+9mlojeaKakegawa
+9mwogdaHanda
+9qwonqaSano
+9iwnx1aKaratsu
+9pbonjaHigashikurume
+9klo1haHōfu
+9q7onkaKōnosu
+9sqop3aNasushiobara
+8yynqtaUrasoe
+a9zoroaOtaru
+9y4os1aIchinoseki
+9lfo3laHatsukaichi
+9p8on6aAkishima
+9naogbaTōkai
+9nxoehaHikone
+9oaoejaNagahama
+9pqonkaFujimino
+9yqos5aŌshū
+9nkoecaYoukaichi
+9qconsaKazo
+9j5nyeaKasuga
+9rgofdaMatsutō
+9pdoowaKamagaya
+9l8o7maMarugame
+9lzocnaHabikino
+9r4on1aKiryū
+9pwoo2aIwatsuki
+9r4of1aKomatsu
+9nkolwaMishima
+9o4ogxaTajimi
+9pjopcaInzai
+9mqoc7aIkeda
+9k8o5yaSaijō
+9pqop4aToride
+9ocomzaIsehara
+9j2nykaChikushino-shi
+9poonvaYono
+9ndo88aTsuyama
+9ocogqaKani
+9j6nygaŌnojō
+9loocmaKawachi-Nagano
+9oooiuaIida
+9klo26aTokuyama
+9d6nzhaKanoya
+9qwoouaChikusei
+9pwon7aSakado
+9y4oohaSakata
+9lmobwaIzumisano
+8yynqwaGinowan
+9qmoko9Saku
+9j6nxm9Itoshima
+9o5og79Kōnan
+a8yoth9Chitose
+9n8ocm9Kameoka
+9jwnyo9Munakata
+9vfon19Shibata
+a7korn9Muroran
+9mqoju9Shimada
+9pqoqr9Kamisu
+9hgnwz9Ōmura
+9p1opd9Yotsukaidō
+9rjoo59Kanuma
+9zeos09Hanamaki
+9uiolz9Sanjō
+9vbop89Yonezawa
+9qtoj19Azumino
+9mhobu9Ashiya
+9pioog9Yashio
+9ozoni9Inagi
+9naogf9Ōbu
+9z4os09Kitakami
+9lpobz9Kaizuka
+9ohobx9Maizuru
+9eenxy9Sendai^Kagoshima
+9qfoeb9Sakai^Fukui-shi
+9nmogp9Nisshin
+9q3ona9Higashi-Matsuyama
+9zkoq99Daisen
+9s5ogx9Imizu
+9lko5o9Mihara
+9n6oe89Kōka
+9mkoe59Iga
+9qdoh99Takayama
+9mjoj49Fukuroi
+9ofopq9Mobara
+9mkoaf9Takasago
+9mmoco9Settsu
+9o4oly9Gotemba
+9mooiq9Hamakita
+9nxog89Kitanagoya
+9qeone9Gyōda
+9ttokv9Kashiwazaki
+9nqog09Ama
+9pqope9Ryūgasaki
+9z8oqf9Yokote
+9nfodq9Moriyama
+9okogc9Sekimachi
+aa0ots9Iwamizawa
+9ozonq9Komae
+9jco0f9Nakatsu
+9pxop99Ushiku
+9n8og69Chita
+9pfonu9Wako
+9ogonb9Ayase
+9pcond9Higashiyamato
+9m5od59Yamatokōriyama
+9ntogn9Owariasahi
+9g6nxn9Amakusa
+9ppoe99Echizen
+9o7ooj9Kimitsu
+9nbod49Kamigyō-ku
+9keo6z9Shikokuchūō
+9nloe29Ōmihachiman
+9p9onm9Tanashichō
+9p9omr9Akiruno
+9qponl9Tatebayashi
+9n0ocz9Kōtari
+9plon09Hannō
+9mroh79Gamagōri
+9m2ocq9Kashihara
+9okohy9Nakatsugawa
+9r7ooy9Mooka
+9w1orc9Natori-shi
+9qoomn9Honjō
+9oqoai9Toyooka
+9lxocz9Kashiba
+9miodc9Kizugawa
+9xjos49Tome
+9s3onu9Nikkō
+9umolx9Tsubame
+9o2obc9Fukuchiyama
+9p6oo99Akihabara
+9p4onc9Kunitachi
+9m6oe09Nabari
+9ido1t9Tsurusaki
+9pjonq9Shiki
+9e9nyr9Aira
+9x5ork9Furukawa
+9peonl9Kiyose
+9rcom49Shibukawa
+9zfop29Yurihonjō
+9pqoe99Takefu
+9pioo19Warabi
+9mooay9Miki
+9p4okr9Kai
+9q0ono9Okegawa
+9mnocx9Katano
+9tkopy9Sukagawa
+9p5oo49Yotsuya
+9msod99Jōyō
+9pqoqa9Katori-shi
+9luoc49Izumiōtsu
+9mro9q9Tatsuno
+9ipnyk9Tosu
+9oaoge9Inuyama
+9mood59Kyōtanabe
+9r2opn9Kasama
+9ppoog9Yoshikawa
+9j3nyk9Dazaifu
+9qiopn9Ishioka
+9mwogi8Hekinan
+9n8ogn8Chiryū
+9sfooz8Ōtawara
+9mvocy8Yawata
+9oyokm8Minami-Alps
+9jpnzu8Yukuhashi
+9m2odb8Tenri
+9jpoc18Tanabe
+9paonb8Musashimurayama
+9iao488Uwajima
+9j8nxo8Maebaru-chūō
+a95ota8Eniwa
+9nbods8Rittō
+9k8oa18Anan
+9pwon88Tsurugashima
+9pbon68Yokota
+9p0ol48Fuefuki
+9oxokm8Minamiarupusu
+9ncogk8Toyoake
+a1voqg8Ōdate
+9mco7j8Sōja
+9ptoow8Moriya
+9n5omc8Itō
+9p1ops8Yachimata
+9lno3z8Gion
+9p1ody8Tsuruga
+9pvoea8Sabae
+9pjoj78Ina
+9o5ofo8Hashima
+9quoep8Kaga
+9lwo838Tamano
+9npofs8Tsushima
+9nuog38Kiyosu
+9qaoj98Shiojiri
+9junyh8Fukutsu
+9pxoqo8Kashima-shi
+9hjo2e8Saiki
+9p4oo78Chiyoda
+9xnoro8Kurihara
+9oropx8Tōgane
+9q3onm8Kitamoto
+9v0omg8Niitsu-honchō
+9mqod58Tanabe^Uji
+9l1o7b8Mitoyo
+9wjopx8Tendō
+8z8nr78Gushikawa
+9odooy8Sodegaura
+9iknzq8Hita
+9p8oqp8Asahi
+8yrnqo8Tomigusuku
+9qpomb8Fujioka
+9i5ny88Yanagawa
+9s0oo08Imaichi
+9hjnyp8Tamana
+9l0o9x8Narutochō-mitsuishi
+9m1oco8Fujiidera
+9quoou8Shimodate
+8zynrj8Nago
+9p5oof8Ōjima
+9weoro8Tagajō-shi
+9pgop38Shiroi
+9noob48Tanba
+9p8ooc8Asakusa
+9nhogt8Miyoshi
+9hdnza8Kōshi
+9lwod38Yamato-Takada
+9mkoe58Ueno-ebisumachi
+9pxonx8Hasuda
+9npob38Tamba
+9ypos18Mizusawa
+9spop18Kuroiso
+9pzomc8Chichibu
+9y2ota8Kesennuma
+9lcocq8Hashimoto
+8ylnqn8Itoman
+9q4oos8Jōsō
+9nooft8Aisai
+a2uos98Towada
+9ibnyx8Yame
+9l7oc58Kinokawa
+9lwoc78Takaishi
+9kjo0c8Sanyōonoda
+9r5ooj8Shimotsuke
+9mbohb8Tahara
+9npogq8Nagakute
+9lfobr8Sennan
+9o1onq8Zushi
+9g2o1o8Hyūga
+9gmnyy8Uki
+9meoi08Kosai
+9v2oqa8Date
+9t4opm8Shirakawa
+9rhojl8Chikuma
+9irnyn8Ogōri
+9ujorm8Minami-Sōma
+a9eot98Kitahiroshima
+9jpnyf8Koga^Fukuoka
+aa4osn8Ishikari
+9mwog58Tokoname
+9qhonl8Hanyū
+9o7oh28Toki
+9lwock8Sayama^Tondabayashichō
+9p9or78Choshi
+9luodd8Sakurai
+9w7ong8Murakami
+9ifnws8Imarichō-kō
+9e5nz98Kokubu-matsuki
+9kto798Kan’onjichō
+9rhofi8Nonoichi
+9mwo2w8Hamada
+9q7ooj8Bandō
+9lco7s8Sakaidechō
+9qxolu8Annaka
+9okogm8Minokamo
+9n5ocy8Mukō
+9jqnz48Nōgata
+9paon08Fussa
+9pzojr8Chino
+9obofn8Mizuho
+a4posa8Mutsu
+9kho2b8Kudamatsu
+a0kos18Takizawa
+9t0olr8Minamiuonuma
+9pson48Hidaka
+9q7oo58Satte
+9mhocw8Shijōnawate
+8uvnk38Miyakojima
+9pcon08Hamura
+9n8oe28Konan^Kusatsu
+9seogj8Himimachi
+9q6ojh8Okaya
+9rtok88Suzaka
+9l5obw8Iwade
+9nvoo28Kurihama
+9hmnyd8Arao
+9moo518Miyoshi^Higashihiroshima
+a3coq48Goshogawara
+9ueoq38Nihommatsu
+9r7oqc8Inada
+9t5olh8Tōkamachi
+9ooops8Ōami
+9q5opd8Naka
+9pjoo67Hatogaya-honchō
+9j6o0t7Yokkaichi^Beppu
+9wgorr7Shiogama
+9wnord7Tomiya
+9ldobp7Hannan
+9pnonj7Kamifukuoka
+a1pooz7Noshiro
+9q2ony7Shiraoka
+9mjo9b7Kariya^Himeji
+9f4ny57Izumi^Honmachi
+9o3ooe7Futtsu
+9jfnzc7Tagawa
+9vmokc7Sado
+9nmonu7Miura
+9dso0x7Nichinan
+9npolv7Susono
+9ljo437Fuchū^Hiroshima
+a05oua7Miyako
+9kco2j7Hikari
+9oxob47Kyōtango
+9m1o647Fuchūchō
+9niodu7Yasu
+9quook7Yūki
+9plonk7Ōi
+9sxogh7Nanao
+9itnz47Asakura
+9r8omw7Midori
+9lvo6u7Kasaoka
+9j4nya7Katanawa
+9n6ooj7Tateyama
+9n9ocw7Arashiyama
+§Egypt||
+99igatoCairo
+9cog74mAlexandria
+99dgaplGiza
+99pgathShubrā al Khaymah
+9cvgdqgPort Said
+999gedgSuez
+99jgaygMadīnat an Naşr
+9c8gb6fAl Mansurah
+9c1galfAl Maḩallah al Kubrá
+9bjga4fTanta
+91igamfAssiut
+97fg9ofAl Fayyum
+99rgb0fAl Khuşūş
+8w9gefeEsna
+9azgbieZagazig
+9b0gdneIsmailia
+8xegeoeLuxor
+8u0gfjeKom Ombo
+8sxgfeeAswān
+98uga9e6th of October City
+99lgawdḨadā’iq al Qubbah
+9c7g8ndDamanhur
+99fgbfdNew Cairo
+99ggbcdAl Qāhirah al Jadīdah
+9dagcddDamietta
+9d8g8idRosetta
+941g9gdMinya
+96rgaedBanī Suwayf
+9avga5dShibīn al Kawm
+8zsgc1dSohag
+8yogexcQina
+9a6gc7cAl ’Āshir min Ramaḑān
+98wgaycḨalwān
+931g9ocMallawī
+91qghxcHurghada|Al Ghardaqah
+9chghwcArīsh
+9cfg9ycKafr ash Shaykh
+9aigbobBilbeis
+9amgambBanhā
+9czg86bIdkū
+9d3fzobMarsá Maţrūḩ
+9cmgczbAl Maţarīyah
+99ugapbQalyub
+992gatbAl Ḩawāmidīyah
+9bdgbzbAbū Kabīr
+9bcgaubMīt Ghamr
+8zsgc7bAkhmīm
+8z6gclbGirga
+9chg95bDisūq
+94ng9bbSamālūţ
+99zgbgbAl-'Ubūr
+99fgafbKirdāsah
+9cpgb4bBilqās
+96zgahaBūsh
+90dgbiaŢahţā
+97pg9raSinnūris
+9chg7paKafr ad Dawwār
+9ckgcqaAl Manzalah
+9ang9xaMunūf
+9a6ga2aAshmūn
+9bsgbeaAs Sinbillāwayn
+95lg9oaMaghāghah
+91vga1aManfalūţ
+9bdgccaFāqūs
+955g9laBanī Mazār
+962g9uaAl Fashn
+9c9gb6aŢalkhā
+91rgajaAbnūb
+9bbgasaZefta
+915gb0aAbū Tīj
+92kg9laDayrūţ
+90rgbbaŢimā
+9cdgbraDikirnis
+9cmgci9Al Jammālīyah
+928g9m9Al Qūşīyah
+9asgb39Minyā al Qamḩ
+99ega49Ash-Shaykh Zāyid
+96cga39Bibā
+9b2gc69Al Qurayn
+99ogai9Awsīm
+9cog8v9Fuwwah
+99qgbu9El Shorouk
+8zkgcc9Al Minshāh
+98xgav9Al Badrashayn
+93lg9o9Abū Qurqāş
+9clgaq9Biyalā
+9c0gas9Samannūd
+997gao9Abū an Numrus
+97kg989Ibshawāy
+8y0gf09Qūş
+99vgai9Al Qanāţir al Khayrīyah
+9bmg9m9Kafr az Zayyāt
+8wpg8v9Al Khārjah
+8w5g8v9Al-Khārijah
+9bvg859Ḩawsh ’Īsá
+9chgbw9Minyat an Naşr
+94yg9i9Maţāy
+99xgb59Al Khānkah
+9bfgbc9Diyarb Najm
+8vegfc9Edfu
+8x6gee9Armant
+9akga19Sirs al Layyānah
+9btg979Ītāy al Bārūd
+903gbi9Juhaynah
+9cogbk9Shirbīn
+9b0g9u9Ash Shuhadā’
+9acgb69Mashtūl as Sūq
+9byg9l9Basyūn
+9b7gbr9Hihyā
+978g9j9Iţsā
+9a7gb09Shibīn al Qanāţir
+97wga09Ţāmiyah
+9b8g9y8Talā
+9adg8r8Madīnat as Sādāt
+8yegdc8Farshūţ
+90ogb18Al Ghanāyim
+9b2gbe8Al Qanāyāt
+96tg9y8Ihnāsyā al Madīnah
+9bng8u8Ad Dilinjāt
+8ywgcw8Al Balyanā
+9bvg7t8Abū al Maţāmīr
+9awgak8Quwaysinā
+96cg9p8Sumusţā al Waqf
+8ykge78Dishnā
+96tga68Ihnāsīyah
+9ajga88Al Bājūr
+8ttgfg8Darāw
+984gaw8Aş Şaff
+9cdg878Abū Ḩummuş
+92sg9p8Dayr Mawās
+9dqga28Al Burj
+8ydgdk8Nag Hammâdi
+9b3gcq8Aş Şāliḩīyah al Jadīdah
+9cegay8Nabarūh
+9czgaj8Al Ḩāmūl
+97igap8Al Wāsiţah
+90zgba8Al Badārī
+9bgg9a8Kawm Ḩamādah
+9dbgc08Dumyāţ al Jadīdah
+916gb28As Sāḩil
+9bcgbo8Al Ibrāhīmīyah
+906gbs8Al Marāghah
+90bgia8Safaga
+9ckg7r7’Izbat ’Alī as Sayyid
+9abgao7Ţūkh
+99igar7Būlāq Abū al ’Ilā
+9dogad7Balţīm
+9b3gac7Birkat as Sab’
+9bqgco7Al Ḩusaynīyah
+§South Africa||
+4x8g1woJohannesburg
+4brfb6mCape Town
+4n2ga7lDurban
+4yig2bjPretoria
+4x1g1eiSoweto
+4bofv5hGqeberha
+4z9g22gSoshanguve
+4nqg8fgPietermaritzburg
+4wbg1dgEvaton
+4x9g2ofBenoni
+4p4fwtfBloemfontein
+4xsg2ffThembisa
+4eag1jeEast London
+4vxg1leVereeniging
+4x7g2ieBoksburg
+4safyaeWelkom
+4swg75eNewcastle
+4xjg16eKrugersdorp
+4ypfzoeRustenburg
+4y5g57eEmalahleni
+4xzg1tdDiepsloot
+4xjg1sdRandburg
+4xcg1fdRoodepoort
+4opfy9dBotshabelo
+4x4g2tdBrakpan
+4c8fukdKariega
+53mg5vdPolokwane
+4x5g2acGermiston
+4q2gd0cRichards Bay
+4vtg1ccVanderbijlpark
+4bnfbecAthlone
+4cbfcqcPaarl
+4y6g2bcCenturion
+4vffy3cKlerksdorp
+4bcfcacSomerset West
+4ejg16cMdantsane
+4yeg5ucMiddelburg
+4bofmecGeorge
+4x3g2wbSprings
+4xsg2cbIvory Park
+4wsg04bCarletonville
+4xhg22bAlexandra
+4vsfzabPotchefstroom
+4i9g3ybMthatha
+4ojgaxbKwaDukuza
+4wwg0tbWestonaria
+4xfg31bEtwatwa
+4svg9jbVryheid
+4n6g9tbPinetown
+4qog6qbLadysmith
+4wbg4rbeMbalenhle
+4q7fssbKimberley
+4wlg34bNigel
+4n7g94bMpumalanga
+4erg08bBhisho
+4vjg1aaSasolburg
+4xag0yaRandfontein
+4cjfe1aWorcester
+4neg9zaNtuzuma
+4ryfynaVirginia
+4ytg16aBrits
+4x1g24aAlberton
+4hefyoaQueenstown
+4t7fznaKroonstad
+4zlg43aSomaroboro
+4zfg2laHammanskraal
+4z5g1yaMabopane
+4z8ga1aMbombela
+4v2fy3aOrkney
+53igaiaPhalaborwa
+569g8oaThohoyandou
+4wsg25aTokoza
+4v7g58aStanderton
+52tg4laMokopane
+4wbg7aaErmelo
+4brfcf9Stellenbosch
+4spfyb9Kutloanong
+4vgfyd9Stilfontein
+4eog039Qonce
+4xdg3o9Delmas
+4difxp9Grahamstown
+4rlg2n9Bethlehem
+4yug1r9Ga-Rankuwa
+50wg2k9Bela Bela
+4xug249Midrand
+560g729Louis Trichardt
+4weg2s9Heidelberg
+4rrg7z9Dundee
+4uzg9l9Piet Retief
+4qsg429Phuthaditjhaba
+4crfbc9Atlantis
+4b2flj9Mossel Bay
+4y5fv89Mafikeng
+4y7fv79Mmabatho
+4slfy59Odendaalsrus
+4coflo9Oudtshoorn
+4wig5v9Bethal
+4ovfyk8Thaba Nchu
+4txfxy8Bothaville
+4qzfj28Upington
+4vag0a8Parys
+4uhfud8Schweizer-Reneke
+4bgfo18Knysna
+4ebf9u8Saldanha
+4ydga98Barberton
+4xdfwo8Lichtenburg
+4nvgag8Tongaat
+4gffs58Graaff Reinet
+4wfg0d8Fochville
+4l5g5q8Kokstad
+4ezfxz8Fort Beaufort
+4ypg3t8Ekangala
+4bzfc08Kraaifontein
+4aefdf8Hermanus
+4v4fsp8Vryburg
+4ckfct8Wellington
+4uffyv8Viljoenskroon
+4c1fbt8Durbanville
+4zng4e8Kwaggafontein
+4sag9c8Mondlo
+4g7g277Butterworth
+4kmg8l7Port Shepstone
+4wfg577Trichardt
+53ng857Nkowakowa
+57xg7g7Musina
+51eg2w7Modimolle
+§UK|England|
+ax3dvnoLondon
+azsdqqhBirmingham
+b2kdpsfManchester
+b2adrxfSheffield
+b3gdrpfLeeds
+b2ddnqfLiverpool
+awydoseBristol
+b08dsveLeicester
+b3fdr5eBradford
+azldrtdCoventry
+ax7dv6dBrent
+b2bdnndBirkenhead
+b13dstdNottingham
+ax6dvqdIslington
+awydtbdReading
+b3adv2dKingston upon Hull
+b3cdoidPreston
+b6pdrjdNewcastle upon Tyne
+ax6dxzdSouthend-on-Sea
+av7dvmdBrighton
+b10drwdDerby
+aveds4dSouthampton
+b03dq4dWolverhampton
+atxdkidPlymouth
+b18dpxdStoke-on-Trent
+aykdtwcMilton Keynes
+ax2dvmcCity of Westminster
+az5dtkcNorthampton
+b2qdq4cOldham
+awwdwfcBexley
+ay4duucLuton
+ax5dw8cBarking
+ax9dvncArchway
+av4dszcPortsmouth
+ax8dr2cSwindon
+azudq8cDudley
+awndvgcSutton
+b2hdofbSt Helens
+aymdz8bIpswich
+b2qdoobWigan
+awqdvqbCroydon
+b2bdoubWarrington
+b03dqibWalsall
+b1ldsobMansfield
+b6ids6bSunderland
+ax8dw7bIlford
+ax3ducbSlough
+auwdqsbBournemouth
+b01dvbbPeterborough
+axrdsibOxford
+axhdvsbEnfield Town
+b3wdt0bYork
+b0cdp7bTelford
+auvdqibPoole
+b3gdptbBurnley
+axadv3bHarrow
+b31dr2bHuddersfield
+b3bdp4bBlackburn
+az0dwcbCambridge
+b3idnjbBlackpool
+ax9dxabBasildon
+b07dzmbNorwich
+b5mdslbMiddlesbrough
+b2udp9bBolton
+b2ddq0bStockport
+axfdtxaHigh Wycombe
+ay3dpsaGloucester
+auwdm7aExeter
+ay5dyiaColchester
+axcdvtaTottenham
+b2ldpnaSalford
+b18dptaNewcastle under Lyme
+azldr2aSolihull
+axiduwaWatford
+awpdzyaSaint Peters
+avzdviaCrawley
+b0pdrgaBurton upon Trent
+ay6dq8aCheltenham
+b2fds8aRotherham
+av6duyaWorthing
+b2odsvaDoncaster
+b1xds2aChesterfield
+axqdxbaChelmsford
+awcdopaMendip
+b01dqyaSutton Coldfield
+b34druaWakefield
+axbdvyaWalthamstow
+ax7dwhaDagenham
+awedszaBasingstoke
+awfdxgaMaidstone
+aytdupaBedford
+awkdugaWoking
+b1vduiaLincoln
+azwdqhaWest Bromwich
+av1dwsaEastbourne
+ayzdpuaWorcester
+awqdpgaBath
+awrdxjaGillingham
+ax7dwdaBecontree
+b2ydq09Rochdale
+axrdur9Hemel Hempstead
+axadwj9Romford
+ax4duu9Hayes
+axudwb9Harlow
+avadxm9Hastings
+b29dqv9High Peak
+b5gdrp9Darlington
+ay6dvg9Stevenage
+b31dnn9Southport
+b1rdnz9Chester
+ax7dv69Wembley
+ax0dwx9Grays
+b3zdrq9Harrogate
+b5xdsn9Hartlepool
+azwdrx9Nuneaton
+azbdql9Redditch
+ax0dvg9Fulham
+b2tdvs9Grimsby
+b0ddqd9Cannock
+axrdv39St Albans
+b6sds19South Shields
+awndnq9Weston-super-Mare
+b38dqv9Halifax
+axfdvu9Edmonton
+b07dra9Tamworth
+av4dsv9Gosport
+b2udu79Scunthorpe
+awqdxh9Chatham
+b5ldsc9Stockton-on-Tees
+b6idnu9Carlisle
+ax3duz9Southall
+azhdsi9Rugby
+b6odrk9Gateshead
+awydve9Putney
+b0fdod9Shrewsbury
+b3jdnw9Fylde
+b1idp89Crewe
+awtdtx9Bracknell
+awzdvk9Battersea
+av7dvj9Hove
+axydtr9Aylesbury
+ax3dvy9Canary Wharf
+awmdvp8Purley
+awcduf8Guildford
+awzdvt8Peckham
+b2rdrw8Barnsley
+azse0v8Lowestoft
+axfdw08Chingford
+ax4du08Maidenhead
+b0pdq48Stafford
+ax7duo8Uxbridge
+aw1dwq8Royal Tunbridge Wells
+awudvf8Wimbledon
+azudu38Corby
+ax9dvt8Stamford Hill
+au4dm38Paignton
+b34dpo8Rossendale
+b6idrs8Washington
+avwdz98Folkestone
+awzdvp8Brixton
+awzdv08Hounslow
+axcdvg8Finchley
+b20dny8Ellesmere Port Town
+au6dm78Torquay
+ax8dve8Cricklewood
+b0ldso8Loughborough
+avpdne8Taunton
+avcdt58Waterlooville
+av2du48Bognor Regis
+b05e0t8Great Yarmouth
+awsdvj8Mitcham
+awxduv8Feltham
+awqdzv8Margate
+aw3dyf8Ashford
+b2fdpk8Sale
+ax3dv88Acton
+b4sduw8Scarborough
+b28dof8Widnes
+b26dof8Runcorn
+b2wdpm8Bury
+b35drh8Dewsbury
+awtdvx8Beckenham
+awhdtw8Farnborough
+b6uds18Tynemouth
+aymdoh8Hereford
+axrdpw8Stroud
+azpdqb8Halesowen
+ax1dvj8Chelsea
+b2edni8Wallasey
+av5dui8Littlehampton
+awvdvn8Streatham
+b2jdnm8Bootle
+b27dnm8Bebington
+azjdpr8Kidderminster
+b3adrk8Morley
+azqdq28Stourbridge
+azkdtz8Kettering
+azadu38Wellingborough
+b4bdn18Barrow in Furness
+awodvr8South Croydon
+awgdz08Canterbury
+b2ddo48Huyton
+ax9dw18Leytonstone
+awmdy18Sittingbourne
+b1ydq38Macclesfield
+awwdx18Gravesend
+avlds98Eastleigh
+aztdqj8Smethwick
+ay4dxj8Braintree
+auldp68Weymouth
+axedwv7Brentwood
+awpduz7Esher
+ay5duk7Dunstable
+b47do27Morecambe
+awcdvj7Redhill
+axwdvf7Welwyn Garden City
+avudv37Horsham
+awxdwl7Dartford
+awvdul7Staines
+az9drs7Royal Leamington Spa
+azyds67Hinckley
+axvdz87Clacton-on-Sea
+ayfdtz7Bletchley
+avidop7Yeovil
+b3ndqp7Keighley
+b2bdph7Altrincham
+b03dqa7Willenhall
+awxdw57Eltham
+ax7dxk7South Benfleet
+aymdsa7Banbury
+awsdvg7Morden
+b0ydsh7Long Eaton
+b66drm7Durham
+b1ydp07Northwich
+b45do87Lancaster
+azxdq97Tipton
+awkdvf7Banstead
+b0jdx47King's Lynn
+avvdsc7Winchester
+b2rdpw7Middleton
+avadt97Havant
+b2kdnz7Kirkby
+awpdvj7Carshalton
+b16dvx7Boston
+b39ds87Castleford
+awwdvy7Catford
+avvdr07Salisbury
+b22dsw7Worksop
+b35dsd7Pontefract
+b0zdu87Grantham
+ax5dvd7Willesden
+b2bdoo7Great Sankey
+av9dxb7Bexhill-on-Sea
+axmdvx7Cheshunt
+b2ldq67Ashton-under-Lyne
+b2mdp07Leigh
+awidv37Leatherhead
+b1fdtq7Newark on Trent
+b6rdrr7Wallsend
+ay8du67Leighton Buzzard
+b3adno7Lytham St Annes
+atjdhi7Redruth
+ax3dw27Canning Town
+aw9drv7Andover
+av9dsq7Fareham
+awmdzy7Ramsgate
+b2hdpk7Stretford
+b2hdph7Urmston
+aw1dzn7Dover
+b6rdr67Newburn
+ax7dvo7Holloway
+az5dxz7Bury St Edmunds
+aw1dno7Bridgwater
+axsdve7Hatfield
+awtdto7Wokingham
+awydwb7Welling
+b15dsd7Ilkeston
+awkdpv7Trowbridge
+ay3dwg7Bishops Stortford
+b2fdo87Prescot
+awxdp17Kingswood
+awddtw7Aldershot
+b06dqg7Bloxwich
+awndvb7Ewell
+b6udrz7North Shields
+ax3dve7Shepherds Bush
+b36drh7Batley
+b2sdvx7Cleethorpes
+b2rdob7Skelmersdale
+awgdtp6Fleet
+axjdsg6Abingdon
+ax4dxm6Canvey Island
+awrdv66Surbiton
+b6wdrz6Whitley Bay
+ax5dv06Greenford
+b18dsv6Arnold
+b0gds76Coalville
+b36doj6Leyland
+b2qdq26Chadderton
+az9duc6Rushden
+b3mdrb6Yeadon
+b75drt6Blyth
+b2kdpj6Eccles
+az8drm6Warwick
+b02dsz6Wigston Magna
+b5qdt26Redcar
+ax0duy6Heston
+aw9dts6Farnham
+b6edrn6Chester-le-Street
+ayrdpj6Great Malvern
+b6cdry6Houghton-Le-Spring
+ax5dw06Stratford
+b11dsv6West Bridgford
+auddlz6Newton Abbot
+ax1dp26Mangotsfield
+b1ldsi6Sutton in Ashfield
+axfdx66Billericay
+axhdv86Borehamwood
+aumdmk6Exmouth
+aw8dwr6Tonbridge
+b2ndp56Tyldesley
+b2hdq86Hyde
+awydq46Chippenham
+b5ndsf6Billingham
+b2odpc6Walkden
+aybdv86Hitchin
+axsdvz6Hoddesdon
+b48dvh6Bridlington
+b3bdpg6Accrington
+b2pdst6Bentley
+azedqa6Bromsgrove
+b0cdqx6Lichfield
+b0ldro6Swadlincote
+b6ndrn6Felling
+ax1dva6Chiswick
+avgdrv6Totton
+ayedvd6Letchworth Garden City
+b31doq6Chorley
+ay6dst6Bicester
+avodvq6Haywards Heath
+b04dq76Wednesfield
+awrdxc6Strood
+azndov6Loughton
+b71drl6Cramlington
+awsdsc6Newbury
+axkdux6North Watford
+azudqx6Washwood Heath
+b36dr26Brighouse
+b36dp66Darwen
+b0bdwg6Wisbech
+axbdxo6Rayleigh
+azudqs6Aston
+awodyv6Whitstable
+awvdtg6Lower Earley
+azldqy6Shirley
+atbdhx6Falmouth
+ax2dwc6Thamesmead
+av8dtu6Chichester
+avwdkq6Barnstaple
+ax0duc6Windsor
+b2pdpo6Prestwich
+awldv96Epsom
+auydr26Christchurch
+b6fdra6Stanley
+b3ndnm6Thornton-Cleveleys
+azsdrx6Bedworth
+ax9duu6Ruislip
+awadzw6Deal
+az2dv96Saint Neots
+axydv06Harpenden
+avkdvn6Burgess Hill
+b3lduu6Beverley
+ax0dvz6Greenwich
+b0ndvl6Spalding
+ayzdr96Stratford-upon-Avon
+b1rdp06Winsford
+awmdty6Camberley
+axhdvg6Barnet
+b2sdpk6Radcliffe
+b1bdso6Hucknall
+awvduh6Egham
+ax4dx76Stanford-le-Hope
+awfdwj6Sevenoaks
+b1hdps6Kidsgrove
+b6qdrw6Jarrow
+axddsk6Didcot
+b3jdpw6Nelson
+b0cdqn6Burntwood
+b4xdod6Kendal
+b6ddqx6Consett
+axudrv6Witney
+b25dne6Heswall
+ax7dvh6Kilburn
+b2adpx6Cheadle Hulme
+avqdkb6Bideford
+awrdxf6Rochester
+b3jdr36Shipley
+axcdvo6Wood Green
+axgdv06Bushey
+az6dss5Daventry
+b2vdpu5Heywood
+azsdq45Brierley Hill
+axbdvm5Muswell Hill
+awsduu5Sunbury-on-Thames
+b0ldtj5Melton Mowbray
+ax5dvy5Bow
+aypdql5Evesham
+b7adro5Ashington
+b1idsk5Kirkby in Ashfield
+axddxg5Wickford
+b2bdry5Burngreave
+b2idq45Denton
+b38dr95Cleckheaton
+awvduq5Ashford^Slough
+b16dq35Longton
+ayodx85Haverhill
+b2odnu5Maghull
+b05dqo5Aldridge
+b2kdqa5Stalybridge
+ax7dvq5Highbury
+azpdqy5Acocks Green
+aw0dvz5East Grinstead
+b5qdrn5Newton Aycliffe
+b2kdon5Ashton in Makerfield
+ax0dob5Portishead
+b2rdp05Westhoughton
+b3tdnn5Fleetwood
+awbdpk5Frome
+b1odpv5Congleton
+b0kdqm5Rugeley
+ax6dvm5Camden Town
+b5udrc5Bishop Auckland
+ax7duz5Northolt
+axwdvs5Hertford
+b25dpt5Wilmslow
+b1zds95Staveley
+b2rdpc5Farnworth
+av0drd5New Milton
+awkdvm5Coulsdon
+awpdtt5Crowthorne
+ax8dwm5Hornchurch
+awsdsi5Thatcham
+b2rdqg5Saddleworth
+axgduo5Rickmansworth
+b3gdre5Pudsey
+axwdxs5Witham
+awydw15Blackheath
+ax0dv25Isleworth
+b2pdou5Hindley
+ax8dxf5Pitsea
+ax6dvl5Chalk Farm
+auudsf5Newport
+b1mdwy5Skegness
+awpdz55Herne Bay
+b3edt15Selby
+azmdy35Thetford
+azsdtg5Market Harborough
+b2hdos5Newton-le-Willows
+aycdzr5Felixstowe
+atudir5St Austell
+atwdkn5Plymstock
+auxdss5Ryde
+b2tdo05Ormskirk
+b2kdos5Golborne
+b6sdri5Gosforth
+azddvh5Huntingdon
+aykdy15Sudbury
+b05dt05Oadby
+az7dq15Droitwich
+awsdva5New Malden
+ax6dpa5Yate
+b2kdq15Droylsden
+awvduy5Hanworth
+b2rdpm5Whitefield
+b39dru5Lofthouse
+b1adrw5Belper
+avadwq5Hailsham
+axpdxv5Maldon
+b2sdnh5Formby
+awcdno5Burnham-on-Sea
+awoe005Broadstairs
+b19ds95Heanor
+b2jdrx5Chapeltown
+atndhz5Truro
+awjdyh5Faversham
+b36dpo5Rawtenstall
+b2jdno5Litherland
+b5jdm25Whitehaven
+b2mdph5Swinton
+axldw05Waltham Abbey
+b2tdq45Royton
+awrduv5Walton-on-Thames
+b0edp05Wellington
+axddw25Woodford Green
+aw7dub5Godalming
+azodqg5Bartley Green
+axldvi5Potters Bar
+av1dwa5Seaford
+b1ids65Alfreton
+ax3dws5South Ockendon
+azfdrm5Kenilworth
+b6cds95Seaham
+b5hdse5Thornaby-on-Tees
+avedmb5Tiverton
+b24dte5Retford
+b2odp35Atherton
+auwdma5Heavitree
+axsduf5Berkhamsted
+b34drm5Ossett
+awsdwh5Swanley
+awcdvf5Reigate
+av5dvu5Rottingdean
+axjdua5Amersham
+avudwg5Crowborough
+axjdvj5Hadley Wood
+awydv55Richmond
+b2idpn5Old Trafford
+b26do45Speke
+b25dny5Garston
+b6pdrs5Hebburn
+b2vdrr5Darton
+b5sdm65Workington
+aw5dvk5Horley
+av0dse5Cowes
+awzdvb5Barnes
+b2jdq75Dukinfield
+b22drw5Dronfield
+b1bds45Ripley
+azzdw95March
+ayzdys5Stowmarket
+awwdo25Clevedon
+ax3dvf5Notting Hill
+b3odr95Guiseley
+avzdtm5Bordon
+awgdvs5Caterham
+awodvl5Wallington
+b36dtk5Goole
+awndtt5Sandhurst
+ayadzk5Harwich
+ax1dvm5Pimlico
+axmduc5Chesham
+axbdug4Gerrards Cross
+b09duo4Stamford
+azedpo4Stourport-on-Severn
+azkdwq4Ely
+b2mdpz4Failsworth
+awvdoc4Nailsea
+b2adtv4Gainsborough
+avads44Hythe
+athdha4Camborne
+b28do54Halewood
+az4dx44Newmarket
+ayfdq04Tewkesbury
+awmdtp4Yateley
+azzdqe4Wednesbury
+b64dsa4Peterlee
+axodqj4Cirencester
+au2dhx4Newquay
+b2adq44Hazel Grove
+aupdss4Sandown
+b3mdpz4Colne
+axddug4Chalfont Saint Peter
+b1ydqp4Buxton
+ayjdum4Ampthill
+av8dve4Portslade
+azudpz4Kingswinford
+awtduz4Hampton
+b08dze4Bowthorpe
+aypdum4Kempston Hardwick
+b3jdnq4Poulton-le-Fylde
+b39duf4Brough
+aysdum4Kempston
+at8dgm4Penzance
+b29dso4Dinnington
+ax3dvm4Soho
+b2hdnw4Norris Green
+awtdp24Keynsham
+b02dsc4Earl Shilton
+b2tdsq4Adwick le Street
+awpduq4Weybridge
+ax3dw04Blackwall
+b2gdpa4Irlam
+awodv64Chessington
+aw3dtb4Alton
+b37drb4Liversedge
+b1idqe4Leek
+awpdq24Melksham
+b3kdrg4Horsforth
+b0cdyl4East Dereham
+b0adqf4Great Wyrley
+b5eds84Yarm
+av7dv94Shoreham-by-Sea
+axbduy4Pinner
+awpdv54Hook
+b28drv4Nether Edge
+b09dsz4Humberstone
+b2wdsg4South Elmsall
+axadvg4Golders Green
+b33dra4Mirfield
+av9dte4Emsworth
+b0udnj4Oswestry
+b2wdox4Horwich
+av7dv44Lancing
+b2fdnq4Kirkdale
+b18dse4Eastwood
+av3dvz4Peacehaven
+awsduy4West Molesey
+awsdv14East Molesey
+av2dsz4Southsea
+axcdv24Wealdstone
+b2idsa4Rawmarsh
+b75drl4Bedlington
+avldwa4Uckfield
+b1odsp4Mansfield Woodhouse
+ax7dxp4Hadleigh
+ax9dtv4Marlow
+b27drp4Fulwood
+b3jdrq4Chapel Allerton
+b37drc4Heckmondwike
+axhdvk4East Barnet
+b3ldqw4Bingley
+avfdse4Hedge End
+b1ndpg4Sandbach
+b29dqg4New Mills
+awtdu54Ascot
+b2kdpr4Manchester City Centre
+b2gdql4Glossop
+b5ydrk4Spennymoor
+awbdv34Dorking
+axjdub4Amersham on the Hill
+ax1dwb4Abbey Wood
+b2cdnc4Moreton
+b1kdpy4Biddulph
+avldsb4Bishopstoke
+av5dqq4Ferndown
+ax5dvu4Bethnal Green
+axxdvx4Ware
+b2edso4Maltby
+ax3dvi4Bayswater
+aw8dpy4Warminster
+ay1dzj4Walton-on-the-Naze
+b29dw04Louth
+b18duv4Sleaford
+b2jdok4Haydock
+b0gdst4Mountsorrel
+avbdw14Lewes
+b2xdtc4Thorne
+avxdu14Haslemere
+awwdqf4Calne
+b04dt14Evington
+axddvk4Friern Barnet
+b1fdp04Nantwich
+b28dpz4Bramhall
+b03dsr4Glen Parva
+ax6dvb4Harlesden
+avndru4Romsey
+b00dvp4Primrose Place
+awydvw4Brockley
+b31dpk4Ramsbottom
+b2edq44Bredbury
+b44dnz4Heysham
+awedpx4Westbury
+b5hdt24Guisborough
+b2mds94Wath upon Dearne
+axzdzg4Frinton-on-Sea
+au7diw4Bodmin
+av2dtb4Hayling Island
+auwdp94Dorchester
+b06dsq4Braunstone
+awndqh4Devizes
+b4yds14Northallerton
+azddvs4Saint Ives
+awsdwu4Longfield
+ax8duv4South Ruislip
+axadxz4Rochford
+ax0dw84Plumstead
+awlduv4Cobham
+b2adpj4Hale
+b5vdoc4Penrith
+atzdm84Brixham
+b6ndrc4Whickham
+ayidwo4Saffron Walden
+aypdva4Biggleswade
+b2ddnt4Kensington
+awsdvt4South Norwood
+axpdsn4Cowley
+axadvq4Harringay
+awudvo4Norbury
+axjdvx4Enfield Lock
+b2idnv4Fazakerley
+b4edrr4Ripon
+awrdwu4Hartley
+awvdvk4Tooting
+ax4dvw4Stepney
+awxdvc4Roehampton
+b06dph4Ryton
+awudvr4Upper Norwood
+awqdvc4Worcester Park
+b2idpw4Longsight
+b15dsq4Basford
+ax3dvx4Limehouse
+axadvs4Seven Sisters
+awrdul4Chertsey
+b3dds74Kippax
+ax3dv64Ealing Common
+b2kdsl4Conisbrough
+awqdw24Hayes^Croydon
+b2mdrz4Hoyland Nether
+awndsv4Tadley
+awxdwv4Swanscombe
+ayldvy4Royston
+ax0dvw4New Cross
+b28do14Hunts Cross
+b3ldr14Baildon
+axsdrl4Carterton
+axgdvv4Ponders End
+awbdtt4Hale^Woking
+b35dqw4Elland
+awwdvw4Perry Vale
+b2bdo24Belle Vale
+awudw74Chislehurst
+ax0dvl4Queenstown
+b2ddnx4Old Swan
+au1dk94Saltash
+awwdvh4Earlsfield
+av2dqi4Wimborne Minster
+ax5dw24West Ham
+b29dnz4Allerton
+b2ods44Wombwell
+awudvl4Furzedown
+av3dta4South Hayling
+awzdvj4Latchmere
+awtdpw4Neston
+ax7dw54Manor Park
+awpdwa4Orpington
+b36dpk4Haslingden
+ax3dv44West Ealing
+axedvp4Palmers Green
+axfdvg4Totteridge
+b6odr94Blaydon-on-Tyne
+b0wdrv4Sinfin
+ax3dvu4Shadwell
+b2ldsf4Mexborough
+aypdu04Newport Pagnell
+b20dnj4Neston^Birkenhead
+axbdvu4Tottenham Hale
+b3odnk3Cleveleys
+b6wdr43Darras Hall
+axkdph3Dursley
+awpdun3Addlestone
+avodtf3Petersfield
+awldvq3Kenley
+b1mdro3Matlock
+ax8dv43Sudbury^Brent
+awxdvx3Crofton Park
+aufdma3Teignmouth
+ax5dvd3Kensal Green
+axbdv23Headstone
+ax3dvt3Whitechapel
+av0drq3Lymington
+awxdvw3Forest Hill
+b27dnq3Bromborough
+b3fds63Garforth
+avhds53Portswood
+b0edp43Hadley
+b3sdqy3Ilkley
+b3ndpc3Clitheroe
+awxdvl3Balham
+b41drx3Knaresborough
+awsdvq3Thornton Heath
+b3rdrb3Otley
+axadvr3St. Ann's
+b3wdqe3Skipton
+b59dsx3Ingleby Greenhow
+avvdz03Hythe^Saint Peters
+awydw13Lee
+b36dol3Clayton-le-Woods
+awxdvy3Ladywell
+awodwd3Chelsfield
+axedvq3Southgate
+b2hdny3Croxteth
+b29dnj3Prenton
+axcdvu3Northumberland Park
+auzdqj3Canford Heath
+b79drb3Morpeth
+b6adrz3Hetton-Le-Hole
+ax1dw43Charlton
+azedxf3Mildenhall
+ax2dup3West Drayton
+b1hdsc3Pinxton
+b2edny3Knotty Ash
+b27dq43Poynton
+awzdw33Kidbrooke
+axddv23Harrow Weald
+awqdvv3Shirley^Croydon
+b2edpt3Didsbury
+avbdnr3Chard
+awpdvy3West Wickham
+b2cdnw3Wavertree
+b0zdq13Stone
+aybdqa3Bishops Cleeve
+awydx03Tilbury
+ax8dvz3Leyton
+b08dq73Featherstone
+b2gdpu3Fallowfield
+av9dr13Ringwood
+ax5dvo3King's Cross
+b0ydqu3Uttoxeter
+b6fds73Ryhope
+axhdvi3New Barnet
+b0lduy3Bourne
+azudqo3Hockley
+awsdw53Bickley
+azqe0c3Beccles
+avdds63Woolston
+b06dsm3Leicester Forest East
+b2fdnx3West Derby
+b30dq63Littleborough
+b37dsi3Knottingley
+axddu73Beaconsfield
+ax2dvv3Rotherhithe
+awvdvr3Gipsy Hill
+b2fdpw3Burnage
+axidvp3World's End
+b2cdny3Childwall
+b2edo93Whiston
+axydsf3Kidlington
+ax8dus3Ickenham
+b1rdp83Middlewich
+b0cdv43Market Deeping
+b3tds53Wetherby
+b2sdt13Kirk Sandall
+b6mdrz3The Boldons
+ax4doy3Stoke Gifford
+azxdpy3Wombourne
+b0ldsf3Shepshed
+axfdur3Croxley Green
+b1tdnv3Blacon
+awjdv63Ashtead
+b2pdpa3Little Hulton
+ax1dwt3Chafford Hundred
+awedvz3Oxted
+b07dqn3Brownhills
+b12ds13Oakwood
+b11ds13Chaddesden
+awvdpy3Corsham
+avcdqt3Verwood
+b1idpl3Alsager
+axrdvy3Broxbourne
+ay4dpz3Churchdown
+azsdr63Chelmsley Wood
+b02dqs3Streetly
+awwdy43Sheerness
+b2adns3Dingle
+b2odsc3Bolton upon Dearne
+b5ddub3Whitby
+av5dul3Rustington
+b22dpf3Knutsford
+axbds13Wantage
+b41dus3Driffield
+b2kdrl3Stocksbridge
+ax8dwb3Goodmayes
+b36dpw3Bacup
+ax5dvi3Abbey Road
+ax0dv13Osterley
+ax4dvo3Holborn
+ayjdst3Brackley
+b0qdzv3North Walsham
+awhdp33Midsomer Norton
+avydvf3Broadfield
+aygdun3Flitwick
+b2bdqa3Marple
+axydp23Cinderford
+b29do13Woolton
+aw0doe3Street
+b2qdt33Armthorpe
+aygdt93Buckingham
+av4dw63Newhaven
+b2mdps3Cheetham Hill
+axiduu3West Watford
+awmdvs3Sanderstead
+ax5dvf3Queen's Park
+b00dvn3Whittlesey
+b0ldpe3Newport^Telford
+awkdtx3Frimley
+avhdvi3Hurstpierpoint
+auhdp83Portland
+aufdki3Tavistock
+axbdvo3Hornsey
+azydpa3Bridgnorth
+b2qdq93Lees
+axadw73Barkingside
+axfduq3Batchworth
+autdn03Sidmouth
+b26dwq3Mablethorpe
+ax6du53Burnham
+ax4dwj3Rainham
+azzdrs3Hartshill
+awxdvo3Brixton Hill
+axbdwn3Harold Wood
+ax5dur3Hillingdon
+b0jdrx3Ashby-de-la-Zouch
+ax0duv3Cranford
+awxdvt3East Dulwich
+ayjdv73Henlow
+b2odq33Hollinwood
+auxdoc3Bridport
+awudvs3Crystal Palace
+axedw83Chigwell
+b0bdsw3Birstall
+ax5dvj3Marylebone
+av4dn53Honiton
+axfdv93Edgwarebury
+awbdre3Tidworth
+b6odqv3Prudhoe
+ax6dvr3Canonbury
+ax6dwj3Elm Park
+b8xdqf3Berwick-Upon-Tweed
+b2adnx3Mossley Hill
+axadwn3Emerson Park
+awqdvi3St. Helier
+axvdu63Tring
+axhdul3Chorleywood
+aybdxs3Halstead
+b2tds23Cudworth
+b41dt13Haxby
+av7du83Barnham
+axadw23Snaresbrook
+b07dpw3Codsall
+atzdl43Ivybridge
+b52dr83Catterick Garrison
+axcduv3Northwood Hills
+b0zdp33Market Drayton
+axadvp3Stroud Green
+aw8dmc3Minehead
+axedw33Buckhurst Hill
+b1vdsf3Bolsover
+b3rdqi3Cross Hills
+ay4dqc3Charlton Kings
+avadq03Blandford Forum
+b37dq63Todmorden
+axddp03Thornbury
+ax4dvh3Westbourne
+ax4dvj3Church Street
+ax5dvh3Maida Hill
+aytdv73Sandy
+at6dhd3Helston
+ax5dvk3Regent's Park
+b2adp43Lymm
+awsdu63Sunninghill
+axcdsw3Wallingford
+ax7dvj3Belsize Park
+awtdoq3Bishopsworth
+b09dsw3Belgrave
+axadw23Wanstead
+ax3dvm3West End
+b0cdt13Syston
+ax5dti3Henley-on-Thames
+b3fdpb3Great Harwood
+ax0dv73Kew
+b16dqi3Cheadle
+b6pdq63Hexham
+ax5dvg3Harrow Road
+awgduz3Great Bookham
+b07dqj3Pelsall
+b2odps3Crumpsall
+aufdm23Kingsteignton
+b4kdne3Ulverston
+axddvz3Highams Park
+b35dr13Rastrick
+b3gdpk3Padiham
+axrdta3Thame
+b2cdpj3Timperley
+auidmd3Dawlish
+axdduu3Northwood
+awodve3Cheam
+awxduo3Stanwell
+b16dsh3Kimberley
+ax6dqq3Royal Wootton Bassett
+b02drp3Atherstone
+aypdzo3Woodbridge
+awvdvg3Wimbledon Park
+b2rdqf3Uppermill
+b2pdoq3Ince-in-Makerfield
+b04dst3Aylestone
+aw9don3Wells
+aw2duo3Cranleigh
+b35dus3Barton upon Humber
+b34ds83Featherstone^Wakefield
+aw9dkl3Ilfracombe
+ax2dvj3Knightsbridge and Belgravia
+aymdzg3Kesgrave
+ax1dwf3Belvedere
+ax9duv3Ruislip Manor
+b2pdrh2Penistone
+ax9dvk2Highgate
+ax3dvh2Lancaster Gate
+az3doe2Leominster
+ay1dvc2Codicote
+b0bdtz2Oakham
+awzdv92Mortlake
+b25dsb2Beighton
+b1sdsn2Shirebrook
+b05dx22Downham Market
+b2edob2Rainhill
+azudqe2Oldbury
+azidr72Knowle
+awjdw32Biggin Hill
+b2xdve2Immingham
+ax1dv52Brentford
+azidz32Diss
+azodtq2Desborough
+axmdwb2Epping
+ax9dv32Harrow on the Hill
+ayfdvh2Baldock
+ay8dov2Ross on Wye
+ax3dvk2West End of London
+auydtt2Selsey
+azwdyu2Attleborough
+azhdoh2Ludlow
+axnduu2Abbots Langley
+auldqk2Swanage
+b3sdpx2Barnoldswick
+axedw32Monkhams
+b6edr62Annfield Plain
+awvdwa2Sidcup
+aw7dox2Shepton Mallet
+ax4dvi2Little Venice
+ax3dvm2St James's
+b3advg2Hedon
+awydv92East Sheen
+ax1dvn2Vincent Square
+ax4dvj2Hyde Park
+axhdvl2Cockfosters
+azqdw52Chatteris
+av0dqh2Broadstone
+ax4dvt2Spitalfields
+b3idpt2Brierfield
+awrdo62Yatton
+av9dt22Cosham
+b32dro2Horbury
+awudv42Hampton Wick
+avkdse2Fair Oak
+awldx82Snodland
+b2odpv2Blackley
+b15dok2Whitchurch
+b6xdr52Ponteland
+b2pdpe2Kearsley
+b1sdta2Boughton
+aw6dr22Amesbury
+awtdv82Norbiton
+awsdur2Shepperton
+b2sdpe2Little Lever
+axcdwh2Collier Row
+axadvo2Crouch End
+b2ndot2Abram
+awmdvg2Belmont
+avadxj2Saint Leonards-on-Sea
+awtdv62Kingston upon Thames
+axldvw2Waltham Cross
+ax8dwq2Upminster
+b09dsp2Glenfield
+ax6dvo2Barnsbury
+au6dm42Cockington
+azwdr02Castle Vale
+b01e0q2Bradwell
+awxdw42Mottingham
+b5rdrg2Shildon
+b4ndsa2Thirsk
+b37dqp2Sowerby Bridge
+b2ndqd2Mossley
+b01dyb2Watton
+azqdso2Lutterworth
+axhdut2Holywell
+azedwy2Soham
+awqdv82Tolworth
+axddv82Edgware
+b29dnc2Greasby
+awqdzm2Birchington-on-Sea
+azvdrz2Attleborough^Coventry
+ax0dwh2Erith
+b5wdrp2Ferryhill
+axodv62London Colney
+axdduz2Hatch End
+av8du52Westergate
+b1tdst2Warsop
+b29dpl2Hale Barns
+b07dsl2Kirby Muxloe
+axrdut2Leverstock Green
+avndym2New Romney
+b06drj2Polesworth
+b78drm2Stakeford
+ax0dx02Chadwell St Mary
+avddv32Steyning
+b24dsc2Killamarsh
+awudv32Teddington
+ax9dwd2Chadwell Heath
+auxdqm2Parkstone
+b2wdrz2Royston^Wakefield
+ay2dyo2Wivenhoe
+b63dri2Brandon
+b5zdma2Maryport
+b3qdob2Garstang
+avzdkg2Braunton
+avjdp02Sherborne
+aw7dr42Bulford
+b5zdr52Crook
+b3ddu02Scalby
+atvdiy2Par
+b29dox2Grappenhall
+b6zdrr2Seaton Delaval
+b13dxe2Hunstanton
+axadv22Greenhill
+awsdw02Shortlands
+awndpr2Bradford-on-Avon
+axwdor2Coleford
+b2xds92Hemsworth
+au5djl2Liskeard
+b2xdq52Milnrow
+b2tdr52New Mill
+axxdy32Tiptree
+azwdva2Yaxley
+b5udmo2Cockermouth
+b13dtc2Bingham
+ax1dvg2Earls Court
+axhdvn2Oakwood^Enfield Town
+awwdt32Calcot
+avydve2Bewbush
+aytdt92Towcester
+avjdy12Rye
+awodw72Farnborough^Bexley
+b21dof2Frodsham
+b1tdst2Market Warsop
+b2zdom2Coppull
+b3jdr22Saltaire
+b0bdqn2Chasetown
+b2vdqw2Meltham Mills
+b2gdq62Haughton Green
+axcdv52Belmont^Harrow
+axsdv52Marshalswick
+b6xdri2Wideopen
+azxdsm2Broughton Astley
+aw3dog2Glastonbury
+b2jdpr2Hulme
+awydvj2Clapham Junction
+b3ddqv2Queensbury
+auodjw2Launceston
+b09e0t2Caister-on-Sea
+atzdkq2Plympton
+b2jdqg2Longdendale
+aykdp92Ledbury
+avsdpo2Gillingham^Mendip
+b11dzm2Cromer
+b2wdo42Burscough
+axpdoz2Lydney
+avddt62Cowplain
+b26dsj2Kiveton Park
+avqdv12Southwater
+azedui2Raunds
+awkdua2Knaphill
+avgdur2Storrington
+axadw92Newbury Park
+axlduv2Leavesden Green
+b2udsq2Carcroft
+b34do52Tarleton
+azidpk2Bewdley
+b0edp72Oakengates
+b3ddpe2Clayton le Moors
+av7duy2Broadwater
+azids42Brandon^Coventry
+b3rdvj2Hornsea
+b7xdr92Alnwick
+av0dsf2East Cowes
+b54dr72Richmond^Middlesbrough
+ayfdu02Water Eaton
+axydwf2Sawbridgeworth
+awudr72Marlborough
+b1adr72Ashbourne
+b15dsr2New Basford
+b3tdtu2Pocklington
+axdds22Grove
+b0rdyd2Fakenham
+b5ndt62Marske-by-the-Sea
+b2pds62Darfield
+au3dls2Totnes
+axpdtp2Princes Risborough
+b2pdvy2Humberston
+atedgy2Hayle
+axsdv32Bernards Heath
+axrdv52Fleetville
+az2dvt2Cambourne
+aw7dw72Edenbridge
+axldv42Radlett
+aykdyn2Hadleigh^Ipswich
+awedvk2Merstham
+b03dsn2Enderby
+b2wdrj2Clayton West
+b07dzn2Thorpe Hamlet
+axkduy2Meriden
+b12dzd2Sheringham
+axxdyu2Brightlingsea
+ax3dvr2City of London
+avzdvl2Maidenbower
+ax3dvy2Poplar
+b2bdo42Netherley
+ax6duk2Iver Heath
+aundsq2Shanklin
+b3bdo22Freckleton
+awdduj2Merrow
+avzdz81Hawkinge
+axlduw1Woodside
+ax4due1Upton Lea
+axqdv51Cunningham
+awgdux1Little Bookham
+awhdv01Fetcham
+ax2dwp1Aveley
+awjdvu1Warlingham
+b2xdor1Adlington
+axfduf1Chalfont St Giles
+b2edt31Bircotes
+azqdwv1Littleport
+b4ddob1Carnforth
+b0odw11Holbeach
+b3rdqm1Silsden
+b5hds91Eaglescliffe
+az1dtj1Hardingstone
+b2edp91Partington
+axfdr91Highworth
+b3edo11Kirkham
+b33dok1Euxton
+aw6dx21Paddock Wood
+b2vdqv1Meltham
+av2dlv1Crediton
+azpdvp1Ramsey
+ausdrr1Freshwater
+b4gdn61Dalton in Furness
+avcdo81Crewkerne
+auddp71Easton
+azhdr51Dorridge
+avadml1Cullompton
+ax6du91Britwell
+ax6dty1Furze Platt
+ax0dws1West Thurrock
+b0hdq41Penkridge
+b52dnx1Windermere
+ay3dx01Great Dunmow
+atydkc1Torpoint
+b2xdpi1Tottington
+axsdty1Wendover
+axgdum1Mill End
+axqdv31Sopwell
+azmdts1Rothwell
+b1kdsw1Rainworth
+b29dn61West Kirby
+avrdka1Northam
+auydkw1Okehampton
+ayrdq81Pershore
+axddw91Grange Hill
+b3tdur1Watton^Kingston upon Hull
+autdq51Wareham
+az5dwb1Histon
+b1zdsi1Clowne
+axfdy91Burnham-on-Crouch
+ax0dtm1Twyford
+b3jdos1Longridge
+b05dra1Fazeley
+b13dt41Radcliffe on Trent
+azddub1Irthlingborough
+ax5dtw1Pinkneys Green
+ax2dum1Iver
+axrdpo1Stonehouse
+b0bdqk1Norton Canes
+b3qdqg1Glusburn
+b38dul1North Ferriby
+b6ads51Murton
+awidz41Sturry
+b66drf1Ushaw Moor
+atddhu1Penryn
+awgdtc1Hook^Basingstoke
+b1adpv1Basford, Stoke-on-Trent
+avpdpx1Shaftesbury
+aykdv31Shefford
+axlduw1Garston^Watford
+av9dsk1Titchfield
+aysdwh1Sawston
+b0hdsx1Sileby
+b09dxx1Swaffham
+b31dq31Wardle
+axndur1Kings Langley
+axmdu11Great Missenden
+av4dso1Lee-on-the-Solent
+b0zdt41Cotgrave
+b67ds81Easington
+awydud1Old Windsor
+awjdwj1Otford
+axidrl1Faringdon
+avvdxx1Tenterden
+auudnh1Seaton
+axddwb1Hainault
+azkdui1Thrapston
+axidvf1High Barnet
+axudyk1West Mersea
+b5ndt01Kirkleatham
+b5idqo1Barnard Castle
+azjdrf1Balsall Common
+b21dq51Bollington
+b6adri1Sacriston
+av6dje1Bude
+b5kdsu1Eston
+b4ddtt1Norton
+aw1dvg1Langley Green
+awidx91Larkfield
+axfduy1Carpenders Park
+awhdvc1Tadworth
+b4ado81Bolton le Sands
+axudwd1Old Harlow
+az2dqt1Alcester
+b4pdtv1Pickering
+b5gdm81Cleator Moor
+avqdur1Billingshurst
+avddsc1Bursledon
+awhdvf1Kingswood^Sutton
+azgdu41Burton Latimer
+awjdwn1Kemsing
+b1cdt01Calverton
+ayidvd1Stotfold
+avmdrz1North Baddesley
+avhdvj1Hassocks
+b16dt01Gedling
+b1tdvo1Horncastle
+avgdxc1Battle
+b0adsm1Groby
+awndu51Lightwater
+b2rdun1Brigg
+axpdq11Chalford
+b1gdtc1Southwell
+avzdvj1Furnace Green
+b0vdsz1Keyworth
+b2hdp01Culcheth
+axpdv01Chiswell Green
+axodxm1Danbury
+b3gdsj1Sherburn in Elmet
+b60dra1Willington
+b3ddpb1Rishton
+b27dsm1North Anston
+aucdik1Wadebridge
+b24dqp1Chapel en le Frith
+awhduj1Send
+awqdzq1Westgate on Sea
+atwdiw1Saint Blazey
+axcdun1Harefield
+az5ds51Southam
+awxdwt1Greenhithe
+awjduv1Downside
+b2odvq1Waltham
+b01dsq1Whetstone
+awidtt1Cove
+b39dto1Skelton
+b5kdt91Skelton^Middlesbrough
+b4ldv71Filey
+b0bdsp1Anstey
+avndty1Midhurst
+azcdvi1Godmanchester
+b6pdrd1Benwell
+b6hdnu1Denton Holme
+az1e0e1Leiston
+b2wdt51Stainforth
+b3odsi1Tadcaster
+avwdts1Liphook
+ayvdu21Olney
+ax4dr01Wroughton
+b1udup1Washingborough
+aw3du71Witley
+b1sds11Wingerworth
+b3mdu51Market Weighton
+b0sdsa1Castle Donington
+b1tduq1Heighington
+b0xdst1Ruddington
+b29dov1Stockton Heath
+awodxp1Rainham^Gillingham
+azzdst1Countesthorpe
+awqdv41Long Ditton
+avbds91Netley
+b0rdsq1East Leake
+b01dso1Narborough
+axadq61Malmesbury
+b15ds81West Hallam
+az8dwx1Burwell
+b7bdrt1Newbiggin-by-the-Sea
+awrdv21Thames Ditton
+b02dss1Blaby
+avkdsn1Bishops Waltham
+awkdpa1Peasedown Saint John
+avsdtj1Liss
+b0bdpf1Shifnal
+b1edpv1Tunstall
+azbdud1Higham Ferrers
+b5cdm71Egremont
+aw5du71Milford
+b2adpf1Bowdon
+b3jdql1Haworth
+az7dqr1Studley
+avzdtz1Hindhead
+ax6dua1Farnham Royal
+b2ldol1Garswood
+b39dw31Withernsea
+avddrz1Marchwood
+b2mdo91Rainford
+aw2dww1Pembury
+atodli1Kingsbridge
+avedt11Denmead
+awxdwq1Stone^Bexley
+avody51Stone^Maidstone
+b6kdr61Rowlands Gill
+b1ydov1Weaverham
+avhdr11Fordingbridge
+b3qds91Boston Spa
+b44dt41Strensall
+b7pdrm1Amble
+b0odzh1Aylsham
+ayzdrj1Wellesbourne Mountford
+ax2dvp1Lambeth
+avzdve1Gossops Green
+axqdur1Bennetts End
+b3rdr41Burley in Wharfedale
+av7dqw1St Leonards
+b4ldmx1Millom
+aujdsn1Ventnor
+b21dw31Burwell^Lincoln
+b5mdtb1Saltburn-by-the-Sea
+b26dsg1Wales
+b06e001Brundall
+az9dwd1Cottenham
+axfdut1Moor Park
+axcdu11Flackwell Heath
+b2mdoh1Billinge
+ax0dwo1Purfleet-on-Thames
+b01e0t1Gorleston-on-Sea
+b2xdsf1Upton
+b0udog1Wem
+b2qdrr1Dodworth
+awfdut1East Horsley
+b12du50Great Gonerby
+azndq30Hagley
+az0drl0Wellesbourne
+b6adn80Wigton
+avhdnx0Ilminster
+axedsx0Benson
+b32dpy0Whitworth
+az7dwj0Waterbeach
+azydt90Kibworth Harcourt
+auadk10Callington
+av2dno0Axminster
+b1hdss0Ravenshead
+b0zds60Borrowash
+azsdup0Oundle
+ayadrp0Chipping Norton
+awjdtz0Frimley Green
+avjdki0Great Torrington
+b2bdn60Hoylake
+az2dv70Eaton Socon
+axsdv20Townsend
+aybdyy0Manningtree
+awedui0Burpham
+awedu00Ash Vale
+avzdt30Four Marks
+b1sduj0Bracebridge Heath
+b0dds40Ibstock
+av1dtl0East Wittering
+b05dp40Broseley
+b1ddpm0Audley
+b1ddux0Ruskington
+axfdph0Wotton-under-Edge
+b22dup0Dunholme
+axjdx20Ingatestone
+atvdm20Dartmouth
+b1sdpg0Holmes Chapel
+ayhdv90Arlesey
+axrdsu0Wheatley
+b2ydst0Askern
+b29dnw0Aigburth
+azfe060Halesworth
+b19ds00Kilburn^Derby
+ax0duk0Colnbrook
+b3idqu0Wilsden
+b0ee0p0Hemsby
+b04dz90Hethersett
+b3edrn0Holbeck
+ax6dpd0Chipping Sodbury
+awmdwq0West Kingsdown
+axmdth0Chinnor
+axgdq00Tetbury
+ax0dx60East Tilbury
+awtdui0Thorpe
+axfdwx0Shenfield
+av6dub0Yapton
+auydrc0Barton on Sea
+b2udr80Shepley
+ax4dqj0Lyneham
+avudpb0Wincanton
+avxdsr0New Alresford
+awodu30Bagshot
+ay6dwk0Stansted Mountfitchet
+awedum0West Clandon
+ax8du10Cookham
+b1ydsm0Creswell
+athdgr0St Ives
+ax7dy80Great Wakering
+axldpu0Nailsworth
+b5ldte0Brotton
+az7dtx0Earls Barton
+b3ldpu0Barrowford
+awudxk0Hoo
+ayndub0Cranfield
+b3sdnr0Preesall
+b6fdrj0Pelton
+azgdqf0Barnt Green
+b2wdrc0Shelley
+b6nds70Whitburn
+ay0dxz0Kelvedon
+axadu10Bourne End
+b28dnp0New Ferry
+axodui0Bovingdon
+awhdp80Radstock
+b2udog0Appley Bridge
+avjdpp0Manston
+b32ds10Crofton
+awvdom0Long Ashton
+azodv80Sawtry
+azddti0Brixworth
+b0fdrt0Measham
+awgdoa0Cheddar
+b0jdst0Barrow upon Soar
+b2tdoj0Shevington
+b1rdt20Edwinstowe
+aundms0Budleigh Salterton
+b1zdob0Helsby
+b2yds30Ryhill
+b25dqi0Whaley Bridge
+b4edts0Malton
+b61ds60Wingate
+b01dzr0Poringland
+azpe000Bungay
+axwduw0Redbourn
+atwdjn0Looe
+avqdld0South Molton
+awudrs0Hungerford
+b2vdou0Blackrod
+b0cdoc0Bayston Hill
+ayidu70Woburn Sands
+b0idsr0Quorndon
+awmdul0West Byfleet
+aw4dxj0Staplehurst
+awbdvi0Earlswood
+ayxdqu0Bidford-on-Avon
+b1gdrn0Wirksworth
+aymdrh0Shipston on Stour
+awjdul0Pyrford
+b6mds10East Boldon
+b0fds60Donington le Heath
+azrdq80Cradley Heath
+§USA|NY|New York
+a3386foNew York City|New York|NYC
+a2x86lkBrooklyn
+a3086wjQueens
+a3a86jiManhattan
+a3h86tiThe Bronx
+a2o862eStaten Island
+a957swdBuffalo
+a3b86icUpper West Side
+a3186zcJamaica
+a9v7wecRochester
+a3p86qcYonkers
+a2x86nbEast Flatbush
+a2z86sbEast New York
+a3h86mbWashington Heights
+a3986nbAstoria
+a2v86gbBorough Park
+a9l80hbSyracuse
+a2x86faSunset Park
+a2r86maSheepshead Bay
+a9e7t4aAmherst
+a3d86laHarlem
+a3b86maEast Harlem
+a3686saElmhurst
+a3186oaBushwick
+a2s86jaGravesend
+a3786uaCorona
+a8h874aAlbany
+a3286x9Richmond Hill
+a3i86q9Fordham
+a8k8729West Albany
+a2x86k9Flatbush
+a3486g9Chinatown
+a2w86q9Canarsie
+a3z86w9Greenburgh
+a3n8729New Rochelle
+a2z86y9South Ozone Park
+a967t99Cheektowaga
+a3k86p9Kings Bridge
+a2y86o9Brownsville
+a3286p8Ridgewood
+a3n86w8Mount Vernon
+a3486v8Forest Hills
+a3886r8Jackson Heights
+a398728Bayside
+a3g86u8Parkchester
+a8x86m8Schenectady
+a2z86h8Park Slope
+a2u86n8Flatlands
+a3586h8East Village
+a9q8318Utica
+a3386f8Financial District
+a3a88j8Brentwood
+a2s86h8Bensonhurst
+a2q86h8Coney Island
+a3z8748White Plains
+a9z80f8Clay
+a3d86k8Morningside Heights
+a3387i8Hempstead
+a3086r8Cypress Hills
+a3086w8Ozone Park
+a3386y8Briarwood
+a3m86v7Wakefield
+a358767Queens Village
+a3587t7Levittown
+aa17wi7Irondequoit
+a3d86o7Mott Haven
+a8p87b7Troy
+a3686m7Sunnyside
+a9p7se7Niagara Falls
+a3486p7Maspeth
+a6y8147Binghamton
+a3886h7Hell's Kitchen
+a917t47West Seneca
+a3586v7Rego Park
+a2y87m7Freeport
+a348897West Babylon
+a9m7wf7Henrietta
+a3786p7Woodside
+a3987r7Hicksville
+a3h86o7Morris Heights
+a2t8747Far Rockaway
+a2x86j7Kensington
+a3j8987Coram
+a3b86k6Manhattan Valley
+a3387o6East Meadow
+a2y8796Valley Stream
+a3586y6Kew Gardens Hills
+a3b86y6Whitestone
+a938736Clifton Park
+a9v7wl6Brighton
+a3186u6Woodhaven
+a3g88f6Commack
+a3486l6Greenpoint
+a3b88o6Central Islip
+a2u86f6Dyker Heights
+a3286r6Glendale
+a3e86y6Throgs Neck
+a4b86h6New City
+a2r87e6Long Beach
+a328796Elmont
+a2s86g6Bath Beach
+a3h8836Huntington Station
+a3386l6Williamsburg
+a4u85z6Kiryas Joel
+a4786c6Spring Valley
+aa182e6Rome
+a3586f6West Village
+a2w87g6Oceanside
+a9y80k6Cicero
+a3i88y6Centereach
+a2q86k6Brighton Beach
+a7w7zi6Ithaca
+a9k7sy6North Tonawanda
+a2y8746Springfield Gardens
+a5u86o6Poughkeepsie
+a6y7rw6Jamestown
+a3w87d6Port Chester
+a3486s6Middle Village
+a9986b6Glenville
+a3387c6Franklin Square
+a2u86d6Fort Hamilton
+a358716Fresh Meadows
+a3t8796Harrison
+a3388d6West Islip
+a5a86f6Newburgh
+a6x7yn5Elmira
+a6x80r5Vestal
+a3686h5Gramercy Park
+a3i86p5University Heights
+a3c89l5Shirley
+a5585a5Middletown
+a9o8725Saratoga Springs
+a3888b5Deer Park
+aai87j5Queensbury
+a3i87h5Glen Cove
+a3b86v5College Point
+a318875Lindenhurst
+a3d86s5Hunts Point
+a3d8905Holbrook
+a997zb5Auburn
+a3c88a5Dix Hills
+ac58155Watertown
+a3i88o5Smithtown
+a3588j5Bay Shore
+a3a87x5Plainview
+a2y86w5Howard Beach
+a2y8765Rosedale
+a3686l5Long Island City
+a4c86u5Ossining
+a9i7te5East Amherst
+a338715Hillside
+a3287l5Uniondale
+a2y87g5Rockville Centre
+a3e8985Medford
+a4p86o5Peekskill
+a2y87j5Baldwin
+a3f86v5Unionport
+a3h86u5Van Nest
+a6h86g5Kingston
+a3886t5East Elmhurst
+a3f86p5Morrisania
+a308845Copiague
+a3h86r5East Tremont
+a3h86p5Tremont
+a3587h5Garden City
+a3e86p5Melrose
+a398985East Patchogue
+a2y87p5Merrick
+a2n8615Great Kills
+a3087x5Massapequa
+a2z8755Laurelton
+a2m85x5Woodrow
+a3f88o5Hauppauge
+a9j7so5Grand Island
+a2r8605New Springville
+a8r8745Latham
+a8v86j5Rotterdam
+a9x7tf4Lockport
+a318764Cambria Heights
+a338734Hollis
+a3286h4Brooklyn Heights
+a3k88c4East Northport
+a3g88v4Lake Ronkonkoma
+a3187r4North Bellmore
+a4o86t4Cortlandt Manor
+a2w8604Mariners Harbor
+a3j8944Selden
+ae687z4Plattsburgh
+a3e8934Holtsville
+a2x87d4Lynbrook
+a3s86z4Eastchester
+a3r8774Mamaroneck
+a3787g4Mineola
+a3e88u4Ronkonkoma
+a2z8804East Massapequa
+a3b8824Melville
+a3386x4Kew Gardens
+a3788i4North Bay Shore
+a8c80e4Cortland
+a3087t4Wantagh
+a3287f4West Hempstead
+a3f87u4Syosset
+a2n85v4Rossville
+a3588n4Islip
+a478694Monsey
+a3j8814Huntington
+a9a85x4Amsterdam
+a8z7t24Lackawanna
+a3287y4North Massapequa
+a3x8724Scarsdale
+a4586f4Nanuet
+a328814North Amityville
+aaq7zh4Oswego
+a3886h4Times Square
+a3488c4North Babylon
+a9y8764Wilton
+a3l88i4Kings Park
+a3087y4Massapequa Park
+a2v8794Woodmere
+a3q88x4East Setauket
+a368904Sayville
+a3187a4North Valley Stream
+a8t87a4Cohoes
+a3687w4Bethpage
+a3j86w4Baychester
+a3087l4Roosevelt
+a2z87r4Bellmore
+a3u87c4Rye
+a3487a4Floral Park
+a4286e4Pearl River
+a3f87a4Port Washington
+a3f8954Farmingville
+a3c89o4Mastic
+a3p88y4Setauket-East Setauket
+a2v8624Port Richmond
+a348734Terrace Heights
+a2t8664Emerson Hill
+a3887l4Westbury
+a2z87v4Seaford
+a2u8614Graniteville
+a9d7sx4Kenmore
+a967tf4Depew
+a9x7w64Gates-North Gates
+a9l85i3Gloversville
+a9c7t43Eggertsville
+a9g7ut3Batavia
+a9i7sw3Tonawanda
+a3687b3North New Hyde Park
+a3989n3Mastic Beach
+a708103Johnson City
+a398753Douglaston
+aa17w73Greece
+a348803South Farmingdale
+a3588p3East Islip
+a5a86j3Beacon
+a3j89r3Manorville
+aab87g3Glens Falls
+a3q8703Wykagyl
+a4s8703Jefferson Valley-Yorktown
+a2r8703Arverne
+a3887n3New Cassel
+a3r89f3Rocky Point
+a6w7u53Olean
+a7x83i3Oneonta
+a3j8873Greenlawn
+a3p88u3Stony Brook
+a3j8ak3Hampton Bays
+a2u86p3Bergen Beach
+a3b87q3Jericho
+a3h88t3Nesconset
+a3k88s3Saint James
+a3l89i3Ridge
+a3o8a63Riverhead
+a937y63Geneva
+a6y80r3Endicott
+a2s8693Arrochar
+ace81k3Fort Drum
+a6085g3Wawarsing
+a5x84s3Fallsburg
+a2q86x3Seaside
+a398963Patchogue
+a3s8983Miller Place
+a4a87c3North Castle
+a3187o3North Merrick
+a4g86k3Haverstraw
+a3288b3Babylon
+a4j86h3Stony Point
+a3r8953Mount Sinai
+a3787o3Salisbury
+a807rn3Dunkirk
+a3187t3North Wantagh
+a3n8913Terryville
+a9k7wa3West Henrietta
+a338863North Lindenhurst
+a378883Wyandanch
+a4486u3Tarrytown
+aac7zq3Fulton
+a3989e3North Bellport
+a6z80u3Endwell
+a3h88w3Lake Grove
+a3h88a3Elwood
+a2o8643Oakwood
+a4g8773Mount Kisco
+a9p81v3Oneida
+a3x86t3Dobbs Ferry
+a478613Suffern
+a3k86o2Spuyten Duyvil
+a727xz2Corning
+ae582b2Ogdensburg
+a4w8652Woodbury
+a8m86z2Roessleville
+a7w7rn2Fredonia
+aet83z2Massena
+a2n85z2Eltingville
+a3k89e2Middle Island
+a937xb2Canandaigua
+a4h86h2West Haverstraw
+a3h86v2Morris Park
+a967th2Lancaster
+a4586u2Sleepy Hollow
+a9l8082Fairmount
+a8p87a2Watervliet
+a3988w2Bohemia
+a3c8772Great Neck
+a3j86n2Inwood
+a388772Little Neck
+a3n88e2Fort Salonga
+a2m85x2Huguenot
+a2w87d2East Rockaway
+a3687b2New Hyde Park
+a2u8752Inwood^Jamaica
+a9786t2Ballston Lake
+ae383q2Potsdam
+a2s8732Edgemere
+a3y87c2Rye Brook
+a8o7t12Hamburg
+a2r8662Dongan Hills
+a2u8682Clifton
+a9y7w62North Gates
+a308822Amityville
+a8g8762Rensselaer
+a3e8842South Huntington
+a5885g2Scotchtown
+a3m86p2Riverdale
+a4886k2Valley Cottage
+a2u8632Westerleigh
+a5886e2New Windsor
+a3f87x2Woodbury^Stamford
+a368932Bayport
+a468642Airmont
+a2t8682Concord
+a9l7xu2Newark
+a3487w2Plainedge
+a3587z2Farmingdale
+a4t85x2Monroe
+a4y84j2Port Jervis
+a3087d2Malverne
+acw86l2North Elba
+aae87c2Glens Falls North
+a4x8772Mahopac
+a4b86l2Congers
+aa17vi2Brockport
+a9h85f2Johnstown
+a2w8682Tompkinsville
+a7l7wa2Hornell
+a9v7te2South Lockport
+a5687d2Lake Carmel
+a4h86r2Croton-on-Hudson
+a8e86x2Delmar
+a8w7vu2Geneseo
+a4486a2Chestnut Ridge
+a7d8722Oakdale
+a2w87j2Baldwin Harbor
+a3c87a2Manhasset
+a4a86d2New Square
+a8f7ta2Boston
+a2q8682South Beach
+a4b86y2Briarcliff Manor
+a3v86s1Hastings-on-Hudson
+a3688u1Oakdale^Stamford
+a9i83k1Ilion
+a8o86x1Colonie
+a3r8911Port Jefferson
+a3p8931Port Jefferson Station
+a3486f1Tribeca
+a3687e1Garden City Park
+a9w7zz1Baldwinsville
+a8z86k1Scotia
+a3r89o1Wading River
+a3s89b1Sound Beach
+a757yf1Big Flats Airport
+a3c89t1Center Moriches
+a4986c1Hillcrest
+a9j83p1Herkimer
+a3386e1Battery Park City
+a2p8671Midland Beach
+a3m88a1Northport
+a3788f1Bay Wood
+a3887g1Williston Park
+a3m86t1Woodlawn
+a8l86t1Westmere
+a2p8641New Dorp
+a3b8971North Patchogue
+a6t7ym1Southport
+aaa87l1Hudson Falls
+a498711Pleasantville
+a3b87h1East Hills
+a3v86y1Greenville
+aaa87c1West Glens Falls
+a5z8671New Paltz
+a3186h1Downtown Brooklyn
+a3n86z1Pelham
+a4586o1Nyack
+a5e8661Orange Lake
+a858281Norwich
+a3b8771Great Neck Plaza
+a4f86d1Mount Ivy
+a4a8681Viola
+a5485d1Mechanicstown
+a9t80j1North Syracuse
+a5g85x1Walden
+a4m85g1Warwick
+a2w87a1Hewlett
+a5187b1Carmel Hamlet
+a5l86t1Myers Corner
+a3n87o1Bayville
+a4z86k1West Point
+a2q86v1Belle Harbor
+a3g8791Manorhaven
+a3j87r1Oyster Bay
+a2u8781Cedarhurst
+a977yo1Seneca Falls
+a7v7zj1South Hill
+a9r7wr1East Rochester
+a3q89k1East Shoreham
+a378791Glen Oaks
+a3r86x1Tuckahoe
+a9586n1East Glenville
+a757ym1Horseheads
+a3y86l1Tappan
+a4086t1Irvington
+a3y8bk1Springs
+a3b87f1Roslyn Heights
+adw8371Canton
+a2u8771Lawrence
+a3n89y1Calverton
+a5q84j1Monticello
+a358821East Farmingdale
+a9q80h1Mattydale
+a3q86x1Bronxville
+a7d8711Hudson
+a9m80b1Solvay
+a8t7tn1East Aurora
+a3587k1East Garden City
+a2p8661New Dorp Beach
+a3p8751Larchmont
+a4s86v1Lake Mohegan
+aa57ut1Albion
+a2y8781South Valley Stream
+a3g89g1Yaphank
+a4c8691Wesley Hills
+aa97vx1Hilton
+aa27u90Medina
+aae7zw0Volney
+a5385z0Washingtonville
+ael85n0Malone
+a428at0Southold
+a4286k0Blauvelt
+ab180r0Richland
+a5w86k0Highland
+a7m7x80Bath
+a7v8190Lakeview
+a3087f0Lakeview^Jamaica
+a338750Bellaire
+a3m86z0Pelham Manor
+a3e8810West Hills
+a747tc0Salamanca
+a5k86p0Wappingers Falls
+a6c8650Marbletown
+aa17wx0Webster
+a3887z0Old Bethpage
+aaa7vk0Hamlin
+a5w86o0Fairview
+a3l8860Centerport
+a9c7tg0Harris Hill
+a9k7z90Centerport^Syracuse
+a3a87c0North Hills
+a5085k0Goshen
+a3688p0Islip Terrace
+a9g86v0Ballston Spa
+a2v8680Stapleton
+a9q7ww0Fairport
+a4b86d0New Hempstead
+a3y8700Hartsdale
+a727ya0Big Flats
+ad58630Saranac Lake
+a9c7ta0Williamsville
+a3d89w0East Moriches
+a3987g0Albertson
+a9687b0Mechanicville
+a9t87l0Northumberland
+a488690Kaser
+a3e8760Kings Point
+a388870Wheatley Heights
+a4h87n0Pound Ridge
+a3j87y0Cold Spring Harbor
+a967yi0Waterloo
+a4h86e0Thiells
+a3h87g0Sea Cliff
+a8i7xz0Penn Yan
+a3588y0West Sayville
+a6r81g0Conklin
+§Indonesia||
+6grm4toJakarta
+6dvml7kSurabaya
+6gpm57kBekasi
+6esm6xkBandung
+77yli3kMedan
+6g8m4qjDepok
+6gum47jTangerang
+6pwlyzjPalembang
+6elmeqiSemarang
+6jpn3riMakassar
+6gjm4giSouth Tangerang
+717lwyiBatam
+6fpmffiJepara
+6zglpshPekanbaru
+6ixm0ehBandar Lampung
+6fpm4nhBogor
+6vdlmrhPadang
+6bumkvgMalang
+6wnmxfgSamarinda
+6dnm8mgTasikmalaya
+6h0m2vgSerang
+6uhmwjgBalikpapan
+6xxmbpgPontianak
+6clmopgSitubondo
+69zms2gDenpasar|Bali
+6osmqbfBanjarmasin
+6tklvufJambi City
+6exm6qfCimahi
+6d0mfvfSurakarta
+65rnfdeKupang
+6hbm2leCilegon
+724niteManado
+6a6mukeMataram
+6qzoqweJayapura
+6ngls3eBengkulu
+6vhn4zePalu
+6ccmekeYogyakarta
+6esm51eSukabumi
+6g0m4teCibinong
+6mynccdKendari
+72nlpsdDumai
+6nqns2dAmbon
+6fdm9kdCirebon
+6evmcodPekalongan
+6rvmogdPalangkaraya
+783limdPercut
+6ghm64dKarawang
+6camj6dKediri
+6bbmnudJember
+6exmb6dTegal
+6ogmr0dBanjarbaru
+6g9m54dCileungsir
+780lhldBinjai
+768lj7dPematangsiantar
+7del8tdBanda Aceh
+6gvm3xdPasarkemis
+6cjmatdCilacap
+777myncTarakan
+70jmaqcSingkawang
+71uljrcPadangsidempuan
+6chmmicProbolinggo
+70wn7mcToli-Toli
+6ovltqcLubuklinggau
+6dembfcPurwokerto
+70kly6cTanjung Pinang
+6s3m2rcPangkalpinang
+6c5mklcBatu
+720njlcBitung
+6abmskcKlungkung
+6vko0mcSorong
+6fzm4wcCiteureup
+6crmlncPasuruan
+6wemxacLoa Janan
+707npucTernate
+6e0m6fcBanjar
+6gom4ecCiputat
+6ftm4ecCiampea
+6zinducGorontalo
+6ctmhscMadiun
+6gwm62cRengasdengklok
+7celdvcLhokseumawe
+6eym7scSumedang
+6dnmexcSalatiga
+6g8m4lcSawangan
+6ydmydcBontang
+6f0m6jcPadalarang
+6glm40cCurug
+769ll8cTanjungbalai
+6aen51cLabuan Bajo
+6ppn5wbPalopo
+6evmbubPemalang
+7aflg5bLangsa
+6f3m6ybLembang
+6c3mkzbSingosari
+6jtm0jbMetro
+6fsm6gbPurwakarta
+6h2m48bTeluknaga
+6f2m5mbCianjur
+6gem4ibPamulang
+6gom3vbCikupa
+6e6mepbUngaran
+6fem9bbPlumbon
+6qzmlrbSampit
+6ain1tbBima
+6efm6vbBanjaran
+6iunckbBaubau
+6bimjlbBlitar
+6mvn4bbParepare
+77ylhybSunggal
+77xliwbPerbaungan
+6len69bWatampone
+6f4m9rbAstanajapura
+6l7ofobTimika
+76alkqbKisaran
+6d9mkbbMojokerto
+6xelnjbPayakumbuh
+6g0mfjbBatang
+6ebmg4bPurwodadi
+6dbml4bSidoarjo
+6fdm9ebWeru
+6frm7cbSubang
+6gcm35bRangkasbitung
+71llf5bGunungsitoli
+6mjlxdaBaturaja
+6eqmb5aAdiwerna
+6bhmrpaSingaraja
+6vmo8eaManokwari
+6dwm7saGarut
+6ojmr2aMartapura
+6g6m4haParung
+6d9me6aMagelang
+6g6m6iaCikampek
+6clmf9aKlaten
+6d1mjraJombang
+6edm7faPaseh
+6afmrlaSukawati
+6bfmmiaLumajang
+6gfm8waIndramayu
+702nhbaKotamobagu
+6x5lmtaBukittinggi
+6h0m42aSepatan
+6b5mpoaBanyuwangi
+779ljgaTebingtinggi
+6enmclaKedungwuni
+6aeoq1aMerauke
+6ehm6oaSoreang
+6gkm7haPamanukan
+6c8ml1aLawang
+6emm9caKuningan
+6eqm7baCileunyi
+6gzm3iaKresek
+6dnm8zaCiamis
+6elm3zaPelabuhanratu
+6qkmi3aPangkalanbuun
+6f8mggaPati
+6gmm5naCikarang
+6cfmjoaPare
+6fjm95aArjawinangun
+75elfwaSubulussalam
+6cgmeraDepok^Yogyakarta
+6ohlxjaPrabumulih
+6qfm6zaTanjung Pandan
+73ullbaRantauprapat
+78ili4aBelawan
+6salpnaSungai Penuh
+6svm2saSungailiat
+6cwmfuaGrogol
+6asmqeaNegara
+6ezm7saSumedang Utara
+6oooceaNabire
+6eumb09Dukuhturi
+6f8m9c9Sumber
+6dkmda9Wonosobo
+6fdm969Palimanan
+69zmvp9Selong
+6e4mn79Pamekasan
+6ghm2r9Pandeglang
+72ulie9Sibolga
+6walm49Pariaman
+6f4mfw9Kudus
+6fdm4q9Caringin
+6ido4r9Tual
+6b9mrd9Banjar^Singaraja
+6f6m4m9Cicurug
+6d1mfm9Kartasura
+6fdm989Klangenan
+6a2nbh9Maumere
+6bvmf89Wonosari
+69gn9y9Ende
+6e5mis9Bojonegoro
+6efml69Bangkalan
+6c9meh9Kasihan
+6cwmle9Bangil
+6y7mhq9Sintang
+6ejmoa9Sumenep
+6enm6t9Margahayukencana
+6j8n3l9Galesong
+68pnix9Atambua
+6cymed9Muntilan
+6blmiw9Kedungwaru
+6ggm4a9Serpong
+6armp39Genteng
+6dhml59Gedangan
+6c5mhm9Ponorogo
+6f2m5y9Ciranjang-hilir
+6eumja9Tuban
+6e3mkv9Kebomas
+6ezm9s9Karangsembung
+6ermb99Tarub
+6adms79Ubud
+6o6n2h9Majene
+6e5mky9Gresik
+6c4mek9Sewon
+76mlhl9Kabanjahe
+6vslnm9Solok
+6f0m8n9Majalengka
+6g1m8w9Jatibarang
+6ddmge8Sragen
+6mtlut8Pagar Alam
+6kkncw8Raha
+6d4me78Mertoyudan
+6c1mo68Bondowoso
+6cvmiu8Nganjuk
+75wmy18Tanjung Selor
+6cjmel8Melati
+79imyt8Nunukan
+6dambl8Sokaraja
+6ccmeh8Gamping Lor
+6mmolz8Wamena
+6nhlvm8Lahat
+6ohn3i8Polewali
+6blmiu8Tulungagung
+6dumeo8Ambarawa
+79ilb18Meulaboh
+6almpl8Muncar
+6c3meh8Bantul
+6d9mkx8Tulangan Utara
+6cfmed8Godean
+6afmy68Sumbawa Besar
+6qsoqn8Abepura
+6emmb68Slawi
+6femfj8Pecangaan
+6cymje8Kertosono
+6d3mf88Boyolali
+6mjn5f8Sengkang
+6e8mka8Lamongan
+6cvmfq8Baki
+6wqlmx8Padangpanjang
+6enmdr8Weleri
+6fbm8q8Jatiwangi
+6f7mfx8Baekrajan
+71smbm8Kota Sambas
+6dhmbs8Purbalingga
+70ylpd8Balai Pungut
+6v6lvr8Mendaha
+6ckmek8Sleman
+6c1med8Pandak
+6qumsi8Barabai
+6rams58Amuntai
+6cjmnu8Besuki
+69qmwl8Taliwang
+6cimf68Wedi
+6e5mhz8Cepu
+6aan128Dompu
+719map8Pemangkat
+6e1mmk8Sampang
+6n2lwc8Tanjungagung
+6kgm0a7Terbanggi Besar
+6i0o8v7Dobo
+6bfmkp7Kepanjen
+6enmhi7Blora
+6etmc97Comal
+6cvmc77Gombong
+75nlh37Sidikalang
+6hrmkx7Sangkapura
+6dim8l7Kawalu
+6oqnu47Amahai
+6c4mgo7Jatiroto
+§Taiwan||
+8vln9lnTaipei
+8vmn9elNew Taipei City
+8t3n78kTaichung
+8oun67kKaohsiung
+8pvn5xjTainan
+8vhn9ffBanqiao
+8vfn8yeTaoyuan
+8uwn81eHsinchu
+8vtna6eKeelung
+8ovn6ceFengshan
+8von9rdNeihu
+8r8n6ldChiayi City
+8pyn62cYongkang
+8svn6wcChang-hua
+8svn6vcChanghua
+8v0n85cZhubei
+8v9n8wcBade
+8vnn9ycXizhi
+8vxn9ccDanshui
+8vfn9abShulin
+8skn6yaYuanlin
+8v9n95aSanxia
+8vdn8uaNeili
+8rvn6uaDouliu
+8uln7vaToufen
+8sgn76aNantou
+8p8n8iaTaitung
+8smn9s9Hualien City
+8smn799Caotun
+8upn8d9Zhudong
+8v4n8x9Daxi
+8usna79Yilan
+8vcn939Yingge
+8sln819Puli
+8u8n7m9Miaoli
+8qrn679Xinying
+8sun7a8Wufeng
+8rhn478Magong
+8skn6o8Xihu
+8onn6u8Chaozhou
+§Peru||
+60k7y1nLima
+60j7xrhCallao
+5og8dahArequipa
+6bg7shhTrujillo
+6jm7nyfPiura
+6f77q7fChiclayo
+60h833eHuancayo
+5wf8c3eCusco|Cuzco
+6nl88jeIquitos
+6aq84xdPucallpa
+68s7tpdChimbote
+5jz8gvdTacna
+5uw81ndIca
+60a7y3cSantiago de Surco
+5qy8h7cJuliaca
+6e47tycCajamarca
+66f808cHuánuco
+60d7y1cMiraflores
+60j7y7bSanta Anita - Los Ficus
+6ke7nvbSullana
+5wr80jbChincha Alta
+5xg85ubAyacucho
+6jl7nxaSan Martin
+5q08hiaPuno
+67j7wnaHuaraz
+60f7y4aSan Francisco De Borja
+6la7m99Talara
+6o47ok9Tumbes
+60u7yx9Chosica
+5z18js9Puerto Maldonado
+60i7xz9Breña
+6ni88g9San Juan
+5od8db9Ciudad Satelite
+60f8339Chilca
+5oj8db8Selva Alegre
+5w589k8Abancay
+5m88ey8Moquegua
+6jv7pc8Chulucanas
+60e7y08San Isidro
+6ao84y8San Fernando
+60h7y08Jesus Maria
+5wf8c28Santiago
+6237xj8Huaral
+5vx80b8Pisco
+6037yd8Villa Poeta José Gálvez Barrenechea
+5r08h88San Miguel
+5wg8c38Wanchaq
+64d8078Cerro de Pasco
+6nk88j8Belen
+6jd7nw8Catacaos
+6jv7mp8Paita
+6347wf8Huacho
+5l18du8Ilo
+68680w8Tingo María
+6i57t37Jaén
+62a81r7Tarma
+6h97y77Moyobamba
+§Colombia||
+7at868nBogotá
+77j7zgkCali
+7fd823jMedellín
+7sh84ahBarranquilla
+7au861hKennedy
+7qw82bhCartagena
+7jz8amgCúcuta
+7aq85ufSoacha
+7ht88wfBucaramanga
+7ac834fIbagué
+7t885xfSanta Marta
+7mb818fMontería
+7r388jfValledupar
+7bd81rePereira
+7c3829eManizales
+77y7y4eBuenaventura
+7fm824eBello
+71d7xcePasto
+76582weNeiva
+7sc84cdSoledad
+79h87hdVillavicencio
+74s7z7dPopayán
+77u802dPalmira
+7am81tdArmenia
+7f6820dItagüí
+7nu82ldSincelejo
+7hm88zdFloridablanca
+78s7y1cBuenaventura^Cali
+79c80ccTuluá
+7bg81tcDosquebradas
+7hn86vcBarrancabermeja
+7u289hcRiohacha
+7de888bTunja
+7cu8axbYopal
+72i820bFlorencia
+7tm8bcbMaicao
+7hf893bPiedecuesta
+7f6821bEnvigado
+7bd85hbFacatativá
+73580raPitalito
+7b585qaMadrid
+7b7815aCartago
+7by86gaZipaquirá
+7dt7z2aQuibdó
+7s684baMalambo
+7f482naRionegro
+7b385taMosquera
+7bi86aaChía
+7no84daMagangué
+7b485vaFunza
+78u802aGuadalajara de Buga
+7dv89faSogamoso
+7hn88raGirón
+79y847aGirardot City
+7rj83waSabanalarga
+7kw888aOcaña
+76d7zk9Santander de Quilichao
+7l387i9Aguachica
+7mo81h9Cereté
+7e68959Duitama
+7k682i9Montelíbano
+7a285g9Fusagasugá
+7sl85r9Ciénaga
+72z7t59Tumaco
+7jw7z59Apartadó
+7jb7z09Chigorodó
+7ho8fg9Arauca
+7f381y9Sabaneta
+7ex81w9Caldas
+7d584m9La Dorada
+7al81w9Calarcá
+70b7wc9Ipiales
+77y7zj8Yumbo
+7ld8218Planeta Rica
+77v8798Granada
+7bu8208Chinchiná
+7rz83w8Baranoa
+7jr8ap8Villa del Rosario
+7m283b8San Marcos
+7mv82g8Sahagún
+7r885x8Fundación
+7js8am8Los Patios
+7wy7l28San Andrés
+7k78358Caucasia
+7bj81y8Santa Rosa de Cabal
+6zv7yh8Orito
+7f582q8Marinilla
+7177z38Mocoa
+79j8408Espinal
+7qp82j8Turbaco
+7l383a8Ayapel
+7n086i8El Banco
+7bo86d8Cajicá
+7fw82r8Barbosa
+7ii8a78Pamplona
+7558a87San José del Guaviare
+7pw88k7Agustín Codazzi
+7j48477El Bagre
+7g185c7Puerto Berrío
+7fj86l7Cimitarra
+7nb82k7Chinú
+7kh7yv7Turbo
+7qh82q7Arjona
+§Hong Kong||
+8nwmp5nHong Kong
+8oamozlNew Territories
+8o0mp6jKowloon
+8nump6hHong Kong Island
+8nxmp2hVictoria
+8o7molfTuen Mun
+8o6mp6fSha Tin
+8o1mp4eSham Shui Po
+8o3mp6eWong Tai Sin
+8o1mp7eKowloon City
+8o1mpdeTseung Kwan O
+8o5mp2dKwai Chung
+8o5mozdTsuen Wan
+8oemoodTin Shui Wai
+8odmp5dTai Po
+8ohmp2dFanling
+8o9mpccMa On Shan
+8obmorcYuen Long San Hui
+8odmorcYuen Long
+8o1mp7cKowloon City Centre
+8o3moybTsing Yi Town
+8odmorbYuen Long Kau Hui
+8nwmp5bWan Chai
+8ntmp3bAberdeen
+8nwmoiaSan Tung Chung Hang
+8nxmoiaTung Chung
+8o6mp89Sha Tin Wai
+8oamos9Shap Pat Heung
+8nvmp19Pok Fu Lam
+8o1mp39Nam Cheong
+8o1mp79Kowloon West End
+8o0mp58Mong Kok
+8o6mp98Siu Lek Yuen
+8o0mpb8Sau Mau Ping
+8nympd7Tiu Keng Leng
+8nxmpf7LOHAS Park
+§Iraq||
+9imhbcnBaghdad
+9qxh7rjAl Mawşil al Jadīdah
+9aqhkujAl Başrah al Qadīmah
+9qyh7siMosul
+9qjha9iErbil
+9arhkqiBasrah
+9gmhaahKarbala
+9irhbihSadr City
+9ojhbbhKirkuk
+9ijhaqgAbū Ghurayb
+9oshe7gSulaymaniyah
+9cahgifNasiriyah
+9ezhb7fNajaf
+9g6hbeeAl Hillah
+9akhl0eAbū al-Kahṣīb
+9huhb9dAl Maḩmūdīyah
+9sfh7fdDihok
+9eghiydAl ’Amārah
+9evhctdAl Diwaniyah
+9gbhfadAl-Kut
+9c0hjbcAl Madīnah
+9m7hdwcKelar
+9iuh8bcRamadi
+9inh9ncAl Fallūjah
+9d9hg9bAsh Shaţrah
+9lfhe3bKhānaqīn
+9n1h8tbBayjī
+9ooh83bAsh Sharqāt
+9l0h9xbSāmarrā’
+9kehcubAl Miqdādīyah
+9d1hdtbAs Samawah
+9jrhbxbBaqubah
+9seh71bSumayl
+9seh71bSimele
+9qkhambKhasnahzān
+9qihddbQeładizê
+9gehaubAl Hindīyah
+9c6hjraAl Qurnah
+9qwhacaBaḥarkah
+9s9h7kaSīnah
+9afhkiaAz Zubayr
+9mxhbzaŢūz Khūrmātū
+9qqhcoaRānyah
+9eihfzaQal’at Sukkar
+9gghe5aAn Nu’mānīyah
+9f1hbgaKufa
+99ghl4aUmm Qaşr
+9s1h9wa'Ākra
+999hmnaAl Fāw
+9h2hb1aAl-Musayab
+9hdhb7aNāḩiyat al Iskandarīyah
+9t7h6l9Zaxo
+9fqhc49Al-Qāsim
+9ayhko9Al Hārithah
+9ruhbq9Soran
+9qohcf9Hajiawa
+9fdhfw9Al Ḩayy
+9hhhce9Aş Şuwayrah
+9ljh1v9Al Qā’im
+9jxhbp8Khāliş
+9eshbw8Ash Shāmīyah
+9nqhfr8Halabja
+9qrh8i7Al-Hamdaniya
+§Iran||
+9p5huunTehran
+9quihljMashhad
+9gphvjiIsfahan
+9pjhtniKaraj
+9vshgliTabriz
+989hxxiShiraz
+9m8htcgQom
+9d0hn8gAhvaz
+9lbhirfKermanshah
+9tkhprfRasht
+9a4iakfKerman
+9ubhd8fOrūmīyeh
+97yil2fZahedan
+9mohmrfHamadān
+9kphq2fArāk
+9emi31eYazd
+9orhuceEslamshahr
+9w9hm5eArdabīl
+9rwhmqeZanjan
+91ji8ceBandar Abbas
+9o3hikdSanandaj
+9qrhqwdQazvin
+9akhludKhorramshahr
+9j1hmcdKhorramabad
+9p2htudShahrīār
+9p8htzdQods
+9kehuvdKashan
+9gthv6dKhomeynī Shahr
+9fyhmhdDezful
+9tvhggdMarāgheh
+9pjihndMarāgheh^Mashhad
+9rkhzecSari
+9k6hnfcBorūjerd
+9ofhvacQarchak
+9sci38cGorgān
+9qlic8cSabzevar
+9oohu6cGolestān
+9rbhxfcĀmol
+9okhvkcPākdasht
+9gnhupcNajafābād
+9aahm6cAbadan
+9o4hvhcVarāmīn
+9qlifccNeyshābūr
+9nahrwcSāveh
+9pvhslcNaz̧arābād
+9rbhyvcQā’em Shahr
+9rjhyccBābol
+9othu4cNasīm Shahr
+9othu4cNasimshahr
+97ti6ocSirjan
+9x3hcvcKhūy
+9hbigicBīrjand
+9rghgdcBūkān
+9u3ib9cBojnūrd
+9pchtobFardīs
+9hahv7bShāhīn Shahr
+9lahnmbMalāyer
+9ryhdebPiranshahr
+9s4hf0bMahābād
+96hht8bBushehr
+9qphgjbSaqqez
+9r6i4qbShahrud
+9awhonbBandar-e Māhshahr
+9thi59bGonbad-e Kāvūs
+98zhyobMarvdasht
+9ahi7jbRafsanjān
+9pmhtbbKamālshahr
+956i0sbJahrom
+9jghgybĪlām
+9oohgaaMarīvān
+9g6hmbaAndīmeshk
+9exhw2aShahreẕā
+9sphg3aMīāndoāb
+9nwiefaKāshmar
+91kikkaIranshahr
+95oiceaJīroft
+9fthtaaShahr-e Kord
+9nzigiaTorbat-e Ḩeydarīyeh
+9oui0baSemnan
+9wrhf5aMarand
+9b0hrkaBehbahān
+98shxuaShahr-e Ṣadrā
+9c7imtaZābol
+9j1hoaaDorūd
+9pchtgaMoḩammad Shahr
+9efhqjaĪz̄eh
+9u3hpeaBandar-e Anzalī
+9p4htqaShahre Jadide Andisheh
+9pbhugaAndīsheh
+9pbhvxaPardīs
+98ahvhaKāzerūn
+9t3iejaQūchān
+97bhuaaBorāzjān
+9q0hfhaBāneh
+9ruhuuaChālūs
+9g9hvtaBahārestān
+9tyhkkaMīāneh
+9okhtwaRobāţ Karīm
+a05hl4aPārsābād
+9f1hnpaShūshtar
+9tchqxaLāhījān
+9wwhiraAhar
+9eqhoyaMasjed Soleymān
+9m0ht4aShahrak-e Pardīsān
+96vie49Bam
+96ei119Fasā
+91dial9Mīnāb
+9ojhtm9Parand
+9b7hvb9Yasuj
+9acht49Dogonbadan
+9rxi0r9Behshahr
+9krhh99Eslāmābād-e Gharb
+9qmhre9Moḩammadīyeh
+9qjhr29Alvand
+9ishq19Alīgūdarz
+9j5hk99Kūhdasht
+9g9hus9Fūlād Shahr
+9nphkt9Qorveh
+9pghuv9Tajrīsh
+9pzhsz9Mehestan
+9p1hu19Bāghestān
+9twicx9Shīrvān
+9vfhg39Sahand
+9w4hcd9Salmās
+9sohe39Naqadeh
+9tqhfy9Bonāb
+9p9hw39Būmahen
+9akhoe9Bandar-e Emam Khomeyni
+9jghr49Khomeyn
+9ffhm09Shūsh
+9kzhmd9Nahāvand
+9cwhps9Rāmhormoz
+9wohkg9Meshgīn Shahr
+9q7hq28Tākestān
+95vi3i8Dārāb
+9qfhoq8Abhar
+94eim28Khāsh
+9fvhv28Mobārakeh
+9tchrb8Langarūd
+9qhi2y8Dāmghān
+9bghq28Omīdīyeh
+9knhl98Nūrābād
+964hy18Fīrūzābād
+9kmhv08Ārān Bīdgol
+9ophus8Bāqershahr
+9p9ht58Māhdāsht
+92wi2y8Lār
+9pbhti8Meshkīn Dasht
+9rti028Nekā
+93bhwm8Bandar-e Kangān
+9q4hsd8Ābyek
+921ip58Sarāvān
+9t0ibr8Esfarāyen
+963hzp8Ābādeh
+9ckhy98Abadeh^Shahreẕā
+9bli948Zarand
+9ixhrp8Golpāyegān
+9nwike8Torbat-e Jām
+9fri228Ardakān
+9onhu78Ṣāleḥīeh
+9l7hk78Harsīn
+9mohie8Kāmyārān
+9ethuh8Borūjen
+99nhv48Nūrābād^Kāzerūn
+9bjhsh8Dehdasht
+9p3htm8Malārd
+9cshn68Kūt-e ’Abdollāh
+9fzhuq8Zarrīn Shahr
+9mmhlo8Asadābād
+9pwhss8Hashtgerd
+9qnhqo8Eqbālīyeh
+9mphh58Javānrūd
+9ouhtz8Şabbāshahr
+9sii278Bandar-e Torkaman
+9rtig88Chenārān
+9o3hvp8Pīshvā
+9sji4f7'Alī Ābād-e Katūl
+986hsc7Bandar-e Genāveh
+93mica7Kahnūj
+9fli227Meybod
+99oi547Shahr-e Bābak
+9r4hiv7Takāb
+9dohlv7Sūsangerd
+9luhl97Kangāvar
+9uihmt7Khalkhāl
+9swhda7Oshnavīyeh
+9qlhoo7Khorramdarreh
+9lzhmk7Tūyserkān
+9pnhk97Bījār
+§Ivory Coast||
+7cvdkwnAbidjan
+7d2dkuiAbobo
+7jddi1gBouaké
+7oadgdeKorhogo
+7h4de3eDaloa
+7cqdkzeKoumassi
+7b7ddkeSan-Pédro
+7f1dfhdGagnoa
+7gydhcdYamoussoukro
+7gedflcSinfra
+7ildb1cMan
+7crdkxcMarcory
+7kcdo8bBondoukou
+7ctdjubDabou
+7e8dh4aDivo
+7d9dkraAnyama
+7e2ddpaSoubré
+7gpdmaaAbengourou
+7h9df7aBonon
+7gqdblaDuekoué
+7hfdg2aBouaflé
+7k4ddhaSéguéla
+7hmdl0aDaoukro
+7chdlm9Grand-Bassam
+7iide09Vavoua
+7cwdl79Bingerville
+7ehdkb9Agboville
+7i6d9d9Danané
+7ezdla9Adzopé
+7d1dds9Méagui
+7ondhl8Ferkessédougou
+7ghdix8Dimbokro
+7g1ddp8Issia
+7g6db78Guiglo
+7f9db88Zagné
+7htdn48Agnibilékrou
+7kmdhu8Katiola
+7d7dn38Aboisso
+7fqdgy8Oumé
+7g8di28Toumodi
+7ofdb08Odienné
+7r4de77Tengréla
+7ogddz7Boundiali
+§Australia||
+4bxpk1mSydney
+40zp2omMelbourne
+4tppp3kBrisbane
+4h9mtukPerth
+48zol0iAdelaide
+4s8pq7fGold Coast
+4ejplmfNewcastle
+4vypp8eSunshine Coast
+480pe9eCanberra
+4d5pkhdCentral Coast
+4t8ppbdLogan City
+401p10dGeelong
+4aepj5dWollongong
+3mwp99cHobart
+5ghp7tcTownsville
+5n0p4xbCairns
+4tgpm3bToowoomba
+5zenzgbDarwin
+40xp2maCity of Port Phillip
+41nozlaBallarat
+4fnmtgaMandurah
+43wp0saBendigo
+4vkppc9Caloundra
+3qwp8p9Launceston
+4f3pl09Maitland
+47mpe39Tuggeranong
+5b9ped9Mackay
+552pi39Rockhampton
+4luppb9Coffs Harbour
+4cdphl9Blue Mountains
+4dfmt89Bunbury
+50xpn79Bundaberg
+491olb8Adelaide Hills
+40pp238Point Cook
+41kp2n8Craigieburn
+4chpka8Pittwater
+40yp2p8Melbourne City Centre
+40wp1u8Tarneit
+409p438Pakenham
+4zrpod7Hervey Bay
+4ippor7Port Macquarie
+418p2s7Reservoir
+40dp3r7Berwick
+40qp1v7Werribee
+§Singapore||
+71llwhmSingapore
+71plwpdUlu Bedok
+71plwqdBedok New Town
+71vlwldSengkang New Town
+71slwqdTampines Estate
+71plw4dJurong Town
+71rlwrdTampines New Town
+720lwbcWoodlands
+71rlw4cJurong West
+71zlwfcYishun New Town
+71slwlcHougang New Town
+71xlwncPunggol
+71ulw7cChoa Chu Kang New Town
+71ulwgbAng Mo Kio New Town
+71slw8bBukit Batok New Town
+71klwebBukit Merah Estate
+71ulwpbKampong Pasir Ris
+71ulw8bBukit Panjang New Town
+71olwnaKembangan
+71qlwhaToa Payoh New Town
+71slwmaSerangoon
+71rlwjaSerangoon New Town
+71olwlaGeylang
+721lwfaSembawang Estate
+71llwcaQueenstown Estate
+71plwjaKallang
+71olw89Clementi Housing Estate
+71rlwh9Bishan New Town
+71plwb9Bukit Timah
+71plw69Jurong East
+71tlwr8Pasir Ris New Town
+71olwg8Novena
+71wlwm7Matilda Estate
+§Tanzania||
+6f2gx3mDar es Salaam
+6r0gfehMwanza
+6gvgnagDodoma
+6gwgwwgZanzibar
+6ongpwfArusha
+69aggxfMbeya
+6f2gsmeMorogoro
+6ndgekeKahama
+6jxgwmeTanga
+6q1gdjdGeita
+6k2gf7dTabora
+6bvgbudSumbawanga
+64cgn1dSongea
+6f7gw4dKibaha
+6q8giedBariadi
+6lag7mcKasulu
+6kmgkicSingida
+6kgg6bcKigoma
+6opgrpcMoshi
+686gf1cTunduma
+6bfgpwcIfakara
+6gegabcMpanda
+6cfgn6cIringa
+6segi3bBunda
+6tughwbMusoma
+6ubgcdbBukoba
+65hgzmbMtwara
+6nuggubShinyanga
+6u9gjhaTarime
+6magg6aNzega
+69fgkraMakumbako
+6qlgepaSengerema
+6ixgtmaHandeni
+68dgheaKatumba
+6aygm19Mafinga
+668gyc9Lindi
+6obgcs9Ushirombo
+681gkl9Njombe
+6f1gqq9Kilosa
+648gvs9Masasi
+68pgfh9Vwawa
+6g4gw29Bagamoyo
+6kegne9Kondoa
+6pogcp9Katoro
+6ejgx68Vikindu
+6magnb8Babati
+6jpguw8Korogwe
+63ngla8Mbinga
+6owgbl8Uyovu
+6pjgcl7Buseresere
+6jfgyh7Chake Chake
+6h4gpt7Kibaigwa
+69aggl7Utengule
+68bghh7Tukuyu
+6nxgde7Masumbwe
+6o4gqq7Merelani
+§Thailand||
+807ln6mBangkok
+7zslngeSamut Prakan
+80iln7cMueang Nonthaburi
+7z4loicChon Buri
+7zyln9cPhra Pradaeng
+801lmxcBang Khae
+7hhln4cHat Yai
+80nln6cPak Kret
+80olnlcSai Mai
+7yllodbSi Racha
+805lnvbLatkrabang
+805lnfbWatthana
+80jlnubKhlong Sam Wa
+7zylmzbBang Khun Thian
+804lnybLat Krabang
+80flncbChatuchak
+804lnobBan Khlong Prawet
+800ln4bChom Thong
+80ilo6bNong Chok
+8ctlkdbLampang
+803lmrbNong Khaem
+809lnlbBang Kapi
+80blnnbBueng Kum
+80rlqkbKabin Buri
+7neljxaSurat Thani
+8aeltjaUdon Thani
+80blndaDin Daeng
+8e7liyaChiang Mai
+83llrmaNakhon Ratchasima
+7wxlloaHua Hin
+80dln9aBang Sue
+7zrlmvaBan Samae Dam
+84clz9aUbon Ratchathani
+80clnhaLat Phrao
+803ln0aPhasi Charoen
+803lliaBan I Chang
+805ln5aThon Buri
+812lnlaKhlong Luang
+80ellwaNakhon Pathom
+808ln4aBangkok Noi
+7zvln7aThung Khru
+7xxlo8aPattaya
+805lnlaSuan Luang
+80blnhaWang Thonglang
+87pltnaKhon Kaen
+80llneaLak Si
+803lneaKhlong Toei
+80aln8aDusit
+7x8lpaaRayong
+80aln2aTaling Chan
+7zylmwaBang Bon
+7lfllpaNakhon Si Thammarat
+80tlpzaSi Maha Phot
+7x1lrmaChanthaburi
+805ln89Bang Rak
+80jlnl9Tha Raeng
+7zzlnk9Bang Na
+80llnh9Anusawari
+7g6lpc9Yala
+7zmlla9Ratchaburi
+80bln69Bang Phlat
+802lng9Phra Khanong
+809lno9Saphan Sung
+80flno9Khan Na Yao
+7i0lnb9Ban Mai
+800ln79Rat Burana
+803ln99Sathon
+85mlm69Nakhon Sawan
+802lna9Yan Nawa
+807ln89Sathorn
+80dln99Bang Sue subdistrict
+7jxlhc9Phuket
+8hbllb9Chiang Rai
+80dln39Bang Kruai
+80alne9Huai Khwang
+80alnl9Khlong Chan
+80almu9Thawi Watthana
+89olxb9Sakon Nakhon
+805ln79Khlong San
+808ln99Ratchathewi
+7zxlmi9Krathum Baen
+804ln48Bangkok Yai
+7jxlhf8Ban Ko Sire
+80alna8Phaya Thai
+80blno8Khlong Kum
+808lnl8Huamak
+82dloc8Saraburi
+7j0lkp8Trang
+7x7loa8Sattahip
+80wlkj8Kanchanaburi
+8bolte8Nong Khai
+7znlmj8Samut Sakhon
+88qlmi8Phitsanulok
+7i0lng8Songkhla
+7zwln08Ban Tha Kham
+80ulny8Ban Lam Luk Ka
+803lmv8Bang Khae Nuea
+812lq08Prachantakham
+87slkg8Kamphaeng Phet
+85xlrf8Chaiyaphum
+8azlm18Uttaradit
+834lnl8Lop Buri
+80ellg8Ban Pong
+818lqq8Na Di
+82xlo08Phra Phutthabat
+7r6lji8Chumphon
+7xilqd8Klaeng
+87nlvj8Kalasin
+827lm48Suphan Buri
+806ln88Pathum Wan
+805ln47Wat Tha Phra
+80mll57Tha Maka
+7jwlhc7Ban Talat Yai
+801lmw7Ban Lak Song
+86yluy7Maha Sarakham
+809ln67Phra Nakhon
+808ln77Pom Prap Sattru Phai
+81vlne7Phra Nakhon Si Ayutthaya
+87mlp07Phetchabun
+7oillm7Ko Samui
+§Chile||
+4d28frmSantiago
+4cn8fyfPuente Alto
+4cx8fffMaipú
+54b8ggeAntofagasta
+4ea8d9dViña del Mar
+4e88d1dValparaíso
+4d38fycÑuñoa
+4cp8fmcSan Bernardo
+3qt89ecPuerto Montt
+5io8gqcArica
+4d18g3cPeñalolén
+3ye8accTemuco
+43p893cConcepción
+4b38ficRancagua
+4db8flcQuilicura
+4cq8ftcLa Pintana
+5dv8h5cIquique
+47m8czcTalca
+57m8kkbCalama
+4mt8dubCoquimbo
+4mx8e3bLa Serena
+44088wbTalcahuano
+44b8bqbChillán
+4d88flbRenca
+4ds8fpbColina
+5dp8habAlto Hospicio
+3tb88vaOsorno
+3vf88jaValdivia
+4248c2aVilla Mercedes
+4e78dkaQuilpué
+4tz8gnaCopiapó
+41x8b1aLos Ángeles
+43o88yaSan Pedro de la Paz
+2uc8f1aPunta Arenas
+43588uaCoronel
+4d48fjaLo Prado
+48u8e4aCuricó
+4dj8f4aLampa
+4e78dr9Villa Alemana
+4cp8d39San Antonio
+43t88y9Hualpén
+4cn8f49Peñaflor
+43f8959Chiguayante
+4l08e89Ovalle
+3yc8ac9Padre Las Casas
+4c38fi8Paine
+46f8d58Linares
+4eo8e38Quillota
+4cb8fi8Buin
+4cr8fb8Padre Hurtado
+4cf8e68Melipilla
+4et8fw8Los Andes
+4f18fj8San Felipe
+4ci8ez8Talagante
+44a89c8Tomé
+4ex8e87La Calera
+§Saudi Arabia||
+8lpgwvmJeddah
+8ulhhslRiyadh
+8ljgyniMakkah|Mecca
+8tzgy1iMadinah
+8zfhr6iDammam
+8u1gxzhSulţānah
+8z5ha5gBuraydah
+8l3h0agTa’if
+94wgplgTabuk
+92gh3tfHa'il
+8alhalfNajrān
+8t4hjheAl Kharj
+8cuh6peKhamis Mushait
+8wghprdAl Hufūf
+8wlhprdAl Mubarraz
+94zhfpdHafar Al-Batin
+8yyhrgcThuqbah
+912hpucAl Jubayl
+89nh6fcŞabyā
+8cmh63cAbha
+8sxgtqcYanbu
+8yiha8bUnaizah
+8z0hrhbKhobar
+9c2h20bArar
+999gzpaSakakah
+8z2hciaAz Zulfī
+88xh67aJizan
+9d1grqaQurayyat
+8geh4kaSabt Alalayah
+8z1hr79Dhahran
+8zthqx9Al Qaţīf
+8hlh379Al Bahah
+8u3hbb9Ad Dawādimī
+8zthr09Tārūt
+8hkh6d9Qal’at Bīshah
+8xvh8u9Ar Rass
+8elh4h9Bariq
+8pcgwf9Rābigh
+8kjh008Ash Shafā
+8hzgzv8Al Līth
+895h6z8Abū ’Arīsh
+8zkhr18Sayhāt
+9dzgve8Ţurayf
+951hfp8King Faisal Military City
+907hr38Ras Tanura
+8urhha8Ad Dir’īyah
+950hmp8Al Khafjī
+8h6h3g7Baljurashi
+§Myanmar||
+88plb4mYangon|Rangoon
+8n1lawhMandalay
+8gvlb1hNay Pyi Taw
+88tlavgHlaingthaya
+87tlf7eMawlamyine
+8qfl5adKalemyo
+88xlaycInsein
+8a6lc0cBago
+8mvlatcAmarapura
+88ml75cPathein
+8jeld9cYawnghwe
+8nfl8abMonywa
+8fzl3vbKyaukpyu
+8hzl22bSittwe
+8k0laabMeiktila
+7wklhwbMyeik
+8m3lllbKēng Tung
+8solfybMu-se
+8jrldkbTaunggyi
+8lml8zbMyingyan
+814lgrbDawei
+890layaMingaladon
+8eal8iaPyay
+8b1l96aHinthada
+888lblaKyauktan
+88nlb5aMingala Tangnyunt
+8pqlfjaLashio
+8l9l84aPakokku
+890lehaThaton
+8h0l59aAnn
+8n8lbyaPyin Oo Lwin
+8mplkwaMöng Yang
+88plb0aKyimyindine
+88plazaSet Ka Lay
+8ivl7jaYenangyaung
+8emlbvaTaungoo
+89ilay9San Chaung
+8fol8e9Thayetmyo
+8gulb99Pyinmana
+8hzl7p9Magway
+8jklcy9Heho
+8jblc89Kalaw
+8wilek9Myitkyina
+8k2l7e9Chauk
+8polc39Mogok
+8bvlco9Nyaunglebin
+88plb19Sangyoung
+876lfg9Mudon
+8opl9u9Shwebo
+8a3lak9Taikkyi
+8uildz9Lakang
+8mslam9Sagaing
+88mlbd9Thanhlyin
+87wl9k9Dawbon
+8hll9f8Taungdwingyi
+88llbd8Thanlyin
+879l908Bogale
+8avl6q8Gwa
+8x5lbj8Hpākān
+8irlb28Yamethin
+8tblcv8Shwegu
+884l7o8Myaungmya
+88flao8Kanbe
+7pqlhr8Kawthoung
+8ftl8i8Myaydo
+8i2l7k8Minbu
+86dlfh8Thanbyuzayat
+8k0l118Buthidaung Town
+8tdle38Bhamo
+8b1la38Tharyarwady
+88klc47Thongwa
+87pl9w7Kyaiklat
+8itllg7Tachilek
+8edl4d7Manaung
+8m1lb27Kyaukse
+88xlf77Hpa-An
+§Afghanistan||
+9lxj85mKabul
+9lfiosfHerāt
+9rzj2ffMazār-e Sharīf
+9dtiyjfKandahār
+9lnjbpdJalālābād
+9s1j7abKunduz
+9j7j62bGhazni
+9s4j1uaBalkh
+9qdj6vaBaghlān
+9jcj8baGardez
+9imja89Khōst
+9psivy9Maymana
+9rwj7z8Khanabad
+9mij218Bāzār-e Yakāwlang
+9o3j948Bāzārak
+9ryj428Khulm
+9s2j958Taloqan
+9mqj4f8Bāmyān
+9puj6w8Pul-e Khumrī
+9rviyn8Shibirghān
+9n9j858Charikar
+9qmiz57Sar-e Pul
+§Kenya||
+6uggqamNairobi
+6ysgkjjKakamega
+6mrgy6hMombasa
+6x5go7fNakuru
+6utgqofRuiru
+6zgglzeEldoret
+6xqgkkeKisumu
+6ujgpudKikuyu
+6v5gqzcThika
+6w1gp7cNaivasha
+6uqgq4cKaruri
+6w2gracKaruri^Thika
+6mfgxxcMatuga
+6u9gs1bMwala
+6u4gq4bOngata Rongai
+6u7gq1bLang'ata
+6mxgy1bJomvu
+6wrgy5bGarissa
+70ugl9bKitale
+6uxgpsbLimuru
+6uygqtbJuja
+6twgqobKitengela
+6urgqcbKiambu
+6u4gqmaMlolongo
+6p2gzgaMalindi
+78yh4aaMandera
+6yhgk3aKhwisero
+6w4gklaKisii
+6u9gpvaNgong
+6n2gyf9Mtwapa
+72vgza9Wajir
+76ogmw9Lodwar
+6tygqq9Athi River
+6y5gsm9Meru
+6wugqn9Nyeri
+6yzgse9Isiolo
+6m3gxw9Ukunda
+6u1gpx9Kiserian
+6nxgyp9Kilifi
+6y1gqz9Nanyuki
+6zagir8Busia
+6v2gjr8Migori
+6zkgk08Bungoma
+6v0gnn8Narok
+6wigs28Embu
+6tsgrj8Machakos
+6v2gq68Githunguri
+6uegqr8Githunguri^Mlolongo
+75th1p8El Wak
+6wmgow8Gilgil
+6xfgor8Upper Gilgil
+6y8gkg8Mbale
+707gkg8Kimilili
+71gglj8Kapenguria
+6wzgm08Kericho
+6okgv48Voi
+6ucgqg7Imara Daima Estate
+6w4grs7Wanguru
+§Mali||
+7x1d9ulBamako
+7tgdg9dSikasso
+7wfdgtcKoutiala
+7zcdemcSégou
+825d08cKayes
+828dkebMopti
+7wxd9pbKalaban Koro
+877dvwaGao
+7xed9laKati
+7yydieaSan
+7tqdb89Bougouni
+88ldnn9Timbuktu
+7y8d5n9Kita
+7xad9w8Dialakorodji
+7xqdb08Koulikoro
+7xidco8Fana
+800df58Markala
+81ldfd7Niono
+84bd5d7Nioro
+7zbdeq7Pèlèngana
+§Ethiopia||
+7n2gvnlAddis Ababa
+7nzh6wfJijiga
+7x0gs3eGonder
+7zigxoeMek'ele
+7lrgx3eNazrēt
+7hdhdyeWarder
+7hmguweAwasa
+7u7grvdBahir Dar
+7onh4bdDire Dawa
+7sxgy3dDessie
+7jbgqbcJimma
+7i0gv8cShashamane
+7mbgwacBishoftu
+7h2gswcSodo
+7ergsbcArba Minch
+7izgt5cHosa’ina
+7fugugbDīla
+7nvh50bHarar
+7n8gpjbNek’emtē
+7poh61bĀrabī
+7owgxtbDebre Birhan
+7qrgstbDebre Mark’os
+7k3gwpbĀsela
+7ssgyeaKombolcha
+7uxgtmaDebre Tabor
+81ogxmaĀdīgrat
+7uvgxzaWeldiya
+7msgvaaSebeta
+7n4gveaBurayu
+816gucaInda Silasē
+7mygt5aHāgere Hiywet
+7ifgvf9Arsi Negele
+7kxgk29Gambēla
+818gvk9Aksum
+7k1gvk9Ziway
+7kkgul9Butajīra
+81cgw29Adwa
+7h8gsl9Gununo
+7hngsq9Āreka
+7grguq9Yirga ’Alem
+7lpgth9Waliso
+7l0gsy9Welk’īt’ē
+7kngvu9Mek’ī
+7csgxy9Negēlē
+7icgts8K’olīto
+7wigxw8Alamata
+7jrgu78Ciro
+7pzgjx8Āsosa
+7ejh8z8Gode
+7i0gmh8Tēpī
+7higz28Goba
+7i3gt88Duramē
+7hdgt78Bodītī
+7nhgnj8Gimbi
+80cgy08Wik’ro
+7o3h4p8’Alemaya
+7hggmv8Mīzan Teferī
+7lvgwo8Mojo
+7lpgko8Dembī Dolo
+7figqg8Felege Neway
+7l2gmu8Metu
+7gcguq8Wendo
+7ssgt78Mot’a
+7rqgrj8Finote Selam
+7dngu88Hagere Maryam
+7p8gvl8Fichē
+7pvgyp8Kobo
+7tbgqb8Dangila
+7i9goo8Bonga
+7dpgpt8Jinka
+7jtgpt7Āgaro
+7sggpe7Chagni
+7x3gwf7Sek’ot’a
+7urh1x7Samara
+§USA|CA|California
+9kl4rklLos Angeles|LA
+9gw4ukiSan Diego
+9tq4hfhSan Jose
+9ux4fygSan Francisco
+9s34nbfFresno
+9x64ijfSacramento
+9jt4rpeLong Beach
+9v04gdeOakland
+9o94peeBakersfield
+9k04shdAnaheim
+9kb4twdRiverside
+9jr4sldSanta Ana
+9vg4j3dStockton
+9go4usdChula Vista
+9jj4sqdIrvine
+9ub4h5cFremont
+9kr4u7cSan Bernardino
+9kp4tscFontana
+9uk4jwcModesto
+9l04oycOxnard
+9ka4udcMoreno Valley
+9ji4s8cHuntington Beach
+9ku4ricGlendale
+9lj4qqbSanta Clarita
+9ws4f5bSanta Rosa
+9i84tybOceanside
+9jt4sebGarden Grove
+9kr4tdbRancho Cucamonga
+9km4t7bOntario
+9kq4rbbHollywood
+9wp4ivbElk Grove
+9k44tfbCorona
+9me4rubLancaster
+9m24rwbPalmdale
+9un4gwbHayward
+9rw4i2bSalinas
+9tt4h0bSunnyvale
+9km4sxbPomona
+9i04urbEscondido
+9lo4qjbValencia
+9k04rabTorrance
+9kv4rubPasadena
+9jv4snbOrange
+9k34sfbFullerton
+9kz4qzaVan Nuys
+9xn4j3aRoseville
+9qx4onaVisalia
+9kx4pwaThousand Oaks
+9vi4h1aConcord
+9l74q2aSimi Valley
+9ki4rraEast Los Angeles
+9tr4h8aSanta Clara
+9km4reaKoreatown
+9ly4u7aVictorville
+9vu4geaVallejo
+a0d4hkaChico
+9v74gdaBerkeley
+9kn4s5aEl Monte
+9i44u1aCarlsbad
+9ka4rvaDowney
+9jg4sgaCosta Mesa
+9w94h0aFairfield
+9kc4r9aInglewood
+9vk4hnaAntioch
+9j14ulaTemecula
+9j74ufaMurrieta
+9ve4g5aRichmond
+9kn4seaWest Covina
+9k64s0aNorwalk
+9ur4fuaDaly City
+9ky4rdaBurbank
+9n34lgaSanta Maria
+9ku4r9aUniversal City
+9sb4niaClovis
+9h34v4aEl Cajon
+9uc4g7aSan Mateo
+9kr4tzaRialto
+9i84ucaVista
+9v04fzaChinatown
+9k64rm9Compton
+9jc4t59Mission Viejo
+9wk4h59Vacaville
+9l84on9Ventura
+9kb4rn9South Gate
+9ln4u69Hesperia
+9jz4rg9Carson
+9ki4qv9Santa Monica
+9i24uj9San Marcos
+9kj4rn9Boyle Heights
+9x84iu9Arden-Arcade
+9js4s79Westminster
+9lm4ni9Santa Barbara
+a2r4g19Redding
+9us4go9San Leandro
+9k84r99Hawthorne
+9uo4hr9Livermore
+9jo4x69Indio
+9ke4s59Whittier
+9jp4ul9Menifee
+9je4sf9Newport Beach
+9uu4ip9Tracy
+9xj4j49Citrus Heights
+9kh4t39Chino
+9kq4rv9Alhambra
+9u54gg9Redwood City
+9jr4v39Hemet
+9jq4rf9San Pedro
+9k34s89Buena Park
+9kk4r89Mid-City
+9jh4t39Lake Forest
+9tm4lc9Merced
+9k14rv9Lakewood
+9jr4sp9Tustin
+9tv4gw9Mountain View
+9we4gb9Napa
+9lb4qz9Sylmar
+9um4hh9Pleasanton
+9ux4ge9Alameda
+9k44rw9Bellflower
+9kf4sw9Chino Hills
+9tz4hd9Milpitas
+9kp4sc9Baldwin Park
+9kq4t79Upland
+9xg4je9Folsom
+9uy4h69San Ramon
+9v04ja9Manteca
+9ju4ud9Perris
+9ug4h29Union City
+9u54kb8Turlock
+9lu4uh8Apple Valley
+9k94rn8Lynwood
+9km4ui8Redlands
+9x74j28Rancho Cordova
+9hg4um8Mira Mesa
+9kx4qj8Woodland Hills
+9vn4hg8Pittsburg
+9vb4gy8Walnut Creek
+9l34qq8Northridge
+9k14r58Redondo Beach
+9k54sr8Yorba Linda
+9x24hu8Davis
+9l24pc8Camarillo
+9ul4fz8South San Francisco
+9yq4i68Yuba City
+9u04gq8Palo Alto
+9j44t18Laguna Niguel
+9iv4tb8San Clemente
+9l04qq8Reseda
+9vx4j58Lodi
+9kx4r68North Hollywood
+9sp4h18Santa Cruz
+9ke4ry8Pico Rivera
+9so4mi8Madera
+9kh4rx8Montebello
+9kd4rk8Florence-Graham
+9hs4u78Encinitas
+9ql4oh8Tulare
+9k94sd8La Habra
+9jj4u38Lake Elsinore
+9xa4iz8Carmichael
+9km4rw8Monterey Park
+9up4gv8Castro Valley
+9xr4j88Rocklin
+9gs4uq8National City
+9l04qk8Canoga Park
+9to4h18Cupertino
+9k54rd8Gardena
+9w74fc8Petaluma
+9h14uy8La Mesa
+9hk4uo8Rancho Penasquitos
+9kz4r28Valley Glen
+9lm4qx8Canyon Country
+9ke4rl8Huntington Park
+9vh4fn8San Rafael
+9kc4tg8Eastvale
+9vd4hy8Brentwood
+9xg4hr8Woodland
+9ku4s48Arcadia
+9h84v38Santee
+9uq4ha8Dublin
+9kb4s48South Whittier
+9jn4sd8Fountain Valley
+9l44qw8North Hills
+9kj4sr8Diamond Bar
+9q74pe8Porterville
+9qx4nn8Hanford
+9vv4fj8Novato
+9k54rs8Paramount
+9ko4s18Rosemead
+9kt4uf8Highland
+9kn4u58Colton
+9kf4sb8Hacienda Heights
+9ju4wh8Cathedral City
+9sj4hs8Watsonville
+9kj4uw8Yucaipa
+9st4ib8Gilroy
+9pd4or7Delano
+9x64if7West Sacramento
+9kv4qz7Sherman Oaks
+9k34sl7Placentia
+9ku4sl7Glendora
+9ju4ri7Wilmington
+9jo4wq7Palm Desert
+9j94sz7Aliso Viejo
+9hk4uw7Poway
+9k24s27Cerritos
+9y14j37Lincoln
+9kt4sh7Azusa
+9k84s77La Mirada
+9jg4tc7Rancho Santa Margarita
+9jy4s47Cypress
+9ke4sh7Rowland Heights
+9kp4sj7Covina
+9uf4k07Ceres
+9kg4re7Vermont Square
+9wy4ir7Florin
+9jz4w97Palm Springs
+9o04ku7San Luis Obispo
+9uw4fy7Mission District
+9l14qn7Winnetka
+9ju4v47San Jacinto
+9wq4iq7Laguna
+9xj4iz7Antelope
+9u94h07Newark
+9jk4xb7Coachella
+9kw4qu7Encino
+9v24h47Danville
+9m84le7Lompoc
+9h34z07El Centro
+9ko4ri7Echo Park
+9k94v27Beaumont
+9uj4fz7San Bruno
+9kd4rt7Bell Gardens
+9t54i37Morgan Hill
+9h94u97La Jolla
+9kz4rv7Altadena
+9jq4r57Rancho Palos Verdes
+9xh4iv7North Highlands
+9wi4f67Rohnert Park
+9xh4jo7El Dorado Hills
+9k84si7Brea
+9l04qg7West Hills
+9l64qk7Chatsworth
+9tl4h97Campbell
+9kf4qy7Venice
+9ki4sd7La Puente
+9ji4wx7La Quinta
+9kq4rx7San Gabriel
+9gs4z67Calexico
+9vk4hx7Oakley
+9kk4qz7Sawtelle
+9ki4r47Culver City
+9uh4fr7Pacifica
+9jw4s97Stanton
+9ko4t36Montclair
+9vm4gr6Martinez
+9kv4s86Monrovia
+9sd4is6Hollister
+9sy4kb6Los Banos
+9j24t66San Juan Capistrano
+9kr4s26Temple City
+9kq4t06Claremont
+9kp4r86West Hollywood
+9ke4rp6Bell
+9l94ps6Moorpark
+9k84ri6Willowbrook
+9k44r36Manhattan Beach
+9jc4u86Wildomar
+9kn4r46Beverly Hills
+9ut4g26Bayview-Hunters Point
+9vf4gy6Pleasant Hill
+9kr4sr6San Dimas
+9kg4tv6Rubidoux
+9iz4t26Dana Point
+9gv4v06La Presa
+9kv4r46Studio City
+9xg4j96Orangevale
+9uc4gd6Foster City
+9u14gm6Menlo Park
+9k54r96Lawndale
+9kl4qx6Brentwood^Hollywood
+9m24tv6Adelanto
+9xg4ix6Foothill Farms
+9rp4hj6Seaside
+9kp4rh6Silver Lake
+9oe4pe6Oildale
+9kq4sv6La Verne
+9ka4re6Westmont
+9jd4t16Laguna Hills
+9ti4h26Saratoga
+9k94vc6Banning
+9lo4n56Goleta
+9xc4j56Fair Oaks
+9tf4h76Los Gatos
+9tv4gt6Los Altos
+9lf4pa6Santa Paula
+9iq4ub6Fallbrook
+9ue4g36Burlingame
+9vg4g56San Pablo
+9ki4sl6Walnut
+9u74ge6San Carlos
+9ol4kt6Atascadero
+9u34gq6East Palo Alto
+9tr4kz6Atwater
+9mv4lg6Orcutt
+9oy4t56Ridgecrest
+9ro4hf6Monterey
+9kc4we6Desert Hot Springs
+9gy4v05Spring Valley
+9vp4go5Benicia
+9w84h05Suisun
+9kf4rp5Maywood
+9x34eu5Windsor
+9gi4up5Imperial Beach
+9u84gc5Belmont
+9oz4kr5Paso Robles
+9wg4fr5Agua Caliente
+a3c4b45Eureka
+9gy4ux5Lemon Grove
+9l54rf5Tujunga
+a0g4i65Paradise
+9k94th5Norco
+9ov4oi5Wasco
+9ks4rt5South Pasadena
+9ku4xn5Twentynine Palms
+9hm4z35Brawley
+9v94gs5Lafayette
+9qu4na5Lemoore
+9ro4o75Reedley
+9ke4s15West Whittier-Los Nietos
+9vm4gb5Hercules
+9w94j25Galt
+9r64iz5Soledad
+9jk4st5Woodbridge
+9rz4nw5Sanger
+9l84r05San Fernando
+9js4st5North Tustin
+9wu4ix5Vineyard
+9gt4ui5Coronado
+9jq4ry5Seal Beach
+9rl4nr5Selma
+9kc4rp5Cudahy
+9mv4uu5Barstow Heights
+9uu4k25Riverbank
+9kl4ua5Loma Linda
+9kn4tw5Bloomington
+9ri4od5Dinuba
+9my4uy5Barstow
+9vc4g95El Cerrito
+9un4gr5San Lorenzo
+9j64su5Laguna Beach
+9kl4qr5Pacific Palisades
+9ll4n25Isla Vista
+9kw4qg5Calabasas
+9jl4sr5Westpark
+9j94t85Ladera Ranch
+9uv4fx5Noe Valley
+9kl4se5Valinda
+9ug4g15Millbrae
+9ka4r95Lennox
+9x34iw5Rosemont
+9kl4sb5West Puente Valley
+9us4g05Visitacion Valley
+9qa4nw5Corcoran
+9kv4ow5Port Hueneme
+9ux4kb5Oakdale
+9jn4sw5Northwood
+9ku4sa5Duarte
+9kf4tk5Jurupa Valley
+9up4gt5Ashland
+9y54mq5South Lake Tahoe
+9jy4rf5West Carson
+9kr4wl5Yucca Valley
+9vn4h85Bay Point
+9u34jj5Patterson
+9jm4sp5Tustin Legacy
+9rw4ho5Marina
+9gz4v65Rancho San Diego
+9ku4q35Agoura Hills
+9kl4s35South El Monte
+9nt4px5Arvin
+9v24j45Lathrop
+9jv4rc5Lomita
+9ha4v85Lakeside
+9h74v74Winter Gardens
+9w14ge4American Canyon
+9kh4si4South San Jose Hills
+9ku4q64Agoura
+9xo4jg4Granite Bay
+9hs4vd4Ramona
+9l04rp4La Cañada Flintridge
+9kh4to4Glen Avon
+9k24r44Hermosa Beach
+9v94ga4Albany
+9l34rk4La Crescenta-Montrose
+9jn4ug4Sun City
+9wt4hm4Dixon
+9v84gm4Orinda
+9vk4ga4Pinole
+9jd51o4Blythe
+9lt4qi4Castaic
+9jn4sy4Stonegate
+9h04v34Casa de Oro-Mount Helix
+9t44ly4Chowchilla
+9jz4u64Mead Valley
+9om4op4Shafter
+9xf4jx4Cameron Park
+9mu4rs4Rosamond
+9nk4l14Arroyo Grande
+9jq4wn4Rancho Mirage
+9kb4rz4Santa Fe Springs
+a3j4bc4Arcata
+9yp4id4Linda
+9s64i14Prunedale
+9lj4qn4Stevenson Ranch
+9jq4v64East Hemet
+9v34gr4Moraga
+9qw4j84Greenfield
+9sq4h64Live Oak
+a3g4be4Bayside
+9h94yz4Imperial
+9k84r24El Segundo
+9k34s04Artesia
+9uu4fr4Parkside
+9nc4lc4Nipomo
+9qe4lo4Coalinga
+9jd4sz4Laguna Woods
+9z94m64Truckee
+9zr4ic4Oroville
+9jm4su4El Camino Real
+9kd4rl4Walnut Park
+9lu4rw4Vincent
+9kq4sg4Vincent^West Covina
+9yr4dr4Ukiah
+9k14s34La Palma
+9jg4so4UC Irvine
+9rq4hc4Pacific Grove
+9lk4po4Fillmore
+9tt4hl4Alum Rock
+9ks4ri4Atwater Village
+9kk4s94Avocado Heights
+9h54v64Bostonia
+9l74re4Sunland
+a2a4kv4Susanville
+9yo4i44South Yuba City
+9y84fd4Clearlake
+a3r4ba4McKinleyville
+9uu4jk4Ripon
+9rp4nz4Parlier
+9k64ro4East Rancho Dominguez
+9ny4pp4Lamont
+9xh4in4Rio Linda
+9kp4rz3East San Gabriel
+9jc4td3Coto De Caza
+9uo4gu3Cherryland
+9u34gk3North Fair Oaks
+9wy4im3Parkway
+9jz4s13Hawaiian Gardens
+9jr4vb3Valle Vista
+9v54h13Alamo
+9s04mi3Kerman
+9vb4fm3Mill Valley
+9k44u03Woodcrest
+9ln4tf3Phelan
+9o34kd3Los Osos
+9h84vn3Alpine
+a1m4gg3Red Bluff
+9oa4p13Rosedale
+9p44ot3McFarland
+9ql4jj3King City
+9tv4ko3Livingston
+9ky4q43Oak Park
+9ty4gn3Stanford
+9y24jo3Auburn
+9lk4o03Carpinteria
+9ur4jo3Salida
+9jw4r53Palos Verdes Estates
+9ym4id3Olivehurst
+9nk4ky3Grover Beach
+9ks4rx3San Marino
+9hn4u93Solana Beach
+9vb4i83Discovery Bay
+9q04mb3Avenal
+9nl4s93California City
+9qk4p73Lindsay
+9kg4rs3Commerce
+9y54jo3North Auburn
+9nl4qz3Tehachapi
+9l64r93Shadow Hills
+9kj4q23Malibu
+9yy4jq3Grass Valley
+9ke4to3Pedley
+9vi4ga3El Sobrante
+9u24fx3Half Moon Bay
+9vh4fk3San Anselmo
+9gq4ux3Bonita
+9kj4u53Grand Terrace
+9l54uh3Lake Arrowhead
+9vd4fm3Larkspur
+9m54sp3Lake Los Angeles
+9l64vf3Big Bear City
+9jg4sr3Turtle Rock
+9yr4i93Marysville
+a2s4b43Fortuna
+9sx4h33Scotts Valley
+9ve4ha3Clayton
+9rf4nx3Kingsburg
+9x94ep3Healdsburg
+9jl4t63Foothill Ranch
+9v34gb3Emeryville
+9k44tk3Home Gardens
+9jw4rr3Signal Hill
+9m04sc3Sun Village
+9jg4u23Lakeland Village
+9ud4g23Hillsborough
+9jw4s13Los Alamitos
+9s34lm3Mendota
+9v24gh3Piedmont
+a0l4ia3Magalia
+9tl4hi3Communications Hill
+9kw4s33Sierra Madre
+9jl4u93Canyon Lake
+9kg4r93View Park-Windsor Hills
+9xh4kf3Diamond Springs
+9wd4fu3Sonoma
+9m94rm2Quartz Hill
+9tn4ju2Newman
+9ks4sj2Citrus
+9x54iw2La Riviera
+9qu4ov2Farmersville
+9l44u72Crestline
+9tz4ki2Delhi
+9v84fm2Tamalpais-Homestead Valley
+9xl4kg2Placerville
+9vg4j92Garden Acres
+9kv4u22Muscoy
+9o94kb2Morro Bay
+9ib4ty2Camp Pendleton South
+9tv4kz2Winton
+9qu4p22Exeter
+9u94gf2Redwood Shores
+9jv4rz2Rossmoor
+a2d4ga2Anderson
+9sq4h92Capitola
+a304g32Shasta Lake
+9hp4vm2San Diego Country Estates
+9jj4sv2Oak Creek
+9uo4gz2Fairview
+9k84r72Del Aire
+9vd4fn2Corte Madera
+9k84s92East La Mirada
+9uy4ie2Mountain House
+9sr4h82Soquel
+9jl4sw2Cypress Village
+9rq4ol2Orange Cove
+9nm4o62Taft
+9vh4iy2Country Club
+9v24hd2Blackhawk
+9kq4sn2Charter Oak
+9ia4ux2Valley Center
+9sp4he2Rio Del Mar
+9v74fu2Tiburon
+9ko4rc2Larchmont
+9js4u92Good Hope
+9su4mh2Madera Acres
+9jk4t92Portola Hills
+9lo4np2Montecito
+9wz4f12Larkfield-Wikiup
+9li4ty2Oak Hills
+9ke4qz2Marina del Rey
+9ny4vw2Fort Irwin
+9uk4kk2Waterford
+9xt4ea2Cloverdale
+9ri4on2Orosi
+9k84re2West Athens
+9kn4un2Mentone
+9vn4gd2Rodeo
+9nm4qv2Golden Hills
+9ji4sv2Irvine Health and Science Complex
+9k54rb2Alondra Park
+9j94xk2Mecca
+9sq4n12Bonadelle Ranchos-Madera Ranchos
+9kg4uu2Calimesa
+9po4op2Earlimart
+9z44i22Live Oak^Chico
+9kv4pz2Westlake Village
+9jq4s92Midway City
+9rf4io2Gonzales
+9tu4gq2Los Altos Hills
+9vi4j62August
+9w04hy2Rio Vista
+9se4le2Firebaugh
+9kp4qk2Topanga
+9zr4ik2Oroville East
+9tu4hm2East Foothills
+9jv4r82Rolling Hills Estates
+9ko4qz2Bel Air
+9lt4u92Spring Valley Lake
+9nm4kw2Pismo Beach
+9kl4rz2South San Gabriel
+9ul4pj1Mammoth Lakes
+9xb4j71Gold River
+9ji4sr1University Park
+9jy4wp1Thousand Palms
+9wo4eu1Sebastopol
+9jn4ss1Walnut Village
+9or4kp1Templeton
+9r54p61Woodlake
+9jh4su1Quail Hill
+9lp4os1Ojai
+9vj4fh1Fairfax
+a5y4fd1Yreka
+9lr4ro1Acton
+a0f4gk1Orland
+a0x4gm1Corning
+9k94wg1Garnet
+9v04jw1Escalon
+9wh4f51Cotati
+9qq4my1Lemoore Station
+9i14z51Calipatria
+9kt4wx1Joshua Tree
+9ug4k91Hughson
+9sn4hv1Interlaken
+9n54l31Guadalupe
+9zl4c31Fort Bragg
+9ni4kz1Oceano
+9jq4wz1Bermuda Dunes
+9ln4t71Piñon Hills
+9l44p01El Rio
+9u24gk1Atherton
+9v64fr1Sausalito
+9kd4t11Los Serranos
+9p94qp1Alta Sierra
+9x04h71Winters
+9t04i71San Martin
+9wj4k31Ione
+9v84fl1Tamalpais Valley
+9yq4jr1Alta Sierra^Roseville
+9iz4xi1Oasis
+9xo4l11Pollock Pines
+9ln4on1Mira Monte
+9qk4me1Huron
+9xu4jd1Loomis
+a604b01Crescent City
+9q64pi1East Porterville
+9um4gt1Longwood - Winton Grove
+9wf4fs1Boyes Hot Springs
+9zr4i91Thermalito
+9zc4hz1Gridley
+9kf4r61Ladera Heights
+9mf4ld1Vandenberg Village
+9vf4fk1Kentfield
+9s54hs1Castroville
+9jh4sp1University Town Center
+9jw4ul1Nuevo
+9h54zi1Holtville
+9kd4v21Cherry Valley
+9wq4f31Roseland
+9rr4nk1Fowler
+9t14gv1Ben Lomond
+9sq4he1Aptos
+9gw4vc1Jamul
+9ku4s11East Pasadena
+9vo4fi1Lucas Valley-Marinwood
+9zs4gl1Willows
+9kk4qg1Las Flores
+9os4jo1Cambria
+9jb4t91Las Flores^Irvine
+9jq4up1Homeland
+9jx4sr1Villa Park
+9yx4h31Colusa
+9ye4ic0Plumas Lake
+9wz4ft0Saint Helena
+9lo4v30Lucerne Valley
+9x14im0Fruitridge Pocket
+9yr4i10Tierra Buena
+9ti4jw0Gustine
+9zo4ie0South Oroville
+9m44ma0Solvang
+9ui4js0West Modesto
+9k54rh0West Rancho Dominguez
+9mj4u20Silver Lakes
+9uc4k40Keyes
+9xt4fk0Hidden Valley Lake
+9oa4p50Greenacres
+9tz4gf0Woodside
+a054ho0Durham
+9ks4s70Mayflower Village
+9km4r20Century City
+9xj4im0Elverta
+9wy4jn0Rancho Murieta
+9u64ft0El Granada
+9kc4sd0La Habra Heights
+9va4fp0Strawberry
+9zk4ie0Palermo
+9s84n70Old Fig Garden
+9vd4gy0Waldon
+9vd4gy0Contra Costa Centre
+9wp4j50Wilton
+9x64fi0Calistoga
+9hc4v50Eucalyptus Hills
+9jo4wu0Indian Wells
+9l44v90Big Bear Lake
+9v84gw0Saranap
+9ij4u40Camp Pendleton North
+9tw4kb0Hilmar-Irwin
+9yr4gp0Williams
+9no4qh0Bear Valley Springs
+9kh4tt0Sunnyslope
+9ug4jv0Bret Harte
+9vj4g80Tara Hills
+9sr4kx0Dos Palos
+9k04tk0El Cerrito Corona
+9m54m50Buellton
+9vb4gc0Kensington
+§United Arab Emirates||
+8voi5nlDubai
+8txi34jAbu Dhabi
+8wdi5xjSharjah
+8t7i6wgAl Ain City
+8wki64fAjman
+8w7i5meDayrah
+8xni7eeRas Al Khaimah
+8toi3ccMusaffah
+8vgi53cJebel Ali
+8vzi5jcBusiness Bay
+8vhi58bDubai Investments Park
+8vwi5xaInternational City
+8vpi57aDubai Marina
+8vsi8iaFujairah
+8wci5vaAl Majaz
+8vxi5xaWarīsān
+8vsi5v9Dubai Silicon Oasis
+8wki5z9Ar Rumaylah
+8tvi3p9Khalifah A City
+8tni3j9Mohammed Bin Zayed City
+8w8i5q9Hawr al ’Anz
+8vui899Reef Al Fujairah City
+8tji3r9Bani Yas City
+8w2i5s9Dubai Festival City
+8w4i5m9Al Karama
+8rpi178Zayed City
+8tri3z8Al Shamkhah City
+8w2i5x8Mirdif
+8vzi5y8Al Warqaa
+8x0i6c8Umm Al Quwain City
+8wci6j7Al Sajaah
+8vki6f7Lahbab
+8w7i5m7Nāyf
+8vni8h7Ţarīf Kalbā
+§Morocco||
+9jbdavlCasablanca
+9khdd1iRabat
+9kjdi4hFes
+9pddfwhTangier
+9dvd9shMarrakesh|Marrakech
+9kldd4hSalé
+9aid5cgAgadir
+9k5dglfMeknes
+9mcdqpfOujda
+9l6ddqeKenitra
+9oudh3eTétouan
+9nxdl2eAl Hoceïma
+9k9dctdTemara
+9fqd6cdSafi
+9jldbicMohammedia
+9hcdctcKhouribga
+9ied8dcEl Jadida
+9fudedcBeni Mellal
+9kgddacSalé Al Jadida
+9aad5mcAit Melloul
+9npdnvbNador
+9j4daabDar Bouazza
+9l1dkvbTaza
+9kndi9bFès al Bali
+9hodaubSettat
+9ifdaxbBerrechid
+9jydf5bKhemisset
+9acd5ibInezgane
+9n8dfmbKsar El Kebir
+9nrdewaLarache
+96jd42aGuelmim
+9hhdgaaKhenifra
+9n0dpkaBerkane
+9lldnyaTaourirt
+9ixdaraBouskoura
+9gaddfaAl Fqih Ben Çalah
+9add5haDchira El Jihadia
+9haddraOued Zem
+9f1dbfaEl Kelaa des Srarhna
+9l6dfjaSidi Slimane
+9epdjpaErrachidia
+9l3dmp9Guercif
+9afd6f9Oulad Teïma
+9fkd9x9Ben Guerir
+9k7dgr9Ouislane
+9k5deh9Tiflet
+9a6d5p9Lqoliaa
+9and7c9Taroudant
+9jzdil9Sefrou
+9djd4v9Essaouira
+9pldh49Fnidek
+9l2dg59Sidi Kacem
+98id4z9Tiznit
+950d169Tan-Tan
+9bwdcv9Ouarzazate
+9mcdfc9Souk El Arbaa
+9fld8b9Youssoufia
+9j5dht9Ifrane
+9j6db38Lahraouyine
+9oydhc8Martil
+9jgdbb8Aïn Harrouda
+9fqdde8Souq Sebt Oulad Nemma
+9k1dch8Skhirate
+9modgi8Ouezzane
+9jedc88Benslimane
+9nydnv8Beni Enzar
+9p4dh78Mdiq
+9gpd8l8Sidi Bennour
+9gtdit8Midelt
+9ivdhi8Azrou
+9nwdl18Tirhanimîne
+9aed5p8My Drarga
+9ahd5h8Dakhla
+9jwdd58Ain El Aouda
+9a2d5m7Ben Jerrar
+9ipdb27Ad Darwa
+9n9dnn7Al Aaroui
+9gkdel7Kasba Tadla
+9h1de97Bejaâd
+9kzddg7Sidi Taibi
+§Germany||
+azwex9lBerlin
+b2renrjHamburg
+anqes6iMunich|München|Muenchen
+avhefbhKöln|Cologne|Koeln
+at8ek4fFrankfurt am Main
+awaeeufDüsseldorf|Duesseldorf
+apielifStuttgart
+awyefhfEssen
+ax3egrfDortmund
+avtey6fDresden
+b1gekhfBremen
+ardeqsfNuremberg|Nuernberg
+azhen1fHannover
+awmeudfLeipzig
+awveetfDuisburg
+b2ueo0eWandsbek
+ax0eg2eBochum
+aweefveWuppertal
+ayjejpdBielefeld
+auxefqdBonn
+b2venqdHamburg-Nord
+ayceh7dMünster
+arhejjdMannheim
+b2renudHamburg-Mitte
+aodeqadAugsburg
+at5eiwdWiesbaden
+b2teo0dMarienthal
+aq5ejcdKarlsruhe
+ax3efqdGelsenkirchen
+b2tenodEimsbüttel
+av2ecwdAachen
+aw7edwdMönchengladbach
+b4weo5cKiel
+b2renlcAltona
+av8evxcChemnitz|Karl-Marx-Stadt
+az7ep9cBraunschweig
+aytesbcMagdeburg
+awmee7cKrefeld
+ax0etacHalle (Saale)
+ancehtcFreiburg
+ayvesbcNeue Neustadt
+asuej0cMainz
+ax0ef2cOberhausen
+avmeqocErfurt
+b3neppcLübeck
+awoegrcHagen
+b49etqcRostock
+awkemecKassel
+azkewbbPotsdam
+aqrefhbSaarbrücken
+axkehqbHamm
+awvef4bMülheim
+ax6eg3bHerne
+b2ienqbHarburg
+asjek1bDarmstadt
+az7eidbOsnabrück
+azsexbbNeukölln
+aw5efobSolingen
+argejhbLudwigshafen am Rhein
+avrefebLeverkusen
+b1meitbOldenburg
+azuex8bKreuzberg
+aw8eelbNeuss
+aq6etmbRegensburg
+azyexabPrenzlauer Berg
+ar9ek5bHeidelberg
+axoekbbPaderborn
+asbennaWürzburg
+argeqjaFürth
+azwewwaCharlottenburg
+azmepyaWolfsburg
+azuex2aSchöneberg
+axdeg0aRecklinghausen
+ax5enlaGöttingen
+aqielmaHeilbronn
+apherqaIngolstadt
+aogenraUlm
+ax4ef9aBottrop
+b2keofaBergedorf
+apsek6aPforzheim
+at6ekdaOffenbach
+b2rejuaBremerhaven
+azwexdaFriedrichshain
+aw6efzaRemscheid
+avlefbaNippes
+avdefmaPorz am Rhein
+aopelkaReutlingen
+azzexpaMarzahn
+avdeffaRodenkirchen
+atveh2aKoblenz
+avbeiaaSiegen
+avneftaBergisch Gladbach
+ayweoyaSalzgitter
+avhes7aJena
+avcetkaGera
+awxeefaMoers
+ayvennaHildesheim
+arreqlaErlangen
+azwex8aMitte
+azsex0aWilmersdorf
+as8eegaTrier
+auxeup9Zwickau
+arcehl9Kaiserslautern
+b2zerp9Schwerin
+ay7eja9Gütersloh
+azzex79Gesundbrunnen
+av4ee19Düren
+b2weo89Rahlstedt
+apeelu9Esslingen
+aosel59Tübingen
+awqehe9Iserlohn
+awwegf9Witten
+awief19Ratingen
+axiefp9Marl
+axeegx9Lünen
+aujek49Gießen
+at9ekr9Hanau am Main
+awmefk9Velbert
+apuelj9Ludwigsburg
+aznewz9Lichterfelde
+b67em89Flensburg
+azzex49Wedding
+axsezt9Cottbus
+b2reii9Wilhelmshaven
+azxext9Hellersdorf
+b00ex29Reinickendorf
+az9ekr9Minden
+b36enr9Norderstedt
+aniejl9Villingen-Schwenningen
+ameeli9Konstanz
+arvej89Worms
+azxex29Moabit
+b47enq9Neumünster
+axiefd9Dorsten
+awaeh79Lüdenscheid
+av5ekd9Marburg an der Lahn
+awseen9Rheinhausen
+ax8egb9Castrop-Rauxel
+anresa9Bogenhausen
+az9ego9Rheine
+awdedr9Viersen
+b1dejz9Delmenhorst
+ax9eff9Gladbeck
+awqeig9Arnsberg
+av5efv9Troisdorf
+ax0efu9Wattenscheid
+ay0eee9Bocholt
+ayaekn9Detmold
+asres69Bayreuth
+azqex18Steglitz
+aotets8Landshut
+b1xeoy8Lüneburg
+b2reo58Billstedt
+b06eo08Celle
+asmeqa8Bamberg
+asuelf8Aschaffenburg
+b2sewu8Neubrandenburg
+ay0eu18Dessau
+axjej68Lippstadt
+azpexp8Köpenick
+apoeo18Aalen
+ax8eeq8Dinslaken
+au3egr8Neuwied
+ax6ehd8Unna
+auaetq8Plauen
+b01ex88Pankow
+axcefu8Herten
+ayrek38Herford
+avxeea8Grevenbroich
+avmerh8Weimar
+avbeem8Kerpen
+aufemw8Fulda
+avyeez8Dormagen
+avkeeg8Bergheim
+azlemn8Garbsen
+azrex88Tempelhof
+axjeee8Wesel
+amleon8Kempten (Allgäu)
+apael28Sindelfingen
+apken88Schwäbisch Gmünd
+amyeto8Rosenheim
+azmeuv8Brandenburg an der Havel
+asveje8Rüsselsheim am Main
+azoexq8Berlin Köpenick
+aonei28Offenburg
+avzefb8Langenfeld
+b4vewc8Stralsund
+ayqem08Hameln
+ameemc8Friedrichshafen
+apaemt8Göppingen
+aw4f1n8Görlitz
+av1edb8Stolberg
+azff0f8Frankfurt (Oder)
+b01exj8Neu-Hohenschönhausen
+apgeiw8Baden-Baden
+awsefz8Hattingen
+aw5ef98Hilden
+b2vent8Winterhude
+av2eg08Sankt Augustin
+av6edf8Eschweiler
+azvexj8Friedrichsfelde
+axsehx8Ahlen
+aypeka8Bad Salzuflen
+auqeev8Euskirchen
+awdeel8Meerbusch
+aywepa8Wolfenbüttel
+avbef38Hürth
+aznewt8Zehlendorf
+at1eoe8Schweinfurt
+ar3eim8Neustadt an der Weinstraße
+avoeex8Pulheim
+avreh08Gummersbach
+b2lent7Wilhelmsburg
+apnelw7Waiblingen
+aznefn7Nordhorn
+azoex67Mariendorf
+b49ex87Universitäts- und Hansestadt Greifswald
+b3nek67Cuxhaven
+augejm7Wetzlar
+awwehm7Menden
+axeeh87Bergkamen
+avfeex7Frechen
+azkex97Lichtenrade
+atjejy7Bad Homburg vor der Höhe
+aweee77Willich
+b29eg17Emden
+aofent7Neu-Ulm
+azwegd7Lingen
+av5eev7Erftstadt
+aw1eeg7Neubrück
+aoaehv7Lahr
+az8ehf7Ibbenbueren
+aoxexb7Passau
+az1efi7Gronau
+azpen27Langenhagen
+awweh17Schwerte
+ar0ejf7Speyer
+azzexi7Alt-Hohenschönhausen
+ap8eo77Heidenheim an der Brenz
+aztexc7Treptow
+azceog7Peine
+ar2efy7Neunkirchen
+az1ekg7Bad Oeynhausen
+apkel27Leonberg
+atret37Hof
+axved27Kleve
+amqemp7Ravensburg
+b3bemu7Elmshorn
+av0eff7Bornheim
+axaeij7Soest
+av2eg87Hennef (Sieg)
+apqeit7Rastatt
+awaef77Erkrath
+aqgejw7Bruchsal
+b00exf7Weißensee
+amoekk7Singen
+apiell7Stuttgart-Ost
+axzeg87Dülmen
+arlej77Frankenthal
+avbecx7Herzogenrath
+am9eha7Lörrach
+anyel37Albstadt
+atheju7Oberursel
+avjepq7Gotha
+az0ej67Melle
+azyewj7Staaken
+az0ejv7Bünde
+avced47Alsdorf
+ap8el17Böblingen
+b33enu7Langenhorn
+ay1ej27Rheda-Wiedenbrück
+axbeha7Kamen
+awpeud7Gohlis
+b2vemb7Hansestadt Stade
+awzeet7Meiderich
+b3peru7Wismar
+arcesy7Amberg
+azuema7Neustadt am Rübenberge
+avwedk7Erkelenz
+ar1ege7Homburg
+apseux7Straubing
+ax0et47Halle-Neustadt
+anaeob7Memmingen
+av7ef67Brühl
+aplels7Fellbach
+azhenq7Lehrte
+ax2eq07Nordhausen
+avfex27Freiberg
+aqoeh57Pirmasens
+ay6eoz7Goslar
+azoex37Lankwitz
+apyelc7Bietigheim-Bissingen
+ap6elm7Filderstadt
+aulepp7Suhl
+arnek37Weinheim
+aszekp7Rodgau
+asgehv7Bad Kreuznach
+aw3efg7Ohligs
+avxef57Monheim am Rhein
+azsepb7Gifhorn
+azoexb7Britz
+aooeku7Rottenburg
+azmexh7Rudow
+aogesn7Freising
+as0ets7Weiden
+an0epi7Kaufbeuren
+awkedg7Nettetal
+awbeee7Kaarst
+at6ejz7Gallus
+b0reye7Eberswalde
+aw6f037Bautzen
+ayjekq7Lemgo
+atmeqg7Coburg
+azcen87Laatzen
+avlefg7Mülheim^Nippes
+asyek67Dreieich
+aplemh7Schorndorf
+aqoeik7Landau in der Pfalz
+avuecy7Heinsberg
+azvexi7Lichtenberg
+azweww7Westend
+b2cenp7Seevetal
+azmem87Wunstorf
+ap9elh7Leinfelden-Echterdingen
+ausefz7Königswinter
+as0ejy7Bensheim
+aqtef27Völklingen
+anperm7Germering
+b2yenn7Niendorf
+ay0ef27Borken
+b25enf7Buchholz in der Nordheide
+b0jewt7Oranienburg
+avmeoo7Eisenach
+b32en87Pinneberg
+azgen37Südstadt
+azwewn7Wilhelmstadt
+avkeyq7Pirna
+b2jegs7Aurich
+b2xenw7Barmbek-Nord
+ap3ely7Nürtingen
+ap5em97Kirchheim unter Teck
+azmexc7Buckow
+b04ex47Märkisches Viertel
+avuedb7Hückelhoven
+ao2err7Dachau
+ay6eqq7Halberstadt
+azzewo7Spandau
+aoxehq7Kehl
+aqweru7Neumarkt in der Oberpfalz
+awdefe7Mettmann
+ayzek57Löhne
+ax2ee77Kamp-Lintfort
+avoexx7Freital
+av4eg17Siegburg
+atbekj7Maintal
+auseqc7Ilmenau
+apzem87Backnang
+asvek37Langen
+at0eix6Biebrich
+aybei76Warendorf
+aqwefs6Sankt Ingbert
+azzewl6Falkenhagener Feld
+apyejd6Ettlingen
+avneuk6Altenburg
+ar1eqm6Schwabach
+avpeye6Leuben
+aqzeer6Saarlouis
+azgemz6Linden
+b2jemx6Buxtehude
+ayoefh6Ahaus
+axqefy6Haltern am See
+aw9ep16Mühlhausen
+b2reny6Hamm^Marienthal
+avhefb6Neustadt/Süd
+aw8et96Weißenfels
+b2reo16Horn
+axseic6Beckum
+at5ejh6Hofheim am Taunus
+b05esy6Stendal
+aznexe6Gropiusstadt
+awrehl6Hemer
+b00ewd6Falkensee
+av6ed16Würselen
+aqteko6Sinsheim
+aw2eg26Wermelskirchen
+b02ewx6Tegel
+ayaefx6Coesfeld
+axeeu86Bitterfeld-Wolfen
+aqfen26Schwäbisch Hall
+b2veng6Lurup
+av6efk6Niederkassel
+az3eks6Porta Westfalica
+axiegf6Datteln
+ateeka6Bad Vilbel
+b2uenw6Barmbek-Süd
+aqhenz6Crailsheim
+anqeru6Pasing
+av7efd6Wesseling
+axceel6Voerde
+ayxegx6Emsdetten
+b2xeo46Farmsen-Berne
+at1ek56Neu-Isenburg
+aqtegh6Zweibrücken
+b2senk6Ottensen
+aypeh36Greven
+b2xenj6Eidelstedt
+ayfekf6Lage
+auuefl6Bonn Hardtberg
+b14epd6Uelzen
+b2uemy6Wedel
+b0cexr6Bernau bei Berlin
+anaeki6Tuttlingen
+awnetb6Merseburg
+b1qejy6Vegesack
+am4ehn6Rheinfelden
+ayvege6Steinfurt
+ao4ekl6Balingen
+azkemo6Seelze
+b0deg96Meppen
+ap0ekn6Herrenberg
+b1gegm6Papenburg
+awoedu6Kempen
+ax4edk6Geldern
+apqelj6Kornwestheim
+avgedo6Jülich
+b1vegq6Leer
+atyeid6Limburg an der Lahn
+azxexf6Fennpfuhl
+b1eezo6Schwedt (Oder)
+axked46Goch
+apdelp6Ostfildern
+azgez26Fürstenwalde
+anuer96Fürstenfeldbruck
+ao7et36Erding
+aw7ee36Korschenbroich
+asxeke6Dietzenbach
+b3semg6Itzehoe
+b1pek56Burglesum
+avzexy6Radebeul
+axaefl6Buer
+b19el36Achim
+asveju6Mörfelden-Walldorf
+axuem26Höxter
+awkege6Gevelsberg
+b28eod6Winsen
+b08elm6Nienburg
+armeju6Viernheim
+awiegg6Ennepetal
+azaexv6Königs Wusterhausen
+b1bekb6Stuhr
+arsejj6Lampertheim
+anlen76Biberach an der Riß
+azmex56Marienfelde
+am7eh66Weil am Rhein
+awnej06Meschede
+ax7eec6Rheinberg
+ay0epy6Wernigerode
+ax7ehz6Werl
+axvesm6Bernburg
+b2jenc6Neugraben-Fischbek
+ayvf0p6Eisenhüttenstadt
+awyegd6Langendreer
+b02ex86Niederschönhausen
+b11evk6Neuruppin
+aqyepf6Ansbach
+ay0edd6Emmerich
+avlei76Kreuztal
+ammekx6Radolfzell
+b1vekf6Osterholz-Scharmbeck
+av8eg16Lohmar
+b00ewp6Hakenfelde
+az0eic6Georgsmarienhütte
+b3gett6Güstrow
+b0teid6Cloppenburg
+b1cejr6Ganderkesee
+arceeg6Merzig
+apoew06Deggendorf
+azpent6Burgdorf
+axnens6Northeim
+axieh76Werne
+awwezk6Hoyerswerda
+avbemz6Bad Hersfeld
+as4eqq6Forchheim
+ayiesl6Schönebeck
+axgeg66Oer-Erkenschwick
+au3egk6Andernach
+awkee16Tönisvorst
+atweka6Bad Nauheim
+aq8ek76Bretten
+awheg96Schwelm
+axeegk6Waltrop
+atbein6Taunusstein
+b34eog6Ahrensburg
+b30enk6Schnelsen
+axxejf6Rietberg
+ay3ev56Wittenberg
+aoceqi6Friedberg
+axtejs6Delbrück
+apsem46Winnenden
+az1emj6Springe
+azvext6Mahlsdorf
+axyenf6Einbeck
+b0hej16Vechta
+aw3est6Naumburg
+azlexm6Altglienicke
+apkej56Gaggenau
+b2geot6Geesthacht
+b2renn6Altona-Altstadt
+aw7efh6Haan
+awjewx6Riesa
+axzein6Oelde
+as3egb6Idar-Oberstein
+awregj6Wetter
+azeex96Blankenfelde-Mahlow
+ax5eyw6Senftenberg
+azvexn6Biesdorf
+awceev6Düsseldorf-Pempelfort
+apyekw6Vaihingen an der Enz
+axret96Köthen
+ap2enb6Geislingen an der Steige
+apaeim6Bühl
+at8ekj6Mühlheim am Main
+awwej76Warstein
+aw4exf6Meissen
+ao4es66Unterschleißheim
+apder36Neuburg an der Donau
+avled06Geilenkirchen
+avtetq6Zeitz
+b4uemv6Rendsburg
+ar1etn5Schwandorf in Bayern
+azlei65Bramsche
+aw9ehv5Plettenberg
+azsexl5Karlshorst
+ataejh5Kelkheim
+avjefb5Neustadt/Nord
+awxee75Neukirchen-Vluyn
+aw0eif5Lennestadt
+aw2edg5Wegberg
+b0beiw5Lohne^Osnabrück
+avzefi5Leichlingen
+axaedd5Kevelaer
+aplelg5Stuttgart Feuerbach
+auperl5Saalfeld
+azrex15Friedenau
+awdem55Baunatal
+ao4eq95Königsbrunn
+avfed75Baesweiler
+aueefr5Bad Neuenahr-Ahrweiler
+ao4en15Ehingen
+aqyek65Wiesloch
+awlefd5Heiligenhaus
+ax0egu5Hörde
+ax2egl5Dorstfeld
+awlei85Sundern
+at6ert5Kulmbach
+at3eis5Dotzheim
+b1qei85Bad Zwischenahn
+axmegr5Selm
+aujeeh5Mechernich
+awbevc5Grimma
+avhefc5Altstadt Sud
+atuekc5Friedberg^Frankfurt am Main
+axpeeb5Hamminkeln
+anoeht5Emmendingen
+avheg85Overath
+aw6eex5Wersten
+ar3ek55Leimen
+b05eua5Rathenow
+aziekx5Petershagen
+amhenb5Wangen
+at4ejz5Niederrad
+awrejt5Brilon
+anheq85Landsberg am Lech
+b10elo5Verden
+arfefx5Sankt Wendel
+aveefy5Rösrath
+azbejx5Lübbecke
+apzekk5Mühlacker
+ap3eig5Achern
+b02eyl5Strausberg
+asmejv5Weiterstadt
+aprelr5Remseck am Neckar
+aqneln5Neckarsulm
+b2uene5Osdorf
+arjerc5Lauf an der Pegnitz
+awneg45Sprockhövel
+aziejy5Espelkamp
+astehy5Bingen am Rhein
+avjegz5Wiehl
+aunefb5Rheinbach
+aplem05Weinstadt-Endersbach
+aw3ej15Schmallenberg
+b08ewo5Hennigsdorf
+azjend5Misburg
+apoeln5Stuttgart Mühlhausen
+awieeb5Fischeln
+alxequ5Garmisch-Partenkirchen
+ax5eua5Delitzsch
+b2mejl5Nordenham
+b2senm5Altona-Nord
+atieiz5Idstein
+arceqf5Zirndorf
+azuexh5Rummelsburg
+avreht5Olpe
+av8eqf5Arnstadt
+aokek55Horb am Neckar
+axseru5Aschersleben
+awsego5Herdecke
+ayzel85Rinteln
+avged05Übach-Palenberg
+aumefj5Meckenheim
+az3eql5Helmstedt
+antejz5Rottweil
+arwejz5Heppenheim an der Bergstrasse
+asdejw5Pfungstadt
+auoeg35Bad Honnef
+awgeud5Markkleeberg
+at3ekl5Obertshausen
+asiejt5Griesheim
+avef155Zittau
+b2oeoh5Reinbek
+axieu35Wolfen
+b2ceim5Varel
+avgeii5Netphen
+au3ek35Butzbach
+ar3elf5Mosbach
+aqteqt5Roth
+awuemt5Hannoversch Münden
+at3ejl5Hattersheim
+aq0eo55Ellwangen
+asweis5Gonsenheim
+asteie5Ingelheim am Rhein
+az7esx5Burg bei Magdeburg
+avnee95Bedburg
+ax5egy5Brackel
+as8emf5Wertheim
+b2henn5Eißendorf
+avteyc5Blasewitz
+auweri5Rudolstadt
+b2venr5Eppendorf
+avres05Apolda
+aw1ehy5Attendorn
+b2weg15Norden
+b03ex05Wittenau
+anxeug5Waldkraiburg
+asueif5Nieder-Ingelheim
+axjejw5Salzkotten
+am3emw5Lindau
+awgekn5Korbach
+b0uemn5Walsrode
+atlek05Friedrichsdorf
+b3heot5Bad Oldesloe
+ax1elf5Warburg
+b0zeki5Syke
+arpeq95Herzogenaurach
+ayceiv5Harsewinkel
+azfeia5Wallenhorst
+azaewt5Ludwigsfelde
+apnel75Ditzingen
+auqetw5Greiz
+b32eo05Poppenbüttel
+b5geml5Schleswig
+aw8egg5Radevormwald
+axtego5Lüdinghausen
+ay4ejo5Verl
+anwerh5Olching
+anceri5Starnberg
+atwer15Sonneberg
+aonejd5Freudenstadt
+aw0ewf5Döbeln
+amtems5Weingarten
+apbeka5Calw
+aw0egk5Wipperfürth
+avaevg5Limbach-Oberfrohna
+asoejk5Groß-Gerau
+azqexk5Oberschöneweide
+avkefa5Neuehrenfeld
+b2venl5Stellingen
+azcemu5Ronnenberg
+amweqz5Weilheim
+azkene5Misburg-Nord
+amyerw5Geretsried
+awzere5Sangerhausen
+aoterz5Pfaffenhofen an der Ilm
+ay1es75Staßfurt
+asfejm5Riedstadt
+axveqz5Quedlinburg
+b31eo35Sasel
+b2uenq5Hoheluft-Ost
+ataejm5Bad Soden am Taunus
+auiew55Annaberg-Buchholz
+azcelk5Stadthagen
+ax2egf5Lütgendortmund
+azbenp5Sehnde
+avvefg5Opladen
+awxei55Neheim
+auyej15Dillenburg
+ay4epc5Bad Harzburg
+aovek85Nagold
+ax3eoi5Duderstadt
+aofeq35Neusäß
+axqf0o5Forst
+aviefh5Kalk
+aqoemf5Öhringen
+azsewx5Schmargendorf
+ax9edp5Kapellen
+ayzehu5Lengerich
+azrenc5Isernhagen Farster Bauerschaft
+ar6eju5Schwetzingen
+avyee25Jüchen
+b0neg45Haren
+axseds5Rees
+aumeu65Reichenbach/Vogtland
+ax5es35Eisleben Lutherstadt
+arhen55Bad Mergentheim
+ax7egs5Eving
+aykeez5Vreden
+atpelb5Büdingen
+amaeiu5Waldshut-Tiengen
+ataejt5Eschborn
+azievx5Werder
+amvenu5Leutkirch
+apaemz5Eislingen
+aw1exq5Coswig
+b28ewb5Neustrelitz
+ao8enw5Senden
+ax7ejs5Büren
+b2tenx5Eilbek
+b1jem45Rotenburg
+aouels5Metzingen
+ax7egy5Scharnhorst
+avzeh95Meinerzhagen
+aviee95Elsdorf
+b17enc5Soltau
+awyekl5Marsberg
+ay5eoa5Seesen
+b1yei15Westerstede
+b2seno5St. Pauli
+b0ceww5Hohen Neuendorf
+atgelj5Gelnhausen
+auxefi5Alfter
+awpeq75Sondershausen
+avqegi5Lindlar
+atjekd5Karben
+ayfelp5Bad Pyrmont
+aypewl5Luckenwalde
+aybf0v5Guben
+an8ejm5Donaueschingen
+ax0egz5Aplerbeck
+avtexy5Gorbitz
+axiedx5Xanten
+auheoy5Meiningen
+b5benc5Eckernförde
+ar4eep5Dillingen
+ampelh5Überlingen
+av8etj5Lusan
+av6eii5Wilnsdorf
+b2oev85Waren
+b04exb5Französisch Buchholz
+av6euu5Glauchau
+av6el15Stadtallendorf
+aymej85Halle
+as6eo75Kitzingen
+aubeug5Auerbach
+b2qei35Schortens
+b2uehm5Wittmund
+atbeqq5Lichtenfels
+atgeo05Bad Kissingen
+at0ekx5Seligenstadt
+awxeg75Querenburg
+am0eok5Sonthofen
+asjekt5Groß-Umstadt
+an8euz5Traunreut
+avsey15Löbtau
+aw6enx5Eschwege
+aqiekr5Eppingen
+aydetl5Zerbst
+avzey95Klotzsche
+b0teqz5Hansestadt Salzwedel
+aqxef55Püttlingen
+aomeqx5Aichach
+annesp5Vaterstetten
+axzem95Holzminden
+aykein5Versmold
+aqpej95Germersheim
+b24eyi5Prenzlau
+awhehb5Altena
+aw4eqw5Sömmerda
+anjesa5Unterhaching
+b5del55Husum
+avnegl5Engelskirchen
+ar4eiy5Haßloch
+azmen85Bothfeld
+ayxejy5Hiddenhausen
+avtejb5Bad Berleburg
+awgefk5Wülfrath
+ay0eib5Ennigerloh
+avteyd5Loschwitz
+b31eoa5Volksdorf
+b1lei65Edewecht
+awneee4Bockum
+ar0ejr4Hockenheim
+ayfef84Stadtlohn
+axgejn4Geseke
+b4kela4Heide
+aqsela4Bad Rappenau
+avqeha4Bergneustadt
+auyeue4Werdau
+ateeks4Bruchköbel
+ax0ehl4Fröndenberg
+ausej24Herborn
+ay9egf4Nottuln
+b39enj4Quickborn
+aq1ej34Rheinstetten
+aoteig4Oberkirch
+aweehl4Werdohl
+ay2egs4Senden^Münster
+appep54Nördlingen
+b1aehu4Friesoythe
+az9erp4Haldensleben I
+aoieq74Gersthofen
+auyeit4Haiger
+ayxekm4Vlotho
+azoexn4Adlershof
+auteeh4Zülpich
+ap2eog4Giengen an der Brenz
+aqseg64Blieskastel
+aqtejn4Waghäusel
+b18esn4Wittenberge
+anmei44Waldkirch
+b2jen74Neu Wulmstorf
+ayxelp4Hessisch Oldendorf
+atkekn4Nidderau
+avteg74Kürten
+b1xeis4Rastede
+aunefq4Wachtberg
+asxejf4Flörsheim
+b1uejv4Schwanewede
+aohel54Mössingen
+ar2ef94Heusweiler
+azpexj4Johannisthal
+azaeh24Hörstel
+b0iexe4Wandlitz
+aygejc4Steinhagen
+ayuejs4Enger
+an4en34Bad Waldsee
+av1egp4Eitorf
+b3jeno4Kaltenkirchen
+aomeok4Günzburg
+b3sepq4Bad Schwartau
+auwep04Schmalkalden
+axpel24Bad Driburg
+b49eto4Kröpeliner-Tor-Vorstadt
+avceh64Waldbröl
+azkewu4Teltow
+azfenb4Bemerode
+ar9ef74Lebach
+az1efz4Ochtrup
+awaedf4Schwalmtal
+azxewx4Charlottenburg-Nord
+atteg24Mayen
+azwexr4Kaulsdorf
+aobekw4Hechingen
+axcehl4Bönen
+ayeehm4Telgte
+amdehq4Schopfheim
+ariesn4Sulzbach-Rosenberg
+anrerj4Puchheim
+b2xeny4Steilshoop
+apfekn4Weil der Stadt
+avhelm4Schwalmstadt
+b2lelf4Bremervörde
+az6el54Bückeburg
+anjerm4Gauting
+avwefr4Burscheid
+ar6eja4Schifferstadt
+aniese4Ottobrunn bei München
+b1ken74Schneverdingen
+b2fesx4Parchim
+ay0eem4Rhede
+ayeena4Alfeld
+anwerl4Gröbenzell
+aohenn4Eselsberg
+apkel64Gerlingen
+anzeng4Laupheim
+at2ekg4Heusenstamm
+azpexu4Friedrichshagen
+ax1ey94Lauchhammer
+at5el64Alzenau in Unterfranken
+axfey34Finsterwalde
+azrexh4Baumschulenweg
+b2xejw4Langen^Bremerhaven
+ayjer74Oschersleben
+b05exg4Karow
+aw0euq4Borna
+ap4eup4Dingolfing
+atqeh64Lahnstein
+ax8ew44Torgau
+aoyep64Dillingen an der Donau
+az0ema4Bad Münder am Deister
+az3end4Sarstedt
+aqyeey4Schwalbach
+areeip4Bad Dürkheim
+avzeyn4Radeberg
+awoemc4Vellmar
+aveehv4Freudenberg
+aq0el64Sachsenheim
+anyejb4Schramberg
+aujevb4Aue
+as2eea4Konz
+amqepi4Marktoberdorf
+ar5efl4Illingen
+awsety4Schkeuditz
+azben04Hemmingen
+b2yepp4Mölln
+aqveeu4Wadgassen
+amzev44Traunstein
+avyf0r4Löbau
+apcepy4Donauwörth
+aq7eqh4Weißenburg in Bayern
+b1mekq4Lilienthal
+av6euf4Crimmitschau
+aomeln4Pfullingen
+antevn4Burghausen
+ao8ese4Neufahrn bei Freising
+atkerh4Kronach
+au1el14Nidda
+as7eik4Alzey
+arkelw4Buchen in Odenwald
+aswetl4Marktredwitz
+aw1eh34Kierspe
+awhexl4Großenhain
+amfemn4Tettnang
+b0xejf4Wildeshausen
+b05ewt4Heiligensee
+avvey84Äußere Neustadt
+amteh74Müllheim
+apnelc4Korntal
+ar8efd4Eppelborn
+aw0elc4Bad Wildungen
+amxetj4Kolbermoor
+aviefc4Altstadt Nord
+b35emu4Uetersen
+anzerw4Karlsfeld
+aneeme4Bad Saulgau
+azlewr4Kleinmachnow
+awneeg4Uerdingen
+asvef54Wittlich
+aueeg54Sinzig
+asfekk4Reinheim
+ax2eh74Holzwickede
+asnek24Arheilgen
+axoelj4Brakel
+ar3eg64Bexbach
+anhesa4Taufkirchen
+b17eo14Munster^Harburg
+areejc4Gartenstadt
+ateejn4Kronberg
+astekv4Babenhausen
+amyetd4Bad Aibling
+b2uenr4Harvestehude
+ao1esd4Garching
+aw7egu4Halver
+avuekg4Frankenberg
+b1kexi4Templin
+ao1eus4Mühldorf
+arbef14Schmelz
+annesl4Haar
+ateejm4Kronberg Tal
+au2eh24Bendorf
+apheku4Renningen
+amoes44Bad Tölz
+azjen04Nordstadt
+aveegy4Nümbrecht
+aybek24Oerlinghausen
+b31enw4Hummelsbüttel
+aonet64Moosburg
+b1oeuo4Wittstock
+av9eum4Meerane
+aqrev64Cham
+araeqg4Oberasbach
+as0el04Michelstadt
+aq9eiy4Wörth am Rhein
+atvemh4Schlüchtern
+awqeo64Heilbad Heiligenstadt
+an3erq4Wolfratshausen
+ayael94Blomberg
+az2exd4Zossen
+atdetp4Selb
+aybefg4Gescher
+b2tenq4Rotherbaum
+b4teob4Elmschenhagen
+asxej74Hochheim am Main
+b2ueny4Dulsberg
+b4eeph4Eutin
+b2jeng4Hausbruch
+awfez54Kamenz
+azqewx4Dahlem
+amlevs4Bad Reichenhall
+annerd4Gilching
+awqel14Bad Arolsen
+aszeik4Eltville
+amxel14Stockach
+ax5egm4Huckarde
+aujev44Schneeberg
+b05ej94Diepholz
+an0esi4Holzkirchen
+b05ewz4Hermsdorf
+avzepl4Bad Langensalza
+aupewk4Marienberg
+ap3ewn4Vilshofen
+b07ewx4Frohnau
+avleyj4Heidenau
+ao3eq34Bobingen
+arjeer4Losheim
+avyed34Wassenberg
+avnew24Mittweida
+b05evr4Nauen
+anleln4Sigmaringen
+azdekb4Hille
+b3pepl4Stockelsdorf
+am3ei34Bad Säckingen
+av4evb4Hohenstein-Ernstthal
+awyev34Eilenburg
+anyeo24Illertissen
+ax2eg94Harpen
+aqgepw4Gunzenhausen
+azyews4Haselhorst
+avoeij4Hilchenbach
+armef54Wadern
+ar3eqz4Wendelstein
+ax2em34Hofgeismar
+az5eq24Königslutter am Elm
+augemz4Petersberg
+av5eog4Bad Salzungen
+as9ek14Seeheim-Jugenheim
+b2jek14Loxstedt
+av7ekt4Kirchhain
+aqyefm4Sulzbach
+aw3ege4Hückeswagen
+azpewi4Kladow
+asoel84Großostheim
+az0ejz4Kirchlengern
+ausen54Hünfeld
+auzef14Weilerswist
+awueer4Hochfeld
+auieg34Remagen
+aoqeja4Baiersbronn
+az6eos4Vechelde
+ayhek64Leopoldshöhe
+atjeh34Boppard
+b2zenc4Halstenbek
+b2qeod4Glinde
+b0tek94Bassum
+azxey14Neuenhagen
+b25ejk4Brake (Unterweser)
+aowera4Schrobenhausen
+azhemz4Linden-Nord
+aznejx4Rahden
+asveml4Lohr am Main
+aueen04Künzell
+awced64Brüggen
+axdej64Erwitte
+amnerm4Penzberg
+awmene4Witzenhausen
+b3ueon4Bad Segeberg
+b2uen44Rissen
+astej74Ginsheim-Gustavsburg
+azweis4Damme
+amfeli4Petershausen-West
+b1eeis4Wardenburg
+awmedm4Grefrath
+b2renh4Othmarschen
+awiewf4Oschatz
+ar8eem4Beckingen
+axveqg4Blankenburg
+axyek14Hövelhof
+axiems4Uslar
+axherz4Hettstedt
+auzelr4Alsfeld
+b4beq14Neustadt in Holstein
+b3vept4Ratekau
+apcemg4Ebersbach an der Fils
+amwew24Freilassing
+an4ehd4Unterkrozingen
+an0et34Bruckmühl
+awoejl4Olsberg
+ar5eft4Schiffweiler
+ay2eyr4Lubnjow
+b4oeok4Preetz
+azcej54Bad Essen
+ap7em24Wendlingen am Neckar
+apwet14Kelheim
+b1pegf4Weener
+aupeta4Zeulenroda-Triebes
+ateejj4Königstein im Taunus
+aqyef94Riegelsberg
+aoienj4Klingenstein
+ayuejk4Spenge
+arfekz4Eberbach
+avrefs4Odenthal
+am5epq4Füssen
+apyelq4Marbach am Neckar
+b1jejj4Hude
+azaefw4Bad Bentheim
+aw8eda4Niederkrüchten
+aueevj4Schwarzenberg
+b19eyw4Angermünde
+atseod4Bad Neustadt an der Saale
+avlef94Bilderstöckchen
+asfekb4Ober-Ramstadt
+arweji4Bürstadt
+ax1egb4Bochum-Werne
+axxeoq4Clausthal-Zellerfeld
+b4oeum4Ribnitz-Damgarten
+awwedf4Straelen
+ar7erk4Altdorf bei Nürnberg
+b1del24Oyten
+arpemz4Lauda-Königshofen
+atsejm4Neu-Anspach
+assen54Karlstadt
+axjem14Beverungen
+axwehi4Drensteinfurt
+avhefd4Deutz
+apxelk4Freiberg am Neckar
+awpeve4Wurzen
+aveegk4Much
+b2xent4Alsterdorf
+ax5eh64Wickede
+aqdejc4Eggenstein-Leopoldshafen
+avhejf4Bad Laasphe
+axueh64Ascheberg
+axueki4Bad Lippspringe
+asmekl4Dieburg
+avheff4Humboldtkolonie
+aqcel74Brackenheim
+aqwemw4Künzelsau
+ankek03Trossingen
+ax2f0o3Weißwasser
+aqgetp3Regenstauf
+azbemo3Gehrden
+b2zenv3Ohlsdorf
+auzeig3Burbach
+azwex53Tiergarten
+avrem43Homberg
+aqzek03Walldorf
+avlen83Bebra
+b2nep43Schwarzenbek
+atteqw3Neustadt bei Coburg
+aw1els3Fritzlar
+b16ex13Zehdenick
+ap7ev93Landau an der Isar
+aplesp3Neustadt an der Donau
+b1yeik3Wiefelstede
+b16eli3Langwedel
+ao5ejt3Oberndorf
+ayaeyl3Lubin
+aodeq53Stadtbergen
+b3mey13Anklam
+aphej63Gernsbach
+aogewz3Pocking
+apbem63Plochingen
+aw7ejp3Winterberg
+anzesg3Ismaning
+ar0eft3Spiesen-Elversberg
+awqeuo3Taucha
+ar0efl3Quierschied
+axqedh3Kalkar
+atcej33Niedernhausen
+auoem43Lauterbach
+aoheme3Münsingen
+am4eod3Immenstadt im Allgäu
+amhenw3Isny
+aqjek93Kraichtal
+apuel83Markgröningen
+az3eip3Bissendorf
+arfek23Schriesheim
+anfeh23Breisach am Rhein
+avcedz3Niederzier
+ayment3Bad Salzdetfurth
+ar2ek23Sandhausen
+ar7ekg3Neckargemünd
+aq2eml3Murrhardt
+an3eni3Bad Wurzach
+as7es23Pegnitz
+ayfeic3Sassenberg
+ar8ejp3Brühl^Ludwigshafen am Rhein
+ar8efw3Ottweiler
+azmen53Sahlkamp
+apsej53Malsch
+aujekw3Grünberg
+av4ei83Neunkirchen^Siegen
+azaem93Barsinghausen
+atqeiz3Bad Camberg
+atbejp3Schwalbach am Taunus
+b1qeka3Ritterhude
+ar8ek03Eppelheim
+aoqeo43Langenau
+aroeio3Grünstadt
+audee03Schleiden
+b2pek23Schiffdorf
+az7eml3Wennigsen
+anhep53Mindelheim
+aoiemi3Altes Lager
+apaemn3Uhingen
+andepg3Bad Wörishofen
+av6edn3Langerwehe
+asoekn3Münster^Darmstadt
+azien33Oststadt
+areejx3Edingen-Neckarhausen
+aw1emj3Melsungen
+axbenk3Bovenden
+ap4esq3Mainburg
+az7epb3Prinzenpark
+az4egh3Neuenkirchen
+atoem13Bad Soden-Salmünster
+b3qela3Brunsbüttel
+anhet93Grafing bei München
+b2tehy3Jever
+b3weq73Travemünde
+araeqm3Stein
+azaeil3Belm
+az6en43Pattensen
+asjekj3Groß-Zimmern
+as3eq13Höchstadt an der Aisch
+at2ejp3Kelsterbach
+azgex93Mahlow
+avmedf3Linnich
+awfemh3Lohfelden
+au8eiy3Weilburg
+ay3el93Steinheim
+avfejp3Biedenkopf
+az8ek33Hüllhorst
+am3ehc3Grenzach-Wyhlen
+avtexm3Wilsdruff
+aujeji3Aßlar
+aryekz3Erbach
+aupeta3Zeulenroda
+avwegx3Marienheide
+awreop3Leinefelde-Worbis
+axfeem3Hünxe
+atqeqo3Rödental
+b31enb3Rellingen
+b12eix3Großenkneten
+axkef33Schermbeck
+avfew83Frankenberg^Chemnitz
+b39eoj3Bargteheide
+b2sen93Blankenese
+anpej63Sankt Georgen im Schwarzwald
+b36epx3Ratzeburg
+asxejh3Raunheim
+ar3eew3Saarwellingen
+b0peno3Bergen
+az8ei03Lotte
+azeen43Döhren
+at0ep83Haßfurt
+aveeub3Schmölln
+auceki3Lich
+atuejq3Usingen
+anjehw3Denzlingen
+b1deja3Hatten
+ao3ets3Dorfen
+b1nett3Pritzwalk
+ar6er53Feucht
+b0vemx3Bad Fallingbostel
+b56exb3Bergen auf Rügen
+azbejl3Preußisch Oldendorf
+b2uenp3Hoheluft-West
+azlets3Genthin
+az0ei63Hagen^Osnabrück
+avwey33Mickten
+axreqo3Thale
+ao7eo83Weißenhorn
+ataejb3Eppstein
+asxej03Kastel
+b2zenu3Fuhlsbüttel
+asmejo3Büttelborn
+ao9enh3Erbach^Ulm
+ay0ehr3Sendenhorst
+b1zen03Tostedt
+b2beh03Mittegroßefehn
+aruemu3Tauberbischofsheim
+aygewc3Jüterbog
+aw8en03Hessisch Lichtenau
+awlelh3Wolfhagen
+ayueqh3Schöningen
+an5elq3Pfullendorf
+aueejd3Solms
+anuepw3Schwabmünchen
+ao4eo03Vöhringen
+asxell3Hösbach
+b58er33Fehmarn
+amieml3Meckenbeuren
+b3seng3Bad Bramstedt
+ayaeop3Langelsheim
+aztexe3Alt-Treptow
+b2eehi3Wiesmoor
+argefk3Tholey
+azhej43Bohmte
+amseqr3Peißenberg
+aywen63Nordstemmen
+apzeqb3Treuchtlingen
+ao5elb3Burladingen
+at6ekv3Großauheim
+apter43Eichstätt
+ar5ejp3Ketsch
+ax7egx3Scharnhorst-Ost
+ap2eoa3Herbrechtingen
+b1gesy3Perleberg
+b0iehk3Löningen
+azdemx3Wettbergen
+b36en03Tornesch
+b0neyz3Bad Freienwalde
+ay5eff3Velen
+aqner33Hilpoltstein
+b4geoz3Plön
+awiety3Markranstädt
+ambehy3Wehr
+auvefr3Kessenich
+azqexk3Niederschöneweide
+az0eon3Lengede
+anoerr3Gräfelfing
+avxeih3Kirchhundem
+aziewq3Stahnsdorf
+aqkefk3Kleinblittersdorf
+aufedc3Monschau
+avoen13Rotenburg an der Fulda
+azweyb3Petershagen^Marzahn
+azfen13Ricklingen
+astee53Bitburg
+axaee43Alpen
+b1pemc3Scheeßel
+awkeee3Oppum
+anzev83Altötting
+aspejd3Trebur
+aqqek73Östringen
+apvele3Asperg
+azlemu3Stöcken
+aohevg3Eggenfelden
+avjefi3Buchheim
+b0cenj3Winsen^Hannover
+b0cekh3Sulingen
+aopem43Bad Urach
+aneejp3Bad Dürrheim
+ao3eqi3Mering
+awvefv3Dahlhausen
+az5epm3Cremlingen
+ao0eos3Krumbach
+ao6esa3Eching
+axieoq3Herzberg am Harz
+aocejz3Sulz am Neckar
+arxejt3Lorsch
+aq9etl3Lappersdorf
+azyewu3Siemensstadt
+aqkejz3Ubstadt-Weiher
+b0bei33Quakenbrück
+azhen73Kleefeld
+ankese3Neubiberg
+b2renr3Neustadt
+au1ett3Oelsnitz
+awgemq3Kaufungen
+b07exi3Buch
+b45ey93Wolgast
+atceky3Erlensee
+ateel43Langenselbold
+auwefn3Endenich
+b0oek03Twistringen
+b0aeil3Dinklage
+aq3etw3Neutraubling
+at4ej13Bierstadt
+b22els3Zeven
+awuenk3Friedland
+apqeor3Bopfingen
+aztewy3Halensee
+awgehm3Neuenrade
+az7epa3Am Hagenring
+aq4en53Gaildorf
+apmesx3Abensberg
+b0begt3Haselünne
+apyetg3Bad Abbach
+azcehm3Mettingen
+ap5exv3Hauzenberg
+ap9em63Wernau
+anyerb3Maisach
+ax2ehv3Wickede^Hamm
+b6jej23Westerland
+b3rew73Demmin
+auzeux3Mülsen
+amkem33Markdorf
+av1eju3Gladenbach
+avfevl3Burgstädt
+az4ew13Beelitz
+b1pehj3Barßel
+anees83Oberhaching
+ax9egi3Mengede
+anjeka3Spaichingen
+atmelu3Wächtersbach
+arqeph3Neustadt an der Aisch
+amteqa3Schongau
+ax4ek63Bad Wünnenberg
+atpeku3Altenstadt
+b0hepu3Wittingen
+arjerr3Hersbruck
+apievs3Plattling
+arcej83Mutterstadt
+anhety3Wasserburg am Inn
+b37em23Drochtersen
+b2teo93Barsbüttel
+aqreji3Philippsburg
+b2heme3Harsefeld
+au4ehq3Montabaur
+apweke3Niefern-Öschelbronn
+az1eno3Harsum
+avqehl3Drolshagen
+aq1ewh3Regen
+at3elg3Mömbris
+auaek33Langgöns
+awlehu3Balve
+b13eib3Garrel
+auxeva3Oelsnitz^Chemnitz
+avtels3Borken^Kassel
+aqkeoq3Feuchtwangen
+aqbeoo3Dinkelsbühl
+arrek13Hemsbach
+az6eoc3Ilsede
+arger83Röthenbach an der Pegnitz
+b1jelf3Ottersberg
+asiekc3Roßdorf
+aqvejy3Sankt Leon-Rot
+awqeml3Fuldatal
+ay5eu03Roßlau
+azhemy3Linden-Mitte
+aqmem83Bretzfeld
+azgemv3Badenstedt
+auqepm3Zella-Mehlis
+b2zero3Weststadt
+ameelh3Altstadt
+anueso3Kirchheim bei München
+axnegi3Olfen
+aviefj3Höhenberg
+au5eic3Hadamar
+apwelc3Tamm
+b2fer33Hagenow
+azgenb3Kirchrode
+b3fem63Glückstadt
+b2neyv3Pasewalk
+arqem13Walldürn
+b24ery3Ludwigslust
+amseqd3Peiting
+b2meoh3Wentorf bei Hamburg
+aqoetg3Burglengenfeld
+b42epv3Scharbeutz
+ap2enu3Gerstetten
+asvej93Bischofsheim
+awzegx3Berghofen
+aqseem3Überherrn
+asmek43Kranichstein
+ayeegm3Havixbeck
+arieoy3Bad Windsheim
+an4eir3Titisee-Neustadt
+azjexi3Schönefeld
+b2pemw3Jork
+at8enh3Hammelburg
+ayueuz3Bad Belzig
+ao2ehp3Ettenheim
+angept3Buchloe
+autes73Pößneck
+amger43Murnau am Staffelsee
+amlekk3Rielasingen-Worblingen
+asuei53Geisenheim
+azeex93Blankenfelde
+azrey13Schöneiche
+aueee83Kall
+aojevy3Pfarrkirchen
+anpehp3Teningen
+aq4ele3Besigheim
+apaew63Osterhofen
+azxero3Gardelegen
+azjexp3Bohnsdorf
+b4yeo03Kronshagen
+aqjelt3Weinsberg
+auseur3Wilkau-Haßlau
+awzego3Hombruch
+ax2eni3Rosdorf
+b29epc3Lauenburg
+avrezi3Neustadt in Sachsen
+azhehg3Recke
+aohen63Blaubeuren
+axfep33Bad Lauterberg im Harz
+azdepn3Lehre
+awoejc3Bestwig
+ap4ekq3Gärtringen
+awcegx3Schalksmühle
+atqek53Rosbach vor der Höhe
+azmey73Erkner
+aptemh3Rudersberg
+arpekj3Wald-Michelbach
+auzewc3Zschopau
+b2pene3Finkenwerder
+ayeeg93Billerbeck
+aqlejl3Graben-Neudorf
+avhefk3Ostheim
+b2eei53Zetel
+amteh03Neuenburg am Rhein
+anfeuw3Trostberg an der Alz
+apxeiz3Durmersheim
+avbefl3Zündorf
+axaeip3Bad Sassendorf
+azmewn3Nikolassee
+anterg3Eichenau
+au3ept3Hildburghausen
+azsewv3Grunewald
+avbehh3Morsbach
+ap4el13Holzgerlingen
+ardek33Dossenheim
+aqhejd3Linkenheim-Hochstetten
+b68em23Harrislee
+antesu3Poing
+am8enh3Lindenberg
+ayoeje3Werther
+ar3erf3Burgthann
+auaeld3Schotten
+angehv3Gundelfingen
+b4bet23Bad Doberan
+ax2eil3Möhnesee
+atfesr3Münchberg
+ayveic3Bad Iburg
+aunevl3Zwönitz
+arjejw3Heddesheim
+axbeyx3Großräschen
+awietj3Bad Dürrenberg
+aoxeoz3Lauingen
+aucejb3Braunfels
+aseeqj3Hirschaid
+b0dewm3Velten
+aryeny3Ochsenfurt
+avneco3Gangelt
+av5eeg3Nörvenich
+arfejx3Ladenburg
+azceg23Schüttorf
+ap8els3Neuhausen auf den Fildern
+aveepc3Waltershausen
+ar1efq3Friedrichsthal
+aoyett3Ergolding
+avlet23Eisenberg
+au5emq3Neuhof
+apkemx3Lorch
+aybepc3Vienenburg
+aoleuc3Vilsbiburg
+aqneus3Roding
+azcehw3Westerkappeln
+amretn3Raubling
+atiet63Schwarzenbach an der Saale
+at1emz3Gemünden am Main
+aq1els3Steinheim an der Murr
+ardefm3Marpingen
+anretu3Altdorf
+amresv3Miesbach
+b2sent3St. Georg
+atbel33Rodenbach
+ay7esp3Calbe
+avfeff3Poll
+apsemr3Welzheim
+atrema3Steinau an der Straße
+ax1ejg3Rüthen
+azsexf3Plänterwald
+ao1es53Oberschleißheim
+aycelp3Lügde
+axwemx3Dassel
+avbex03Brand-Erbisdorf
+b04eg73Geeste
+axeekq3Lichtenau
+aozejw3Altensteig
+b0reio3Emstek
+apcerx3Manching
+axzedy3Isselburg
+aogei93Gengenbach
+axpeum3Gräfenhainichen
+aw2em63Felsberg
+axtef13Raesfeld
+aoveq53Meitingen
+avlefe3Riehl
+arxeke3Fürth^Darmstadt
+ayheo53Bockenem
+ax5egh3Kirchlinde
+aziemu3Ahlem
+amoelt3Salem
+auqex23Olbernhau
+ao6eqh3Kissing
+asdeft3Morbach
+avaewb3Flöha
+anuekx3Meßstetten
+auvevi3Stollberg
+ataeif3Bad Schwalbach
+awhf163Niesky
+ar6eob3Rothenburg ob der Tauber
+ay3env3Bad Gandersheim
+b05ex03Waidmannslust
+apheip3Sinzheim
+b2teng3Groß Flottbek
+b2aeo33Stelle
+ap1ety3Essenbach
+aqbelf3Lauffen am Neckar
+axvew03Jessen
+ap9en93Donzdorf
+b2aepu3Boizenburg
+aqiel63Schwaigern
+auaemy3Eichenzell
+anket93Ebersberg
+axlewq3Herzberg
+az4ei43Hasbergen
+awkeu83Kleinzschocher
+ashemo3Marktheidenfeld
+antevd3Burgkirchen an der Alz
+b3aez03Ueckermünde
+avgefp3Rath
+ap7ei23Rheinau
+b1uehp3Apen
+azwepj2Sassenburg
+apreir2Rheinau^Karlsruhe
+b3mer32Grevesmühlen
+ap0esb2Wolnzach
+aveexz2Dippoldiswalde
+b30eo02Wellingsbüttel
+amyeub2Prien am Chiemsee
+azweft2Wietmarschen
+azrelk2Rehburg-Loccum
+ax4ex72Bad Liebenwerda
+av0ev32Lichtenstein
+ar3efl2Merchweiler
+az5esb2Wolmirstedt
+anvesz2Markt Schwaben
+aopemx2Laichingen
+avney42Bannewitz
+ax9ej52Anröchte
+aplerl2Gaimersheim
+anges02Grünwald
+aodekg2Haigerloch
+atxei92Diez
+b4hepc2Malente
+ar0ek62Nußloch
+b17emm2Visselhövede
+ar6ej22Böhl-Iggelheim
+b5gexw2Sassnitz
+apdexs2Waldkirchen
+b31erl2Lankow
+aylelq2Aerzen
+araejb2Limburgerhof
+av8egs2Ruppichteroth
+azbew72Michendorf
+apsel72Schwieberdingen
+aukekj2Reiskirchen
+azuefd2Neuenhaus
+autee02Nideggen
+aptem32Leutenbach
+aopelq2Eningen unter Achalm
+at5eis2Klarenthal
+b1meh62Ostrhauderfehn
+arrefu2Nohfelden
+azhen22Mitte^Hannover
+as7ejl2Gernsheim
+aqoetl2Maxhütte-Haidhof
+b4bew82Grimmen
+azhemv2Davenstedt
+b2zeyx2Torgelow
+aykehs2Ostbevern
+at0eis2Schierstein
+at4ejj2Kriftel
+arhepz2Langenzenn
+at6eqk2Bad Staffelstein
+azeemz2Oberricklingen
+aprejz2Birkenfeld
+b2hehr2Friedeburg
+aynemn2Salzhemmendorf
+avlef72Ossendorf
+aqjelc2Leingarten
+aw1eze2Bischofswerda
+b47ent2Brachenfeld-Ruthenberg
+arsek92Mörlenbach
+awuenl2Gemeinde Friedland
+av3ehv2Betzdorf
+avheva2Penig
+b4bett2Dierkow-Neu
+avaetj2Debschwitz
+aqbekg2Oberderdingen
+annerq2Planegg
+anvesc2Unterföhring
+asreji2Nauheim
+amwejp2Blumberg
+b12elw2Kirchlinteln
+ay1ey32Luckau
+apoem02Korb
+aw5exp2Weinböhla
+ammeke2Gottmadingen
+atzegu2Mülheim-Kärlich
+aumevd2Lößnitz
+arjeiq2Herxheim am Berg
+ax1egy2Schüren
+apteld2Möglingen
+an3esw2Feldkirchen-Westerham
+anremc2Riedlingen
+b03ew32Brieselang
+araet12Kümmersbruck
+apaelw2Denkendorf
+avmef32Mengenich
+aqweg32Kirkel
+aq6ews2Zwiesel
+aroek72Birkenau
+at0etc2Wunsiedel
+asfeng2Veitshöchheim
+b12eug2Kyritz
+b07enp2Hambühren
+apvev92Bogen
+auremk2Schlitz
+azeem22Bad Nenndorf
+axqegw2Nordkirchen
+axrezl2Kolkwitz
+aplekv2Rutesheim
+b2eeoc2Kirchwerder
+ascel02Höchst im Odenwald
+anhelx2Mengen
+aueekz2Laubach
+assejh2Königstädten
+avvef22Worringen
+ap6el62Schönaich
+amyekd2Engen
+ap2ekb2Wildberg
+atjelz2Bad Orb
+ayuein2Hilter
+atdejt2Steinbach am Taunus
+ap8en42Süßen
+apjenl2Heubach
+areeq52Cadolzburg
+aulek62Wieseck
+arpekx2Oberzent
+axfexo2Doberlug-Kirchhain
+avseu62Meuselwitz
+azdeov2Wendeburg
+b4wemv2Büdelsdorf
+aupek62Lollar
+axfed82Weeze
+amcehi2Steinen
+azmewk2Wannsee
+az7eld2Obernkirchen
+arrej82Bobenheim-Roxheim
+azxeub2Premnitz
+az5ejk2Rödinghausen
+ar5eju2Oftersheim
+aw6eyf2Ottendorf-Okrilla
+awked82Kaldenkirchen
+azfexu2Zeuthen
+an7ems2Aulendorf
+atletf2Rehau
+ar8eq92Roßtal
+asueo22Werneck
+an7equ2Dießen am Ammersee
+asweli2Goldbach
+ap2el62Weil im Schönbuch
+amtevy2Ainring
+aroeif2Eisenberg^Ludwigshafen am Rhein
+aobepy2Diedorf
+ancer22Herrsching am Ammersee
+ao3ew62Simbach am Inn
+azgemz2Linden-Süd
+amseod2Altusried
+azwehc2Fürstenau
+b4teq92Oldenburg in Holstein
+asuei02Rüdesheim am Rhein
+azyeta2Tangermünde
+az0eni2Giesen
+aq1ejx2Königsbach-Stein
+apfelo2Heumaden
+ay7ek92Augustdorf
+avuey32Friedrichstadt
+b04ex62Rosenthal
+b4aens2Tungendorf
+au1ein2Runkel
+b20ep02Adendorf
+axvez42Vetschau
+b33eo52Bergstedt
+anleq82Kaufering
+az6eny2Hohenhameln
+azmen32Vahrenheide
+aylegr2Altenberge
+au3ehb2Höhr-Grenzhausen
+b21ept2Bleckede
+aw4etm2Hohenmölsen
+ap8es92Geisenfeld
+ax3egi2Marten
+b54eo52Altenholz
+atuehf2Bad Ems
+ar1een2Wallerfangen
+an9ei32Kirchzarten
+awmev12Brandis
+ascelg2Erlenbach am Main
+ar6eeu2Nalbach
+awoequ2Bad Frankenhausen
+ax9elo2Borgentreich
+b0telo2Dörverden
+awyexk2Elsterwerda
+as6el12Bad König
+b15er02Lüchow
+b5uenl2Kappeln
+az4ep42Rothenburg
+anheit2Furtwangen
+astek22Egelsbach
+b2xenq2Groß Borstel
+axaegr2Brechten
+ap2emi2Weilheim an der Teck
+anyehm2Herbolzheim
+azkega2Emsbüren
+aowell2Pliezhausen
+aphek92Bad Liebenzell
+as2elr2Miltenberg
+au0eki2Wölfersheim
+azfeiv2Ostercappeln
+asieof2Volkach
+aysen22Elze
+ay9eht2Everswinkel
+aojeox2Burgau
+apfejr2Bad Wildbad
+apkemo2Plüderhausen
+aq9ejp2Weingarten^Karlsruhe
+az7ep72Petritor - Ost
+b08efn2Twist
+amxetv2Stephanskirchen
+b3veod2Wahlstedt
+az2ehp2Tecklenburg
+az6eyp2Storkow
+b3deuy2Teterow
+au8eud2Falkenstein
+b3fen52Barmstedt
+an3erc2Tutzing
+avlewg2Hainichen
+aukeja2Ehringshausen
+b2bel12Gnarrenburg
+ap8em12Köngen
+atkesk2Helmbrechts
+ayieoz2Liebenburg
+aqzevo2Furth im Wald
+aneesk2Höhenkirchen-Siegertsbrunn
+ayoegs2Nordwalde
+ay4elk2Schieder-Schwalenberg
+amges52Lenggries
+b2uen82Sülldorf
+aqvejj2Oberhausen-Rheinhausen
+b1uekt2Worpswede
+artefd2Nonnweiler
+b0pevg2Fehrbellin
+askeu92Tirschenreuth
+aumeus2Kirchberg
+ao2euy2Töging am Inn
+b03eit2Steinfeld
+atqejt2Wehrheim
+ar2epz2Heilsbronn
+asaeng2Höchberg
+b2mei92Sande
+av5ehx2Kirchen
+aqhejp2Karlsdorf-Neuthard
+ao7eks2Bisingen
+aqrelx2Neuenstadt am Kocher
+b1weji2Elsfleth
+b51eqi2Heiligenhafen
+avvecn2Waldfeucht
+awdeip2Eslohe
+as6ejw2Alsbach-Hähnlein
+axqeyr2Kalawa
+b50evc2Barth
+apselz2Schwaikheim
+arjek22Hirschberg an der Bergstraße
+ap8ekq2Aidlingen
+alpeok2Oberstdorf
+aotely2Dettingen an der Erms
+awieu82Großzschocher
+ayseis2Dissen
+aocerm2Markt Indersdorf
+b0tehb2Werlte
+ay1etg2Aken
+aq6et82Nittendorf
+aweegr2Breckerfeld
+aqoef02Großrosseln
+ar7ejw2Plankstadt
+aq7etn2Reinhausen
+azkepu2Westhagen
+az2ewq2Trebbin
+aueeu62Treuen
+aybegy2Roxel
+aojeo42Nersingen
+aseeem2Ehrang
+anjet12Kirchseeon
+b0sej32Visbek
+atwel62Ortenberg
+ayqeig2Bad Laer
+b07ex12Glienicke
+axxekl2Schlangen
+az9exa2Rangsdorf
+atweum2Klingenthal
+auuepd2Steinbach-Hallenberg
+b40epy2Timmendorfer Strand
+auxeec2Vettweiß
+av9elc2Neustadt (Hessen)
+axwete2Osternienburger Land
+avmezo2Sebnitz
+b1ievu2Rheinsberg
+b0nejf2Goldenstedt
+anwehl2Kenzingen
+as1esb2Auerbach^Erlangen
+as6ejy2Alsbach
+aouehx2Willstätt
+apeekx2Magstadt
+amfeon2Waltenhofen
+awseua2Breitenfeld
+b2qenw2Rothenburgsort
+atnejh2Schmitten
+as3ekk2Reichelsheim
+anqehe2Endingen
+aw6em12Gudensberg
+aojelq2Unterhausen
+aw2ev42Bad Lausick
+ayaef32Südlohn
+amxevm2Teisendorf
+awqes82Querfurt
+ap9eny2Steinheim am Albuch
+b33eol2Großhansdorf
+avvew62Waldheim
+aspeqg2Memmelsdorf
+aqweka2Dielheim
+axbeuy2Bad Düben
+ar9eh12Landstuhl
+ayaen82Delligsen
+auiest2Schleiz
+au0eh62Vallendar
+aubeg92Bad Breisig
+aowepo2Wertingen
+as1eji2Biblis
+avpf0j2Ebersbach
+anjenn2Ochsenhausen
+azoey12Rahnsdorf
+b2ceia2Bockhorn
+az6ep32Weinberg
+awfenp2Bad Sooden-Allendorf
+auueuw2Reinsdorf
+awaeu92Zwenkau
+atsekn2Florstadt
+ataejh2Kelkheim-Mitte
+aqmemf2Pfedelbach
+apqex82Grafenau
+aveek82Wetter^Siegen
+asgeld2Obernburg am Main
+ax5eh32Asseln
+avdefo2Eil
+at9ejp2Sulzbach^Frankfurt am Main
+au2eml2Flieden
+aqqelm2Kochendorf
+aozem02Frickenhausen
+axfel42Willebadessen
+b35elf2Hemmoor
+atxeg82Mendig
+awwegx2Holzen
+b01ey52Altlandsberg
+ap4eld2Waldenbuch
+ayvei62Lienen
+anpeuy2Garching an der Alz
+asoel12Schaafheim
+arneg52Freisen
+au3eeh2Blankenheim
+aujemi2Großenlüder
+asbegq2Kirn
+as2ej42Osthofen
+ayqej22Borgholzhausen
+awgeuz2Naunhof
+b67ekj2Niebüll
+ao0ev92Neuötting
+anbelb2Meßkirch
+auzejm2Bad Endbach
+b46enn2Faldera
+az6exm2Mittenwalde
+asgelg2Elsenfeld
+apjek02Schömberg
+avfefd2Bayenthal
+aykel02Dörentrup
+au3eja2Weilmünster
+b1gepe2Bad Bevensen
+aqfers2Berching
+ayzeo22Schellerten
+aobetp2Taufkirchen^Munich
+ar4er82Schwarzenbruck
+ayqevr2Treuenbrietzen
+aqcevt2Viechtach
+b41epd2Ahrensbök
+b0reo12Hermannsburg
+aq9esq2Hemau
+avvenm2Sontra
+axhenb2Hardegsen
+axjedf2Uedem
+amreng2Kißlegg
+at8ejl2Liederbach
+assell2Haibach
+asyeip2Budenheim
+apmemm2Urbach
+anhesi2Hohenbrunn
+anies02Pullach im Isartal
+au8edv2Hellenthal
+ankesu2Zorneding
+ax0egw2Benninghofen
+aqoerh2Freystadt
+av2ehh2Wissen
+arvekc2Rimbach
+av1eti2Weida
+atgeez2Daun
+am5eie2Laufenburg
+axfenm2Nörten-Hardenberg
+asneit2Nieder-Olm
+aonenm2Dornstadt
+aodeon2Ichenhausen
+ay5eul2Coswig^Halle (Saale)
+aqoej02Bellheim
+awneut2Borsdorf
+aspeq82Hallstadt
+aqneu32Nittenau
+ayxezl2Beeskow
+avpedu2Titz
+az1ep82Stöckheim
+azkevi2Groß Kreutz
+b4ietk2Warnemünde
+attesi2Naila
+ap9eqc2Rain
+aolewn2Bad Griesbach
+b1ieqt2Dannenberg
+aswel72Kleinostheim
+asuenp2Arnstein
+azjemy2Herrenhausen
+aolela2Gomaringen
+aqceis2Kandel
+asuel92Mainaschaff
+apieo32Oberkochen
+auueft2Friesdorf
+ayzeof2Söhlde
+az5ep72Wilhelmitor - Süd
+auqek92Staufenberg
+arfer42Schwaig
+b3jep52Reinfeld
+azhegr2Spelle
+azreor2Meinersen
+ancemu2Bad Schussenried
+ar0em02Möckmühl
+b2zero2Paulsstadt
+aq4elt2Großbottwar
+aoselc2Kusterdingen
+atferc2Küps
+az5enp2Algermissen
+aw8ek72Medebach
+aysefq2Heek
+apgeop2Neresheim
+arfeqo2Wetzendorf
+ampeke2Hilzingen
+aw1evk2Colditz
+axbepc2Bad Sachsa
+arteqx2Neunkirchen am Brand
+avlelw2Frielendorf
+aroeri2Schnaittach
+aucej12Selters
+amdeh12Efringen-Kirchen
+amuev42Siegsdorf
+at1eon2Schonungen
+b09end2Wietze
+aonejm2Dornstetten
+aqaelp2Ilsfeld
+b0gez92Wriezen
+axtej42Langenberg
+b3aevh2Malchin
+apcekf2Althengstett
+b0gei22Essen^Oldenburg
+auped82Roetgen
+amnesw2Hausham
+aqtek92Mühlhausen^Heidelberg
+awuefo2Überruhr-Holthausen
+ar3euf2Neunburg vorm Wald
+ax0egl2Eichlinghofen
+ax0egn2Barop
+ayqeg32Schöppingen
+b3teub2Laage
+axzef92Heiden
+apcel92Rohr
+b3keta2Bützow
+ap9eir2Bühlertal
+auheuc2Lengenfeld
+aq1em42Aspach
+b03ex52Wilhelmsruh
+aqcetw2Wenzenbach
+an6eom2Ottobeuren
+aw4ey02Moritzburg
+arceh02Ramstein-Miesenbach
+ao9esn2Hallbergmoos
+amjeha2Kandern
+axoer72Ballenstedt
+b51eoc2Heikendorf
+aqter82Allersberg
+apbema2Reichenbach an der Fils
+aq7elw2Oberstenfeld
+amteol2Dietmannsried
+ap9eie2Zell
+amlelp1Uhldingen-Mühlhofen
+aryeia1Kirchheimbolanden
+alsera1Mittenwald
+atleoc1Münnerstadt
+avueuw1Frohburg
+asuegw1Simmern
+at2eoa1Niederwerrn
+au2eib1Elz
+b2senp1Sternschanze
+at6eiy1Sonnenberg
+az9emg1Egestorf
+azzei31Bersenbrück
+aovemc1Lenningen
+an0ej61Löffingen
+asgeqh1Strullendorf
+b3ven01Kellinghusen
+aqjej11Rülzheim
+auyevf1Lugau
+aweef31Ludenberg
+au9eef1Nettersheim
+aysemj1Coppenbrügge
+az1egc1Wettringen
+atnenr1Burkardroth
+am6epb1Pfronten
+aoveot1Gundelfingen^Ulm
+au2elk1Gedern
+ax4eym1Schipkau
+auxel01Homberg^Siegen
+b2qeo91Oststeinbek
+ax1eg61Kornharpen
+azgene1Anderten
+b4feqg1Grömitz
+apkemc1Winterbach
+aqwepy1Neuendettelsau
+am8emo1Kressbronn am Bodensee
+axbews1Falkenberg
+at2ej61Nordenstadt
+av7epm1Georgenthal
+awtedm1Wachtendonk
+awaey51Radeburg
+ao8ehy1Hohberg
+arcejl1Altrip
+aveesy1Hermsdorf^Gera
+ar6egn1Bruchmühlbach-Miesau
+aw9el61Waldeck
+asoesd1Neunkirchen am Main
+appejw1Neuenbürg
+b01exc1Heinersdorf
+ap9en21Salach
+b07ey51Werneuchen
+awtem41Calden
+aqsep61Herrieden
+an5ejl1Hüfingen
+aveerc1Bad Berka
+azzevz1Wustermark
+asjej61Nierstein
+b49el71Meldorf
+aosex01Fürstenzell
+asieno1Rimpar
+ay5ev71Friedrichstadt^Potsdam
+appekt1Weissach
+b0uei11Molbergen
+b4ienv1Bordesholm
+avyelz1Wabern
+apaetf1Rottenburg an der Laaber
+b1qeky1Grasberg
+ambew41Berchtesgaden
+avaefr1Wahn-Heide
+b2xeox1Trittau
+avneix1Erndtebrück
+av8edo1Inden
+avsf021Sohland
+aprel31Hemmingen^Stuttgart
+asheik1Wörrstadt
+arfejt1Ilvesheim
+atieei1Gerolstein
+astel71Stockstadt am Main
+az3ep91Heidberg
+aw6ehi1Herscheid
+aopeq51Langweid
+ap6eku1Ehningen
+aseeer1Schweich
+arkefu1Namborn
+aqeei81Bad Bergzabern
+azjepu1Detmerode
+au2egp1Weißenthurm
+aqseh81Rodalben
+auserb1Bad Blankenburg
+avbelz1Neukirchen
+at3eoe1Dittelbrunn
+b3eejx1Nordholz
+av1en81Eiterfeld
+b4seoh1Raisdorf
+aoxev31Reisbach
+aw4eu41Groitzsch
+aqweew1Bous
+azdegf1Salzbergen
+azmeyd1Grünheide
+b65eky1Leck
+anmek61Aldingen
+avuewy1Nossen
+b1qeg71Bunde^Oldenburg
+azqey71Woltersdorf
+axkeo21Katlenburg-Lindau
+ax4egx1Wambel
+audeuh1Rodewisch
+argeni1Weikersheim
+avvewm1Roßwein
+aqdels1Untergruppenbach
+b0kew71Kremmen
+aphew91Hengersberg
+aqwelg1Gundelsheim
+arueua1Vohenstrauß
+auiejz1Heuchelheim
+aqkeju1Forst^Karlsruhe
+ambew21Bischofswiesen
+apneix1Kuppenheim
+anmero1Krailling
+apkejg1Bad Herrenalb
+av2evr1Neukirchen^Chemnitz
+axmenf1Moringen
+am8emi1Langenargen
+artemb1Hardheim
+azkemz1Hainholz
+b18ei31Bösel
+aumej21Greifenstein
+asweu61Waldsassen
+azreoc1Uetze
+aznemo1Garbsen-Mitte
+aqeeqi1Pleinfeld
+ap9etw1Ergoldsbach
+aq8el91Bönnigheim
+az9ep91Siegfriedviertel
+azwel71Stolzenau
+asdetq1Berg
+aqmevq1Kötzting
+anlerv1Neuried
+an3eu61Bad Endorf
+aq6ekc1Knittlingen
+b4fesm1Ostseebad Kühlungsborn
+azgexs1Schulzendorf
+azeemx1Mühlenberg
+aqfeld1Nordheim
+azyewa1Dallgow-Döberitz
+arler01Heroldsberg
+av5es71Kahla
+apeeo31Königsbronn
+ambej31Lauchringen
+aqvek61Rauenberg
+aqqetl1Teublitz
+aween61Großalmerode
+ar6evb1Waldmünchen
+b2jeui1Malchow
+apuens1Abtsgmünd
+azhen11Calenberger Neustadt
+am7eil1Albbruck
+aveedg1Aldenhoven
+ay1eno1Kreiensen
+aqzerk1Postbauer-Heng
+avaepd1Friedrichroda
+aypeo81Holle
+awvemc1Immenhausen
+apnetq1Schierling
+amvemt1Baienfurt
+azneqj1Oebisfelde
+atzeir1Villmar
+au6ehh1Ransbach-Baumbach
+arbeje1Neuhofen
+asieim1Ober-Saulheim
+as6ekd1Lützelbach
+aovewq1Ortenburg
+aphena1Waldstetten
+aqpei61Annweiler am Trifels
+aw3eyy1Großröhrsdorf
+atren71Bad Brückenau
+aw6eyx1Pulsnitz
+b0yeo91Faßberg
+ayseip1Bad Rothenfelde
+ap6erv1Reichertshofen
+assek11Erzhausen
+as4ejx1Zwingenberg
+b0yemu1Bomlitz
+auyesn1Neustadt an der Orla
+b4penz1Flintbek
+aofera1Altomünster
+axwenv1Kalefeld
+b2deg01Hinte
+aqjeg01Gersheim
+asreu01Mitterteich
+amfelj1Petershausen-Ost
+arfepp1Adelsdorf
+av2ei31Herdorf
+aq9erk1Greding
+ax8eh31Kurl-Husen
+aqvejw1Sankt Leon
+b0nesn1Osterburg
+asues91Bindlach
+arcej31Dannstadt-Schauernheim
+avyew11Hartha
+azmexq1Grünau
+azveza1Müncheberg
+argems1Boxberg
+aq0eks1Illingen^Pforzheim
+ampetd1Bad Feilnbach
+at3el11Kahl am Main
+ayeew31Niedergörsdorf
+at4eky1Großkrotzenburg
+asueqn1Scheßlitz
+am4enu1Oberstaufen
+b1oesm1Karstädt
+argehy1Enkenbach-Alsenborn
+apoen01Alfdorf
+azyehv1Ankum
+avjefh1Buchforst
+auteuj1Lichtentanne
+awzegt1Wellinghofen
+aobeo81Pfaffenhofen an der Roth
+avdent1Heringen
+avaewl1Oederan
+azzejv1Wagenfeld
+aoeen11Schelklingen
+b1oejx1Lemwerder
+b0deww1Birkenwerder
+b2senc1Nienstedten
+aolehw1Schutterwald
+aphesa1Vohburg an der Donau
+b2renv1Borgfelde
+aouev81Ruhstorf
+atreu91Markneukirchen
+anteif1Elzach
+av9eke1Cölbe
+b0retk1Havelberg
+aryeqo1Baiersdorf
+auxevw1Burkhardtsdorf
+atqep31Bad Königshofen im Grabfeld
+b23enn1Jesteburg
+auregm1Asbach
+asnelf1Sulzbach am Main
+amkel71Allensbach
+azmemo1Auf der Horst
+aotejt1Pfalzgrafenweiler
+aq1ett1Obertraubling
+aqyeqs1Rednitzhembach
+anger51Seefeld
+ayxeh71Saerbeck
+aqxejt1Reilingen
+ay3ekv1Horn^Paderborn
+aobejc1Alpirsbach
+auvefx1Oberkassel
+azueg21Lohne^Osnabrück; 52.5, 7.22
+asfejm1Goddelau
+awxess1Teutschenthal
+ataer91Burgkunstadt
+aplexn1Freyung
+aw8euf1Böhlen
+auqequ1Königsee
+arqeis1Heidesheim
+aqdeiz1Jockgrim
+aozei91Renchen
+aw4evx1Leisnig
+aqrelg1Bad Wimpfen
+b33exn1Friedland^Rostock
+ax6egh1Westerfilde
+b3hekq1Otterndorf
+axwelb1Nieheim
+awtelc1Volkmarsen
+ao2erk1Bergkirchen
+b2aes71Neustadt-Glewe
+ax9egw1Derne
+arxefx1Birkenfeld^Trier
+arpekx1Beerfelden
+ayqenk1Diekholzen
+awkete1Leuna
+avaeri1Blankenhain
+b03exe1Blankenburg^Prenzlauer Berg
+am9etv1Kiefersfelden
+asqej41Bodenheim
+ao4eih1Haslach im Kinzigtal
+asceo91Dettelbach
+arhej11Maxdorf
+asoefo1Bernkastel-Kues
+amuej61Bonndorf
+aoxeie1Haslach
+apneug1Geiselhöring
+an6evx1Laufen
+ayoei81Glandorf
+avdeji1Breidenbach
+an1etk1Großkarolinenfeld
+aofep01Jettingen-Scheppach
+asaer21Ebermannstadt
+awkeh61Nachrodt-Wiblingwerde
+aodehk1Schwanau
+aquejz1Rot
+b31eh51Esens
+avtevk1Rochlitz
+awiex71Nünchritz
+an7em21Ostrach
+atceqv1Michelau
+at6erm1Mainleus
+azgewz1Großbeeren
+b0segw1Sögel
+aoleoe1Leipheim
+ayoegb1Horstmar
+am3eia1Murg
+ax4egj1Rahm
+b05ef11Emlichheim
+aq4ekg1Maulbronn
+atwekn1Reichelsheim^Offenbach
+ap2exg1Salzweg
+asjeq41Stegaurach
+apdelb1Vaihingen-Mitte
+ap1epd1Höchstädt an der Donau
+av2evb1Oberlungwitz
+as4et31Grafenwöhr
+ao1elm1Gammertingen
+ashej81Oppenheim
+awpelu1Zierenberg
+asmeor1Gerolzhofen
+amhelf1Wollmatingen
+b1mep51Bienenbüttel
+b1rewj1Fürstenberg
+aqkesk1Parsberg
+aqcema1Wüstenrot
+avdeot1Ruhla
+awpev31Machern
+aobepf1Dinkelscherben
+aphetz1Mallersdorf-Pfaffenberg
+ax7egh1Neue Kolonie Westhausen
+ayjefq1Legden
+aq4etf1Sinzing
+anuelc1Winterlingen
+auuen01Burghaun
+au9ev01Eibenstock
+apeevf1Wallersdorf
+aobewz1Bad Füssing
+b1xeor1Reppenstedt
+avaesl1Stadtroda
+b0nehv1Lastrup
+azsevp1Ketzin
+ameej91Wutöschingen
+amheoq1Durach
+awzedz1Rheurdt
+aqweil1Edenkoben
+asuepb1Knetzgau
+ax0eyi1Schwarzheide
+amteue1Bernau am Chiemsee
+an6ete1Tuntenhausen
+ao7elo1Trochtelfingen
+aokeuw1Gangkofen
+aupej51Sinn
+b0xeum1Wusterhausen
+aniepk1Türkheim
+aqyeeu1Ensdorf
+anxenz1Dietenheim
+asaejj1Biebesheim
+b47eno1Böcklersiedlung-Bugenhagen
+ap3evq1Eichendorf
+apbem31Deizisau
+azeeoz1Klein Schwülper
+awhet11Braunsbedra
+b2rej61Butjadingen
+atqegb1Polch
+aqneqm1Georgensgmünd
+arjefo1Oberthal
+atvelu1Birstein
+axfeu21Sandersdorf
+avef0s1Großschönau
+aowevm1Arnstorf
+artess1Vilseck
+aqeell1Flein
+b02eil1Holdorf
+b35eo21Lemsahl-Mellingstedt
+asseia1Gau-Algesheim
+b19ewk1Gransee
+armeof1Uffenheim
+b0gewn1Leegebruch
+axaen31Adelebsen
+aogejh1Loßburg
+antesk1Aschheim
+az0ek61Obernbeck
+apsekx1Eberdingen
+am6enj1Weiler-Simmerberg
+asyeok1Gochsheim
+ar4eke1Bammental
+ayueg11Metelen
+aqxejo1Neulußheim
+aodeu21Velden
+b35ewu1Altentreptow
+aubeqy1Neuhaus am Rennweg
+asbeh91Bad Sobernheim
+apaeog1Nattheim
+azlexy1Müggelheim
+awoerd1Artern
+avueva1Geithain
+awwepd1Bleicherode
+arderf1Leinburg
+ap7eij1Ottersweier
+azyeo71Wathlingen
+apnen81Mutlangen
+apbekr1Grafenau^Stuttgart
+amxeoy1Obergünzburg
+axbepm1Ellrich
+apcem21Altbach
+aw7f041Gesundbrunnen^Dresden
+ampev51Ruhpolding
+ammesy1Schliersee
+anseq11Untermeitingen
+aytehj1Ladbergen
+asfepu1Burgebrach
+ao5ek81Rosenfeld
+aspek11Wixhausen
+ar7etp1Schwarzenfeld
+b4hend1Nortorf
+apsekl1Wiernsheim
+awiest1Mücheln
+auteh81Altenkirchen
+aogepg1Zusmarshausen
+aplenv1Essingen
+b4vemo1Fockbek
+atteqz1Ebersdorf
+b4xeof1Schönkirchen
+aujenc1Hofbieber
+arbem61Osterburken
+aooeu21Geisenhausen
+b2jegk1Moordorf
+asmena1Zellingen
+aovem21Neuffen
+av7ei21Mudersbach
+ax8egj1Nette
+b2ietf1Lübz
+au5enj1Gersfeld
+ay9eij1Beelen
+apeell1Riedenberg
+ao4ep31Thannhausen
+axhezi1Drebkau
+aw0ey71Hellerau
+ay3epo1Ilsenburg
+amqeul1Grassau
+b55emf1Kropp
+arneey1Weiskirchen
+au9ejj1Schöffengrund
+aoyeqt1Pöttmes
+as9eqq1Eggolsheim
+antenq1Schwendi
+aozeln1Neckartenzlingen
+avyezz1Wilthen
+b55enq1Gettorf
+aw9ekv1Vöhl
+aoxexz1Untergriesbach
+asbeli1Klingenberg am Main
+an5evd1Waging am See
+b2ney61Strasburg
+avtez41Stolpen
+asjesq1Speichersdorf
+b1gens1Bispingen
+aziemx1Limmer
+aznepe1Isenbüttel
+b0peij1Cappeln
+b20es41Grabow
+at5eii1Schlangenbad
+aymejy1Milse
+az4exw1Bestensee
+awqezk1Wittichenau
+avmf0l1Neugersdorf
+azbem01Rodenberg
+armet71Hirschau
+awzeg71Laer
+au3eom1Mellrichstadt
+aq8epg1Wassertrüdingen
+aprej01Muggensturm
+aqoemm1Neuenstein
+awxem51Grebenstein
+aqteq31Windsbach
+aoceur1Neumarkt-Sankt Veit
+b3xemq1Hohenlockstedt
+aw5el81Edertal
+artee61Saarburg
+b6cemj1Glücksburg
+ansetu1Haag in Oberbayern
+aq0elk1Pleidelsheim
+awierr1Roßleben
+anqeje1Königsfeld im Schwarzwald
+ax8egh1Oestrich
+amjeht1Zell im Wiesental
+aw2eof1Treffurt
+b0rekz1Bruchhausen-Vilsen
+aspejw1Gräfenhausen
+ao9ert1Röhrmoos
+aqbel01Güglingen
+arnepr1Emskirchen
+arjeq91Veitsbronn
+apaev51Pilsting
+ao1eui1Ampfing
+aydemg1Bodenwerder
+amgelj1Königsbau
+avlewx1Großschirma
+avvexj1Klipphausen
+aq8es71Dietfurt
+aobejn1Dornhan
+ayuet71Möckern
+as5etu1Neustadt an der Waldnaab
+aw4euv1Kitzscher
+b65elx1Handewitt
+asaenr1Gerbrunn
+artek11Laudenbach
+an5ejh1Bräunlingen
+avkeyi1Dohna
+b1jeln1Sottrum
+annejx1Deißlingen
+b12eja1Dötlingen
+arueq31Weisendorf
+auzevp1Jahnsdorf
+b4cenr1Einfeld
+aufej81Leun
+ap5els1Wolfschlugen
+arjej11Lambsheim
+aq8elv1Beilstein
+asneql1Litzendorf
+aqoeis1Offenbach an der Queich
+amfelg1Paradies
+ap7elc1Steinenbronn
+amnesm1Gmund am Tegernsee
+anievh1Tittmoning
+ay4emr1Stadtoldendorf
+ar3enq1Schrozberg
+anuerc1Emmering
+at2etv1Arzberg
+awgevz1Wermsdorf
+aq0elq1Murr
+antejv1Zimmern ob Rottweil
+aqlenk1Ilshofen
+auseqd1Neuhaus
+b0fejm1Barnstorf
+an5ek11Geisingen
+b4veod1Klausdorf
+azoest1Tangerhütte
+aw0emu1Spangenberg
+azseo11Hänigsen
+anxejn1Dunningen
+b36eqw1Gadebusch
+apveix1Bietigheim
+b21eov1Bardowick
+aufeh91Dierdorf
+b37eo21Duvenstedt
+asrefs1Traben-Trarbach
+asxepf1Zeil
+ap2es51Rohrbach
+b03ewr1Konradshöhe
+auheg81Linz am Rhein
+apwek31Ispringen
+ax7egp1Lindenhorst
+anpejp1Niedereschach
+b57er41Burg auf Fehmarn
+aw8ewz1Lommatzsch
+ao5eiu1Wolfach
+ardetu1Nabburg
+aynesu1Gommern
+an9esd1Sauerlach
+azxezy1Seelow
+auuevp1Thalheim
+atxek51Ober-Mörlen
+aoherv1Petershausen
+ayuepx1Schöppenstedt
+ar9egh1Schönenberg-Kübelberg
+b25eis1Jade
+ao5ekh1Geislingen
+atzekp1Echzell
+ap7exf1Hutthurm
+b37efw1Norderney
+avbf111Olbersdorf
+amfem11Immenstaad am Bodensee
+an5ek91Immendingen
+auhev51Zschorlau
+b39eo11Tangstedt
+as0ejr1Einhausen
+aofeky1Bodelshausen
+ax0eh31Sölderholz
+ay3exb1Dahme
+aqqeex1Ludweiler-Warndt
+aqselp1Oedheim
+atmet51Oberkotzau
+aqyemt1Ingelfingen
+aogerk1Kleinschwabhausen
+awmeeg1Linn
+awyegr1Rombergpark-Lücklemberg
+az8ep61Petritor - Nord
+ar3elp1Billigheim
+az0esa1Barleben
+aurevz1Thum
+b3hexr1Alt-Sanitz
+apseoa1Westhausen
+b2ieu21Plau am See
+aweemx1Helsa
+apzem41Mittelschöntal
+awpez31Bernsdorf
+augei51Westerburg
+au3eqb1Eisfeld
+arzemg1Külsheim
+az3ep40Broitzem
+aqcetn0Zeitlarn
+azhexu0Eichwalde
+as8epi0Schlüsselfeld
+b2weg80Hage
+auceij0Waldbrunn
+aubepw0Schleusingen
+an8ehk0Schallstadt
+awlf1l0Rothenburg^Dresden
+auueub0Fraureuth
+awlex20Zeithain
+asrekl0Eppertshausen
+aupei30Bad Marienberg
+b32en30Appen
+aqyerd0Pyrbaum
+angeh90Ihringen
+armets0Wernberg-Köblitz
+aw7er80Kölleda
+az6ep60Wilhelmitor - Nord
+aosek00Haiterbach
+asneq30Bischberg
+ap0eyb0Wegscheid
+asjelh0Kleinwallstadt
+b4tepf0Lütjenburg
+b46enp0Wittorf
+atseu20Adorf
+b06eog0Lachendorf
+b2qenr0HafenCity
+atzegj0Plaidt
+ap4en80Kuchen
+aozeik0Kappelrodeck
+atlej50Waldems
+auxejz0Lohra
+ap8enl0Böhmenkirch
+aucegb0Bad Hönningen
+av9ev30Callenberg
+aqyeks0Waibstadt
+ax4egc0Bövinghausen
+b26eje0Ovelgönne
+az2epk0Sickte
+b0uegc0Lathen
+ap0eps0Buttenwiesen
+ax9em60Trendelburg
+ao4eiq0Hausach
+ankesk0Putzbrunn
+arvehq0Rockenhausen
+asdejj0Stockstadt am Rhein
+amzeha0Heitersheim
+ankesm0Grasbrunn
+aqremx0Kupferzell
+an9ere0Pöcking^Munich
+aosekk0Bondorf
+at3eqg0Ebensfeld
+avrek30Allendorf
+av8ekc0Wehrda
+ax3evl0Mockrehna
+b46env0Gadeland
+arhepl0Markt Erlbach
+b5vem40Tarp
+aryefa0Hermeskeil
+ar0ejb0Dudenhofen
+ar8epp0Dietenhofen
+ankeux0Tacherting
+avpek10Battenberg
+awbelv0Niedenstein
+arhena0Igersheim
+at0eio0Walluf
+apceuk0Mengkofen
+apjepp0Harburg^Augsburg
+b1bemz0Neuenkirchen^Harburg
+avqeey0Sinnersdorf
+aymegg0Laer^Münster
+auqehq0Hachenburg
+aq0esh0Riedenburg
+anmeh80Vogtsburg
+aqcemk0Mainhardt
+apteo20Hüttlingen
+b0ieis0Bakum
+awhejx0Willingen
+aw9eea0Vorst
+apreps0Wemding
+ascets0Windischeschenbach
+aoveol0Sontheim an der Brenz
+ammetl0Brannenburg
+asnejt0Braunshardt
+augeio0Mengerskirchen
+ao9ere0Erdweg
+azwex20Hansaviertel
+apuet50Saal
+am2eoi0Blaichach
+avnexq0Tharandt
+ap0en00Deggingen
+azxeos0Müden
+au5ekd0Münzenberg
+astepn0Eltmann
+awfeuq0Großpösna
+at9er90Altenkunstadt
+ax2eh30Sölde
+asoeof0Kolitzheim
+avyf0c0Cunewalde
+ap4eih0Sasbach
+b34ez50Eggesin
+aqdeu10Bernhardswald
+aqyeox0Leutershausen
+aqpekz0Kirchardt
+ax5edv0Issum
+aqqejz0Kronau
+apeem90Baltmannsweiler
+apmekg0Tiefenbronn
+apvekb0Eutingen an der Enz
+aqeest0Beratzhausen
+ayaejl0Friedrichsdorf^Bielefeld
+au3evb0Johanngeorgenstadt
+anresl0Feldkirchen
+avyezr0Neukirch/Lausitz
+ap2em90Dettingen unter Teck
+arhetu0Pfreimd
+awdelh0Naumburg^Kassel
+apdems0Rechberghausen
+b2nemm0Horneburg
+aukev70Bad Schlema
+ap6ek60Neubulach
+ar8em30Adelsheim
+aokewd0Bad Birnbach
+ap6emt0Heiningen
+b54ext0Ostseebad Binz
+awdee00Neersen
+amhelr0Meersburg
+av4emo0Niederaula
+au5esc0Bad Lobenstein
+aw1esk0Bad Kösen
+b2aev00Röbel
+avleer0Glessen
+anmemb0Ertingen
+ao5euw0Rohrbach^Munich
+b0lexw0Biesenthal
+as9erp0Pottenstein
+b3cenl0Ellerau
+ar8enk0Niederstetten
+aq6eix0Hagenbach
+anoeqn0Geltendorf
+aq2eti0Pentling
+aqseqg0Abenberg
+avaetv0Ronneburg
+apzelo0Benningen am Neckar
+ap8ej70Forbach
+apjeke0Neuhausen
+b23ekj0Hambergen
+anoel80Stetten am Kalten Markt
+athedu0Prüm
+amket70Fischbachau
+b1beoy0Ebstorf
+ar1eis0Lachen-Speyerdorf
+aq4eme0Sulzbach an der Murr
+ampesf0Waakirchen
+b20eme0Sittensen
+amsett0Rohrdorf
+as0eke0Lindenfels
+aygeh00Nienberge
+ayoen60Gronau^Hildesheim
+aqder60Thalmässing
+b2kepi0Büchen
+aoeeue0Bodenkirchen
+as9eko0Brensbach
+ap5em10Oberboihingen
+aqtej60Lingenfeld
+aw8emc0Guxhagen
+arierz0Pommelsbrunn
+awzegh0Stockum
+axdedq0Sonsbeck
+aowesm0Au in der Hallertau
+ar6egd0Waldmohr
+aofew50Triftern
+atbeo50Oerlenbach
+axrefa0Rhade
+amqeu80Aschau im Chiemgau
+ax9ef70Grafenwald
+ar0eki0Meckesheim
+aotelf0Kirchentellinsfurt
+b07er10Klötze
+aymers0Wanzleben
+ap1ela0Dettenhausen
+av4eks0Amöneburg
+av9elk0Willingshausen
+ar8ejg0Waldsee
+atiejc0Glashütten
+ayreum0Wiesenburg
+axqee30Mehrhoog
+aqresf0Velburg
+awueos0Worbis
+b01el20Steyerberg
+ao1ew20Kirchdorf am Inn
+asgeth0Erbendorf
+aupew10Ehrenfriedersdorf
+asyelu0Laufach
+aq4elb0Löchgau
+aqyenp0Blaufelden
+amgelk0Allmannsdorf
+atieqx0Sonnefeld
+b3uetn0Schwaan
+am8eqr0Oberammergau
+anqeoh0Babenhausen^Ulm
+axjesp0Könnern
+b48epq0Süsel
+as8ejy0Bickenbach
+apzepg0Oettingen in Bayern
+aq7ejt0Jöhlingen
+asjet10Kemnath
+as0eqd0Hemhofen
+aoeeqp0Dasing
+b49enp0Gartenstadt^Kiel
+ausefn0Röttgen
+am8ew30Schönau am Königssee
+amwetx0Riedering
+b54eof0Laboe
+auaeus0Schönheide
+auzee10Kreuzau
+aw9ed30Elmpt
+aqnejq0Hambrücken
+ar3el90Obrigheim
+amnejh0Stühlingen
+ap4emp0Boll
+aqyejm0Altlußheim
+atrerc0Stockheim^Jena
+aolel60Dusslingen
+at3ego0Kastellaun
+anberu0Schäftlarn
+auved60Walheim - Hahn
+axzefl0Reken
+ao7ei20Seelbach
+anpeiv0Triberg
+ayfelc0Barntrup
+amkej40Ühlingen-Birkendorf
+av2eqs0Stadtilm
+awaefh0Gruiten
+ampevw0Piding
+arless0Hahnbach
+aqveqq0Büchenbach
+amxes80Dietramszell
+ayiepa0Schladen
+ap2ekp0Nufringen
+apdela0Heerstraße
+atzeji0Grävenwiesbach
+ankehg0Bötzingen
+ausekm0Rabenau
+asbenv0Rottendorf
+aplekn0Heimsheim
+ay3egh0Buldern
+b4semt0Westerrönfeld
+anxeti0Isen
+avbew60Niederwiesa
+axteed0Dingden
+aqmeqc0Spalt
+ariehl0Otterberg
+atbefw0Cochem
+b4temy0Osterrönfeld
+auneiq0Driedorf
+awoew40Dahlen
+awoevb0Bennewitz
+avreek0Rommerskirchen
+anfehl0Umkirch
+amoeh20Schliengen
+b17eh70Esterwegen
+atvegi0Ochtendung
+au9ely0Grebenhain
+asqerd0Hollfeld
+av5ewe0Augustusburg
+au7eho0Wirges
+awsefu0Niederwenigern
+aq1el20Sersheim
+ataep80Hofheim in Unterfranken
+amxehm0Münstertal/Schwarzwald
+augelz0Herbstein
+aq9ele0Kirchheim am Neckar
+aoeekp0Rangendingen
+b2ueel0Borkum
+atmeq80Weitramsdorf
+b3hemq0Horst
+aolely0Sankt Johann
+au0ent0Bischofsheim in der Rhön
+aw0ef00Zons
+ay2f010Peitz
+aqleo00Satteldorf
+b1neqo0Hitzacker
+anjer90Weßling
+aztef40Uelsen
+amdejt0Jestetten
+aoneqi0Affing
+aukedi0Simmerath
+av1ey70Altenberg
+aqtenu0Rot am See
+ao4esw0Moosinning
+b06ex30Lübars
+b0cemq0Schwarmstedt
+apmeth0Langquaid
+axpeph0Braunlage
+au8evh0Breitenbrunn
+ao0ems0Munderkingen
+aulett0Elsterberg
+atgeno0Oberthulba
+aztegy0Freren
+askejk0Dornheim
+ax0ewg0Belgern
+b5qekw0Bredstedt
+amhel60Reichenau
+amceo50Weitnau
+axseku0Altenbeken
+avkevg0Lunzenau
+armegk0Kusel
+axpeix0Wadersloh
+augees0Bad Münstereifel
+as5elm0Großheubach
+avwevv0Geringswalde
+ao5erv0Hebertshausen
+awuegx0Westhofen
+apfewm0Schöllnach
+aqyepv0Petersaurach
+aocewo0Rotthalmünster
+b44eod0Trappenkamp
+aqwehb0Waldfischbach-Burgalben
+amzeis0Lenzkirch
+amhesp0Rottach-Egern
+argeps0Wilhermsdorf
+aqxemk0Forchtenberg
+avmf0q0Eibau
+aqxelr0Neudenau
+ao8esx0Oberding
+axned40Pfalzdorf
+asbend0Waldbüttelbrunn
+arlelk0Mudau
+aoself0Wannweil
+b49emt0Hohenwestedt
+apxen20Gschwend
+avlehv0Wenden
+axuecq0Kranenburg
+b4qenz0Molfsee
+b4meq80Lensahn
+ay4eiw0Clarholz
+awbexx0Ebersbach^Dresden
+amvei20Todtnau
+aszero0Eckersdorf
+aosetb0Bruckberg
+b2renv0Hammerbrook
+asiel80Mömlingen
+amneof0Wiggensbach
+b2dem90Ahlerstedt
+an4erz0Egling
+ax0ej50Belecke
+as1eqk0Heroldsbach
+asoej60Nackenheim
+aouest0Nandlstadt
+auqev70Hartenstein
+atweky0Ranstadt
+b2neqs0Wittenburg
+ao6ehr0Kippenheim
+avyefv0Hilgen - Dünweg
+aqkesb0Seubersdorf
+av9ehv0Niederfischbach
+axeei50Welver
+b56eo90Schilksee
+aqtegn0Contwig
+augeve0Lauter
+apdei80Lichtenau^Karlsruhe
+aw2eng0Waldkappel
+areeui0Oberviechtach
+auueja0Mittenaar
+aneelp0Krauchenwies
+awresz0Bad Lauchstädt
+asyeqd0Zapfendorf
+az7ep00Lamme
+atreho0Nassau
+apgeqp0Rennertshofen
+ap8erd0Karlshuld
+aqheqx0Heideck
+av3efb0Sechtem
+b4weku0Tönning
+§Spain||
+a2adlqlMadrid
+a4ze20iBarcelona
+9znduygValencia
+a5qdtkgZaragoza
+9tudffgSevilla|Seville
+9s0djqfMálaga
+9vjdsveMurcia
+9zxe3dePalma|Palma de Mallorca|Mallorca
+942cp6eLas Palmas de Gran Canaria|Gran Canaria
+9wjduodAlicante
+aa6dnvdBilbao
+9v9dirdCórdoba
+a5qdiwdValladolid
+a7bd7sdVigo
+aaydgadGijón
+a4ze20dEixample
+a91doldGasteiz / Vitoria
+a4we1udL'Hospitalet de Llobregat
+a27dllcLatina
+a27dlocCarabanchel
+aahd8ocA Coruña
+a27dlucPuente de Vallecas
+a2idlscFuencarral
+a52e24cSant Martí
+9wadu2cElche
+9tbdlzcGranada
+a2ddlvcCiudad Lineal
+a2idlncFuencarral-El Pardo
+aagdfscOviedo
+a5he1mcTerrassa
+a55e29cBadalona
+9ugdtacCartagena
+9rxdeycJerez de la Frontera
+a5ee1vcSabadell
+953cmvcSanta Cruz de Tenerife|Tenerife
+a8ydrgcPamplona
+a20dlacMóstoles
+9scdp6cAlmería
+a2gdmocAlcalá de Henares
+a1wdlhcFuenlabrada
+a21dlkcLeganés
+a1zdlncGetafe
+aabdqjbDonostia / San Sebastián
+a4xe1zbSants-Montjuïc
+a7mdlqbBurgos
+aardlgbSantander
+9ybdqubAlbacete
+a23dlebAlcorcón
+a13dvvbCastelló de la Plana
+a52e21bHorta-Guinardó
+a54e22bNou Barris
+a2fdlwbHortaleza
+a2cdlybSan Blas-Canillejas
+9rgdifbMarbella
+a2edlqbTetuán de las Victorias
+a7zdp7bLogroño
+955cmobLa Laguna
+9y0dcnbBadajoz
+a2adlqbMadrid Centro
+a28dlqbArganzuela
+a50e1ybSarrià-Sant Gervasi
+a2bdlsbSalamanca
+a2bdlqbChamberí
+a3tdgabSalamanca^Valladolid
+9tjdcqbHuelva
+a54e23bSant Andreu
+a48dzhbTarragona
+a27dlqbUsera
+a5mdxqbLleida
+a2edlsbChamartín
+a5ee2saMataró
+a23dlqaVillaverde
+a29dlsaRetiro
+a8cdgjaLeón
+93rcp6aTelde
+9tkdfkaDos Hermanas
+a50e20aGràcia
+9qddgvaAlgeciras
+a55e25aSanta Coloma de Gramenet
+a2edmdaTorrejón de Ardoz
+9rhdejaCadiz
+a2cdlnaMoncloa-Aravaca
+a2ndlwaAlcobendas
+a1sdljaParla
+9uxdlhaJaén
+a5pdthaDelicias
+a7mda6aOurense
+a29dlvaMoratalaz
+a4cdz3aReus
+a4ye21aCiutat Vella
+9vsdteaOrihuela
+aaadnpaBarakaldo
+a6me3uaGirona
+a94d899Santiago de Compostela
+a9hdb09Lugo
+9zodeb9Cáceres
+a2hdl99Las Rozas de Madrid
+9rcdes9San Fernando
+9s4dor9Roquetas de Mar
+a2vdn89Guadalajara
+9undra9Lorca
+a10dil9Talavera de la Reina
+945cp59Centro
+9rndep9El Puerto de Santa María
+a4ve1s9Cornellà de Llobregat
+a0qdku9Toledo
+9o1dnu9Melilla
+9s6do79El Ejido
+9r6dey9Chiclana de la Frontera
+9ppdh89Ceuta
+a7vd809Pontevedra
+aafdnn9Algorta
+9vidu49Torrevieja
+a4ue1o9Sant Boi de Llobregat
+a2bdlf9Pozuelo de Alarcón
+a4ze1x9Les Corts
+a2adm49Coslada
+aagdnn9Getxo
+9rodj49Mijas
+a57e1t9Sant Cugat del Vallès
+aazdfk9Avilés
+a6pdjg9Palencia
+942clo9Arona
+9zkdup9Torrent
+a5xe129Manresa
+a2odlx9San Sebastián de los Reyes
+a1ndls9Valdemoro
+9ybdl39Ciudad Real
+9s6dkm9Vélez-Málaga
+9y9dvi9Gandia
+a59e1n9Rubí
+93jcou8Santa Lucía
+9ridj68Fuengirola
+9x2dvn8Benidorm
+9tqdfs8Alcalá de Guadaira
+a2hdlw8Valdefuentes
+a87ddo8Ponferrada
+a21dm98Rivas-Vaciamadrid
+a2fdl98Majadahonda
+9s6ded8Sanlúcar de Barrameda
+9w6dnq8Campiña
+9r7dhp8Estepona
+aasd958Ferrol
+a27dlk8Aluche
+a28dm08Vicálvaro
+a4oe1h8Castelldefels
+a4re1l8Viladecans
+a08dv98Sagunto
+a4ie0t8Vilanova i la Geltrú
+9rqdji8Torremolinos
+a25dm08Villa de Vallecas
+a2idls8Valverde
+9qhdh58La Línea de la Concepción
+9vpdsn8Molina de Segura
+9zqdus8Paterna
+a4te1t8El Prat de Llobregat
+a2wdkw8Collado-Villalba
+a2bdlw8Pueblo Nuevo
+a04dvc8Grao de Murviedro
+aaedr18Irun
+a5bdg28Zamora
+9xjdup8Alcoy
+96gcud8Arrecife
+a5le2d8Granollers
+9s3dm88Motril
+a7odlt8Gamonal
+aa5dnw8Santutxu
+9y4dee8Mérida
+9rodjb8Benalmádena
+a59e1y8Cerdanyola del Vallès
+a4ye1z8la Nova Esquerra de l'Eixample
+a2ydiy8Ávila
+9vudlw8Linares
+a54e238Barri de Sant Andreu
+9woduj8San Vicent del Raspeig
+aafdkr8Torrelavega
+9wwdtt8Elda
+a1bdq38Cuenca
+a17dm08Aranjuez
+a72duv8Huesca
+93kcor8San Bartolomé de Tirajana
+a26dly8Vallecas
+a29dl87Boadilla del Monte
+9tbdfy7Utrera
+a5ee257Mollet del Vallès
+a2fdlv7Pinar del Rey
+9xhdkl7Puertollano
+9zxe2z7Calvià
+a3rdkk7Segovia
+a50e217Sagrada Família
+a1ydmg7Arganda
+a26dlj7Las Águilas
+a50e207la Vila de Gràcia
+a0ydvq7Vila-real
+a2adlv7Ventas
+9y3dzz7Ibiza
+a25dll7Buenavista
+a28dlu7Numancia
+a26dll7Vista Alegre
+a50e1y7Sant Gervasi - Galvany
+aaddnl7Santurtzi
+a4ze1x7Barri de les Corts
+a7fe487Figueres
+a4ye1t7Esplugues de Llobregat
+a29dlq7Embajadores
+9zoduu7Mislata
+a4re1k7Gavà
+9tqdf67Mairena del Aljarafe
+aacdnm7Portugalete
+a4ye217el Raval
+a2gdlp7Pilar
+9sudjc7Antequera
+a27dlt7San Diego
+a29dlq7Lavapiés
+9yrdut7Alzira
+a2fdlo7Peña Grande
+aa5dfz7Mieres
+a54e267Llefià
+a50e217Dreta de l'Eixample
+a2ydlj7Colmenar Viejo
+a1sdlq7Pinto
+a2fdm27Barajas de Madrid
+a29dln7Puerta del Angel
+944clj7Adeje
+a27dlw7Palomeras Sureste
+a4ye1p7Sant Feliu de Llobregat
+aa4dnz7Basauri
+9zxe4x7Manacor
+9txdjj7Lucena
+a2cdlt7Guindalera
+a2sdlp7Tres Cantos
+a4ze207l'Antiga Esquerra de l'Eixample
+94vcm47La Orotava
+9xwdwb7Denia
+9vhdsm7Alcantarilla
+a4xe207Poble Sec
+a4xe1y7Sants
+a26dlu7Palomeras Bajas
+a23dly7Casco Histórico de Vallecas
+a28dln7San Isidro
+9rhdet7Puerto Real
+a17df37Plasencia
+a5re3r7Blanes
+944cly7Granadilla de Abona
+aaadg87Sama
+9uadhw7Écija
+a6he297Vic
+a2edlw7Canillas
+a2adm77San Fernando de Henares
+a8ldnt7Miranda de Ebro
+a60dp57Soria
+a5ie0i7Igualada
+aabdqq7Errenteria
+9s0dk46Rincón de la Victoria
+9zrduv6Burjassot
+a4ve0q6Vilafranca del Penedès
+a5ae206Ripollet
+a51e226el Camp de l'Arpa del Clot
+a4ye206Sant Antoni
+a24dlr6Los Rosales
+9xudub6Ontinyent
+aaud996Narón
+a8cd7o6Vilagarcía de Arousa
+a5ue3x6Lloret de Mar
+9vodkr6Andújar
+9y8dfq6Don Benito
+9s2dhn6Ronda
+9t8dfk6Los Palacios y Villafranca
+a26dlm6Puerta Bonita
+a28dll6Lucero
+a02e3l6Marratxí
+a53e266Sant Adrià de Besòs
+94ucly6Los Realejos
+944cow6Arucas
+a23dsx6Teruel
+a52e216el Guinardó
+9ysdnm6Tomelloso
+9zpe416Llucmajor
+a28dlp6Acacias
+934cop6Maspalomas
+a2cdlt6Prosperidad
+94uclx6Realejo Alto
+9u5dfe6La Rinconada
+a4ie096El Vendrell
+a2idlo6Mirasierra
+956cti6Puerto del Rosario
+9uudtd6Torre-Pacheco
+aadd8w6Oleiros
+a27dm36Casco Histórico de Vicálvaro
+a26dlt6Entrevías
+9xcdtl6Villena
+9ugdsd6Mazarrón
+a3ddxg6Tortosa
+9rudjc6Alhaurín de la Torre
+9x9dsx6Yecla
+9rddi56San Pedro Alcántara
+9w8ds26Cieza
+a24dlq6Los Angeles
+a2ddlq6Cuatro Caminos
+a6udrk6Tudela
+a2pdmx6Azuqueca de Henares
+9vldmn6Úbeda
+a0tdvs6Burriana
+9txdrm6Águilas
+a51e216el Camp d'en Grassot i Gràcia Nova
+a50e246el Poblenou
+a27dlo6Opañel
+9wzdvd6Villajoyosa
+a76e2x6Olot
+9xgde76Almendralejo
+a58e226Montcada i Reixac
+a5rdlr6Aranda de Duero
+a28dls6Pacífico
+a2bdlp6Universidad
+a43dyy6Cambrils
+94ycm16Puerto de la Cruz
+a2gdlq6La Paz
+a4xe1q6Sant Joan Despí
+aaidn26Castro-Urdiales
+a2qdkw6Galapagar
+9w3duf6Santa Pola
+a4ze226Fort Pienc
+a26dln6Abrantes
+9znduq6Aldaia
+a2edls6Hispanoamérica
+9v1dto6San Javier
+a1vdl46Arroyomolinos
+a52e206El Carmel
+9yae096Santa Eulària des Riu
+aa1d7v6Carballo
+9s3dfv6Arcos de la Frontera
+aaddnp6Leioa
+9xodmm6Valdepeñas
+a5ce1w6Barberà del Vallès
+9wzdra6Hellín
+a8ddge6San Andrés del Rabanedo
+a2bdm16Rosas
+9zfdn36Alcázar de San Juan
+9tldf76Coria del Río
+a6le3r6Salt
+9zpduq6Manises
+a2fdlo6Valdezarza
+a4we1y6la Marina de Port
+aaldl86Camargo
+9tvdir6Puente-Genil
+a5odtf6Oliver-Valdefierro
+aa9d8p6Culleredo
+9zndut6Xirivella
+9ugdtr6Atamaría
+a2gdlt6Pinar de Chamartín
+96ccu16Puerto del Carmen
+aaad8d6Arteixo
+a2bdlt6Goya
+9ybduk6Xàtiva
+a2ddlp6Bellas Vistas
+9zmduq6Alaquàs
+93kcp56Ingenio
+a0ce436Inca
+a51e1y6el Putxet i el Farró
+a52e246la Verneda i la Pau
+9qldh26San Roque
+aa3do46Galdakao
+9uxdru6Totana
+a7gd836Redondela
+a14e6o6Ciutadella
+a0te7v6Maó
+a2ddlz6Canillejas
+9w9dtr6Crevillente
+93jcp36Agüimes
+9ywdv56Sueca
+9rqdec6Rota
+a27dlv6Portazgo
+a2cdlx6Simancas
+a52e236La Sagrera
+9u3dgb6Carmona
+9twdf96Camas
+a28dlr6Delicias^Arganzuela
+9y4dvo6Oliva
+a4me0x6Sant Pere de Ribes
+a2fdxc5Vinaròs
+a9xdop5Durango
+9xqdwh5Javea
+a4ze1l5Sant Vicenç dels Horts
+9wrduw5El Campello
+a57e1d5Martorell
+9t4dgv5Morón de la Frontera
+9s1dlr5Almuñécar
+a4ke115Sitges
+a24dl65Villaviciosa de Odón
+a8qd8k5Ribeira
+aabdnn5Sestao
+a2edli5Aravaca
+a9ydp55Eibar
+a59e2l5Premià de Mar
+9yvdus5Algemesí
+a2ddls5El Viso
+a2cdlq5Rios Rosas
+9wmdtv5Novelda
+a87d715Santa Uxía de Ribeira
+9zgduw5Catarroja
+a51e235el Clot
+a44dz65Salou
+a5ne3h5Pineda de Mar
+a2adx75Benicarló
+9z3dos5Villarrobledo
+a54e205Horta
+a27dlp5Moscardó
+a2fdlq5Valdeacederas
+9spdpv5Níjar
+9skdf45Lebrija
+9vvdqu5Caravaca
+a55e1h5Sant Andreu de la Barca
+a52e245Sant Martí de Provençals
+a54e225la Prosperitat
+a29dlw5Marroquina
+a7rd7u5Marín
+9thdc05Lepe
+95hctb5La Oliva
+a0zdvu5Almassora
+a5qdti5Almozara
+a51e1x5La Bonanova
+9yadfw5Villanueva de la Serena
+9tiddw5Almonte
+a7ed7m5Cangas do Morrazo
+a2edlq5Berruguete
+9wwdsc5Jumilla
+a51e215el Baix Guinardó
+a53e215Vilapicina i la Torre Llobeta
+9zodus5Quart de Poblet
+a2cdlv5Quintana
+a2adly5Arcos
+a28dlr5Palos de Moguer
+a4pdzh5Valls
+a5de225Santa Perpètua de Mogoda
+a2bdlo5Argüelles
+a10dva5Onda
+a8xdre5Iturrama
+a50e1w5Sarrià
+a7jdqj5Calahorra
+9usdkz5Martos
+a2bdlq5Trafalgar
+a53e225Porta
+9xzdsy5Almansa
+a2edls5Nueva España
+a4ye225Barri Gòtic
+9s3dnm5Adra
+a4xe1x5Sants - Badal
+94rcmj5Candelaria
+a4ge0d5Calafell
+aaadnr5Erandio
+9zqdv15Alboraya
+947coj5Gáldar
+a2bdlp5Arapiles
+9ytdvb5Cullera
+9xbduf5Ibi
+a52e1m5Molins de Rei
+a4ye1w5la Maternitat i Sant Ramon
+a5me1s5Castellar del Vallès
+94tcll5Icod de los Vinos
+a26dlz5Santa Eugenia
+9x8dvv5Altea
+9v4dtt5San Pedro del Pinatar
+a25dlr5San Fermín
+954cmf5Tacoronte
+9zjduu5Paiporta
+9qidgr5Los Barrios
+a2adlp5Palacio
+9u5dob5Baza
+a58e2g5El Masnou
+9xcdw45Calp
+9rsdiz5Alhaurín el Grande
+a5ee195Olesa de Montserrat
+a51e265el Besòs i el Maresme
+aa9d8t5Cambre
+a75d8e5Ponteareas
+a25dlp5Orcasitas
+a2fdlr5Almenara
+9ufdj45Montilla
+a03duc5Llíria
+a2bdlp5Gaztambide
+a4ye225Sant Pere, Santa Caterina i La Ribera
+9sbdoo5Vícar
+a26dlq5Almendrales
+9u2dl45Alcalá la Real
+9ttdf75Tomares
+a27dlp5Comillas
+a29dlt5Estrella
+aa8dpz5Zarautz
+9u0dkc5Priego de Córdoba
+9qjdfk5Barbate
+a8xdrf5Primer Ensanche
+a8xdrg5Segundo Ensanche
+9wqdur5Mutxamel
+a27dmc5Mejorada del Campo
+9qsdf35Conil de la Frontera
+a29dlo5Imperial
+a6ge4s5Palafrugell
+a1kdly5Ciempozuelos
+a52e235Navas
+a9mdp35Arrasate / Mondragón
+93jcp75Carrizal
+9zvduf5Ribarroja del Turia
+9s2dkn5Torre del Mar
+a62e4f5Sant Feliu de Guíxols
+9wodus5Sant Joan d'Alacant
+a2gdlt5Costillares
+9zvduw5Moncada
+9rudis5Coín
+a5ee175Esparreguera
+9yadzm5Sant Antoni de Portmany
+9s3dl95Nerja
+a2qdl35Torrelodones
+a5idiw5Laguna de Duero
+9yodur5Carcaixent
+93gcob5Mogán
+a1xdkv5Navalcarnero
+9t9dkh5Loja
+a4rdid5Medina del Campo
+a2adlt5Ibiza^Salamanca
+9v7dtt5Pilar de la Horadada
+9t6dlx5Armilla
+9u3djo5Cabra
+9tcdbo5Isla Cristina
+a22dls5Butarque
+9rzdj55Cártama
+a1gdlb5Illescas
+a33dxm5Amposta
+9uqdhc5Palma del Río
+9vndsk5Las Torres de Cotillas
+9x6dvq5l'Alfàs del Pi
+aabdg75La Felguera
+a2bdls5Lista
+a2cdlv5Concepción
+a2adlu5Fuente del Berro
+9uidk05Baena
+9tddbf5Ayamonte
+a47dz75Vila-seca
+9ziduy5Alfafar
+94rcst5Pájara
+9tddlx5Maracena
+9tsdf85San Juan de Aznalfarache
+a5be2n5Vilassar de Mar
+9zzduq5Bétera
+a8ld8f5A Estrada
+a6oe2c5Manlleu
+a2edlr4Castillejos
+9vvdtt4Almoradí
+94dcle4Guía de Isora
+9vtdtz4Rojales
+9ttdg14Mairena del Alcor
+a00duh4La Pobla de Vallbona
+a51e244Provenals del Poblenou
+9zpdsy4Requena
+aa7dqi4Hernani
+a2sdma4Algete
+9wjdtv4Aspe
+95mci84Los Llanos de Aridane
+a8id9h4Lalín
+a8xdrc4Barañáin
+a4vdrg4Calatayud
+a5ndte4Montecanal
+aaydg84Natahoyo
+9v5ds14Alhama de Murcia
+a2cdlp4Vallehermoso
+96gcu34Tías
+a0pe4o4Alcúdia
+9zcduq4Picassent
+9tpdgy4Marchena
+a27dlq4Chopera
+a27dlg4Campamento
+a2ddm14Alameda de Osuna
+a70e3p4Banyoles
+9tkdd04Moguer
+9tidgl4El Arahal
+a84db54Monforte de Lemos
+940cm04San Isidro^La Laguna
+a27dlr4Legazpi
+96qcuc4Teguise
+a2bdlr4Almagro
+9s2de44Chipiona
+9umdgn4Lora del Río
+a7ee4u4Roses
+9tvdg44El Viso del Alcor
+9ycdmn4Manzanares
+a6odg84Benavente
+a2ndlq4El Goloso
+a02dv64Puçol
+a7gd7q4Moaña
+9t4dm24Zubia
+9zcduv4Silla
+a8zdri4Burlata
+a8hd7c4Boiro
+a28dlt4Adelfas
+9vudli4Bailén
+a5le3d4Calella
+9tmdna4Guadix
+9ttdf54Bormujos
+9yjdlz4Daimiel
+96kcu74San Bartolomé
+a2ddlt4Ciudad Jardín
+a4xe1y4La Bordeta
+a5pe3m4Malgrat de Mar
+a5de1s4Sant Quirze del Vallès
+a2cdlv4San Pascual
+93vcoy4Santa Brígida
+a9udns4Laudio / Llodio
+9zne4r4Felanitx
+a1pdm34San Martín de la Vega
+a2adlq4Justicia
+9vwdse4Archena
+9yjdv94Tavernes de la Valldigna
+9q1dgf4Tarifa
+aakdle4El Astillero
+a1tdld4Humanes de Madrid
+a19dw74Benicàssim
+9zxduj4L'Eliana
+a9tdq84Tolosa
+a72d7j4Nigrán
+9zze3a4Son Rapinya
+9tjdci4Aljaraque
+9vwdtk4Callosa de Segura
+9tkdc54Cartaya
+a28dlm4Cármenes
+a69e4p4Palamós
+a2rdkh4San Lorenzo de El Escorial
+a26dlp4Pradolongo
+9x9dvn4la Nucia
+9tgdhu4Osuna
+aa6dqe4Oria
+aa2dof4Amorebieta
+a8wd894Teo
+aa7dqe4Lasarte
+9rodje4Arroyo de la Miel
+9uidtk4La Unión
+a5vdt84Utebo
+9wmdij4Pozoblanco
+94ncmf4Güimar
+9tvdqm4Huercal-Overa
+a5he274Parets del Vallès
+a74d824Porriño
+a28dly4Valdebernardo
+a2ddm34Rejas
+a28dlv4Fontarrón
+a71dsu4Ejea de los Caballeros
+a29dlu4Media Legua
+a6ue2a4Vilaseca
+a44dza4La Pineda
+a22dlr4San Cristobal
+a6td804Tui
+a0se4e4Pollença
+a0tdgm4Navalmoral de la Mata
+a7sd7j4Sanxenxo
+a8xdre4Ermitagaña
+a6ye154Berga
+934coq4Playa del Ingles
+9tvdf74Castilleja de la Cuesta
+9tfdlu4Albolote
+a2fdls4Castilla
+a6fdwj4Monzón
+a7xd7v4Poio
+a8hdgk4Villaquilambre
+9rwdgv4Ubrique
+9vodrv4Mula
+aamdog4Bermeo
+a6sdwd4Barbastro
+a2bdls4Castellana
+9s4dl14Torrox
+a5ne214Caldes de Montbui
+a29dlw4Vinateros
+a5te2x4Sant Celoni
+a63dy94Balaguer
+a2ddkw4Villanueva de la Cañada
+a5oe2k4Cardedeu
+a5pdz64Tàrrega
+a50e1x4Las Tres Torres
+aahdr04Hondarribia
+9wrde64Zafra
+a41dvn4Alcañiz
+9sqdfi4Las Cabezas de San Juan
+9t6dlt4Las Gabias
+a2edlm4Ciudad Universitaria
+9vtdu64Guardamar del Segura
+9u2dfb4La Algaba
+96gctr4Yaiza
+9vjdmd4Baeza
+a9zdp24Ermua
+aacdok4Gernika-Lumo
+abadax4Viveiro
+9y3ddm4Montijo
+a1edlq4Seseña
+aafdo34Mungia
+942clu4San Miguel De Abona
+9yxdq04La Roda
+a11dw14El Grao
+a5me2c4Canovelles
+aaddqn4Pasaia
+aaydfn4Corvera de Asturias
+a4ye1y4Hostafrancs
+9ujdt94Barrio de Peral
+a2qdkj4El Escorial
+a4ye1r4Sant Just Desvern
+95ocio4Santa Cruz de la Palma
+9uudtn4Los Alcázares
+a15dnn4Tarancón
+a55e224les Roquetes
+a51e1y4Vallcarca
+a53e214el Turó de la Peira
+9yzduk4Carlet
+9y6dn04La Solana
+a2udxo4Sant Carles de la Ràpita
+a5ee2b4Montornès del Vallès
+a2adlr4Recoletos
+9zgduu4Albal
+a2gdlu4Apostol Santiago
+9tbdlo4Santafé
+9tedlr4Atarfe
+a5ce0v4Piera
+a5ue3k4Tordera
+9vqdt34Santomera
+9y8dl74Miguelturra
+9ziduw4Benetússer
+a5ie334Arenys de Mar
+9wcdly4La Carolina
+a4bdzw4Torredembarra
+a4ye234la Barceloneta
+9zxdv34Massamagrell
+a54e214la Guineueta
+9zve384Sant Agustí
+a29dlt4Niño Jesús
+a2hdl04Villanueva del Pardillo
+a2edlw3Piovera
+9sddnt3Berja
+9vtdr03Cehegín
+a27dg03Béjar
+9zgdnc3Campo de Criptana
+a5se2c3la Garriga
+9ucdqz3Puerto Lumbreras
+a50e233el Parc i la Llacuna del Poblenou
+9shdp83Huércal de Almería
+93dcp43Vecindario
+a2zdkn3Guadarrama
+a9ydpp3Azpeitia
+a8xdrk3Sarriguren
+9tadcn3Punta Umbría
+a9sdpa3Bergara
+aa2dqd3Andoain
+a9wdb23Mos
+a3rdgd3Santa Marta de Tormes
+9uxdl63Torre del Campo
+9xldwa3Teulada
+a9yddt3Cangas del Narcea
+aagd923Sada
+a7bdq63Arnedo
+aasdgw3Villaviciosa
+a25dlq3Orcasur
+a26dlo3Zofío
+a2idm73Paracuellos de Jarama
+a5ndyi3Mollerussa
+a5cdwz3Fraga
+a8jdqd3Estella-Lizarra
+aaadao3Vilalba
+a2odl73Las Matas
+9uxdl03Torredonjimeno
+a6te2b3Torelló
+9zndu03Chiva
+aapd9d3Fene
+a52e223el Congrés i els Indians
+a5me273Lliçà d'Amunt
+a5je363Canet de Mar
+9tqddu3Bollullos par del Condado
+a2sddv3Ciudad Rodrigo
+a4ze1d3Vallirana
+a0he3k3Sóller
+946col3Guia
+94zcm73Santa Úrsula
+aakdfv3Lugones
+9tgdqu3Vera
+aaodfr3Llanera
+9y8due3Canals
+a7vd9k3O Carballiño
+9s9dov3Aguadulce
+a52e1c3Corbera de Llobregat
+a6zd7p3Gondomar
+a5be233La Llagosta
+a6idbc3Verín
+9r2dhf3Manilva
+a4he0n3Cubelles
+a83d7j3Cambados
+aa8d973Betanzos
+aamdit3Llanes
+94ocsz3Tuineje
+95tcth3Corralejo
+a9ldpw3Beasain
+9s4dk83Valdés
+9thdll3Pinos Puente
+9u7dj23Aguilar
+a8udbf3Sarria^Ourense
+a0pdvk3Nules
+9tvdf43Gines
+a7udcl3O Barco de Valdeorras
+a51e263Diagonal Mar
+a89duh3Jaca
+9uidt83San Antonio Abad
+9tmdei3Pilas
+9x4dee3Villafranca de los Barros
+a8vdrb3Zizur Mayor
+a6nd7o3Tomiño
+a51e1z3la Salut
+a30dly3San Agustín del Guadalix
+9ztduu3Godella
+9z3dup3Alginet
+9xjdw53Benissa
+9undib3La Carlota
+9z5do93Socuéllamos
+9t4dlz3Ogíjares
+a12dk43Torrijos
+9w5ds43Abarán
+9tmdqs3Cuevas del Almanzora
+9qpdff3Vejer de la Frontera
+9sadix3Alora
+a45dyo3Mont-roig del Camp
+a12ddu3Coria
+a2ydkt3Alpedrete
+9uedd93Valverde del Camino
+a2adll3Casa de Campo
+a0he4e3sa Pobla
+a54e243el Bon Pastor
+9tvdes3Sanlúcar la Mayor
+9s2dm13Salobreña
+9zzdnk3Quintanar de la Orden
+9zbe4p3Santanyí
+a5he0k3Vilanova del Camí
+9tudez3Espartinas
+9tldig3Estepa
+a9od8n3Ordes
+aajdga3Pola de Siero
+9sedgc3Villamartín
+9vpdrd3Bullas
+9y3dlu3Bolaños de Calatrava
+9ubdfp3Brenes
+93ycot3Teror
+a2ddlu3San Juan Bautista
+aa1dnz3Arrigorriaga
+9zxdso3Utiel
+a2ndmr3Meco
+aaidnq3Sopela
+a7kd7m3Bueu
+a54e223Verdun
+a4ge0k3Cunit
+a8ado33Haro
+9tudcn3Gibraleón
+a53e0z3Sant Sadurní d'Anoia
+a02e5c3Son Servera
+9z4dut3Benifaió
+9wsdto3Monóvar
+9v4dmp3Jódar
+a7ee4j3Castelló d'Empúries
+a70d7f3Baiona
+a7ydf63Astorga
+94lcla3Santiago del Teide
+a2gdm03Timón
+a7oe023La Seu d'Urgell
+9t6dlv3Churriana de la Vega
+9podh53Principe
+a58e1i3Castellbisbal
+9xgdca3Olivenza
+94yct33Antigua
+9ywdul3L'Alcúdia
+a0ae5k3Capdepera
+9wedhd3Peñarroya-Pueblonuevo
+9tjdf63La Puebla del Río
+a5ce1a3Abrera
+a4ze1v3Pedralbes
+a8hd7i3Rianxo
+a34dxz3Deltebre
+9w2dtl3Albatera
+a6be3f3Santa Coloma de Farners
+a5ldio3Arroyo de la Encomienda
+9zye2q3Andratx
+9radfj3Medina Sidonia
+a5fe2o3Argentona
+a6se4p3Torroella de Montgrí
+a30dkz3Moralzarzal
+aaodme3Santoña
+a25dmc3Velilla de San Antonio
+a0ae4m3Santa Margalida
+aa6dkp3Los Corrales de Buelna
+9xmdus3Cocentaina
+aapda73As Pontes de García Rodríguez
+a52e1z3la Teixonera
+9zndm73Madridejos
+a85drd3Tafalla
+9t7dm33Huétor Vega
+aa5d853Laracha
+9vwdng3Villacarrillo
+aaodl63Santa Cruz de Bezana
+a9ydpl3Azkoitia
+a08dkz3Sonseca
+aa2dpb3Elgoibar
+a6edr73Tarazona
+a2ddlx3Salvador
+9yydlz3Villarrubia de los Ojos
+9tvdq13Albox
+9yoduk3Alberic
+aaldmi3Laredo
+aaede73Tineo
+9ufdko3Alcaudete
+a52e1k3Pallejà
+9xwdvo3Pego
+9tfdcv3Palos de la Frontera
+9uadf63Guillena
+a9wdft3Pola de Lena
+a78e233Ripoll
+a7idfm3La Bañeza
+9zjdut3Picanya
+a2idkp3Valdemorillo
+9tedh93La Puebla de Cazalla
+a00due3Benaguasil
+937cod3Puerto Rico
+9uzdlz2Mancha Real
+a19dkb2Fuensalida
+9vpdt82Beniel
+9zmdlz2Consuegra
+9tfdlx2Peligros
+a9jdpb2Oñati
+a5he2w2Sant Andreu de Llavaneres
+9u8dfe2Alcalá del Río
+a2adlq2Las Cortes
+9uqdhu2Fuente Palmera
+a5ze102Sant Joan de Vilatorrada
+9tvddt2La Palma del Condado
+a29dlp2La Latina
+9zre2w2Santa Ponsa
+a2rdmz2Alovera
+a88d7h2Vilanova de Arousa
+a81d7d2O Grove
+958cmm2Tegueste
+a02dmq2Villacañas
+a6ae4k2Calonge
+9uhdfu2Cantillana
+9tpdjv2Rute
+a08dlj2Mora
+a9jd7j2Santa Comba
+a4xe1y2la Font de la Guatlla
+9tldl82Illora
+9zve3h2Coll d'en Rabassa
+a1bdvg2l'Alcora
+a5ae2j2Premià de Dalt
+ab6dfx2Luanco
+a71e4p2l'Escala
+9ztdv32Meliana
+a6je4h2la Bisbal d'Empordà
+a84duz2Sabiñánigo
+a66e4j2Castell-Platja d'Aro
+a56e212Ciutat Meridiana
+a8zdrj2Atarrabia
+9yrdfl2Miajadas
+9xjdt92Caudete
+9x8du52Castalla
+a9gdki2Reinosa
+a9ldno2Amurrio
+a57e2c2Montgat
+a55e232la Trinitat Vella
+9wgdd72Jerez de los Caballeros
+a5ie2h2La Roca del Vallès
+9zqe3n2s'Arenal
+9w7dra2Calasparra
+9vsdsh2Ceuti
+a6udak2Xinzo de Limia
+a8ede62Bembibre
+9wgdj52Villanueva de Córdoba
+9x2dtq2Sax
+a8cd802Caldas de Reis
+9x1dfj2El Casar
+966ctl2Playa Blanca
+96ocuc2Nazaret
+9ukdu02La Manga del Mar Menor
+a8ud6u2Muros
+9vhdlf2Mengibar
+9zddus2Alcàsser
+aajdf52Grado
+a9pdpl2Zumarraga
+9s9doq2La Gangosa Vistasol
+9zje4e2Campos
+9vddsn2Sangonera la Verde
+ab1dbv2Foz
+a8od6z2Porto do Son
+a50dk12Cuéllar
+a76dr52Alfaro
+a6wd8e2Salvatierra de Miño
+a5cdh02Toro
+a2bdly2Hellín^San Blas-Canillejas
+aacdpa2Ondarroa
+9zidtu2Buñol
+ab0dfe2Piedras Blancas
+a52e212la Font d'en Fargues
+9txdr62Pulpí
+9usdsr2Fuente-Álamo de Murcia
+a8cd762A Pobra do Caramiñal
+9vmdju2Montoro
+aafdng2Zierbena
+a2mdxc2Alcanar
+a4ze242la Vila Olímpica del Poblenou
+9undiv2Fernán-Núñez
+a1rdkx2El Álamo
+aaydcg2Ribadeo
+a8ddaf2Chantada
+9zmdfo2Trujillo
+a2bdly2Amposta^San Blas-Canillejas
+aa5dgk2Pola de Laviana
+9tcdkr2Huétor-Tájar
+9uhdg32Tocina
+94zcma2La Victoria de Acentejo
+a8qd7y2Padrón
+9zqduz2Tavernes Blanques
+a8md932Silleda
+aayddc2Navia
+941ckh2San Sebastián de la Gomera
+a9adeg2Villablino
+a52e202Can Baró
+a69dwt2Binéfar
+a59e2d2Alella
+a7ve1d2Puigcerdà
+a5le322Arenys de Munt
+a1ddwe2Oropesa del Mar
+a28dlx2Pavones
+a75e2y2Sant Cristòfol de les Fonts
+a5fe282Montmeló
+9zjduy2Sedaví
+9tydew2Olivares
+aa9dpr2Zumaia
+a5rdzj2Cervera
+9w1dnn2Villanueva del Arzobispo
+a37dli2Soto del Real
+a0xe7i2Alaior
+a35dm22El Molar
+93rcoy2Valsequillo de Gran Canaria
+9y1dlp2Almagro^Jaén
+9w3dqr2Moratalla
+9sldhd2Olvera
+9t2djt2Archidona
+a6de402Cassà de la Selva
+aa3dnb2Zalla
+9zwe3g2Es Molinar
+a0pduo2Segorbe
+aabdni2Ortuella
+a6ne082Solsona
+abadbj2Burela de Cabo
+a5adi42Tordesillas
+9wbdg82Azuaga
+a8zdrd2Berriozar
+953cme2Sauzal
+a2adlq2Sol
+a09e3w2Binissalem
+9wtdea2Los Santos de Maimona
+a5re172Sant Vicenç de Castellet
+9updjk2Castro del Río
+9v0dtr2Santiago de la Ribera
+aabdk82Cabezón de la Sal
+a2bdmu2Villalbilla
+a4jdvw2Caspe
+9vbdno2Cazorla
+9sxdii1Campillos
+a7de4o1Empuriabrava
+a1bddi1Moraleja
+9xqdus1Muro del Alcoy
+a5ke1n1Matadepera
+93rco61San Nicolás
+9w2dsv1Fortuna
+9zxe3k1Son Ferriol
+9ytdlb1Malagón
+a8vdij1Guardo
+a91d771Outes
+9tpdf91Gelves
+a3udur1Andorra
+9x7drb1Tobarra
+9zddmo1Herencia
+9zzdv61Puig
+9vadju1Bujalance
+9wodt41Pinoso
+9tldp81La Mojonera
+a58ds71La Almunia de Doña Godina
+a29dkw1Brunete
+9zgdnt1Pedro Muñoz
+a7udof1Nájera
+9sadg21Bornos
+9sddf81El Cuervo
+a5te2t1Santa Maria de Palautordera
+a0ydku1Bargas
+9vpdsj1Alguazas
+a4me0j1Castellet
+a28dmo1Torres de la Alameda
+951cmb1La Matanza de Acentejo
+a2pdma1Cobeña
+a0qdjw1La Puebla de Montalbán
+a42diw1Arévalo
+93tcov1Vega de San Mateo
+aa0dn41Balmaseda
+aa0d7p1Coristanco
+abcda71Santa Marta de Ortigueira
+9y4duh1L'Olleria
+9vpdkf1Marmolejo
+a5le1y1Sentmenat
+96kcui1Costa Teguise
+a2edlz1Corralejos
+9zdduc1Monserrat
+a70dr11Corella
+a9bd6h1Cee
+9u0df81Santiponce
+9wydhp1Hinojosa del Duque
+95lcic1El Paso
+9z9dqn1Quintanar del Rey
+9uldt61El Plan
+943coq1Moya
+9v1di21Almodóvar del Río
+a1pdlb1Griñón
+9xbdu51Onil
+a55e221la Trinitat Nova
+a31dku1Collado Mediano
+9z4duu1Almussafes
+abad9m1Cedeira
+a24dx51Peníscola
+a0se7x1Es Castell
+a64e261Centelles
+9vidk31Villa del Río
+a96dpz1Altsasu
+aa9dgc1L'Entregu/El Entrego
+a62dzm1Guissona
+a2fdm21Casco Histórico de Barajas
+9uhdiu1La Rambla
+9v1doy1Huéscar
+9v0dht1Posadas
+9zue591Porto Cristo
+9v9dds1Aracena
+a5de2l1Cabrils
+a13dgf1Talayuela
+9s5dix1Pizarra
+9u2dh51Fuentes de Andalucía
+a52e1z1el Coll
+9tydf51Valencina de la Concepción
+a6gdsj1Tauste
+a5re2b1L'Ametlla del Vallès
+a1ldmx1Villarejo de Salvanés
+a8vdk61Aguilar de Campoo
+9sudlx1Padul
+a0he4r1Can Picafort
+9zodu41Cheste
+aagdp21Lekeitio
+a1wdk11Villa del Prado
+a2mdmf1Daganzo de Arriba
+aaedkn1Reocín
+9tvdd11Trigueros
+9ssdqq1Carboneras
+a2vdn11Cabanillas del Campo
+ab3dfz1Candás
+949cm81Lomo de Arico
+aakdmf1Colindres
+a0ldkq1Argés
+a5se271Bigues i Riells
+a2odku1Colmenarejo
+a2fdli1Valdemarín
+a50e1g1Cervelló
+a5ae111Masquefa
+9vydtv1Dolores
+9ujdt81Los Barreros
+a25dn01Nuevo Baztán
+a67e1a1Sallent
+943cos1Firgas
+9ykdul1Villanueva de Castellón
+a2udl51Hoyo de Manzanares
+95lcim1Breña Alta
+a4xe1l1Santa Coloma de Cervelló
+9tldgq1Paradas
+9zxdv81La Pobla de Farnals
+a58e2b1Tiana
+a9tdoy1Elorrio
+9zse321Palmanova
+94acla1Playa de San Juan
+a55e201Canyelles
+9xydf21Guareña
+9tvdm71Iznalloz
+9skdgm1Puerto Serrano
+a3edlk1Miraflores de la Sierra
+9zldol1Las Pedroñeras
+aandks1Suances
+a1fdml1Colmenar de Oreja
+a24djs1San Martín de Valdeiglesias
+a69e271Tona
+9v7dkd1Porcuna
+a2ddly1Palomas
+9tadqy1Garrucha
+a10dma1Ocaña
+9srdm31Dúrcal
+9ypdnf1Argamasilla de Alba
+9xjdke1Almodóvar del Campo
+a0pe7u1Sant Lluís
+a53e1x1Sant Genís dels Agudells
+a87dms1Briviesca
+a96d7q1Negreira
+9x2dum1Xixona
+9ssdgj1Montellano
+ab4d9f1Valdoviño
+9todd01San Juan del Puerto
+aacd7j1Malpica
+a29dlr1Jerónimos
+a3adlr1Guadalix de la Sierra
+a1ndlc1Cubas
+9sfdeu1Trebujena
+9vodmv1Torreperogil
+9zgdp91San Clemente
+9v7dge1Constantina
+9qydfv1Benalup-Casas Viejas
+9x1de31Fuente del Maestre
+a36dkq1Cercedilla
+9zxdua1Vilamarxant
+a67e411Llagostera
+a21dmm1Campo Real
+aabdlc1Santa María de Cayón
+a6wdr01Cintruénigo
+9ufdfp1Villaverde del Río
+a0ne4o1Platja d'Alcúdia
+9r8dgv1Jimena de la Frontera
+aa1dnf1Güeñes
+a1adg11Jaraíz de la Vera
+9zpddq1Arroyo de la Luz
+a4ydz81Montblanc
+9todkv1Montefrío
+9uldq81Velez Rubio
+aafdhr1Cangas de Onís
+a1ydwn1Alcalà de Xivert
+a0ee4i1Muro
+a99d9d1Arzúa
+a2edlu1Colina
+a4wdjf1Iscar
+9xrdw31Pedreguer
+a1pdhv1Arenas de San Pedro
+9z1dqo1Tarazona de la Mancha
+9w5dt41Abanilla
+9vwdth1Redován
+9tqdey1Bollullos de la Mitación
+9y9dmq1Membrilla
+aacd951Bergondo
+a23dkt1Sevilla La Nueva
+a9td6i1Camariñas
+9vndt01Esparragal
+9vydtj1Cox
+a36dm01Pedrezuela
+a0be5m1Cala Rajada
+a9ed8l1Oroso
+aaldem1Salas
+a29dlx1Horcajo
+a9jdp21Aretxabaleta
+a5idja1Tudela de Duero
+9t8dm61Cenes de la Vega
+9vsdsj1Lorquí
+a09e5b1Artà
+9vidtt1San Miguel de Salinas
+a0ldvl1Moncofa
+a2sdx91Ulldecona
+a34dkx1Becerril de la Sierra
+a3mdhk1Peñaranda de Bracamonte
+9xwduk1Albaida
+9trdpm1Olula del Río
+a35dla1Manzanares el Real
+9tsdij1Herrera
+a67e0v1Súria
+a5rdxk1Alpicat
+9zydl91Los Yébenes
+a7wdnt1Santo Domingo de la Calzada
+a7vdp61Lardero
+a5fe1z1Polinyà
+9uldme1Huelma
+a1rdmh1Morata de Tajuña
+9s7dn41Albuñol
+9w0dts1Catral
+a8md801Valga
+a61dsw1Alagón
+9zhdbw1Valencia de Alcántara
+a25dlj1Cuatro Vientos
+9y1de91Calamonte
+a6bdtt1Zuera
+9tpdpm1Macael
+9stdkx1Alhama de Granada
+a7ldqm1San Adrián
+aahdno1Berango
+9w2ds71Blanca
+9zqe2y1Son Ferrer
+9ztduw1Rocafort
+9ztdv11Foios
+a9yda21Guitiriz
+a6id7g1O Rosal
+9zqdo11Mota del Cuervo
+9uqddt1Nerva
+a05e3p1Santa Maria del Camí
+a5ie2z1Sant Vicenç de Montalt
+9wmdtz1Monforte del Cid
+95ycio1Garachico
+94tclg1Garachico^La Laguna
+9v4dnh1Quesada
+a5ldiz1Cistérniga
+a4ve1i1Torrelles de Llobregat
+9ucdik1Santaella
+9xldgm1Castuera
+a6gdjj1Venta de Baños
+a0xdvg1Betxí
+a0ve4k1Port de Pollença
+9y7dut1Benigànim
+aacdqq1Lezo
+9s7dgk0Prado del Rey
+9t5dm60Monachil
+a48dza0La Canonja
+9u8del0Aznalcóllar
+9xmdnn0Infantes
+aa5dqh0Urnieta
+a9zdqb0Villabona
+a8tday0Castro
+a5pe270Santa Eulàlia de Ronçana
+a5ae2g0Teià
+9u9dex0Gerena
+9xvdw20Ondara
+a59doz0Almazán
+9vqdti0Bigastro
+a53e170Gelida
+aafdhp0Parres
+a0gdn80Corral de Almaguer
+aaqdhy0Ribadesella
+a7mdr00Peralta
+9w7dfa0Llerena
+9trdes0Benacazón
+a6ee180Navàs^Terrassa
+a1dded0Montehermoso
+aa1dbg0Castro de Rei
+aaldnu0Elexalde
+9wcdcs0Oliva de la Frontera
+9uldtl0Algar
+a49dyx0Riudoms
+9sgdgz0Algodonales
+95kci70Tazacorte
+a1idmi0Chinchón
+948csh0Costa Calma
+9sidmi0Órgiva
+a44dxr0Móra d'Ebre
+a64e1f0Artés
+9vddkr0Arjona
+9radg40Alcalá de los Gazules
+a75dyh0Tremp
+a00dnc0La Puebla de Almoradiel
+a1qdwk0Torreblanca
+a5xdx80Almacelles
+9yydck0Alburquerque
+a1ddl90Yuncos
+9zxdqs0Motilla del Palancar
+9y1ddl0Puebla de la Calzada
+aaddg40Riañu
+a4bdzd0Constantí
+9xkdhi0Cabeza del Buey
+9ujdt80Los Gabatos
+a6be2d0Taradell
+9yvduo0Guadassuar
+9ufdjl0Nueva-Carteya
+aa7dqb0Usurbil
+a5ze1a0Navarcles
+a4te1d0Begues
+a73d9w0Celanova
+9ttdew0Umbrete
+aa3d8s0Carral
+a99dmb0Medina de Pomar
+a2vdm90Fuente el Saz
+a9ad730Mazaricos
+9xydge0Campanario
+a6ke3c0Anglès
+aaqd920Mugardos
+9yidt20Ayora
+a1udla0Moraleja de Enmedio
+a7xd7m0Meaño
+9t7dlt0Cúllar-Vega
+9yadu30Enguera
+a5idsw0La Muela
+a0ae3i0Bunyola
+9twdey0Villanueva del Ariscal
+a53e1z0la Vall d'Hebron
+942coe0Agaete
+a5kdkl0Peñafiel
+aa2d900Abegondo
+9wbdgy0Fuente Obejuna
+a7ndac0Pereiro de Aguiar
+a6jdjg0Villamuriel de Cerrato
+a3mdkv0San Ildefonso
+94tclr0La Guancha
+9uqdnv0Pozo Alcón
+9xdddz0Aceuchal
+a8fd880Cuntis
+a77dac0Allariz
+9zue3k0Can Pastilla
+9tldis0Casariche
+a8mdy80Vielha
+9y0dd70Talavera La Real
+94qcme0Arafo
+9xldko0Argamasilla de Calatrava
+9ukdt80Los Dolores
+9t1dlx0Otura
+a63dz20Agramunt
+aand940Ares
+a1odlg0Torrejón de la Calzada
+9zre320Magaluf
+a0ydkx0Olías del Rey
+9wbdui0El Altet
+9sidhn0Alcalá del Valle
+9rgdfp0Paterna de Rivera
+9zedu20Turís
+a0ce3z0Lloseta
+9vsdto0Benejúzar
+9updle0Los Villares
+aafdl10Renedo
+9uddgx0La Campana
+9xpdw90Gata de Gorgos
+a5ie2q0Dosrius
+9vbdnc0Peal de Becerro
+a7bd8i0Mondariz
+9toddg0Bonares
+aaadph0Deba
+9w9dnz0Beas de Segura
+9xndg90Quintana de la Serena
+9tddj20Alameda
+9xvdm20Moral de Calatrava
+94tcl60Buenavista del Norte
+96qcu00Tinajo
+a6fe0o0Cardona
+a2odg90Guijuelo
+9umdg50Villanueva del Río y Minas
+a00e5f0Cala Millor
+a5de0p0Capellades
+a1ydmd0La Poveda
+9zjdmo0Villafranca de los Caballeros
+a8yd6r0Carnota
+9zsdng0Miguel Esteban
+9t6dqv0Mojacar
+a8tddl0Fabero
+a5hdxg0Alcarràs
+a8cddc0Cacabelos
+a54e1y0Montbau
+a0oe4p0Port d'Alcúdia
+a34dl40Boalo
+aafd980Miño
+a66e4c0Santa Cristina d'Aro
+a65e1u0Moià
+9w2dms0Navas de San Juan
+9ukdtq0San Ginés de la Jara
+ab0dex0Cudillero
+a5ke3a0Sant Pol de Mar
+a13dlj0Añover de Tajo
+9s5dks0Algarrobo
+a8ud8g0Vedra
+a84d7p0Ribadumia
+9svdjy0Villanueva del Trabuco
+a1kdhg0Candeleda
+a6cdi00Medina de Ríoseco
+a5jdnh0El Burgo de Osma
+9u9dl20Castillo de Locubín
+9tfdif0Pedrera
+9zre4e0Porreres
+a2ndmn0Camarma de Esteruelas
+a0fdve0Almenara^Castelló de la Plana
+a89dsg0Sangüesa/Zangoza
+a7hd9e0Ribadavia
+9t2dlz0Gójar
+a32dl30Cerceda
+a88d7d0Illa de Arousa
+9ubdjw0Doña Mencía
+9t0dgd0El Coronil
+a00e390Son Roca
+94vclr0San Juan de la Rambla
+a2sdjz0Las Navas del Marqués
+a96d6a0Fisterra
+a31dm90Valdetorres de Jarama
+a5we450Tossa de Mar
+a9qdav0Outeiro de Rei
+§North Korea||
+9yfnlblPyongyang
+a0wnqafHamhŭng
+9xmnkdeNamp’o
+9zjnlteSunch’ŏn
+a0onqjdHŭngnam
+9vhnnjdKaesŏng
+9yrnq0dWŏnsan
+a64nwidChongjin
+9ybnl2dMan’gyŏngdae-ri
+a0anlpdKaech’ŏn
+9wznlcdSariwŏn-si
+a1enhkdSinŭiju
+a0fnmqcTŏkch’ŏn
+9vonl7cHaeju
+a3tnnncKanggye
+a2tntqcChangam-ch’on
+a50ns2cHyesan
+9vjnmubPaech’ŏn-ŭp
+a18ns3bSinp’o
+9xonl0bSongnim-ni
+9vhnlubCh’ŏngdan-ŭp
+9wjnkkbSinch’ŏn-ŭp
+9zmnkxaPaek'ak
+9xmnjvaChaeryŏng-ni
+a4bnmtaManp’o
+9wznjraŬllyul
+9vbnknaKangnyŏng
+9y6nkuaKangsŏn
+9z1nlnaP’yŏngsŏng
+a4mnvp9Hwasŏng
+a4anvp9Myŏnggan-dong
+a50ns39Hyesan-dong
+9x5nkf9Ŭnch’ŏn-ŭp
+9wtnja9Kwail-ŭp
+a84ny19Ŭndŏk
+a55nw69Ŏrang
+9wknk59Samch’ŏn
+9w8nlc9Sinwŏn-ŭp
+9vwnmk9Pongch’ŏn-ŭp
+a16ns09Yuktae-dong
+a17nrg8Hongwŏn
+a3gnvq8Hwadae
+a7enxw8Rajin
+a9bnwq8Namyang-nodongjagu
+a43nvj8Myŏngch’ŏn
+9vtnk28T’aet’an-ŭp
+9vdnk88Ongjin
+a3snv98Kilju
+9wonky8Chaeryŏng-ŭp
+a02nl27Anju
+a1onhx7Uiju
+§Philippines||
+82pn89kQuezon City
+7hnnkxjDavao
+82pn81jCaloocan
+82kn82iManila
+82cn8ciTaguig
+7i0nhoiBudta
+7hwnhshMalingao
+7h7nb3hZamboanga
+7qong5hCebu City|Cebu
+82nn8ghAntipolo
+82jn8agPasig City
+7lkni9gCagayan de Oro
+82un81gValenzuela
+7eznjpgGeneral Santos
+828n86gParanaque City
+825n82fLas Piñas
+81hn8lfCalamba
+81zn89fMuntinlupa
+82fn87fMakati City
+7qnngbfLapu-Lapu City
+843n6yfAngeles City
+823n7yeImus
+7rqncgeIloilo
+82pn8feMarikina City
+82in88eMandaluyong City
+7rnndjeBacolod City
+7rjndmeMansilingan
+81tn7yeDasmariñas
+82in88eMandaluyong
+82en84ePasay
+850n70eTarlac City
+7i2nh5eCotabato
+82rn7yeMalabon
+835n89eSan Jose del Monte
+826n7yeBacoor
+81wn89dSan Pedro
+851n81dCabanatuan City
+7kvnh4dIligan
+7qong8dMandaue City
+7kxnhkdIligan City
+7mvnkqdButuan
+81nn8hdCabuyao
+813n91dSan Pablo
+81un8cdBiñan
+844n6xdSantol
+82in8gdCainta
+87mn6zdBaguio
+838n7ldMalolos
+7kpnh2dMantampay
+832n88dBagong Silang
+7k8nh8dMarawi City
+7t8nj8dTacloban
+83rn78cSan Fernando
+7munkmcLibertad
+82rn7zcNavotas
+7slni5cOrmoc
+808n8acBatangas
+7ipnlgcMagugpo Poblacion
+82gn8hcTaytay
+80pn9ucLucena
+82yn80cMeycauayan
+7jznjhcNIA Valencia
+7p2n1ucPuerto Princesa
+837n64cOlongapo
+826n8ncBinangonan
+81rn8fcSanta Rosa
+82un8ccCommonwealth
+80qn8kcLipa City
+7ibnl4cPanabo
+7pqnd5cKabankalan
+7qunfgcToledo
+7jrnewcPagadian
+7g2nitcKoronadal
+7r9nd7cBago City
+7t9nj9cPanalanoy
+84an6xcMabalacat City
+7y1ngfcSorsogon
+7u7nczbRoxas City
+7yinfqbLegaspi
+84ln76bConcepcion
+7zune6bNaga
+86kn69bDagupan
+8ayna4bTuguegarao
+89nnalbIlagan
+83bn80bPandi
+84ln6zbCapas
+823n6pbMariveles
+838n82bGuyong
+86en6xbUrdaneta
+7wbn8bbSan Jose
+87pn6zbLa Trinidad
+83fn89bNorzagaray
+7mjnjibGingoog
+7qdnfsbNaga^Talisay
+80pn9abCandelaria
+83jn7uaBaliuag
+82dn8jaAngono
+830n8oaRodriguez
+82un8gaSan Mateo
+82kn87aSan Juan
+7qgng1aTalisay
+7jrnf0aMuricay
+83wn76aBulaon
+84jn7zaGapan
+85xn6maBayambang
+7sfnehaCadiz
+7zvn8qaRosario
+81nn8caPulong Santa Cruz
+7o0nd4aBayawan
+82kn82aSanta Cruz
+7i3nh6aSultan Kudarat
+81yn87aPoblacion
+837n7daHagonoy
+8ajn9faTabuk
+8adn8waTabuk^Tuguegarao
+83gn7haCalumpit
+83jn7haApalit
+83dn7qaPlaridel
+81in81aSilang
+7funkxaMalita
+837n7saGuiguinto
+7l9niuaManolo Fortich
+7hznhxaMidsayap
+7q2ndbaHimamaylan
+81dn8saLos Baños
+7glnicaTacurong
+7hxnh1aDinaig
+7grnk8aDigos
+828n7uaCavite City
+80zn9raTayabas
+7zbnetaIriga City
+7jhnjiaQuezon
+7nvnejaDumaguete
+81rn8aaCarmona
+8ckn70aLaoag
+83en7paPulilan
+7mcnldaBayugan
+7jknj9aMaramag
+7rundlaTalisay^Bacolod City
+88dn9naSantiago
+81on9aaSanta Cruz^Los Baños
+7uqnixaCatbalogan
+82vn8faBagong Silangan
+85jn6yaPaniqui
+7hcnmmaMati
+82sn7yaTanza
+820n89aPutatan
+7gfni5aIsulan
+7etn84aJolo
+86hn6caCalasiao
+7kunmwaBislig
+834n7x9Bocaue
+7wqni89Catarman
+7s4nf29Escalante
+7jqnm59Monkayo
+81zn7s9General Trias
+7t9ngh9Daanbantayan
+7ltnel9Dipolog
+7knng09Ozamiz City
+823n869Banco Filipino Homes
+7funim9Banga
+7fqnij9Surallah
+7xnn7h9Sablayan
+7lunlq9Prosperidad
+7eynk19Alabel
+81bn909Calauan
+7yxnf19Polangui
+7ujnbw9Kalibo (poblacion)
+803ne99Calabanga
+86nn6g9Mangaldan
+7onne09Bais
+843n7h9Arayat
+7p7nkm9Surigao
+816n7x9Tagaytay
+7m2neu9Dapitan
+7ignlm9Maco
+7t1nfo9Bantayan
+7sandv9Victorias
+7oung19Tagbilaran City
+85on7u9Muñoz
+7ogne49Tanjay
+7rxndm9Binonga
+830n7z9Marilao
+833n7s9Bulacan
+886n689San Fernando^La Trinidad
+7elnk19Malapatan
+80tna29Pagbilao
+82gn709Limay
+7g4njc9Lambayong
+83kn7w9Bustos
+82jn839Paco
+7lqnlv9San Francisco
+7hhnjh9Kidapawan
+7flnj39Tupi
+84fn6x9Bamban
+817ndk9Daet
+87xn699Bauang
+82rn839Bagong Barrio
+7mdmzc9Brookes Point
+7zqnh49Virac
+88mna29Alicia
+7p3nc09Sipalay
+7jcnj99Don Carlos
+824n7u9Kawit
+82sn6u9Balanga
+82jn818Port Area
+7seneu8Sagay
+84wn7d8La Paz
+8b1na18Solana
+7u9nkf8Borongan
+7llnfw8Oroquieta
+7mynkd8Buenavista
+7mjnjk8Mariano
+7r8ngj8Danao
+81fna58Mauban
+81gn7s8Indang
+85fn8i8Bongabon
+84on808San Leonardo
+80snbp8Calauag
+84an768Magalang
+7yynew8Libon
+7h6nm18Lupon
+815n8j8Tanauan
+8d0n9w8Aparri
+7vjni48Calbayog City
+83hn878Angat
+7qyndg8La Carlota
+83cn5z8Subic
+865n738Rosales
+7gmnat8City of Isabela
+83cn6l8Dinalupihan
+85tn538Santa Cruz^Dagupan
+7z9n8m8Calapan
+83wn7y8San Ildefonso
+842n828San Miguel
+866n6z8Villasis
+7yunf28Oas
+85bn7w8Talavera
+7s8ndm8Enrique B. Magalona
+7fanje8Polomolok
+82en8b8Pateros
+82mn6y8Orion
+813n738Nasugbu
+7qends8Tinongan
+7qgnfw8Minglanilla
+7konjl8Malaybalay
+81yn898Tunasan
+7xwngs8Gubat
+7gonio8Buluan
+7rdner8Ualog
+7rfngi8Cogan
+87jn8f8Bambang
+82an8w8Tanay
+82vn7y8Obando
+836n7r8Balagtas
+87gn788Itogon
+86kn6p8Manaoag
+7momye8Jose Rizal
+837n7j8Paombong
+7gtnjq8Magsaysay
+7z4nfp8Tabaco
+823n888Cupang
+817n8i8Santo Tomas
+8c6n6w8Batac City
+86in5z8Lingayen
+856n578Masinloc
+7l3nj88Impasugong
+83in708Lubao
+81sn7h8Naic
+7tune38Estancia
+7sinix8Burauen
+7punfe8Sibonga
+817ndp8Mercedes
+84xn7k7Zaragoza
+818n817Patuto
+7g7ngl7Kalamansig
+7fgnk07Maluñgun
+7ymn8w7Victoria
+829n8r7Cardona
+7t3n3o7El Nido
+7jfnba7Siocon
+7kpnlz7Bunawan
+7kenfv7Tubod
+80qn7d7Balayan
+§Venezuela||
+7r58q8kCaracas
+7rk8d3jMaracaibo
+7q88n4iValencia
+7py8jciBarquisimeto
+7l7920hCiudad Guayana
+7q68wbgBarcelona
+7p390ifMaturín
+7qh8o9eMaracay
+7kk8zheCiudad Bolívar
+7r28xqeCumaná
+7ly8gxeBarinas
+7qd8whePuerto La Cruz
+7r48qfePetare
+7qw8djeCabimas
+7qf8oldTurmero
+7lu8ebdMérida
+7jl8bcdSan Cristóbal
+7lv8gxdAlto Barinas
+7qf8qudSanta Teresa del Tuy
+7qr8pscLos Teques
+7r38qycGuarenas
+7tp8igcCoro
+7nw8fwcValera
+7qz8q8cBaruta
+7qc8dxcCiudad Ojeda
+7jx8olcSan Fernando de Apure
+7r38r6cGuatire
+7mp8xjcEl Tigre
+7sg8ylcPorlamar
+7qq8l2cSan Felipe
+7qf8ngcGuacara
+7oj8jscAcarigua
+7q88q8bCúa
+7om8jobAraure
+7qa8qqbLander
+7r38n3bPuerto Cabello
+7ms8opbCalabozo
+7rn90bbCarúpano
+7q48qibOcumare del Tuy
+7lx8cybEl Vigía
+7pj8oxbSan Juan de los Morros
+7nm8snbValle de La Pascua
+7qn8o5bEl Limón
+7uh8h0bPunto Fijo
+7o78wybAnaco
+7jq8bebTáriba
+7py8ahaMachiques
+7qg8qaaCharallave
+7q98oeaPalo Negro
+7qf8ozaLa Victoria
+7n08c7aSan Carlos del Zulia
+7dq8oaaPuerto Ayacucho
+7q98hcaCarora
+7lr8e4aEjido
+7ri8cgaLa Concepción
+7ou8lhaSan Carlos
+7qb8omaCagua
+7qm8nwaMariara
+7pk8maaTinaquillo
+7ue8gzaPunta Cardón
+7q08k0aYaritagua
+7ka92naUpata
+7n48ibaGuanare
+7rh8ptaCatia La Mar
+7pv8jmaCabudare
+7rr8dcaLos Puertos de Altagracia
+7pv8joaLos Rastrojos
+7n693naTucupita
+7pw8oj9Villa de Cura
+7je8b09Rubio
+7qx8cv9Concepción
+7sl8ye9San Juan Bautista
+7mp8xr9San José de Guanipa
+7qp8b59La Villa del Rosario
+7p78el9San Timoteo
+7q08nq9Güigüe
+7r38qd9El Cafetal
+7js8og9Biruaca
+7p78i59El Tocuyo
+7nz8uk9Zaraza
+7kv8fa8Socopó
+7o18gc8Trujillo
+7q88kn8Chivacoa
+7qi8np8San Joaquín
+7rz8cv8Santa Cruz de Mara
+7q18nc8Tacarigua
+7np8gv8Boconó
+7nv8x88Cantaura
+7pe8rm8Altagracia de Orituco
+7r58mk8Morón
+7j88s78Caicara del Orinoco
+7jp8as8San Antonio del Táchira
+7sk8yt8Pampatar
+7r68qb8Chacao
+7i48fj8Guasdualito
+7qv8q18San Antonio de Los Altos
+7kb8ba8Colón
+7ku8bb8La Fría
+7ox8zb8Punta de Mata
+7pd8ez8Mene Grande
+7o98g88Pampán
+7r58qd8Los Dos Caminos
+7qy8qd8El Hatillo
+7r58qh8La Dolorita
+7k08as8Ureña
+7sg8cr8San Rafael
+7nx8k08Villa Bruzual
+7ja8be8San Josecito
+7q78lk8Nirgua
+7qo8ky7Cocorote
+7rf8q07Maiquetía
+7r58qm7Caucagüito
+7l78fz7Ciudad Bolivia
+7ip9047Ciudad Piar
+7mc8gf7Barinitas
+7pl8im7Quíbor
+7qd8oq7San Mateo
+§Ukraine||
+au5g8skKyiv|Kiev
+asugopiKharkiv|Kharkov
+aj5g9ehOdesa|Odessa
+aonglchDnipro|Dnepropetrovsk
+anegt0gDonetsk
+asgfqqgLviv
+amxglkgZaporizhzhya
+an3ggrfKryvyy Rih
+adxgh4fSevastopol
+akigcveMykolayiv
+aqrg33eVinnytsya
+asygozeSaltivka
+aoxgx7eLuhansk
+aucg98eDesna
+au5g90eDniprovskyi
+akvgsfePravyi Bereh
+au2g9adDarnytsya
+anhgtddMakiyivka
+aewgirdSimferopol
+ax3gaxdChernihiv
+arrgjzdPoltava
+arafyydKhmelnytskyi
+arcgd2dCherkasy
+ao5fw1dChernivtsi
+atmg3odZhytomyr
+avggkocSumy
+aumfwwcRivne
+aubg90cVyhurivshchyna-Troyeshchyna
+ao6gtmcHorlivka
+aubg8rcObolon
+apwfsncIvano-Frankivsk
+akugsacMariupol
+aosgk5cKamyanske
+arnfv3cTernopil
+aqaggscKremenchuk
+au6g8ncShevchenkivskyi
+aorgdncKropyvnytskyi
+av0fufcLutsk
+ascg7ocBila Tserkva
+asqgp1cRayon KTZ
+aozgxdbVerhunskyi
+au3g8fbBorshchahivka
+ax3gb0bDesnyanskyi
+ax1gaubNovozavodskyi
+akugsbbTsentralnyi
+anagsqbRutchenkivskyi
+aoqgdlbFortechnyi
+aooglkbNyzhnodniprovsk
+aqeggvbAvtozavodskyi
+asbfqubSykhiv
+avegkpbZarichnyi
+ag0gpcbKerch
+ak5gmabMelitopol
+arogjybShevchenko
+atog3hbBohuniya
+apdgsdbKramatorsk
+avhgknbKovpakivskyi
+anhgsybKyivskyi
+au3g8daMykilska Borshchahivka
+aougx4aVilkhivskyi
+akvgskaLivoberezhnyi
+aizg9baCheremushky
+ao6gtnaTsentralno-Miskyi
+andgsuaSmolyanskyi
+ap2flxaUzhhorod
+atkg3qaKorolyov
+artgjxaKyivskyi^Poltava
+aubg9jaBrovary
+anegthaHirnytskyi
+afkggpaYevpatoriya
+ajwgq7aBerdyansk
+aongvsaAlchevsk
+am5gjjaNikopol
+appgsgaSlovyansk
+au0g92aPozniaky
+andgt5aKalynivskyi
+an8gteaChumakivskyi
+aoxgxeaSkhidni Kvartaly
+ao6gtpaKindrativskyi
+akvgsaaKalmiuskyi
+aotgnnaPavlohrad
+au4g8saPechersk
+at1gojaOleksiyivka
+an9gt0aOleksandrivskyi
+apygux9Siverskodonetsk
+ap8fxv9Kamyanets-Podilskyi
+anigth9Tsentralno-Miskyi^Makiyivka
+ancgt09Yuzivskyi
+au1g969Kharkivskyi Masyv
+apvguq9Lysychansk
+an9gt69Bohodukhivskyi
+aowgx99Shevchenkivskyi^Luhansk
+au7g939Lisovyi Masyv
+aoqgdo9Podilskyi
+aokfn49Mukachevo
+an5gsj9Voznesenskyi
+awbgg89Konotop
+au8g909Voskresenka
+apfg7y9Uman
+anggt89Berestovskyi
+aozgtk9Bakhmut
+anqgw49Khrustalnyi
+admgix9Yalta
+ao0gu49Yenakiyeve
+ap7gg09Oleksandriya
+aq7ggw9Kryukiv
+an7gsq9Tekstylnyk
+ar3fpb9Drohobych
+au2g8l9Chokolivka
+aoxgvc9Kadiyivka
+ay2ggz9Shostka
+aslg3e9Berdychiv
+anigus8Shakhtarsk
+au6g8h8Nyvky
+akrgs68Prymorskyi
+ap3gly8Samar
+ao7gtk8Mykytivskyi
+afzg448Izmayil
+au3g8i8Vidradnyi
+au4g938Darnytskyi Masyv
+af3gma8Feodosiya
+awafsm8Kovel
+aotgsr8Kostyantynivka
+avtgcl8Nizhyn
+aqrgck8Smila
+ajkgel8Kherson
+aucg808Irpin
+aq6frp8Kalush
+atzfrc8Sheptytskyi
+atvg9z8Boryspil
+ankgy58Dovzhansk
+angg9p8Pervomaysk
+atug8v8Holosiyiv
+au5g8l8Shulyavka
+amlggd8Inhulets
+avjg3k8Korosten
+aqufq98Stryi
+aosftk8Kolomyia
+ao4gra8Pokrovsk
+aimg968Chornomors’k
+aubg8i8Vynohradar
+anggty8Khartsyzk
+aujg0p8Zvyahel
+anegvo8Snizhne
+aq5gum8Rubizhne
+aptgov8Lozova
+ap2gs98Druzhkivka
+anggv88Chystyakove
+apegsf8Sotsmisto
+anmgto7Khanzhonkivskyi
+au6g8b7Svyatoshyn
+alxgka7Enerhodar
+aukgdy7Pryluky
+anjgte7Hruzkyi
+anogwl7Antratsyt
+au1g8g7Pivdenna Borshchahivka
+an8gt07Bosse
+aq5ghf7Horishni Plavni
+auxfr47Novovolynsk
+ao5gyd7Sorokyne
+au3g8s7Nova Zabudova
+aibg8b7Bilhorod-Dnistrovskyi
+atrgkx7Okhtyrka
+ao7grj7Myrnohrad
+au3g907Berezniaky
+aqpgrk7Izyum
+au2g967Nova Darnytsya
+au8g8k7Syrets
+ankgxe7Rovenky
+at1gp07Pivnichna Saltivka
+ambgk67Marhanets
+aorgvf7Bryanka
+asxgfo7Lubny
+ajwggo7Nova Kakhovka
+at4g747Fastiv
+aqjggv7Molodizhne
+aqaggd7Svitlovodsk
+atzg8d7Vyshneve
+aozgx47Kamyanobridskyi
+aufg7x7Bucha
+aobgh27Zhovti Vody
+awmfvu7Varash
+au5g8t7Stare Misto
+agzgjj7Dzhankoy
+anggt17Hladkivka
+atefz77Shepetivka
+apcgsg7Sonyachnyi
+au7g8b7Bilychi
+anlgts7Khanzhonkove
+au0g8x7Telychka
+asefqr7Novyi Lviv
+assghd7Myrhorod
+atzg917Pivnichni Osokorky
+amng617Podilsk
+amvgam6Pivdennoukrainsk
+auygh26Romny
+av9frk6Volodymyr-Volynskyi
+anpgt66Yasynuvata
+au6g926Pivnichno-Brovarskyi Masyv
+amdgir6Pokrov
+au1fvk6Dubno
+ateg876Vasylkiv
+asggpx6Chuhuyiv
+aubg8m6Priorka
+attfy16Netishyn
+ap3gv06Sokolohirsk
+ak2gh06Kakhovka
+anqgsv6Avdiyivka
+au3g8k6Karavayevi Dachi
+aubg8l6Vyshhorodskyi Masyv
+atqfyn6Slavuta
+afugp76Arshyntseve
+atxg8m6Teremky
+aq8g236Zhmerynka
+atsg866Boyarka
+as8fzl6Starokostyantyniv
+arkfog6Sambir
+au2g8o6Oleksandrivska Slobidka
+am4gb26Voznesensk
+auig8p6Vyshhorod
+aucg8m6Minskyi Masyv
+ajigae6Pivdenne
+au3g8l6Solomyanka
+aqxfp36Boryslav
+arsgk36Podil
+axkgi86Hlukhiv
+at8g936Obukhiv
+au7g8o6Lukyanivka
+aspfph6Novoyavorivs'k
+aofgt56Toretsk
+avcfxh6Kostopil
+ahoghv6Yany Kapu
+aokg186Mohyliv-Podilskyy
+ao8gmp6Synelnykove
+ax5gar6Masany
+ae4gjl6Alushta
+alagn76Tokmak
+au0g8s6Demiyivka
+awmfxx6Sarny
+ar6gom6Zlatopil
+au8g8b6Novobilychi
+antfoq6Khust
+aq6fvo6Chortkiv
+afdghc6Saki
+arffr16Novyi Rozdil
+aqwfpa6Truskavets
+aongr15Dobropillia
+anrgh85Terny
+arzgd05Zolotonosha
+arog1o5Khmilnyk
+aobgp45Shakhtarske
+aecgi25Bakhchysaray
+au4g905Rusanivka
+anrguk5Khrestivka
+as3gsi5Kupyansk
+aotgo75Ternivka
+ap4gvc5Holubivka
+au9g8z5Rayduzhnyi Masyv
+aregqc5Balakliya
+at3gbd5Pereiaslav
+au6g8z5Livoberezhnyi Masyv
+au3g935Stara Darnytsya
+au7g8s5Podil^Kyiv
+au1g8c5Sofiivska Borschahivka
+au7g8p5Tatarka
+aplg5m5Haysyn
+anogf25Dolynska
+anqfo05Vynohradiv
+av1g585Malyn
+auag8k5Mostytskyi Masyv
+aokgvv5Perevalsk
+ajjgew5Oleshky
+aucfwx5Zdolbuniv
+ax4g9c5Slavutych
+ai3ghl5Armyansk
+aoaguo5Debaltseve
+atsg4q5Korostyshiv
+ax7ggq5Krolevets
+auigjs5Lebedyn
+atyg8l5Teremky-II
+au9g8n5Kurenivka
+asrgoa5Pisochyn
+as7gbf5Kaniv
+atxgig5Hadyach
+anxfmw5Berehove
+as4g445Kozyatyn
+at5ftv5Brody
+amngso5Dokuchayevsk
+asdft65Zolochiv
+ap4fs95Nadvirna
+ap8g585Ladyzhyn
+aobgy55Otamanivka
+apcgeq5Znamyanka
+aooglo5Ihren
+aoogii5Vilnohirsk
+anrgrm5Selydove
+ar6gmg5Berestyn
+atzg7z5Bilohorodka
+asego65Merefa
+am8gs55Volnovakha
+at6fvh5Kremenets
+at8g0f5Polonne
+aq1fql4Dolyna
+aobgyd4Sukhodilsk
+au7frg4Sokal
+aqyfpf4Stebnyk
+au0g8t4Saperna Slobidka
+aq3gt14Lyman
+asrgnt4Liubotyn
+asxgor4Zhuravlivka
+arvgso4Kivsharivka
+au8gl54Trostyanets
+ag8g5a4Kiliya
+ai9gkp4Henichesk
+ap3gul4Popasna
+aoxgli4Pidhorodnye
+asefr24Vynnyky
+atogc84Yahotyn
+arxfyx4Krasyliv
+adnghc4Balaklava
+ag9g2k4Reni
+an6g6a4Balta
+areg384Kalynivka
+armfwt4Volochysk
+auhg834Hostomel
+anagrk4Kurakhove
+aubg8k4Vitryani Hory
+aohghn4Pyatykhatky
+aq9gu64Kreminna
+alwgop4Polohy
+au4g8t4Lypky
+au3g8u4Klov
+amrguw4Amvrosiivka
+ai3gff4Skadovsk
+anngv94Pelahiivka
+andgub4Zuhres
+ak5g7j4Rozdilna
+atcgmo4Bohodukhiv
+aragat4Korsun-Shevchenkivskyi
+alngl84Dniprorudne
+ardfta4Berezhany
+au9g894Kotsyubynske
+au5g984Darnytsya Car Repair Plant Microdistrict
+atpgqm4Vovchansk
+as5g6e4Skvyra
+aq6ggy4Rakivka
+at7goc4Derhachi
+aovfnv4Svalyava
+aoggwx4Lutuhyne
+ar8fz64Rakove
+atzg8x4Nyzhnya Telychka
+aowgwu4Katerynivka
+asbfob4Mostyska
+aw6gf74Bakhmach
+aq5gb74Shpola
+aelgl54Sudak
+apyfsn4Knyahynyn
+aqcga04Zvenyhorodka
+ao8gbk4Novoukrayinka
+af6gk44Bilohirsk
+atrgbf4Berezan
+atyg884Svyatopetrivske
+at8fyi4Iziaslav
+ar9gu04Svatove
+au9g904Kybalchych
+aqlfxs4Horodok
+an7gsc4Trudivskyi
+asafpp4Horodok^Lviv
+aqwgw34Starobilsk
+amegho4Apostolove
+arrgpg4Slobozhanske
+arng9r4Bohuslav
+aq5ga94Bahacheve
+aptfyl4Dunayivtsi
+anhfr84Rakhiv
+aw3gjb4Bilopillia
+atyg9a4Bortnychi
+ap6gjd4Verkhnodniprovsk
+an4gu44Ilovays’k
+aqbg0v4Bar
+awlg404Ovruch
+auag574Radomyshl
+ankgyk4Voznesenivka
+ayhgge4Novhorod-Siverskyi
+an7gmg3Vilnyansk
+agwg3i3Bolhrad
+ap7g473Tulchyn
+ancgsg3Abakumova
+aopgl43Novi Kodaky
+au0g8x3Verkhnya Telychka
+atkgec3Pyryatyn
+amhgeb3Novyi Buh
+attfxo3Ostroh
+awmgi33Putyvl
+aohgll3Prydniprovsk
+aqtfsf3Burshtyn
+ancgs73Krasnohorivka
+aotgqy3Bilozerske
+aoag6z3Hayvoron
+arlfqm3Mykolayiv^Sykhiv
+am6gne3Orikhiv
+aregll3Karlivka
+ar5g6f3Tetiiv
+ahrg5r3Artsyz
+anngu03Nyzhnya Krynka
+axtgdl3Koryukivka
+apqgsx3Mykolaivka
+ansfvg3Storozhynets
+amqgrh3Vuhledar
+anwgrq3Novohrodivka
+arpgk23Levada
+airg8y3Velykodolynske
+at2fql3Zhovkva
+auog743Borodianka
+av8fuq3Kivertsi
+aryfvm3Zbarazh
+as2gp03Zmiiv
+ajhgbn3Ochakiv
+atag9f3Ukrayinka
+aqxgbc3Horodyshche
+aotglf3Slobozhanske^Nyzhnodniprovsk
+alfgc93Nova Odesa
+aj9gec3Hola Prystan
+anyguc3Bunhe
+apfgsi3Lazurnyi
+amfgoq3Hulyaypole
+aqyfvd3Terebovlia
+aptg9a3Talne
+aokgkn3Taromske
+avgfu73Rozhyshche
+avofyb3Berezne
+aqtg7m3Zhashkiv
+asig9m3Kaharlyk
+aivg983Lymanka
+apagv03Zolote
+au5g8t3Khreshchatyi Yar
+atxg8m3Teremky-I
+arog8q3Tarashcha
+avigbq3Nosivka
+asqfoy3Yavoriv
+ajogex3Antonivka
+am3ghi3Zelenodolsk
+aplfr73Perehinske
+ao6gw03Petrovo-Krasnosillya
+afcgii3Hvardiyske
+alsgm03Vasylivka
+afbgmk3Primorskyi
+asaggf3Khorol
+atvg8d3Hatne
+aj4g7x3Bilyayivka
+ak4ggv3Beryslav
+aswgo33Solonytsivka
+ap6gxo3Stanytsya-Luhanska
+aozgt33Chasiv Yar
+aocg5z3Bershad
+aqdg2q3Hnivan
+alpge33Bashtanka
+aqafuj3Buchach
+at3gkj3Kotelva
+alygjl3Kamyanka-Dniprovska
+aksgf63Snihurivka
+anggsz3Vitka
+au3g843Chaiky
+ak5gm53Novyi Melitopol
+albglu3Mykhaylivka
+aseg8i3Uzyn
+anrgua3Zhdanivka
+awhfux3Manevychi
+aoggtb3Pivnichne
+aq1g443Nemyriv
+aihg8k3Ovidiopol
+ak2gme3Kostyantynivka^Melitopol
+ay5gbs3Horodnia
+aq8gd63Kamyanka
+aofgl83Myrnyi
+ao2gu03Sofiyivka
+amegts3Kal'mius'ke
+anrgvq3Bokovo-Khrustalne
+apegwz3Shchastya
+asffqc3Zymna Voda
+aqfg553Illintsi
+atqg0u3Baranivka
+ajtgoz3Prymorsk
+agegja3Kurman
+aojgu63Svetlodarsk
+aryga23Myronivka
+ajqglo3Yakymivka
+akvgtt3Novoazovs'k
+axfftc3Kamin-Kashyrskyi
+agfgeu3Chornomorske
+atwggf3Lokhvytsya
+aslgoc2Vysokyi
+ao0g2k2Yampil
+ax4gdh2Mena
+apqgtu2Siversk
+atpfrd2Sosnivka
+ahcg692Tatarbunary
+an4gt52Avdotyine
+anigdd2Bobrynets
+apmgbx2Novomyrhorod
+anmgrt2Ukrayinsk
+airgjd2Novotroyitske
+apkfwb2Borshchiv
+axygcq2Snovsk
+ag7gni2Shcholkine
+aoyg082Novodnistrovsk
+at8ge32Hrebinka
+auzgb62Bobrovytsia
+ap9gtr2Soledar
+an1gtq2Mospyne
+as4gnm2Nova Vodolaha
+anefv02Krasnoyilsk
+at9fu52Radyvyliv
+afygl02Ichki
+at7frm2Kamyanka-Buzka
+avagdz2Ichnia
+ansfoa2Korolevo
+ap5gbv2Mala Vyska
+asggmx2Valky
+anigrt2Hirnyk
+ar6fr22Zhydachiv
+ar6g0q2Letychiv
+adggir2Haspra
+awbfqr2Liuboml
+atwgb02Baryshivka
+apdgsb2Stare Misto^Kramatorsk
+aoogj42Verkhivtseve
+aqafqa2Bolekhiv
+aftgiu2Biyuk-Onlar
+aduggw2Komyshova Bukhta
+adxghd2Inkerman
+aifgk92Novooleksiyivka
+ajvggu2Tavriysk
+al2gsp2Sartana
+awag0t2Olevsk
+ajcg9h2Luzanivka
+aqcggs2Shchemylivka
+au9g8n2Antyfiyivka
+au7g8c2Akademmistechko
+avig722Ivankiv
+asngoi2Pokotylivka
+aj6g882Teplodar
+aolfv02Sniatyn
+antfqd2Dubove
+aplg792Khrystynivka
+anagon2Pokrovske
+aobgrd2Rodynske
+af1gij2Hresivskyi
+asmfqx2Dubliany
+aqjgj02Kobelyaky
+aqvg072Derazhnya
+ao9gt42Niu-York
+aq7gm92Pereshchepyne
+aklgl02Vesele
+armgpr2Andriyivka
+aisgh62Chaplynka
+atofsg2Radekhiv
+axjfs52Ratne
+aoifmp2Velyki Luchky
+al4g9v2Berezivka
+amhgge2Shyroke
+arhg5a2Pohrebyshche
+arlgwo2Aydar
+aujg9u2Velyka Dymerka
+au6g6t2Makariv
+aosfpa2Mizhhirya
+ajjge42Bilozerka
+aozgw62Zymohiria
+ap0gaz2Smoline
+athgjg2Zinkiv
+ap7fuu2Horodenka
+amtgtm2Novyi Svit
+awdge32Borzna
+aphgsj2Bilenke
+as4fqf2Pustomyty
+anlfw12Hlyboka
+anhfwb2Oprysheny
+anefw42Cherepkivtsi
+af3glh2Stary Krym
+ar6ggg2Hlobyne
+ax9fxs2Dubrovytsya
+ar5gdc2Sloboda
+awufwm2Volodymyrets
+apdgs82Zhovtneve
+asjgos2Bezliudivka
+apuft12Tysmenytsia
+aeygim2Mirnoye
+apeguy2Hirske
+armgjv2Rozsoshentsi
+ap0gv72Irmino
+an9fqp2Velykyy Bychkiv
+aihggh2Kalanchak
+arogio2Reshetylivka
+au5g3n2Cherniakhiv
+au2g9a2Rembaza
+aovgkt2Obukhivka
+aqzg332Stryzhavka
+ao7fo02Irshava
+an7gs72Mar'yinka
+amvg812Lyubashivka
+aocfo42Ilnytsia
+asafqm2Sokilnyky
+andfph2Tyachiv
+au6g8g2Galagany
+altgjf2Velyka Znamianka
+arbftv2Kozova
+ar9frj2Khodoriv
+ajqgef2Chornobaivka
+aorfxl2Khotyn
+adrgj92Hurzuf
+ap4fvh2Zalishchyky
+arjgpl2Donets
+aprftg2Tlumach
+aolg052Sokyryany
+ao5fwc2Mahala
+aoggm02Yavornytske
+aoeg472Kryzhopil
+ao0gb92Pomichna
+atng892Hlevakha
+ag9gki2Nizhnegorskiy
+aqcgeq2Chyhyryn
+aq3g6t2Monastyryshche
+an7fqb2Solotvyno
+aojflo2Chop
+aqpgxz2Bilovods'k
+ao2gra2Lazurnyi^Rutchenkivskyi
+anhgxk2Lyubymivka
+ao0fw72Chahor
+ao3fro2Yasinya
+ajag932Nerubayske
+aofgws2Uspenka
+ajeg8v2Dachne
+aotgd82Nove
+ao8ftp2Kosiv
+anmg4x2Kodyma
+aqygcl2Bilozirya
+andfq12Hrushovo
+atjfpm2Rava-Ruska
+aj9g952Usatove
+ah0gi22Pervomayske
+aq1gdk2Oleksandrivka
+asyg4m2Andrushivka
+auafss2Horokhiv
+anhfp92Bushtyno
+asifwh2Lanivtsi
+arifv52Velyka Berezovytsya
+aw8ghz2Buryn
+astfsd2Busk
+aqrg4q2Lypovets
+amzglt2Zaporizhzhya-Live
+aosfsf2Deliatyn
+anhfp22Vyshkovo
+aubfv62Mlyniv
+aplfs62Bohorodchany
+arzgsk2Kupiansk-Vuzlovyi
+au4g8l2Kadetskyi Hay
+ar1gjb2Novi Sanzhary
+augfwy2Kvasyliv
+aolfs72Yaremche
+adegik2Alupka
+apagwa2Slavjanoserbsk
+ao7fo92Bilky
+al1gi92Velyka Lepetykha
+aphgsb2Yasnohirka
+at3glo1Krasnokutsk
+aj9g9d1Peresyp
+anegue1Zuhres-2
+astga81Rzhyshchiv
+aoygsh1Oleksiyevo-Druzhkivka
+amyg8z1Vradiyivka
+aosfvs1Zastavna
+asugo91Podvirky
+amjglu1Kushuhum
+aovfsr1Lanchyn
+av1gly1Krasnopillya
+arlfwm1Pidvolochysk
+apvgqu1Barvinkove
+au0ggs1Zavodske
+ax4gea1Sosnytsia
+al5gro1Nikol's’ke
+atwg8w1Korchuvate
+ar9fsd1Rohatyn
+amkg781Ananyiv
+aragco1Ruska Poliana
+apcgse1Novyi Svit^Kramatorsk
+aq0gwc1Novoaidar
+aohgra1Bilytske
+atngny1Zolochiv^Oleksiyivka
+aqtg9n1Lysyanka
+akqgrn1Manhush
+anwgth1Panteleymonivka
+aptfme1Velykyy Bereznyy
+ag4g671Vylkove
+arlgvl1Bilokurakyne
+aung8k1Novi Petrivtsi
+au9g8k1Bilyche Pole
+aswfuv1Pochayiv
+auagew1Varva
+aibg821Vypasne
+asfgjw1Dykanka
+aj3g8w1Velykyi Dalnyk
+avfgag1Kozelets
+aq0g8a1Mankivka
+aipg941Oleksandrivka^Cheremushky
+af0gim1Molodyozhnoye
+anyfwz1Novoselytsya
+aqgggg1Vlasivka
+aorg571Trostyanets^Vinnytsya
+an7g8b1Kryve Ozero
+antfud1Berehomet
+anxgkw1Solone
+alfgf91Bereznehuvate
+ancfpu1Teresva
+asegq11Malynivka
+aqigow1Krasnopavlivka
+aj1ge51Nova Zburivka
+ankgwi1Kripenskyi
+afugne1Yedy-Kuyu
+aqjfnz1Turka
+ag2gg01Novoozerne
+aqnfyj1Yarmolyntsi
+arlg731Volodarka
+asffqe1Rudne
+aujg301Khoroshiv
+axxfwl1Zarichne
+ao0gw71Ivanivka
+apygjt1Tsarychanka
+ah5gh11Rozdolne
+askgo71Pivdenne^Kharkiv
+atbg1l1Romaniv
+aotg3v1Vapnyarka
+asmgoj1Babayi
+avagkw1Novi Basy
+ao7gub1Vuhlehirsk
+arzfs81Peremyshliany
+adogiy1Masandra
+aslgp91Dokuchayevske
+ateg7m1Borova
+ancfq71Nyzhnia Apsha
+at2goh1Mala Danylivka
+aonfyj1Kelmentsi
+aokgvl1Kypuche
+aybghv1Yampil’
+arzgds1Chornobay
+ayzgik1Seredyna-Buda
+aoaggf1Petrove
+asnguc1Troitske
+ateg0h1Poninka
+ajog791Lymanske
+ai5g8f1Shabo
+aohgva1Zorynsk
+as2gra1Shevchenkove
+arlgxx1Markivka
+aqbfws1Husiatyn
+apeg201Sharhorod
+afngls1Islyam-Terek
+apygos1Lymanivka
+ao1gq11Mezhova
+ajeg9x1Chornomorske^Odesa
+aqjgnn1Sakhnovshchyna
+amvgf71Kazanka
+aelghj1Vilino
+aomgp71Petropavlivka
+aumfzg1Korets
+avhg9h1Desna^Brovary
+ajkgea1Komyshany
+asygny1Peresichna
+autg6a1Piskivka
+aueg7r1Vorzel
+ak2g9z1Dobroslav
+anffvy1Kamyanka^Chernivtsi
+amtgki1Tomakivka
+ajggga1Nova Mayachka
+aw5gj31Vorozhba
+alkgpt1Bilmak
+amwggm1Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat
+aucg8k1Shevchenka
+atyg9j1Shchaslyve
+aoqgwh1Bile
+ao0fnu1Velyki Komiaty
+aqpg3b1Vinnytski Khutory
+aopfnf1Chynadiyovo
+aoggts1Holmivskyi
+aslgo21Budy
+aucgei1Ladan
+agegj91Petrovka
+aq0guj1Novodruzhesk
+aqpfw01Khorostkiv
+aryftu1Zboriv
+apdfmg1Perechyn
+at1gno1Vilshany
+algggh1Velyka Oleksandrivka
+ar1g211Lityn
+axwgad1Ripky
+aoogki1Karnaukhivka
+anhgi31Sofiyivka^Kryvyy Rih
+aoxgfe1Nova Praha
+ajtgn01Pryazovske
+au1g8d1Sofiyivska Borschagivka
+axuggy1Voronizh
+athgof1Slatyne
+ah7g3u1Kubey
+aklghp1Hornostayivka
+aodfoo1Dovhe
+almg7v1Shyryayeve
+awgfzm1Rokytne
+aq5gue1Pryvillia
+aqfg3p1Voronovytsya
+asgfxe1Teofipol
+aqefvz1Kopychyntsi
+au5g8j1Hrushky
+aq8fpb1Skole
+au3g891Petropavlivska Borshchahivka
+asbfox1Sudova Vyshnia
+asmfqk1Bryukhovychi
+aniggg1Lozuvatka
+aozgwv1Oleksandrivsk
+atzg8k1Zhulyany
+athfrq1Dobrotvir
+assgdb1Drabiv
+auzg3s1Irshansk
+au9g921Kulykove
+aubg8h1Synyoozernyi Masyv
+aoigx11Heorhiivka
+atkfr21Velyki Mosty
+at4gp31Tsyrkuny
+aoifwx1Klishkivtsi
+amagjy1Chervonohryhorivka
+an3gb01Arbuzynka
+anpg7k1Savran
+ajdg9q1Fontanka
+apbgsc1Krasnohirka
+ap7g6m1Teplyk
+asnfsd1Krasne
+alygi81Novovorontsovka
+aqsgg21Hradyzk
+af5gjc1Zuya
+aokfvk1Kitsman
+asofpw1Ivano-Frankove
+au8g9u1Trebukhiv
+aopgx41Rozkishne
+alcgkc1Velyka Bilozerka
+adugje1Partenit
+apdgm31Zarichne^Nyzhnodniprovsk
+aybgi91Svesa
+augg7l1Nemishaieve
+ar2g3s1Turbiv
+avbg181Yemilchyne
+aq7fzn1Vinkivtsi
+aowgwf1Rodakove
+ap6g9l1Novoarkhanhelsk
+apvgkz1Mahdalynivka
+anifpe1Ruske Pole
+apggsf1Verstatobud
+asrg5t1Popilnia
+al4gmw1Molochansk
+arsgg61Semenivka
+aqgfsp1Halych
+as3glo1Chutove
+assfpe1Shklo
+ar7g7v1Stavyshche
+ao9fsx1Kosmach
+ao9g801Blahovishchenske
+amlgrv1Volodymyrivka
+amngtn1Starobesheve
+aq8g2y1Sutysky
+ap1gxe1Velyka Verhunka
+au3g8s1Cherepanova Hora
+anffv91Yizhivtsi
+al0gs51Staryi Krym
+ambga31Domanivka
+aixg831Mayaky
+au2g8j1Post-Volynskyi
+ansg8z1Pobuzke
+ap4gqq1Novodonetske
+asfgox1Vasyshcheve
+apcg0h1Murovani Kurylivtsi
+aofg8m1Holovanivsk
+ammglt0Balabyne
+ansfsz0Verkhovyna
+aobfvr0Mamayvtsi
+al3gom0Chernihivka
+avxfs50Turiisk
+apogs60Bylbasivka
+alkgar0Veselynove
+ateg3t0Ozerne
+ajsgeq0Zelenivka
+apbgqj0Oleksandrivka^Kramatorsk
+an4gse0Oleksandrivka^Rutchenkivskyi
+arxfqa0Shchyrets
+al8gl10Mala Bilozerka
+alngl10Balky
+ao8gv00Chornukhyne
+axtfuv0Liubeshiv
+anigsz0Putylivka
+aibg4z0Bessarabske
+aprgv50Borivske
+alxgju0Vodiane
+aocgep0Novhorodka
+af9gh90Novofedorovka
+aqxgnc0Kehychivka
+anqfqb0Kalyny
+agjg5h0Shevchenkove^Cheremushky
+ao6fu70Ispas
+av3g860Dymer
+ai9gds0Novofedorivka
+aqdftx0Monastyryska
+ak1gh90Lyubymivka^Nikopol
+aoifm70Velyka Dobron
+arcfnw0Staryi Sambir
+apjfy40Makiv
+ayygei0Semenivka^Desnyanskyi
+aoygxe0Mala Verhunka
+ae0gh70Barteniyivka
+aofgam0Dobrovelychkivka
+avjg9s0Oster
+aqkfqb0Morshyn
+aozgjl0Dniprovske
+aj3g920Avanhard
+aeogj00Pionerskoye
+anifqe0Hlybokyi Potik
+ahrg6h0Zorya
+akggrj0Yalta^Mariupol
+apzga10Katerynopil
+autg3j0Nova Borova
+ascgho0Velyka Bahachka
+akjgd70Mishkovo-Pohorilove
+aq4fr70Broshniv-Osada
+aplgly0Hubynykha
+at8fwk0Shumsk
+anafqf0Serednie Vodiane
+aj5gfl0Velyki Kopani
+aoug370Tomashpil
+adfgio0Koreyiz
+at1g240Chudniv
+apeft20Otyniia
+amcgkq0Vilne
+andfpq0Bedevlya
+ar6gzi0Milove
+al9gje0Verkhniy Rohachyk
+attg9b0Hnidyn
+ap6gg10Pivdennyi
+ao7gxw0Teple
+aqqgu50Krasnorichenske
+ag5g3n0Ozerne^Cheremushky
+akbgd40Kulbakyne
+augg890Horenka
+anxfx20Marshyntsi
+aodfu30Rozhniv
+ascgpn0Eskhar
+ahvg8d0Serhiyivka
+anbgsf0Staromykhailivka
+anxfx80Tarasivtsi
+ar8gqx0Savyntsi
+av8gi40Nedryhailiv
+atrg7k0Novosilky
+aoefuw0Vashkivtsi
+arsg0q0Stara Synyava
+anxg480Pishchanka
+aksg6x0Velyka Mykhaylivka
+anegss0Lozivskyi
+au6g8e0Aviamistechko
+ao0gc80Rivne^Fortechnyi
+am2g5u0Okny
+arxfp90Rudky
+assgk50Opishnya
+ancfqk0Verkhnye Vodyane
+ax2fqi0Shatsk
+anhfv60Chudei
+av8gg20Talalaivka
+aohfwk0Kolinkivtsy
+aswfxd0Bilohirya
+aosft40Pechenizhyn
+athg3p0Novohuivynske
+an9gnq0Novomykolayivka
+av5fzv0Horodnytsia
+ai2g6k0Plakhtiyivka
+anyfot0Iza
+au2gmk0Velyka Pysarivka
+amwgqc0Velyka Novosilka
+aohfsd0Mykulychyn
+aylgib0Khutir-Mykhaylivskyi
+amjgmo0Komyshuvakha
+au6g9i0Knyazhichi
+aq5fx60Chemerivtsi
+amhgaw0Oleksandrivka^Mykolayiv
+anbgso0Lidiyivka
+augghv0Lypova Dolyna
+as7fr20Davydiv
+ajig9h0Krasnosilka
+ajag7e0Troyitske
+ar6gsi0Borova^Slovyansk
+axagcb0Berezna
+amzgbq0Bratske
+alhg6n0Zakharivka
+au7g2j0Pulyny
+apbfof0Volovets
+aeogil0Chisten’koye
+asjgqm0Pechenihy
+aiqg7b0Starokozache
+ahhg450Horodnye
+atug8j0Chabany
+aukfy40Hoshcha
+ax9gfj0Korop
+ao4ftw0Stari Kuty
+aoofzl0Romankivtsi
+arsgfb0Obolon^Cherkasy
+awwfrw0Stara Vyzhivka
+avkgco0Talalaivka^Desnyanskyi
+apbgek0Znamyanka Druha
+atagot0Ruska Lozova
+aoqgoc0Bohdanivka
+§Argentina||
+49v9dukBuenos Aires
+4ir8xpjCórdoba
+4eh97khRosario
+40g9g4fMar del Plata
+4vi8uvfSan Miguel de Tucumán
+5138uafSalta
+4i397deSanta Fe
+49q9dveAvellaneda
+4tp9cldCorrientes
+4tx9kodPosadas
+3yg931dBahía Blanca
+4tq9c5dResistencia
+49p9cvdMerlo
+49k9e7dQuilmes
+52t8undSan Salvador de Jujuy
+4ss8xicSantiago del Estero
+4hv97vcParaná
+3xt8mycNeuquén
+4a49crcJosé C. Paz
+4xa9efcFormosa
+49l9dtcLanús
+4909f1cLa Plata
+49f9ebbBerazategui
+4ob8qabLa Rioja
+4dj8rsbSan Luis
+4a29cxbSan Miguel
+4td9ijbItuzaingó
+4qx8t9bCatamarca
+4dz8x9bRío Cuarto
+49v9dsbBalvanera
+49t9cpbMoreno
+4it9eubConcordia
+3em8ojbComodoro Rivadavia
+4a09dmbBelgrano
+4df98raSan Nicolás de los Arroyos
+49m9d9aIsidro Casanova
+4ia8lmaRawson
+49u8m7aSan Rafael
+42b9bqaTandil
+4979dgaEzeiza
+4en8kraMendoza
+49o9dlaVilla Lugano
+49g9dsaLomas de Zamora
+4ie8lnaSan Juan
+49r9d4aCastelar
+49o9dcaSan Justo
+44a8xfaSanta Rosa
+49r9d69Morón
+4ba9c29Zárate
+4999ds9Burzaco
+3lv8ul9Trelew
+49z9bt9Luján
+4cg8u69Villa Mercedes
+2yl8jn9Río Gallegos
+3xv8n59Cipolletti
+3rp8dx9San Carlos de Bariloche
+4fz90c9Villa María
+4bv97r9Pergamino
+4p19ab9Reconquista
+48q9dq9San Vicente
+43j98g9Olavarría
+4j79579Rafaela
+4959f89Berisso
+49x96p9Junín
+55q8xc9San Ramón de la Nueva Orán
+4b49c89Campana
+49j9dx9Monte Chingolo
+44f9ij9Mar del Tuyú
+4e48lt9San Martín
+4vl9849Presidencia Roque Sáenz Peña
+49j9ds9Remedios de Escalada de San Martín
+4aa9cd9Pilar
+49z9cz9Bella Vista
+4eb9dg9Gualeguaychú
+49r9du9Barracas
+4e997k9Gobernador Gálvez
+4ij8ln9Chimbas
+3yx9cu9Necochea
+3xl8oa9General Roca
+4c993v8Venado Tuerto
+4a79d58Don Torcuato
+4p29be8Goya
+4iq8wv8Villa Carlos Paz
+4fs9e98Concepción del Uruguay
+46y8yw8General Pico
+49299a8Chivilcoy
+43u99q8Azul
+3n78vc8Puerto Madryn
+3y093k8Punta Alta
+4969f58Ensenada
+49r9ax8Mercedes
+4ie8lq8Santa Lucía
+49h9dt8Banfield
+57g8yr8Tartagal
+49o9dx8Sarandí
+49x9d58Hurlingham
+4i29778Santo Tomé
+4iq93k8San Francisco
+49u9d88El Palomar
+52p8vt8San Pedro de Jujuy
+4gi9ei8Colón
+49z9dn8Colegiales
+2pr8m88Ushuaia
+4tn9mw8Oberá
+3cz8og8Caleta Olivia
+4wo9oa8Eldorado
+4gm8xx8Río Tercero
+4a69cx8Los Polvorines
+2sl8nx7Río Grande
+3xr8mh7Plottier
+3ze98k7Tres Arroyos
+4to9ca7Barranqueras
+4vj8um7Yerba Buena
+§Canada|ON|Ontario
+abf7rgkToronto
+ag581qhOttawa
+ab27qqgMississauga
+abc7qffBrampton
+aa57q7fHamilton
+a9e7mdeLondon
+ab87qzeEtobicoke
+abv7rtdMarkham
+abs7r6dVaughan
+aan7oddKitchener
+a7i7hecWindsor
+aap7qocOakville
+abv7rccRichmond Hill
+aaj7q8bBurlington
+afy81obNepean
+aby7szbOshawa
+aj57n1bGreater Sudbury
+afz81xbGloucester
+adc7qpbBarrie
+aaz7p2bGuelph
+abw7srbWhitby
+a9x7rwbSt. Catharines
+aaw7q4aMilton
+acv7zkaKingston
+aag7oxaCambridge
+aga82aaOrléans
+ag381raOttawa South
+abt7shaAjax
+aoe703aThunder Bay
+aar7ocaWaterloo
+a9t7p1aBrantford
+a9q7sdaNiagara Falls
+aby7s79Pickering
+acd7r99Newmarket
+afu8149Kanata
+ad27ug9Peterborough
+abl7rg9Willowdale
+abv7pt9Caledon
+aa27qf9Stoney Creek
+a9e7j48Sarnia
+aj87dr8Sault Ste. Marie
+ab77ri8Waterfront Communities-The Island
+ab87pz8Halton Hills
+a8z7oq8Norfolk County
+ac87r98Aurora
+abl7rx8Woburn
+a9e7rv7Welland
+acp7x27Belleville
+abl7rg7Willowdale East
+aio7r97North Bay
+ac87ro7Whitchurch-Stouffville
+af284f7Cornwall
+abo7s37Rouge
+ab97q07Georgetown
+abo7rp7L'Amoreaux
+ab77r27Islington-City Centre West
+abp7ry7Malvern
+acq7wj7Quinte West
+a7t7jq7Chatham
+ad27qr7Innisfil
+aon7m37Timmins
+afp8147Stittsville
+aa27pt7Ancaster
+a9t7np7Woodstock
+ac07tg7Bowmanville
+a8t7mi7St. Thomas
+ac57rv6Stouffville
+abb7rc6Dovercourt-Wallace Emerson-Junction
+a6t7ik6Leamington
+abh7r76Downsview-Roding-CFB
+abk7rn6Parkwoods-Donalda
+a9t7ot6Brant
+ab67r56Mimico
+abg7qw6West Humber-Clairville
+abj7qx6Mount Olive-Silverstone-Jamestown
+a7c7ha6LaSalle
+aah7n56Stratford
+aba7ri6Church-Yonge Corridor
+ab87rf6Niagara
+adx7re6Orillia
+ac07pi6Orangeville
+a967sr6Fort Erie
+abb7rg6Annex
+abj7r56Glenfield-Jane Heights
+abl7rv6Bendale
+abe7rh6Mount Pleasant West
+abo7rs6Agincourt North
+abj7rq5Wexford/Maryvale
+ab97rm5South Riverdale
+abi7rl5Banbury-Don Mills
+abl7r75York University Heights
+abm7rq5Tam O'Shanter-Sullivan
+abl7s25West Hill
+aa07qz5Grimsby
+abm7rl5Don Valley Village
+abf7rs5Clairlea-Birchmount
+abw7qi5Bolton
+abq7rq5Milliken
+abm7rb5Westminster-Branson
+aba7rh5Bay Street Corridor
+ag681q5Centretown
+ac87xf5Prince Edward
+ab87r65Stonegate-Queensway
+abj7rs5Dorset Park
+ac47so5Brooklin
+agc82c5Fallingbrook
+ag381u5Alta Vista
+abp7rn5Steeles
+aft81a5Bridlewood
+aad7q45Waterdown
+aeb7q45Midland
+aci7rc5East Gwillimbury
+ab97r95High Park-Swansea
+adv81r5Brockville
+a9c7la5Strathroy
+abn7rd5Newtonbrook West
+abn7rt5Agincourt South-Malvern West
+abh7re5Bedford Park-Nortown
+a7k7hs5Tecumseh
+abi7rv5Eglinton East
+abg7rc5Englemount-Lawrence
+abd7rt5Birchcliffe-Cliffside
+abb7r75Rockcliffe-Smythe
+aba7r95High Park North
+abc7r15Willowridge-Martingrove-Richview
+a6y7i75Kingsville
+abe7r15Kingsview Village-The Westway
+abg7rn5Flemingdon Park
+ab87rc5South Parkdale
+adk7p65Collingwood
+abk7r45Black Creek
+abb7rq5The Beaches
+abm7ri5Bayview Village
+abc7rq5East End-Danforth
+adt7n65Owen Sound
+abc7rc5Oakwood Village
+aci7s85Uxbridge
+abf7rl5Thorncliffe Park
+acx7r95Keswick
+abc7ri5Rosedale-Moore Park
+agj82v5Clarence-Rockland
+abf7oq5Fergus
+ado7pq5Wasaga Beach
+ab97rj4Moss Park
+ad77tb4Lindsay
+afx7ry4Huntsville
+acn7q54Alliston
+a9s7s04Thorold
+abf7rp4O'Connor-Parkview
+a927nr4Tillsonburg
+abb7ri4North St.James Town
+aba7qy4Eringate-Centennial-West Deane
+aan7ow4Hespeler
+a967rx4Port Colborne
+ac47uv4Cobourg
+abe7r44Weston
+ab97rg4Kensington-Chinatown
+abk7ri4St. Andrew-Windfields
+abe7r74Brookhaven-Amesbury
+aaj7oz4Fiddlesticks
+aa67sb4Niagara-on-the-Lake
+abh7rp4Victoria Village
+abn7rz4Morningside
+ajk7n04Valley East
+ahh7xc4Petawawa
+abd7rn4Danforth East York
+abg7ru4Kennedy Park
+ag881u4Vanier
+abl7rd4Willowdale West
+abo7rl4Hillcrest Village
+abe7rj4Leaside-Bennington
+abe7ri4Mount Pleasant East
+abi7ry4Scarborough Village
+ab97rf4Trinity-Bellwoods
+abi7rb4Clanton Park
+abj7re4Lansing-Westgate
+abn7rf4Newtonbrook East
+af37ro4Bracebridge
+abg7rx4Cliffcrest
+acx7y94Greater Napanee
+abk7ra4Bathurst Manor
+abn7rm4Pleasant View
+abl7rl4Henry Farm
+abe7rq4Taylor-Massey
+aam7oc4Forest Heights
+ab97rd4Little Portugal
+abj7r24Humbermede
+abb7r44Edenbridge-Humber Valley
+aaf7oy4Christopher-Champlain
+aan7oj4Vanier^Kitchener
+abg7rf4Lawrence Park South
+as96lj4Kenora
+ab97rb3Roncesvalles
+abf7ra3Yorkdale-Glen Park
+afn80c3Mississippi Mills
+abh7rg3Lawrence Park North
+ait7q03West Nipissing
+ajh7mf3Rayside-Balfour
+abc7rn3Greenwood-Coxwell
+abb7r93Junction Area
+abd7rd3Humewood-Cedarvale
+abc7re3Wychwood
+abe7rb3Briar Hill-Belgravia
+afz81x3Blossom Park
+aai7ox3Greenway-Chaplin
+abc7rb3Corso Italia-Davenport
+aof7003Northwood
+a8z7oy3Simcoe
+a6y7h63Amherstburg
+aha7xs3Pembroke
+abe7rs3Oakridge
+aba7re3Palmerston-Little Italy
+a9j7nc3Ingersoll
+abi7rt3Ionview
+aas7ob3Columbia
+aai7nu3New Hamburg
+abd7r73Mount Dennis
+abm7s53Centennial Scarborough
+abo7ri3Bayview Woods-Steeles
+abh7n33North Perth
+aan7oa3Highland West
+ag481r3The Glebe
+ag781r3Lowertown
+abe7rd3Forest Hill North
+afw8143Kanata-Lakes
+aaq7oc3Central
+aca7u83Port Hope
+abc7ro3Woodbine Corridor
+abd7rg3Yonge-St.Clair
+aiu7ih3Elliot Lake
+abn7s23Highland Creek
+ag781s3Sandy Hill
+abk7qy3Humber Summit
+aes7rj3Gravenhurst
+aa07oq3Paris
+ab47r13Alderwood
+agb8293Queenswood Heights
+abl7pm3Erin
+abb7rl3North Riverdale
+afd80h3Carleton Place
+ab97qz3Etobicoke West Mall
+aft8183Glen Cairn
+abe7rg3Yonge-Eglinton
+aba7rd3Dufferin Grove
+abb7rj3Cabbagetown-South St.James Town
+aai7ol3Doon South
+abd7rk3Broadview North
+ab47r53New Toronto
+abb7ra3Weston-Pellam Park
+abd7r93Keelesdale-Eglinton West
+abb7r23Princess-Rosethorn
+abc7rf2Casa Loma
+abd7r42Humber Heights-Westmount
+aba7rk2Regent Park
+ab47o92Elmira
+abd7rf2Forest Hill South
+abg7r32Pelmo Park-Humberlea
+a9x7kf2Lambton Shores
+aam7of2Laurentian Hills
+ab77qy2Markland Wood
+aao7oc2Victoria Hills
+abg7qz2Rexdale-Kipling
+alx7qk2Temiskaming Shores
+aaj7os2Preston Centre
+aao7ol2Centreville Chicopee
+abi7r02Thistletown-Beaumond Heights
+a8b7j52Wallaceburg
+ad47q42Angus
+ago84q2Hawkesbury
+aom7072Shuniah
+abg7r82Maple Leaf
+ab37r32Long Branch
+aee7q02Penetanguishene
+aba7r72Runnymede-Bloor West Village
+aac7lk2South Huron
+abd7ra2Caledonia-Fairbank
+abf7r62Rustic
+abj7s12Guildwood
+agh83p2Plantagenet
+abc7rn2Danforth
+a7h7i92Belle River
+ag781v2Overbrook
+aap7oo2Grand River South
+acj7sq2Port Perry
+abg7r12Elms-Old Rexdale
+aae7p02Little's Corners
+ads7oi2The Blue Mountains
+ab77po2Acton
+a9e7mt2Dorchester
+aah7ov2Blair Road
+afw81d2Bells Corners
+ab97r52Kingsway South
+abh7ri2Bridle Path-Sunnybrook-York Mills
+ab67m62Huron East
+abe7rm2Old East York
+aaj7ok2Pioneer Park
+afq8242Greely
+aaq7o92Beechwood
+aeq80u2Smiths Falls
+a9s7qb2Binbrook
+ag77zx2Arnprior
+aau7od2Lincoln
+afs82x2Embrun
+ac17r32King City
+ara7j12Kapuskasing
+aod6zz2Westfort
+abo7r82Concord
+aao7ox2Silver Heights
+a767hy2Essex
+agb7z02Renfrew
+asa6qd2Dryden
+ag88242Blackburn Hamlet
+aau7oc2Colonial Acres
+aas7oe2Willowdale^Waterloo
+acg7p82Shelburne
+aba7r61Lambton Baby Point
+aam7oy1Popcorn House
+abd7rp1Woodbine-Lumsden
+adg7lx1Port Elgin
+ag481n1Hintonburg
+abc7rl1Playter Estates-Danforth
+abc7ol1Elora
+anq7po1Kirkland Lake
+ap26ok1Fort Frances
+abc7rm1Blake-Jones
+acn7mx1Hanover
+abi7l11Goderich
+aba7rg1University
+abh7n51Listowel
+a9k7js1Camlachie
+a8t7n21Aylmer
+acx7y91Napanee
+aa57mn1St. Marys
+aau7of1Lexington
+aan7oy1East Hespeler
+aaq7ok1Heritage Park
+aap7ok1Stanley Park
+aar7o41Columbia Hills
+aar7lc1Bluewater
+aaq7o71Beechwood West
+ac57qx1King
+ait7q01Sturgeon Falls
+aav7od1Eastbridge
+aao7o81Westvale
+acq7l91Kincardine
+aat7o91Lakeshore Village
+aal7of1Country Hills West
+aak7og1Huron Park
+abd7r81Beechborough-Greenbrook
+afz7po1Parry Sound
+aan7od1Forest Hills
+aaq7o61Clair Hills
+afp82n1Russell
+a9m7sf1Chippawa
+a967qu1Dunnville
+aas7og1Bridgeport
+at66so0Sioux Lookout
+a947j10Corunna
+a947jt0Petrolia
+aaq7oi0Rosemount
+aiz7ml0Lively
+aeq8070Perth
+aap7ol0Idlewood
+aok7050College Heights
+ad580f0Gananoque
+ag981x0Viscount Alexander Park
+aqb7mx0Cochrane
+aa87oj0Ayr
+aak7ou0Lang's Farm
+a917oe0Delhi
+aan7of0Southdale
+aau7o80Lakeshore North-Conservation
+afx8150Beaverbrook
+aar7o60Laurelwood
+aca7qb0Tottenham
+aar7om0Breslau
+ac67ns0Mount Forest
+afn80c0Almonte
+aaq7oe0Mount Hope Huron Park
+§Ecuador||
+6xd7twkQuito
+6rw7q3kGuayaquil
+6py7skfCuenca
+6xb7s2eSanto Domingo de los Colorados
+6uj7tmeAmbato
+6v27ojdPortoviejo
+6rz7q8dEloy Alfaro
+6oy7pwdMachala
+6mx7s0dLoja
+6vd7nrdManta
+6td7tidRiobamba
+6yz7v0cIbarra
+70o7qrcEsmeraldas
+6v57racQuevedo
+6vf7tmcLatacunga
+6su7pubDaule
+6s37qxaMilagro
+7097w49Tulcán
+6t07r49Babahoyo
+6rt7n99La Libertad
+§Angola||
+69gewrkLuanda
+69dex1gMulenvos
+699ex5gViana
+69mex1gKikolo
+69fewsgMaianga
+696ewvgCamama
+69dewufGolfe
+68lexafCalumbo
+69jewxfHoji ya Henda
+5skexhfLubango
+5yif3qfHuambo
+5z2ex8fBenguela
+6iketvfCabinda
+698ewnfTalatona
+699ewqeNova Vida
+67if5eeMalanje
+69hewyeKima Kieza
+69gewweCazenga
+5zoexmeLobito
+676fgneSaurimo
+69cewoeSamba
+5zmf71eCuíto
+68uew9dRamiros
+6cvf1udUíge
+61affcdLuena
+692ewzcVila Flor
+5rsetrcMossamedes
+5taf95cMenongue
+6dqfhlcChitato
+5z1ex7cNavegantes
+69fewwcKilamba
+6gzeudcSoyo
+62veygcSumbe
+68zex6cZango
+696ewkcBenfica
+69hewucRangel
+69lewwbSambizanga
+6djfhubDundo
+5zdezabBocoio
+686f1fbN'dalatando
+69vexdbPanguíla
+6glezkbMbanza Kongo
+69mex5bCacuaco
+69iewrbIngombota
+5ybf38aCaála
+5mlf3paOndjiva
+5z3f53aCatchiungo
+63vezyaGabela
+6amfhmaLucapa
+5zpf11aBalombo
+5z0ewoaBaía Farta
+5zhexn9Catumbela
+6cgf2f9Negage
+5y5f2d9Longonjo
+647ey99Porto Amboim
+5xsezl9Cubal
+62af209Cela
+69nfa09Cafunfo
+62df1x9Quissecula
+5ysf339Ecunna
+5t3f1r9Matala
+6ahex59Barra do Dande
+67ff4f8Bailundo
+5orezr8Cahama
+646f988Luquembo
+6a7exg8Gama
+5utews8Camucuio
+5xuf0o8Ganda
+674f038Dondo
+68vf2k8Dondo^N'dalatando
+6apf2i8Nzagi
+60mf8k8Camacupa
+649flq8Luau
+68lfa48Cuango-Luzamba
+6a6exy8Caxito
+66uf5n7Cangandala
+623f6e7Andulo
+§USA|IL|Illinois
+a6974jkChicago
+a6072ocAurora
+a7f70jbRockford
+a5d73cbJoliet
+a63735bNaperville
+a316z5aPeoria
+a0k6z0aSpringfield
+a346z6aNorth Peoria
+a6s72saElgin
+a7o7409Waukegan
+a6d74h9West Town
+a1g72w9Champaign
+a6e74l9Near North Side
+a697499Cicero
+a6h7479Belmont Cragin
+a2g70t9Bloomington
+a6x73m9Arlington Heights
+a6s74f9Evanston
+a6r73c9Schaumburg
+a5u73d9Bolingbrook
+a6874d9South Lawndale
+a6g74e9Logan Square
+a0o70x9Decatur
+a6o74f8West Ridge
+a6z73h8Palatine
+a6g74j8Lincoln Park
+a6k7478Portage Park
+a6r74b8Skokie
+a6r73w8Des Plaines
+a5n73z8Orland Park
+a5h7468Tinley Park
+a5v7488Oak Lawn
+a6j74a8Irving Park
+a697458Berwyn
+a6274e8Chicago Lawn
+a6l74j8Uptown
+a6m74i8Edgewater
+a6v73q8Mount Prospect
+a6p74h8Rogers Park
+a2j70t8Normal
+a6b7398Wheaton
+a6d7467Oak Park
+a6s73c7Hoffman Estates
+a6l74c7Albany Park
+a6074q7South Shore
+a6573j7Downers Grove
+a6v7457Glenview
+a6e73q7Elmhurst
+a5y74j7Auburn Gresham
+a6674e7Brighton Park
+a6c73j7Lombard
+a6h71h7DeKalb
+a5z74d7Ashburn
+a5b6wk7Moline
+a5n7307Plainfield
+a1f72z7Urbana
+9x06y27Belleville
+a6o7317Bartlett
+a7373o7Buffalo Grove
+a6474e7Gage Park
+a6574i7New City
+a0y6u37Quincy
+a6m74f7Lincoln Square
+a6r7327Streamwood
+a7c72o7Crystal Lake
+a6f7377Carol Stream
+a6i74d7Avondale
+a5p73b7Romeoville
+a5b6we6Rock Island
+a7072u6Carpentersville
+a6o7356Hanover Park
+a7273r6Wheeling
+a6p7406Park Ridge
+a6h73l6Addison
+a5m74v6Calumet City
+a6a74c6North Lawndale
+a6j74g6North Center
+a6974h6Lower West Side
+a6f73e6Glendale Heights
+a5s72l6Oswego
+a6874j6Bridgeport
+a717416Northbrook
+a6c74l6Chicago Loop
+a5z73f6Woodridge
+a6o73n6Elk Grove Village
+a2p6z06Pekin
+a6f72p6St. Charles
+a6174c6West Lawn
+a6074n6Greater Grand Crossing
+a6274h6West Englewood
+a1g74l6Danville
+a7e73k6Mundelein
+a5y74n6Chatham
+a3r6wz6Galesburg
+a7p73u6Gurnee
+a7572r6Algonquin
+a5b74k6Chicago Heights
+a6q7446Niles
+a767446Highland Park
+a7l7406North Chicago
+9y36xl6Upper Alton
+a5x7466Burbank
+9xi6xl6Granite City
+a7672n6Lake in the Hills
+9x76y96O'Fallon
+a5g74u6Lansing
+a6c73d5Glen Ellyn
+a5y74t5South Chicago
+a5k74a5Oak Forest
+a7p73b5Round Lake Beach
+a6c7305West Chicago
+a6v74c5Wilmette
+9xa6xl5East Saint Louis
+9y16xi5Alton
+a6374p5Hyde Park
+a4873y5Kankakee
+a7l72t5McHenry
+a6972p5Batavia
+9ut7065Carbondale
+a7a73m5Vernon Hills
+a6274j5Englewood
+a7572d5Huntley
+a5b73n5New Lenox
+a6e73y5Melrose Park
+a5l74j5Harvey
+a7j72b5Woodstock
+a5j73e5Lockport
+a7e7185Belvidere
+9xt6y55Edwardsville
+a6473m5Westmont
+a6g7435Elmwood Park
+9xf6y25Collinsville
+a7i6z25Freeport
+a5k73q5Homer Glen
+a6w73j5Rolling Meadows
+a6274o5Woodlawn
+a7x7415Zion
+a6c7405Maywood
+a5q74g5Blue Island
+a7k70m5Loves Park
+a6s7465Morton Grove
+a5o74n5Dolton
+a2z6z65East Peoria
+a6m73c5Roselle
+a6473d5Lisle
+a7n70o5Machesney Park
+a5t74h5Morgan Park
+a6i72g5Wasco
+a6a74m5Near South Side
+a6574m5Grand Boulevard
+a6n72r5South Elgin
+a5z73n5Darien
+a6k73c5Bloomingdale
+a5k74n5South Holland
+a6d73l5Villa Park
+a5974h5Park Forest
+a6d72p5Geneva
+a5a6ws5East Moline
+9zq7325Charleston
+a5f73a5Crest Hill
+a7m73g5Grayslake
+a6c74e5East Garfield Park
+a7g73p4Libertyville
+a6774m4Douglas
+a7873b4Lake Zurich
+a5d73v4Mokena
+a5w74e4Evergreen Park
+a5x72l4Montgomery
+a7e7404Lake Forest
+a5g74h4Homewood
+a5r74a4Alsip
+a6c73w4Bellwood
+a6374c4West Elsdon
+a5a74d4Matteson
+a0d6xd4Jacksonville
+a757404Deerfield
+a6673z4Brookfield
+a5u74d4Mount Greenwood
+a5a73z4Frankfort
+a4b73v4Bourbonnais
+a5n73r4Goodings Grove
+a2e6w54Macomb
+a7n73b4Round Lake
+a5o72b4Yorkville
+a6k73q4Bensenville
+a4v7184Ottawa
+a6i73x4Franklin Park
+9zo72j4Mattoon
+a7972w4Cary
+9ut70z4Marion
+9y86xh4Godfrey
+a6c74b4West Garfield Park
+a6n71n4Sycamore
+a6473q4Hinsdale
+a6574o4Kenwood
+a5u7424Palos Hills
+a6572n4North Aurora
+9x76y14Fairview Heights
+a5h74c4Country Club Hills
+a5r73k4Lemont
+a5c7304Shorewood
+a6973w4Westchester
+a326zn4Washington
+a5z7444Bridgeview
+a6y73q4Prospect Heights
+a2t6zi4Morton
+a6573x4La Grange
+a4a73y4Bradley
+a6774h4McKinley Park
+a686zg4Dixon
+9wg7124Mount Vernon
+a636yu3Sterling
+a6e74g3Ukrainian Village
+a5n74c3Midlothian
+a6k7413Norridge
+a7t73h3Lindenhurst
+9x56xh3Cahokia
+a5u7463Chicago Ridge
+a4w72e3Morris
+a8073a3Antioch
+a2o6xw3Canton
+a6c7433Forest Park
+a5x7413Hickory Hills
+a5h74f3Hazel Crest
+a7u73y3Beach Park
+a1j6zs3Lincoln
+a6k73m3Wood Dale
+a7e7363Wauconda
+a5874e3Richton Park
+a6773y3La Grange Park
+9x16y13Swansea
+a5n74l3Riverdale
+a6i72g3Village of Campton Hills
+a6573u3Western Springs
+a667333Warrenville
+a487183Streator
+a1z7343Rantoul
+a5y7403Justice
+9xn6y23Glen Carbon
+9x46ya3Shiloh
+9v070p3Herrin
+a5j74f3Markham
+9x170f3Centralia
+a6o74b3Lincolnwood
+9yo7223Effingham
+a5372x3Channahon
+a5r7443Palos Heights
+a4l6y83Kewanee
+a6z74a3Winnetka
+a086yu3Chatham^Springfield
+a6g73u3Northlake
+a6k73x3Schiller Park
+a3k71t3Pontiac
+a637433Summit
+a5q7223Plano
+a5672u3Minooka
+a6e7433River Forest
+a5o74a2Crestwood
+9zv6zz2Taylorville
+a5z73s2Burr Ridge
+a5t7442Worth
+a657422Lyons
+a7t70r2Roscoe
+a7s7322Fox Lake
+a5974r2Sauk Village
+a737362Barrington
+9xy6xq2Wood River
+9wi6xl2Waterloo
+a6h7402River Grove
+a7n73m2Gages Lake
+9ws6xg2Columbia
+9xl6yc2Troy
+a4t70f2Peru
+9xm6yx2Highland
+a6a7342Winfield
+a4t70j2La Salle
+a5774k2Steger
+a6072c2Sugar Grove
+a5e74g2Flossmoor
+9y36xw2Bethalto
+a6g70l2Rochelle
+a3n6w72Monmouth
+a5d74u2Lynwood
+a5c7442Frankfort Square
+a7u71v2Harvard
+a626yv2Rock Falls
+9xl73b2Olney
+a4l7412Manteno
+a5e74o2Glenwood
+a727482Glencoe
+9uu7222Harrisburg
+a687422Riverside
+a7u73d2Lake Villa
+a6m73j2Itasca
+a6473p2Clarendon Hills
+a6l7432Harwood Heights
+a6173q2Willowbrook
+9vb6yi2Chester
+9yo6x32Jerseyville
+a0174e2Paris
+a5474l2Crete
+a7673k2Long Grove
+a6c73u2Hillside
+a1972v2Savoy
+a5v72m2Boulder Hill
+a6773r2Oak Brook
+a7g7312Island Lake
+9va70z2West Frankfort
+a1o72g2Mahomet
+9wx6yl1Mascoutah
+a7a73f1Hawthorn Woods
+a6a73z1Broadview
+9xk6y41Maryville
+a5q74i1Calumet Park
+9uw6zu1Murphysboro
+a5s72h1Lynwood^Aurora
+a8170o1South Beloit
+a6y72j1Gilberts
+9yd74a1Robinson
+a4x6zi1Princeton
+a7073a1Inverness
+a7x70l1Rockton
+a7d71v1Marengo
+a5b6wu1Silvis
+a7o73c1Round Lake Park
+a5273l1Manhattan
+a6y72s1West Dundee
+a7n73w1Park City
+a5p71u1Sandwich
+9xb70x1Salem
+a7773t1Lincolnshire
+a5j7401Orland Hills
+a5f70g1Mendota
+9y870j1Vandalia
+a5474g1University Park
+a1j70w1Clinton
+9vk7101Benton
+9wp7481Mount Carmel
+9yu6yz1Litchfield
+a807421Winthrop Harbor
+a667461Stickney
+9y16zn1Greenville
+a687421North Riverside
+a6v72f1Pingree Grove
+a556xl1Geneseo
+a2x6yz1Bartonville
+9t771j1Metropolis
+a7q72w1Johnsburg
+a3o6zf1Chillicothe
+9y06xp1East Alton
+a4n72z1Braidwood
+a6y7231Hampshire
+a7l7301Lakemoor
+a6273w1Countryside
+a5n74g1Posen
+a376z71Peoria Heights
+9vl7041Du Quoin
+a0h7151Mount Zion
+9uw70k0Carterville
+a6d7290Elburn
+a166wu0Beardstown
+9ys6ze0Hillsboro
+a7w72w0Spring Grove
+a5y73y0Willow Springs
+a4r7350Wilmington
+a7g7410Lake Bluff
+9z46yc0Carlinville
+9xl6xs0Pontoon Beach
+9zf70k0Pana
+a1771z0Monticello
+a4p72r0Coal City
+a6y7460Northfield
+a5o74e0Robbins
+9vs6zq0Pinckneyville
+a347010Eureka
+a787430Highwood
+a4t7080Spring Valley
+a2x6z50Creve Coeur
+a7a73e0Fairfield
+a2f74h0Hoopeston
+a6d73u0Berkeley
+a7r73l0Grandwood Park
+a6y71n0Genoa
+a7p71a0Poplar Grove
+9vt7340Carmi
+a586x10Colona
+a556wf0Milan
+a5274a0Monee
+a3a74a0Watseka
+9wm72k0Fairfield^Evansville
+9x66xn0Centreville
+9yd6yl0Staunton
+§Senegal||
+82tcjkkDakar
+830cjphPikine
+83acnwhTouba
+831cjodGuédiawaye
+833ckzdThiès
+81bcnddKaolack
+82wck1dRufisque
+822ckwdMbour
+86icm7cSaint-Louis
+832ckvcThiès Nones
+82wck1cRufisque est
+7wxcmtcZiguinchor
+82pcmwbDiourbel
+809cu1bTambacounda
+85ecmyaLouga
+7xtcqiaKolda
+83jclaaTivaouane
+833cntaMbaké
+82ncmxaTiébo
+830cnu9Keur Médoune
+87qcoe9Richard-Toll
+83kcl58Dougnane
+82uck58Bargny
+817cot8Kaffrine
+82tck57Bargny Guèdj
+82tck47Bargny Ngoude
+§Somalia||
+73ohdykMogadishu
+7pmh7yfBorama
+7okhafeHargeysa
+7r0hd1cBerbera
+6x0h67cKismayo
+72shcdcMarka
+7uphuacEl Dibir
+7pph8nbRuqi
+76nh99aBaidoa
+7fdhgeaCabudwaaq
+7ogheh9Burao
+6tgh3j9Kaambooni
+7oyh969Gebiley
+7tchom9Bosaso
+78xh4c9Beled Hawo
+7e1hf48Balanbale
+73yhdc8Afgooye
+7gthjr8Gaalkacyo
+7lkhjk8Laascaanood
+7lchmo8Garoowe
+7b6hdk8Beledweyne
+72zhbp7Qoryooley
+§Ghana||
+7gldrikKumasi
+7dgdvgjAccra
+7o4dtoeTamale
+7bmdr4eTakoradi
+7bpdr9dSekondi
+7c7dsjcCape Coast
+7dudv3cAtsiaman
+7dudvxcAshaiman
+7f8drdbObuase
+7drdvybTema
+7exdvabKoforidua
+7didvpbTeshi Old Town
+7bpdr4bSekondi-Takoradi
+7gcdxbaHo
+7deduwaAmanfrom
+7drdvkaMedina Estates
+7dldrpaTwifu Praso
+7j2do99Japekrom
+7dpdw39Tema New Town
+7iedpj9Sunyani
+7hvdxb9Hohoe
+7radoi9Jirapa
+7ddduu9Kasoa
+7didv59Gbawe
+7j3dqm9Techiman
+7rzdtn9Bolgatanga
+7pydp29Wa
+7dfdv29Mandela
+7sqdvc9Bawku
+7cvdua8Winneba
+7ijds88Ejura
+7ipdou8Berekum
+7dkdvs8Nungua
+7f0dzb8Aflao
+7o8dvz8Yendi
+7dcduo8Buduburam
+7ehdt98Akim Oda
+7dedu28Swedru
+7kedr78Kintampo
+7hmds47Mampong
+7dvdvl7Adenta
+7esdur7Suhum
+7gpdrj7Tafo
+§Burkina Faso||
+7wddrrkOuagadougou
+7t2dk3gBobo-Dioulasso
+7w1dpfbKoudougou
+7wdds3aSaaba
+7zqdpaaOuahigouya
+7yddt0aKaya
+7rkditaBanfora
+7w1dut9Pouytenga
+7tydm89Houndé
+7vidx09Fada N'gourma
+7wgds08Nioko I
+7wmdme8Dédougou
+7uqduz8Tenkodogo
+816drh8Djibo
+7z1drr8Kongoussi
+7sudq57Léo
+§Algeria||
+9s1e4lkAlgiers|Alger
+9p6du8gOran
+9r1eedeConstantine
+9siehldAnnaba
+9rbe3vdBlida
+9osed5dBatna
+9s1e4udBab Ezzouar
+9mbe52dDjelfa
+9qjeb1cSétif
+9nrdu9cSidi Bel Abbes
+9mtebxcBiskra
+9oceikcTébessa
+9ioef2bEl Oued
+9sgef7bSkikda
+9o9dzobTiaret
+9qhdzpbChlef
+9s4ea4bBéjaïa
+9mwdsdbTlemcen
+9ereatbOuargla
+9dudpubBéchar
+9ptdw9bMostaganem
+9q7e98bBordj Bou Arreridj
+9q6e8vbEl Achir
+9qtei3bSouk Ahras
+9qqe3nbMédéa
+9qfebtbEl Eulma
+9hzecvbTouggourt
+9g9e67bGhardaïa
+9mrdwfbSaïda
+9jwe3zaLaghouat
+9p7e8maM'Sila
+9saec0aJijel
+9padxkaRelizane
+9s3e4vaBordj el Kiffan
+9raegnaGuelma
+9s2e54aRouiba
+9pgegjaAïn Beïda
+9ogefuaKhenchela
+9nte7laBou Saâda
+9ocdweaMascara
+9rve4maBaraki
+9rze79aTizi Ouzou
+9obeax9Barika
+9ohe439Aïn Oussera
+9kve5q9Messaad
+9kre1u9Aflou
+9rge3y9Beni Mered
+9qqeel9El Khroub
+9mtdr79Maghnia
+9jkdyu9El Bayadh
+9r5eec9Hamma Bouziane
+8pbebc9Tamanghasset
+9eoeav9Rouissat
+9qqe269Khemis Miliana
+9nfe4f9Hassi Bahbah
+9rze4h8Birkhadem
+9nre068Sougueur
+9o2dsu8Aïn Temouchent
+9mieie8Bir el Ater
+9r1e6u8Bouïra
+93fdv78Adrar
+9p8duh8Bir el Djir
+9poefr8Oum el Bouaghi
+9ppe6h8Sidi Aïssa
+9ryeht8Besbes
+9nzehj8Cheria
+9oxe118Tissemsilt
+9q4ee98Aïn M’Lila
+9j6dv88Mecheria
+9qpee98Ali Mendjeli
+9r9ede8Mila
+9ovdw78Mohammadia
+9rse3p8Kolea
+9opdvh8Sig
+9s5ece8District of Taher
+9qkdzi8Ech Chettia
+9ppe3n8Ksar el Boukhari
+9h3e8i8Guerara
+9lnea28Ouled Djellal
+9rke4r8Larbaâ
+9pldv48Arzew
+9aye408El Menia
+9rle438Boufarik
+9s1e5h8Boudouaou
+9qee438Berrouaghia
+9oaece8Aïn Touta
+9pwdyk8Oued Rhiou
+9qqe1h8Aïn Defla
+9rwehj8Drean
+9s2e5a8Reghaïa
+9rie6z8Boghni
+9qged58Chelghoum el Aïd
+9p5dum8Assi Bou Nif
+9s7e517Bordj el Bahri
+9mudsa7Mansoûra
+9p1duf7En Nedjma
+9nte2g7Ksar Chellala
+9pseaq7Aïn Oulmene
+9mgeay7Tolga
+§Azerbaijan||
+a26hqlkBaku
+a2rhpzeSumgayit
+a30hgsdGanja
+a2dhq8cKhirdalan
+a2uhizaYevlakh
+a38hiqaMingachevir
+9yxhe59Naxçıvan
+9xnhnp9Lankaran
+a28hqt9Qaraçuxur
+9xphmh9Lerik
+a0yhnx8Şirvan
+a4fhj18Sheki
+a56hnl8Xaçmaz
+a2ahqt8Bakıxanov
+§Italy||
+a6deurjRome|Roma
+agaeljiMilan
+a3heznhNaples|Napoli
+af7ehdgTurin
+9vwex4fPalermo
+adcekufGenoa|Genova
+adlerieBologna
+abmer9eFlorence|Firenze
+a48f6vdBari
+9u5f1vdCatania
+ag8eqjdVerona
+9w3f37cMessina
+agteyacTrieste
+ag5et1cPadua
+agieodcBrescia
+a2ef7xcTaranto
+aegeopcParma
+abwequcPrato
+ae1eqdbModena
+9vvf3ibReggio Calabria
+agfelebQuarto Oggiaro
+ae6epjbReggio nell'Emilia
+aayeopbLivorno
+9yzelcbCagliari
+aceeuxbRimini
+agdeu1bMestre|Venice|Venezia
+af5eh8bCircoiscrizione II
+a56f37bFoggia
+af4ehbaCircoiscrizione VIII
+aekesaaFerrara
+af6eh7aCircoiscrizione III
+a60eu9aAcilia-Castel Fusano-Ostia Antica
+afaehaaCircoiscrizione V
+a30f13aSalerno
+agmelraMonza
+9t0f2haSiracusa
+agyemvaBergamo
+ahzeqwaTrento
+a9reufaPerugia
+a7yezgaPescara
+acuetgaForlì
+agjes3aVicenza
+a88ev4aTerni
+abfeowaPisa
+aj5eriaBolzano
+afaeheaCircoiscrizione VI
+af5emxaPiacenza
+ag9ejyaNovara
+aaqet0aArezzo
+ahzewsaUdine
+a4jf5aaAndria
+af8eh79Circoiscrizione IV
+acmeu09Cesena
+aciena9La Spezia
+a4rf589Barletta
+aerejx9Alessandria
+a35ejs9Sassari
+ab5exj9Ancona
+af8ehe9Circoiscrizione VII
+a6nevc9Guidonia Montecelio
+abmerc9Campo di Marte
+a2vf9u9Brindisi
+agveu09Treviso
+a3bezx9Torre del Greco
+a5xeu49Lido di Ostia
+ah9el89Como
+agpekl9Busto Arsizio
+agheln9Sesto San Giovanni
+absep69Lucca
+a3gez69Pozzuoli
+addetw9Ravenna
+a23fah9Lecce
+ahaekj9Varese
+a3pezg9Giugliano in Campania
+9y0f649Catanzaro
+af7ehd9Circoiscrizione I
+9v0euk9Marsala
+abzevw9Pesaro
+a3fezg9Fuorigrotta
+a57evu9Latina
+agkell9Cinisello Balsamo
+9szezk9Gela
+a5jev59Aprilia
+aeqeit9Asti
+9slf0w9Ragusa
+a3nezp9Casoria
+ac1eqc9Pistoia
+a43ezt9Caserta
+afdenu8Cremona
+aeeeq88Carpi
+a3ff5z8Altamura
+9y8f5b8Lamezia Terme
+ad8esj8Imola
+a3jezm8San Carlo All'Arena
+a3iezi8Arenella
+9vmeuu8Trapani
+9yzelp8Quartu Sant'Elena
+a32f098Castellammare di Stabia
+afjelg8Pavia
+acceo68Massa
+9ykf7l8Crotone
+a3oezr8Afragola
+9z6f558Cosenza
+9u5ez28Caltanissetta
+abveoh8Viareggio
+ad3ejk8Savona
+absew68Fano
+a8seqv8Grosseto
+a2zf648Matera
+a3oeme8Olbia
+a3qezx8Acerra
+a4gf648Molfetta
+acgeo28Carrara
+a49f128Benevento
+afvekl8Vigevano
+a3iezd8Pianura
+agoeks8Legnano
+a5nf488Manfredonia
+a9beva8Foligno
+a2wf3x8Potenza
+af0ehc8Moncalieri
+adbegz8Cuneo
+a4kf5u8Bisceglie
+af7eh78Pozzo Strada
+9sef108Modica
+a8iey28Teramo
+a4nf468Cerignola
+a4of5l8Trani
+aacerh8Siena
+a3eezu8Portici
+a3dezv8Ercolano
+a83ezb8Montesilvano
+9vsexj8Bagheria
+a32f0v8Cava Dè Tirreni
+a3tezh7Aversa
+a5tevi7Velletri
+a3hezt7Ponticelli
+a5tf2q7San Severo
+a3mezn7Secondigliano
+a47f6d7Bitonto
+9umeuz7Mazara del Vallo
+ag8eu97Venice
+9snf0d7Vittoria
+aguekf7Gallarate
+af9ehd7Barriera di Milano
+af7esr7Rovigo
+afbeh97Barriera di Lanzo
+a3mezf7Marano di Napoli
+ahoev67Pordenone
+a56ev67Nettuno
+af3eh97Lingotto
+9uhf257Acireale
+a5gf0r7Campobasso
+a38f0e7Scafati
+af7egv7Rivoli
+a3nf137Avellino
+a3iezm7San Lorenzo
+af0eh97Nichelino
+a6xess7Civitavecchia
+afeehl7Settimo Torinese
+a7uetn7Viterbo
+a2tf1m7Battipaglia
+aghel47Rho
+abqehm7Sanremo
+afmeu47Chioggia
+af8eh77Parella
+aheem47Lecco
+af8eh17Collegno
+a4bf5l7Corato
+aglelg7Paderno Dugnano
+9udf1e7Paternò
+afweje7Vercelli
+a9ceyk7San Benedetto del Tronto
+a3nezu7Casalnuovo di Napoli
+aghels7Cologno Monzese
+abrer47Sesto Fiorentino
+a37f0p7Nocera Inferiore
+9u8f1p7Misterbianco
+af2eh87Filadelfia
+a3fezu7San Giorgio a Cremano
+a55ev27Anzio
+a3hezf7Soccavo
+a36ejt7Monte Rosello
+abjer37Scandicci
+a3gezj7Vomero
+a5oex27Frosinone
+a7nezc7Chieti
+9view07Alcamo
+a61ev67Marino
+ag6et17Arcella
+a37f057Torre Annunziata
+agkeie7Biella
+agtell7Seregno
+abxeic7Imperia
+aaaey47Civitanova Marche
+a3ef5m7Gravina in Puglia
+agqelk7Desio
+agreux7San Donà di Piave
+a91exp7Ascoli Piceno
+ad1et07Faenza
+a6zf0v7Vasto
+af4eh77Mirafiori Nord
+absepd7Capannori
+ajner07Merano
+afveme7Lodi
+a3fezj7Chiaia
+9u7ewc7Sciacca
+abcepb7Cascina
+a3zezq7Marcianise
+9y9f5b7Nicastro
+ah2eld7Cantù
+a4wexb7Fondi
+ag2elg7Rozzano
+afgeq07Mantua
+a7sevq7Rieti
+a3nezy7Pomigliano d'Arco
+aezel16Voghera
+9tgf0c6Caltagirone
+a64ev06Ciampino
+ah5esl6Bassano del Grappa
+agrel46Saronno
+a6rexb6Avezzano
+a3rf826Monopoli
+a32f866Martina Franca
+a3keza6Quarto
+agpelo6Lissone
+a6tev26Monterotondo
+agrelf6Cesano Maderno
+aawews6Jesi
+a3oezj6Melito di Napoli
+adqepy6Sassuolo
+af1ehq6Chieri
+af7eh26Grugliasco
+a3gezs6Barra
+9t2eyq6Licata
+a44f6m6Modugno
+af7eh96Cenisia
+a20elx6Nuoro
+af5ehc6San Salvario
+ah2egc6Aosta
+agjelc6Bollate
+9vxewm6Carini
+a3nezn6Arzano
+a7bezz6Lanciano
+a3sezr6Caivano
+9vzf296Barcellona Pozzo di Gotto
+a61eu06Fiumicino
+a40ezy6Maddaloni
+9umf176Adrano
+ahmexu6Gorizia
+abgeqf6Empoli
+adteq56Formigine
+a2oej46Alghero
+a3nezh6Mugnano di Napoli
+a6jetk6Ladispoli
+ageelx6Pioltello
+ahheqo6Rovereto
+a99ep96Piombino
+adkerb6Casalecchio di Reno
+agzerk6Schio
+a7nex86L'Aquila
+af2eh66Mirafiori Sud
+ag7elb6Corsico
+a3qezj6Sant'Antimo
+afdeh76Venaria Reale
+a2lf8v6Francavilla Fontana
+af6eh86Borgo San Paolo
+afdejh6Casale Monferrato
+agjelu6Brugherio
+a3hezk6Avvocata
+9tseyh6Canicattì
+ag7etp6Mira Taglio
+abqeqx6Campi Bisenzio
+a36f0l6Pagani
+ag4eks6Abbiategrasso
+ac8ev66Riccione
+a5zeub6Casal Palocco
+af8eha6San Donato
+9tnexq6Agrigento
+a3jf046Somma Vesuviana
+a5bf2m6Lucera
+9udf1t6Mascalucia
+9toexy6Favara
+agoeld6Limbiate
+9w6f2c6Milazzo
+a44ezl6Santa Maria Capua Vetere
+9uoevj6Castelvetrano
+a0uejv6Oristano
+a36f0h6Angri
+ag0emw6Crema
+a2mf8g6Grottaglie
+ahkejr6Verbania
+ag3elt6San Giuliano Milanese
+a6of1n6Termoli
+a4pews6Terracina
+abgewp6Senigallia
+a2rf7k6Massafra
+aepegd6Pinerolo
+aaaexd6Macerata
+ahheu66Conegliano
+9tgf2a6Augusta
+a3iezl6Stella
+a3of066Marigliano
+a4if4n6Canosa di Puglia
+a5xeuc6Infernetto
+a3qezo6Frattamaggiore
+a48f6n6San Paolo
+af5eh86Santa Rita
+a1mfa36Nardò
+af7ehe6Vanchiglia
+a3jez46Monterusciello
+a31f0c6Gragnano
+aghelx6Cernusco sul Naviglio
+agceli6Chinatown
+ahmejt6Pallanza-Intra-Suna
+a3df0m6Sarno
+9vpewg6Partinico
+acyeub6Cervia
+a47eyl6Mondragone
+9sjf226Avola
+ag9ety6Marghera
+a4mext6Formia
+ag5elr6San Donato Milanese
+agdelu6Segrate
+a3lezj5Piscinola
+a28f905Manduria
+a5jevn5Cisterna di Latina
+a6heux5Casal de' Pazzi
+a5vf3p5San Giovanni Rotondo
+ad7eln5Rapallo
+9t7ezz5Niscemi
+a3gf0a5San Giuseppe Vesuviano
+a39f085Boscoreale
+a43f715Triggiano
+ac2eom5Camaiore
+ah8exl5Monfalcone
+a5xev65Albano Laziale
+ah6eth5Montebelluna
+ad4elw5Chiavari
+9ucf1u5Gravina di Catania
+a2of9h5Mesagne
+af3ehb5Nizza Millefonti
+abdeq45San Miniato Basso
+agkekv5Parabiago
+9snf0l5Comiso
+a2uf1u5Eboli
+ag6elb5Romano Banco
+aglel85Garbagnate Milanese
+aecekf5Novi Ligure
+ab7ex85Falconara Marittima
+agyell5Giussano
+adwepq5Scandiano
+a49f5z5Terlizzi
+agielj5Bresso
+a3cez35Bacoli
+agvet55Castelfranco Veneto
+9z5el05Assemini
+a3oezf5Villaricca
+ai6ety5Belluno
+aglel35Lainate
+accenw5Marina di Carrara
+afbeha5Lucento
+aggemn5Treviglio
+ae6eib5Alba
+a3bf6k5Santeramo in Colle
+ahqeu65Vittorio Veneto
+a3sezn5Orta di Atella
+a42f7h5Mola di Bari
+9uhf225Aci Catena
+a62euk5Spinaceto
+a3cf705Gioia del Colle
+a35f8u5Ostuni
+9usf265Giarre
+abneh55Ventimiglia
+9tlf1o5Lentini
+a3pf0d5Nola
+ae6eht5Bra
+a48f5s5Ruvo di Puglia
+a37f0a5Pompei
+a3lezl5Miano
+9vneuv5Casa Santa
+a3gezr5San Giovanni a Teduccio
+a00f675Rossano Stazione
+a5wext5Sora
+a3oezb5Qualiano
+agteoi5Lumezzane
+agdets5Spinea-Orgnano
+a3hf7k5Putignano
+a3jezp5Poggioreale
+agbehw5Ivrea
+agxen05Seriate
+a1vfa55Copertino
+a36f0r5Nocera Superiore
+a3hf085Ottaviano
+a3kezh5Chiaiano
+a3mezk5Scampia
+ag8el95Cesano Boscone
+a3dezd5Bagnoli
+9z2elg5Selargius
+aaeevu5Fabriano
+agteoi5San Sebastiano
+agneln5Muggiò
+9ukf1b5Biancavilla
+a3gezl5Montecalvario
+afjehx5Chivasso
+aelehg5Carmagnola
+9udezn5Enna
+9viey25Termini Imerese
+a3jezu5Volla
+9zaf545Quattromiglia
+agtemp5Dalmine
+a3dezg5Posillipo
+aeqekm5Tortona
+agtele5Seveso
+agqem15Vimercate
+aguelf5Meda
+agbepa5Desenzano del Garda
+a3tf7j5Conversano
+9z7ejq5Iglesias
+9tbey95Palma di Montechiaro
+agyeli5Mariano Comense
+a43f6v5Carbonara di Bari
+a3gf885Fasano
+agaeko5Magenta
+agsere5Valdagno
+aareu05Città di Castello
+abveoq5Massarosa
+adkeql5Vignola
+adjerp5San Lazzaro
+a5reuq5Pomezia
+agnelk5Nova Milanese
+a3rezq5Cardito
+aa5ey85Porto Sant'Elpidio
+9t0f235Floridia
+9u4eyv5San Cataldo
+9uef1x5San Giovanni la Punta
+a6kevk5Tivoli
+aabep85Cecina
+agkeu05Mogliano Veneto
+a3zf775Noicattaro
+9vsewx5Monreale
+aeneny5Fidenza
+a3zeyq5Castel Volturno
+adcehq5Mondovì
+af1egy5Orbassano
+aareqz5Poggibonsi
+9ysejo5Carbonia
+a3fejd5Porto Torres
+afjere5Legnago
+afaeha5Madonna di Campagna
+adeet35Lugo
+a6eeur5Esquilino
+aggerh5Arzignano
+agvekj5Cassano Magnago
+a99epw5Follonica
+a41ezt5San Nicola la Strada
+agzerw5Thiene
+a7uezo5Francavilla al Mare
+a6teyp5Sulmona
+a59eyf5Cassino
+a6nevc5Guidonia
+a6oev25Tor Lupara
+ageerp5Montecchio Maggiore-Alte Ceccato
+a5xew45Colleferro
+a3jf005Sant'Anastasia
+a42f6e5Palo del Colle
+a69ev25Giardinetti-Tor Vergata
+agmeld4Senago
+a3xez94Casal di Principe
+a5vev94Genzano di Roma
+a3mf6s4Acquaviva delle Fonti
+9s0f1x4Pachino
+a8reyt4Giulianova
+acjeno4Sarzana
+agyeji4Borgomanero
+a0mf504Castrovillari
+af7ehc4Centro
+a5feuu4Marina di Ardea-Tor San Lorenzo
+9z2ele4Monserrato
+ageel34Cornaredo
+ag2eqo4San Giovanni Lupatoto
+a65ev84Frascati
+agjelg4Cormano
+aeuep84Viadana
+ag6el64Trezzano sul Naviglio
+af8ehd4Aurora
+9y9f584Sambiase
+a4hexp4Gaeta
+aajep04Rosignano Solvay-Castiglioncello
+aghele4Novate Milanese
+9saf1j4Rosolini
+a1lfah4Galatina
+abaepj4Pontedera
+a3cf0e4Poggiomarino
+ag7eka4Trecate
+a15fag4Casarano
+a4qew74Sabaudia
+a8qeve4Spoleto
+9xgf4q4Vibo Valentia
+ai9enf4Sondrio
+a4ff6b4Giovinazzo
+a1af9z4Gallipoli
+9vnexd4Misilmeri
+agjel84Arese
+ac8eo34Marina di Massa
+9uzf174Bronte
+9vsexc4Villabate
+af8ehc4Porta Palazzo
+aghem54Gorgonzola
+acseug4Cesenatico
+agjeli4Cusano
+ac4eof4Pietrasanta
+a34f0e4Sant'Antonio Abate
+adrehg4Fossano
+9wrf464Gioia Tauro
+aaxes54Montevarchi
+afoesn4Monselice
+a3mezo4Casavatore
+a36eyr4Ischia
+9wkf414Palmi
+ag3ep54Castiglione delle Stiviere
+afaehl4San Mauro Torinese
+agbelj4Brera
+9shf1v4Noto
+a3fezl4San Ferdinando
+a3sf704Casamassima
+af6ehb4Crocetta
+af7ehg4Vanchiglietta
+ag0esr4Abano Terme
+a36eyr4Ischia Porto
+9z6el94Sestu
+ae9erd4Cento
+9s1f194Pozzallo
+a63ev74Grottaferrata
+a9wey44Fermo
+ageem64Melzo
+agoenh4Palazzolo sull'Oglio
+abwepx4Montecatini-Terme
+a3qezm4Grumo Nevano
+a9meuv4Bastia umbra
+ae4ejj4Acqui Terme
+a3iezw4Cercola
+ai4ej14Domodossola
+a3lezs4Arpino
+9tuezx4Piazza Armerina
+a3xf794Rutigliano
+9u6ewv4Ribera
+acmeun4Bellaria-Igea Marina
+a2yf974San Vito dei Normanni
+9ucf234Aci Castello
+aggen34Romano di Lombardia
+agfelp4Adriano
+ac1eqo4Montemurlo
+a5wev74Ariccia
+ah6evo4Portogruaro
+afneh44Ciriè
+aepeqr4Mirandola
+9z1f6e4San Giovanni in Fiore
+ag4erb4San Bonifacio
+a23f1n4Agropoli
+ahheq44Riva del Garda
+a2kf7z4Paolo VI
+a3lezp4San Pietro a Patierno
+adveqp4Castelfranco Emilia
+af1ek04Valenza
+ac0eqo4Fornacelle
+aghemg4Cassano d'Adda
+a5meum4Torvaianica
+agzekr4Tradate
+a3cf094Terzigno
+a6sf0x4San Salvo
+acdeiu4Albenga
+a5leuu4Ardea
+agfelt4Vimodrone
+a3uezd4Trentola-Ducenta
+a6sev44Mentana
+agjeky4Nerviano
+af5eh94Polo Nord
+aczem44Sestri Levante
+afmese4Este
+a5tf2h4Torremaggiore
+a5kezj4Isernia
+aezegq4Piossasco
+abceq54San Miniato
+a3hezm4Pendino
+a61eue4Malafede
+ae1eha4Savigliano
+a3wf6v4Adelfia
+ag0elw4Melegnano
+agrelw4Arcore
+a4tf3n4Orta Nova
+9tmf184Scordia
+ahneuq4Sacile
+aameqx4Colle di Val d'Elsa
+aatexg4Osimo
+af9egw4Alpignano
+9tlexk4Porto Empedocle
+aezepu4Suzzara
+a3yf094San Felice A Cancello
+agcel04Bareggio
+agpelf4Bovisio-Masciago
+a8jeyx4Roseto degli Abruzzi
+ae1egt4Saluzzo
+a2xf8o4Ceglie Messapica
+aa1ewx4Tolentino
+afzesz4Albignasego
+ah9eln4Erba
+agoel54Caronno Pertusella
+ag4eok4Ghedi
+9uff1m4Belpasso
+adqeq14Fiorano
+a6eeut4Casal Bertone
+a4mey74Minturno
+9tpf0y4Palagonia
+ac4eve4Cattolica
+a2qf6k4Ginosa
+9s7f0u4Scicli
+a40f6w4Valenzano
+a5aewa4Sezze
+aduerk4Castel Maggiore
+ab1es14San Giovanni Valdarno
+agdele4Quartiere Otto
+a36eyi4Forio
+adler64Zola Predosa
+ahqeva4Cordenons
+a28f8r4Sava
+afzeq44Villafranca di Verona
+a6netl4Cerveteri
+ajsese4Bressanone
+a68f394San Nicandro Garganico
+9z6elk4Sinnai
+ae0er24San Giovanni in Persiceto
+ah6eup4Oderzo
+aeienr4Salsomaggiore Terme
+ag5eud4Lido
+agcek64Galliate
+9wbf5a4Siderno
+aedepy4Correggio
+a9yeyb4Porto San Giorgio
+agienl4Chiari
+a3sezn4Frattaminore
+ah7eko4Malnate
+a47ezh4Capua
+agwelo4Carate Brianza
+a2qf7c4Palagiano
+a3bf7l4Noci
+agjely4Carugate
+a8ueuh4Todi
+agzeu24Lancenigo-Villorba
+a3of024Brusciano
+agbeq54Bussolengo
+agdetn4Mirano
+a03f5v4Corigliano Scalo
+a6kevg4Villanova
+aj2era4Eppan
+a3iezn4Vicaria
+a61eva3Rocca di Papa
+ag5eow3Montichiari
+af8ehb3Quadrilatero
+agcel63Settimo Milanese
+ahheob3Darfo Boario Terme
+a67evs3Palestrina
+agnelx3Concorezzo
+9tkf1p3Carlentini
+aaqexn3Castelfidardo
+ahgejd3Omegna
+agwek73Somma Lombardo
+9zdf7k3Cirò Marina
+afaehc3Borgo Vittoria
+a5hex13Ceccano
+adcehq3Breo
+a2vezy3Sorrento
+acheug3Savignano sul Rubicone
+a2if903Oria
+a2nf983Latiano
+a4bf6l3Palese
+a6feun3Prati
+a2ef8a3San Giorgio Ionico
+afgemy3Codogno
+a9eeyj3Grottammare
+abyeql3Agliana
+af8eh83Villa La Tesoriera
+agmeo83Gussago
+aglelz3Agrate Brianza
+a3lf7p3Castellana
+a2cfa43Squinzano
+abheq03Fucecchio
+af2etx3Taglio
+agtesq3Cittadella
+a1gfau3Maglie
+aafeux3Gubbio
+afkehm3Volpiano
+aakexn3Recanati
+a2vf713Castellaneta
+agpekq3Castellanza
+agqekv3Rescaldina
+agqekf3Samarate
+a1jfa73Galatone
+a29fa83Trepuzzi
+agtekd3Cardano al Campo
+a6weu43Anguillara Sabazia
+a3tezf3Lusciano
+a3zf073Santa Maria A Vico
+a33f923Carovigno
+afqeqw3Bovolone
+a6resx3Santa Marinella
+afpek93Mortara
+a21f9w3Veglie
+a41f703Capurso
+agleiq3Cossato
+a4wf4p3Trinitapoli
+a2vf6o3Laterza
+a2lf7s3Statte
+agbeks3Corbetta
+ag7et93Vigonza
+ah8em83Calolziocorte
+9ukf003Leonforte
+ag7elv3Bettola-Zeloforomagno
+9w6f3g3Villa San Giovanni
+a4qf4n3San Ferdinando di Puglia
+9s7f1f3Ispica
+a0xfaz3Tricase
+ab6epj3Ponsacco
+a2hfa03San Pietro Vernotico
+9ucf1w3Tremestieri Etneo
+a43ezr3Casagiove
+afiehf3Leini
+af3ety3Porto Viro
+a1xfa03Leverano
+ahuet23Feltre
+afkepz3Sant'Antonio
+agoel83Cesate
+agneo83Piazza
+ab4ex13Chiaravalle
+agjeo03Ospitaletto
+ahlevr3Rosa
+agpelv3Villasanta
+a3wez93San Cipriano d'Aversa
+aeoelh3Solaro
+9tuezg3Barrafranca
+a5vf3g3San Marco in Lamis
+agjeko3Busto Garolfo
+afcehe3Falchera
+a3vf7u3Polignano a Mare
+ageems3Caravaggio
+9tiexq3San Leone Mosè
+a7nf003Ortona
+agueoc3Sarezzo
+afuetg3Piove di Sacco-Piovega
+ab6erv3Figline Valdarno
+ah4en83Albino
+a20fa93Monteroni di Lecce
+afaegz3Pianezza
+aguerq3Malo
+aesenj3Fiorenzuola d'Arda
+a63f2w3Apricena
+a3pezl3Casandrino
+a2wf7b3Mottola
+a3nf0a3Saviano
+a41f3v3Lavello
+9vnevs3Castellammare del Golfo
+a3wf3i3Melfi
+agxem63Merate
+a61evw3Valmontone
+9vmf3h3Pellaro
+ahoev23Porcia
+af5eti3Adria
+aazeqo3Certaldo
+a3cez13Monte di Procida
+ah4ejs3Arona
+a6ceun3Trastevere
+abveq13Monsummano Terme
+a5wevn3Lariano
+afjer63Cerea
+9tdf0n3Grammichele
+9wxf4e3Rosarno
+aggeo03Travagliato
+a2yf033Vico Equense
+ahoew23Codroipo
+agceld3San Siro
+agfeoo3Rezzato
+9zmeka3Villacidro
+abteht3Taggia
+agoelg3Varedo
+ah2en13Alzano Lombardo
+a3mela3Tempio Pausania
+ah6esp3Romano d'Ezzelino
+a3jf0f3Palma Campania
+afiemt3Casalpusterlengo
+a3of3j3Rionero in Vulture
+ab5eqh3Castelfiorentino
+agoek03Oleggio
+9zcf4k3Paola
+agses33Dueville
+a3sf0d3Cicciano
+9tef1b3Francofonte
+abter13Calenzano
+a3xf6f3Grumo Appula
+abnequ3Signa
+ahkevq3San Vito al Tagliamento
+agkeu63Marcon-Gaggio-Colmello
+a3veze3San Marcellino
+a87ez83Silvi
+agyeso3Rosà^Vicenza
+a5tewu3Ferentino
+af7eha3Cit Turin
+a5vf4c3Monte Sant'Angelo
+a6yett3Bracciano
+adterk3Progresso
+a2sf7v3Crispiano
+a37f113Baronissi
+ab1etq3Sansepolcro
+aglekt3Canegrate
+a3lf6l3Cassano delle Murge
+ahjev63Azzano Decimo
+a2vf023Piano di Sorrento
+agtemt3Stezzano
+ak0et53Brunico
+ahaex23Cervignano del Friuli
+a3rezp3Crispano
+agkens3Rovato
+afzeo63Manerbio
+agseko3Olgiate Olona
+ag1et43Ponte San Nicolò
+a3wezh3Teverola
+a7veqw3Monte Argentario
+ahsekb3Luino
+ag3erm3Lonigo
+agpel83Solaro^Quarto Oggiaro
+9uif1u3Pedara
+ahkeq93Arco
+9tjeyt3Ravanusa
+9vyf0x3Capo d'Orlando
+ag1eqx3Zevio
+a3sezl3Sant'Arpino
+agnekv3Cerro Maggiore
+a6jevh3Villa Adriana
+ae1epy3Rubiera
+af8eh43Borgata Paradiso
+9twexl3Raffadali
+ageet43Campodarsego
+a6eeuq3Monti
+a7deso3Tarquinia
+agvekm3Fagnano Olona-Bergoro
+ahbexi3Ronchi dei Legionari
+a3ff183Solofra
+a3hezy3Pollena Trocchia
+9ugew13Menfi
+ag7eob3Bagnolo Mella
+9tmezh3Mazzarino
+a45ezo3San Prisco
+ag6equ3San Martino Buon Albergo
+afheh83Caselle Torinese
+a3of7a3Turi
+a1pf6c3Policoro
+ai3evt3Spilimbergo
+agpemf3Trezzo sull'Adda
+a7heuh3Civita Castellana
+agdeq73Pescantina
+a28f3b3Sala Consilina
+9t8f263Priolo Gargallo
+9utf293Riposto
+9zuek03Guspini
+9w0ewe3Cinisi
+abgepx3Santa Croce sull'Arno
+aerepm3Guastalla
+afzelk3Pieve Emanuele
+9wkf4h3Taurianova
+ai3ewq3Tavagnacco
+9voeyy3Cefalù
+ahdem03Valmadrera-Caserta
+ag0eoz3Carpenedolo
+abxepp3Pescia
+a12fa83Taviano
+a0if5d3Cassano All'Ionio
+a45f0a3Sant'Agata de'Goti
+af4egf3Giaveno
+ahyer83Pergine Valsugana
+ad8ejw3Varazze
+afoem53Sant'Angelo Lodigiano
+a68evm3Zagarolo
+ableqv3Lastra a Signa
+9tkez43Riesi
+aa3exv3Montegranaro
+a4xf4v3Margherita di Savoia
+ag1ell3Opera
+a3af0z3Mercato San Severino
+ad3elz3Lavagna
+agaet33Mejaniga
+a3ceju3Sorso
+a74euz3Fiano Romano
+a6ceuz3Tor Tre Teste
+a40f6j3Bitetto
+a27fad3Surbo
+9vtexe3Ficarazzi
+9z1eli3Quartucciu
+a3sf3x3Venosa
+af6em83Castel San Giovanni
+affeha3Borgaro Torinese
+agpeoe3Concesio
+agzemn3Ponte San Pietro
+9yuekx3Capoterra
+a7ketj3Vetralla
+abreol3Torre del Lago Puccini
+a6cf4x3Vieste
+addek43Arenzano
+a4vezx3Piedimonte Matese
+a2wf1c3Pontecagnano
+a34f0b3Santa Maria La Carità
+a3nezf3Calvizzano
+aghelc3Baranzate
+agqemn3Osio Sotto
+abheql3Montelupo Fiorentino
+a8zeyp3Alba Adriatica
+agmemz3Cologno al Serio
+aijewg3Gemona
+ad6egt3Borgo San Dalmazzo
+a6beuc3La Massimina-Casal Lumbroso
+adces73Castel San Pietro Terme
+9y8f7h3Isola di Capo Rizzuto
+aggem03Cassina de' Pecchi
+aaaeua3Umbertide
+acleiy3Loano
+9yjejh3Sant'Antioco
+a34f1i3Giffoni Valle Piana
+a3sezc2Parete
+agwelc2Lentate sul Seveso
+afxehg2Rivarolo Canavese
+ah0eiz2Borgosesia
+a17fae2Matino
+agnekb2Lonate Pozzolo
+aceeul2Santarcangelo
+agtesy2San Martino di Lupari
+agoey92Muggia
+agrelr2Biassono
+ag6em42Paullo
+ae4eqo2Nonantola
+agjerc2Chiampo
+agmeok2Nave
+agdekx2Sedriano
+ag2etl2Camponogara
+a2uf1j2Bellizzi
+a5texs2Isola del Liri
+a5yevv2Artena
+a10fal2Taurisano
+af7elu2Stradella
+a40f6r2Bitritto
+aeyehj2Trofarello
+a29f6d2Bernalda
+ah6ekx2Olgiate Comasco
+ageeo72Castel Mella
+aizeri2Laives
+agreoc2Villa Carcina
+a3if0c2San Gennaro Vesuviano
+aeveu82Porto Tolle
+a86etf2Montefiascone
+ac8eip2Alassio
+a9qeu72Chiugiana-La Commenda
+a28fa22Campi Salentina
+agpep82Salò
+a3uezj2Gricignano di Aversa
+a42ezo2Macerata Campania
+a66evk2San Cesareo
+agfev52Lido di Jesolo
+a42f0o2Montesarchio
+agjeti2Noale
+ageeu42Favaro Veneto
+9w8f562Locri
+adael32Nervi
+agjeke2Castano Primo
+ai6eml2Morbegno
+aezeoy2Casalmaggiore
+aevehl2Santena
+af3egw2Rivalta di Torino
+ag0eqg2Beccacivetta
+ai9evb2Maniago
+aekept2Novellara
+aggeq42Sant'Ambrogio di Valpolicella
+a1uekd2Macomer
+9ugf202Aci Sant'Antonio
+ageeku2Arluno
+agpery2Caldogno-Rettorgole-Cresole
+a39f062Boscotrecase
+ageek22Cameri
+a94eyn2Martinsicuro
+aanexy2Porto Recanati
+a5xex22Alatri
+a4hem52La Maddalena
+9v1ewy2Corleone
+ah6eu22Spresiano
+afxesr2Montegrotto Terme
+ahdekk2Induno Olona
+ahkelw2Mandello del Lario
+ah0etw2Ponzano
+a38eyx2Procida
+9vpex72Belmonte Mezzagno
+9utevt2Partanna
+a2tezx2Massa Lubrense
+a2af9j2San Pancrazio Salentino
+9uvezz2Nicosia
+aeveh72Vinovo
+ag1eoe2Leno
+a3yf0l2Cervinara
+9tvf0t2Ramacca
+9uif1w2Trecastagni
+agferv2Altavilla Vicentina
+agherw2Creazzo
+a27f8h2Lizzano
+agxeob2Gardone Val Trompia
+9vpexl2Casteldaccia
+9tieyo2Campobello di Licata
+adgeow2Castelnovo ne'Monti
+ackeua2Gambettola
+a3xez42Villa Literno
+acaeo92Montignoso
+a57ewm2Priverno
+af6eh62Borgata Lesna
+a5aeuz2Lavinio
+9vzewc2Terrasini
+ag4enk2Orzinuovi
+a3wezg2Casaluce
+a6wexk2Celano
+9v8f1j2Randazzo
+9vrf0o2Sant'Agata di Militello
+ablerr2Pontassieve
+9ujevf2Campobello di Mazara
+aftep32Castel Goffredo
+9zqf5j2Acri
+ac6eoc2Ripa-Pozzi-Querceta-Ponterosso
+a3cf0t2Siano
+adnetg2Alfonsine
+agheon2Botticino
+agsel02Gerenzano
+9ucf1w2Sant'Agata Li Battiati
+9ueey72Mussomeli
+a2ff9a2Torre Santa Susanna
+abteqi2Quarrata
+9w1ews2Capaci
+a4cf1z2Ariano Irpino-Martiri
+ah5el02Lurate Caccivio
+agqel02Uboldo
+aa3evi2Gualdo Tadino
+ac4ern2Borgo San Lorenzo
+a38ejl2Li Punti-San Giovanni
+ad8ele2Recco
+9wpf4n2Polistena
+9vdf3r2Melito di Porto Salvo
+a40ezr2Capodrise
+ad6ejn2Albisola Superiore
+a98eub2Marsciano
+agfel92Pero
+ah2en42Nembro
+a7uezf2Sambuceto
+a0cek02Terralba
+a1hfad2Aradeo
+a10fa92Racale
+ae0ek02Ovada
+ahiett2Pieve di Soligo
+a3yf0m2Trescine
+acpej62Finale Ligure
+9uzf292Fiumefreddo Sicilia
+a22fa42Carmiano
+agpenh2Castelli Calepio
+a3af0i2San Marzano sul Sarno
+a6jevc2Bagni di Tivoli
+abqepo2Altopascio
+agvets2Paese
+acretp2Forlimpopoli
+a3af7w2Alberobello
+a58ez12Venafro
+9uwf282Mascali
+adyesf2Molinella
+9wjf4o2Cittanova
+9vuexl2Santa Flavia
+9vieuw2Paceco
+a3hezn2Mercato
+a0lf3w2Scalea
+ah4eso2San Zeno-San Giuseppe
+a64ewq2Fiuggi
+9vzf1k2Patti
+a1ofau2Martano
+agfeoy2Bedizzole
+ahleve2Fiume Veneto
+a3bf0k2San Valentino Torio
+ai1exb2Cividale del Friuli
+9vkexv2Trabia
+agvemp2Treviolo
+ah3ese2Marostica
+a3wf6o2Sannicandro di Bari
+adhesu2Massa Lombarda
+adoepu2Castellarano
+ajher02Lana
+a44f4o2Minervino Murge
+adpeq72Maranello
+9uof1y2Zafferana Etnea
+ah0ejz2Castelletto Sopra Ticino
+ahcek92Gavirate
+a5yewk2Anagni
+a2nf6b2Montescaglioso
+a26f882Pulsano
+a3mf0y2Monteforte Irpino
+a3gezw2San Sebastiano al Vesuvio
+aedehc2Racconigi
+a5uev52Cecchina
+ag5et72Noventa
+afaehf2Regio Parco
+af6eh72Borgata Monginevro
+af8egk2Avigliana
+a12fap2Ruffano
+agyerr2Marano Vicentino
+9uyf0k2Troina / Draginai
+ad5eq42Pavullo nel Frignano
+agtem52Bernareggio
+agtem02Usmate-Velate
+aejerd2Finale Emilia
+a33eyp2Barano d'Ischia
+a61evh2Rocca Priora
+9u7f1l2Motta Sant'Anastasia
+agxelm2Verano Brianza
+ae8eqz2Crevalcore
+abmeha2Bordighera
+ag0eln2Locate di Triulzi
+a9jepg2Venturina
+aguekx2Cislago
+agyel82Cermenate
+aglek02Bellinzago Novarese
+afeetk2Cavarzere
+a3of172Atripalda
+adnerv2Castenaso
+adqes12Budrio
+adqer52Anzola dell'Emilia
+adcej02Cairo Montenotte
+aglen52Martinengo
+9ypf4o2Amantea
+a2df8m2San Marzano di San Giuseppe
+ae5ep92Cavriago
+agremb2Cornate d'Adda
+aepesu2Copparo
+ah5ew52Latisana
+a7weqw2Porto Santo Stefano
+agheo72Roncadelle
+aa6ew52Matelica
+ahdek32Besozzo
+a0xfag2Ugento
+a6jevd2Villalba
+adgerw2Ozzano dell'Emilia
+agrenl2Capriolo
+ae8ej12Canelli
+ageem22Vignate
+acgenj2Lerici
+adkesc2Medicina-Buda
+a2rejt2Ittiri
+a24f6d2Marconia
+9twexu2Aragona
+9zeeli2Dolianova
+ahheub2San Vendemiano
+adpeqm2Spilamberto
+afnesz2Conselve
+a19fad2Parabita
+agmekg2Magnago
+agket62Camposampiero
+a2if5p2Ferrandina
+ahbeo22Costa Volpino
+abweq02Pieve a Nievole
+aftene2Soresina
+agletn2Scorzè
+a00f6l2Mirto
+ah4evm2Concordia Sagittaria
+afmeh72San Maurizio
+aa3ewm2San Severino Marche
+9zvekf2San Gavino Monreale
+afzepu2Valeggio sul Mincio
+aedej82Nizza Monferrato
+aa5exj2Corridonia
+ah1ems2Sorisole
+9zieks2Serramanna
+afkeks2Garlasco
+aeveq22Gonzaga
+ag3eh92Cuorgnè
+aheeu52Santa Lucia di Piave
+aguel02Turate
+a43f192San Giorgio del Sannio
+addeta2Bagnacavallo
+9t8f1r2Sortino
+aghem12Bussero
+agjem22Pessano Con Bornago
+aggesa2Torri di Quartesolo
+9wdf3x2Bagnara Calabra
+a26f9w2Salice Salentino
+af6emp2San Nicolò a Trebbia
+a3sezj2Cesa
+agyelt2Besana in Brianza
+a3weze2Frignano
+ae6ep12Montecchio Emilia
+agxenc2Trescore Balneario
+acnej02Pietra Ligure
+a3wf6c2Toritto
+ah2elm2Inverigo
+a34f1i2Mercato^Salerno
+agaeox2Calcinato
+a2cf9a2Erchie
+a0rf5x2Trebisacce
+agceog2Borgosatollo
+agtel82Cogliate
+a39f042Trecase
+ah1ejz2Sesto Calende
+aevehb2La Loggia
+ad5ell2Santa Margherita Ligure
+ahieto2Col San Martino
+afvel22Casorate Primo
+af6elq2Broni
+9w1f4w2Bovalino Superiore
+abiere2Ponte a Ema
+ag7etk2Dolo
+ae5etu2Comacchio
+agjem82Gessate
+ah2el52Fino Mornasco
+a96eyh2Centobuchi
+ag7eq82Lugagnano
+agfeoy2Piazza^Brescia
+afiehs2Brandizzo
+acjeui2San Mauro Pascoli
+a4pexl2Itri
+9syf1f2Palazzolo Acreide
+aideo82Tirano
+afreql2Isola della Scala
+agsekq2Gorla Minore
+agnep02Gavardo-Sopraponte
+ahnevo2Casarsa della Delizia
+aaeet42Castiglion Fiorentino
+a8xeon2Portoferraio
+agdeos2Molinetto
+abeepv2Castelfranco di Sotto
+ahreuv2Vigonovo-Fontanafredda
+ac8eo82Capanne-Prato-Cinquale
+agbeol2Castenedolo
+adberi2Pianoro
+9zqf732Cariati
+ae9eqc2Soliera
+abheqe2Spicchio-Sovigliana
+9vhewn2San Giuseppe Jato
+aggesj2Camisano Vicentino
+ac5eqw2Vaiano
+afdeh22Druento
+ahzeuz2Aviano
+agneku2San Vittore Olona
+afdehr2Gassino Torinese
+a66evy2Cave
+agvekw2Mozzate
+afuen42Castelleone
+agaep42Lonato
+ah7elz2Oggiono
+aeqes92Santa Maria Maddalena
+agxemb2Calusco d'Adda
+acnenk2Santo Stefano di Magra
+a3tezm2Succivo
+agdekv2Vittuone
+aecep12Sant'Ilario d'Enza
+a1zfae2Lequile
+agkenp2Coccaglio
+ahjejy2Laveno
+9w8f2w2Villafranca Tirrena
+a2pemy2Siniscola
+a44ezp2Casapulla
+aftesu2Carrara San Giorgio
+ah0emz2Torre Boldone
+ag1eip2Santhià
+aiwew62Tolmezzo
+aeheoa2Noceto
+af2egs2Bruino
+ah4err2Piovene Rocchette
+adreqd2Castelnuovo Rangone
+agiekz2Pogliano Milanese
+a1hfak2Cutrofiano
+a3ef142Montoro Superiore
+ahhenn2Clusone
+9z3el52Elmas
+ae6ero2San Pietro in Casale
+afgeq41Mottella
+a37eyn1Casamicciola Terme
+agxeyb1Opicina
+agpej81Gattinara
+afneru1Montagnana
+agfeki1Cuggiono
+a56exz1Pontecorvo
+aczejf1Vado Ligure
+aebeoe1Collecchio
+9vff2p1Santa Teresa di Riva
+9yff771Cutro
+agiemc1Inzago
+a31f1m1Montecorvino Rovella
+ag3esr1Selvazzano Dentro
+a1zfak1Cavallino
+agtelv1Lesmo
+agoeu91Casale sul Sile
+afqekm1Gambolò
+9suf091Acate
+9xnf4z1Pizzo
+ag5eld1Assago
+agoemx1Urgnano
+aiaeu41Ponte nelle Alpi
+agmemg1Vaprio d'Adda
+agnetg1Trebaseleghe
+agkeij1Vigliano Biellese
+a26fa51Novoli
+ahjeto1Farra di Soligo
+adneku1Serra Riccò
+9yqel11La Maddalena^Cagliari
+aghev41Iesolo
+a1yejm1Bosa
+agoeo31Ponte Cingoli
+abpeqp1Poggio A Caiano
+a0xemu1Tortolì
+9tleyb1Naro
+a30f1i1Montecorvino Pugliano
+9w4eww1Sferracavallo
+9tkf131Militello in Val di Catania
+ag6esu1Sarmeola
+9v2evl1Salemi
+agsesu1Tombolo
+9ujexw1San Giovanni Gemini
+agyel31Lomazzo
+a2rel01Ozieri
+a8yey41Sant'Egidio alla Vibrata
+agieij1Candelo
+9zwekq1Sanluri
+a05f5x1Marina di Schiavonea
+ag8epp1Peschiera del Garda
+a93ey31Piattoni-Villa Sant'Antonio
+a6meth1Marina di Cerveteri
+a9meux1Santa Maria degli Angeli
+agpemh1Capriate San Gervasio
+a0xejp1Cabras
+agxen51Albano Sant'Alessandro
+a2vf001Sant'Agnello
+9sbf0d1Santa Croce Camerina
+agkeo31Castegnato
+aecepn1Bagnolo in Piano
+ahdeqi1Mori
+ac4eo91Forte dei Marmi
+agqerh1Cornedo Vicentino
+agqeuu1Musile di Piave
+aheekn1Arcisate
+agoemp1Verdellino
+a3ef0i1Striano
+9umf0c1Agira
+ah0emm1Brembate di Sopra
+agtelq1Sovico
+aftekz1Motta Visconti
+a2wf021Meta
+acuesp1Brisighella
+aagey21Porto Potenza Picena
+agxemh1Terno d'Isola
+ag8eso1Mestrino
+aftes31Noventa Vicentina
+agxemp1Curno
+agyess1Rossano Veneto
+a36f0j1Sant'Egidio del Monte Albino
+a6beuo1Testaccio
+agvel81Lazzate
+a42ezq1Recale
+agvel51Rovellasca
+ad4ess1Castel Bolognese
+aeperq1Bondeno
+9vzf4x1Bovalino
+agoevs1Caorle
+aeuegy1None
+agoeo31Rodengo-Saiano
+afwele1Lacchiarella
+ah6el21Villa Guardia
+af8es81Lendinara
+a38f841Locorotondo
+agneog1Bovezzo
+9vdez51Castelbuono
+9u6ezz1Valguarnera Caropepe
+aduepu1Casalgrande
+aggetm1Salzano
+agyemp1Mozzo
+ae6est1Portomaggiore
+agvenl1Villongo
+a1xf611Montalbano Jonico
+agpelr1Vedano al Lambro
+agoemr1Verdello
+aehepd1Castelnovo di Sotto
+agoel21Origgio
+agvelh1Cabiate
+a3of0y1Mercogliano
+ag0elg1Basiglio
+agceoa1Flero
+a42ezo1Portico di Caserta
+a3sf0k1Avella
+ag6etf1Fiesso
+ahdeua1Mareno di Piave
+afcepz1Cerese
+agoes51Monticello Conte Otto
+9uaexx1Casteltermini
+a2wf0e1Agerola
+agfekl1Inveruno
+9uaf1y1Canalicchio
+9w4f2n1Torregrotta
+aerehb1Carignano
+abdev51Fermignano
+a67f3t1Cagnano Varano
+a42f0g1Airola
+abwept1Borgo a Buggiano
+affehf1Mappano
+a6ef4c1Vico del Gargano
+agheka1Turbigo
+a1wem41Oliena
+aghekz1Vanzago
+ag5eq41Sommacampagna
+a2vf0f1Pianillo
+ag5emj1Pandino
+agrekr1Marnate
+agsemx1Zanica
+ah6ev01Motta di Livenza
+9vdexz1Caccamo
+aioem41Chiavenna
+a7uesz1Tuscania
+agiets1Martellago
+9t2f201Solarino
+a92ey41Castel di Lama
+ag2ehf1Castellamonte
+aaoext1Loreto
+a7hetx1Ronciglione
+a1tfas1Calimera
+ai5em21Colico Piano
+a3gf1q1Montella
+a2tf761Palagianello
+a3of011Castello di Cisterna
+a72eud1Campagnano di Roma
+a4fez61Sparanise
+afuem61Lodi Vecchio
+a11fac1Melissano
+9z7ekx1Decimomannu
+aggetr1Maerne
+agtem21Carnate
+9zcel11San Sperate
+aekeqy1San Felice sul Panaro
+agbemf1Rivolta d'Adda
+ab0er11Tavarnelle Val di Pesa
+aelep01Sorbolo
+aguemv1Azzano San Paolo
+ah8exi1Staranzano
+ah3ekn1Castiglione Olona
+aeteot1Colorno
+ah6etc1Caerano di San Marco
+afxel91Binasco
+9w3ewt1Isola delle Femmine
+ad5egz1Boves
+9voewx1Altofonte
+a3qf0d1Cimitile
+9twey51Racalmuto
+ah1ev91San Stino di Livenza
+ahlejf1Gravellona Toce
+a44ezo1Curti
+adxesw1Argenta
+9uif1r1Nicolosi
+agwemk1Bonate Sopra
+a6mev61Santa Lucia
+a6yeyj1Pratola Peligna
+a3hf1b1Serino
+a3af0u1Castel San Giorgio
+a1yfag1San Cesario di Lecce
+agmenm1Cologne
+agseph1Toscolano Maderno
+acleti1Meldola
+agiet11San Giorgio delle Pertiche
+afieqq1Nogara
+agselr1Macherio
+ajaeru1Renon
+9xgf5z1Soverato Marina
+a2qf8j1Villa Castelli
+ah7em61Olginate
+afmeox1Asola
+afkej21Trino
+achent1Colombiera-Molicciara
+afaerx1Badia Polesine
+9tpeyw1Sommatino
+afreo11Pontevico
+af4ehm1Pino Torinese
+ah1eky1Appiano Gentile
+afweqe1Vigasio
+a1rf2f1Vallo della Lucania
+afiemd1San Colombano al Lambro
+9svf1u1Canicattini Bagni
+9udf1q1San Pietro Clarenza
+a5devz1Latina Scalo
+9uhf1y1Viagrande
+agxesp1Belvedere
+a3uezi1Carinaro
+aakeq61Volterra
+agmem51Cavenago di Brianza
+a3bejv1Sennori
+ag4el31Gaggiano
+af0etx1Taglio di Po
+a2df9s1San Donaci
+a6kev51Marco Simone
+9z5ekv1Uta
+9voev21Valderice
+agueld1Barlassina
+a79euo1Rignano Flaminio
+a3tf0e1Roccarainola
+a66evb1Monte Porzio Catone
+ah6ekp1Vedano Olona
+ageeph1Sirmione
+agqem61Bellusco
+afyet81Legnaro
+9ulf0o1Regalbuto
+9uif1d1Santa Maria di Licodia
+abdevl1Fossombrone
+9v3f2f1Giardini-Naxos
+9tyeza1Pietraperzia
+a23f991Avetrana
+agsett1Quinto di Treviso
+afiesn1Solesino
+ab7eol1Tirrenia
+ahcel71Cernobbio
+a6xeur1Riano
+a61euo1Selcetta
+a2nezk1Capri
+agwex81Grado
+ac4eim1Andora
+9z7f521Andreotta
+9ureuq1Petrosino
+aidequ1Mezzolombardo
+aeseq11Reggiolo
+aejetn1Codigoro
+ahaeu21Priula-Colfosco
+a2ff8c1Carosino
+aggel11Pregnana Milanese
+absepi1Porcari
+agvesu1Galliera Veneta
+a69etw1Fregene
+aglekr1San Giorgio Su Legnano
+a1bf3f1Sapri
+afxeo01Verolanuova
+a5tew61Segni
+acgenv1Casano-Dogana-Isola
+ai8ew51San Daniele del Friuli
+adaetf1Russi
+a2ff9w1Cellino San Marco
+abwepw1Margine Coperta-Traversagna
+9uvexs1Lercara Friddi
+aesehs1Poirino
+agoeu01Preganziol
+ag0ekh1Cassolnovo
+agyelv1Casatenovo
+afaeka1Mede
+ahzeiz1Villadossola
+a4wf2k1Troia
+a3sf4p1Spinazzola
+ah0ert1Zanè
+9zeeku1Villasor
+9taf211Melilli
+ahxeru1Borgo Valsugana
+agqeue1Roncade
+ag4emd1Spino d'Adda
+a3lf731Sammichele di Bari
+ac9euk1Villa Verucchio
+agkemi1Fara Gera d'Adda
+aa1esn1Sinalunga
+a4cezh1Vitulazio
+a6veua1Cesano
+abveqb1Cantagrillo-Casalguidi
+a9zexy1Monte Urano
+a07f5b1Spezzano Albanese
+9upew61Santa Margherita di Belice
+a4wf3l1Carapelle
+a3pf041Mariglianella
+ah6esw1San Zenone degli Ezzelini
+ag5eke1Cerano
+agoemj1Brembate
+a1xemn1Dorgali
+a4kewd1San Felice Circeo
+9xff461Tropea
+9z5eln1Maracalagonis
+agfenq1Castrezzato
+aidewq1Tarcento
+a1dfau1Scorrano
+agjeoy1Prevalle
+agiekl1Arconate
+a0tf3u1Praia a Mare
+af2eh31Beinasco
+a5rev91Lanuvio
+abkewj1Marotta
+agheqe1Negrar
+ah1emt1Ponteranica
+agyemz1Gorle
+abfepp1Santa Maria a Monte
+ahhexi1Gradisca d'Isonzo
+9v0ezg1Gangi
+a73euq1Morlupo
+9zpek21Gonnosfanadiga
+a1vfay1Melendugno
+agqema1Busnago
+a51ew81Pontinia
+a6qevk1Marcellina
+ah0en21Villa di Serio
+ai6eqv1Lavis
+a2nezh1Anacapri
+a2yf1q1Olevano sul Tusciano
+abeest1Bibbiena
+ah3ekq1Venegono Superiore
+aepek41Spinetta Marengo
+ab4exk1Le Grazie di Ancona
+a5oevv1Cori
+a94esf1Abbadia San Salvatore
+a38f0t1Roccapiemonte
+a9uetx1Magione
+9z5elj1Settimo San Pietro
+af1eld1Casteggio
+agues71Sandrigo
+aidewg1Buia
+abmeou1Vecchiano-Nodica
+abzev51Morciano di Romagna
+ac1eqm1Montale
+ah1em41Olgiate Molgora
+ag3est1Tencarola
+ahieta1Valdobbiadene
+9vsex91Ciaculli
+9vfexa1Marineo
+a40ezu1San Marco Evangelista
+agresj1Carmignano di Brenta
+a3veza1Casapesenna
+adserb1Calderara di Reno
+agrenr1Corte Franca
+agaet11Vigodarzere
+9vpewi1Borgetto
+9t1f291Belvedere^Siracusa
+agkerm1Trissino
+ae7erf1Pieve di Cento
+a1jf591Senise
+ah8elj1Vill'Albese
+a3hezo1Zona Industriale
+a3if1b1Sala
+agvemk1Bonate Sotto
+ae5eq51Campogalliano
+agseng1Grumello del Monte
+ahpeul1Caneva
+ageenn1Castelcovati
+ahbewp1San Giorgio di Nogaro
+abaer21San Casciano in Val di Pesa
+aa5esu1Foiano della Chiana
+aa4exr1Monte San Giusto
+afgelv1Belgioioso
+ah3emq1Villa d'Almè
+agzen21Scanzorosciate
+a8weyq1Tortoreto Lido
+9x5f5d1Serra San Bruno
+ag5etd1Stra
+a44em31Arzachena
+9tmexo1Villaseta
+a7ceua1Nepi
+aixer91Caldaro sulla Strada del Vino
+a02f421Belvedere Marittimo
+9z8ek11Domusnovas
+a9pepa1San Vincenzo
+adjet81Fusignano
+a1bfag1Collepasso
+agveno1Sarnico
+agfeo41Torbole Casaglia
+ahtere1Levico Terme
+agaetd1Pianiga
+a9kest1Chianciano Terme
+aedepg1Cadelbosco di Sopra
+9ykf6n1Mesoraca
+aguelp1Albiate
+a6heu01Ara Nova
+ablevy1Lucrezia
+ag3et91Villatora
+aglend1Pontoglio
+aeneq11Fabbrico
+ag6eu91Giudecca
+aglekp1Villa Cortese
+a6kexl1Trasacco
+ag5em71Zelo Buon Persico
+abmeoy1Pontasserchio
+admeqt1Bazzano
+afwetd1Sant'Angelo di Piove di Sacco
+a71etp1Manziana
+aggeq91San Pietro in Cariano
+adcer91Sasso Marconi
+a1yfam1Lizzanello
+afzeq81Povegliano Veronese
+ah1el41Cadorago-Caslino al Piano
+adsepw1Veggia-Villalunga
+ae9epy1San Martino in Rio
+ag3eqb1Dossobuono
+ageelr1Milano Due
+agsesn1Fontaniva
+agteu61Silea
+aa6et91Camucia-Monsigliolo
+a3of071San Vitaliano
+ah2ekq1Venegono Inferiore
+afvent1Quinzano d'Oglio
+a2uf1y1Quadrivio
+aboewd1Ponte Sasso
+9sbet71Pantelleria
+a6vevh1Palombara Sabina
+a6levr1Castel Madama
+agiet61Borgoricco-San Michele delle Badesse-Sant'Eufemia
+agtel41Rovello Porro
+ahheu91San Vendemiano-Fossamerlo
+a6hewd1Subiaco
+abneh81Vallecrosia
+a27f601Pisticci
+a59f071Bojano
+agpekc1Ferno
+9wgf5k1Roccella Ionica
+afkeih1Crescentino
+aftejv1Robbio
+a3nek71Castelsardo
+9wqf4o1Cinquefrondi
+a7xeyp1Penne
+aazes61Terranuova Bracciolini
+agxem81Robbiate
+9t8f101Vizzini
+aj1era1San Michele
+ag8eqx1Lavagno
+adbek11Cogoleto
+a6af2n1Lesina
+acpeng1Ceparana-Carpena
+abreqm1Seano
+ackenj1Arcola
+ah8elj1Albavilla
+aguen11Grassobbio
+a2vf8z1San Michele Salentino
+agiems1Brignano Gera d'Adda
+abjeqi1Capraia e Limite
+ah0emz1Ranica
+9vpew51Balestrate
+9vjeyk1Campofelice di Roccella
+ag1esx1Mandriola-Sant'Agostino
+9ulewf1Sambuca di Sicilia
+aiseqn1Cles
+aevemw1Podenzano
+a5yf2e1San Paolo di Civitate
+adyeoj1Langhirano
+9ztejw1Arbus
+a62ez71Castel di Sangro
+agsenw1Provaglio d'Iseo
+a2zf0b1Pimonte
+agmeud1Quarto d'Altino
+9xvf5n1Girifalco
+abbepf1Fornacette
+af0egv1Gerbole
+a19fb21Poggiardo
+abhev41Urbino
+a4iez91Zuni
+a8aeyv1Atri
+ae1erl0San Giorgio di Piano
+9whf5a0Gioiosa Ionica
+a38f130Lancusi-Penta-Bolano
+agoets0Zero Branco
+agwewg0Lignano Sabbiadoro
+a3wezc0Villa di Briano
+admekt0Pedemonte
+a65eve0Monte Compatri
+ahket50Setteville
+ag8elz0Pantigliate
+ah0ek60Vergiate
+a26emx0Orosei
+agreu00Frescada
+agyen10Pedrengo
+a63euh0Vitinia
+af5ehe0Borgo Po
+ahoexf0Cormons
+9v5f2h0Taormina
+a6eeve0Corcolle
+agnen40Ghisalba
+aexehl0Cambiano
+a4fezd0Pignataro Maggiore
+agseu10Dosson
+agzelx0Missaglia
+a7wer60Orbetello
+ag6etf0Fiesso d'Artico
+af1em80Borgonovo Valtidone
+a35f3o0Avigliano
+aboeqz0San Donnino
+aexequ0Poggio Rusco
+a4geyh0Cellole
+ag2en20Offanengo
+9wef5d0Marina di Gioiosa Ionica
+a62ewc0Paliano
+a36f8f0Cisternino
+ag5er20Caldiero
+ag5esu0Caselle
+a39f0w0Piazza del Galdo-Sant'Angelo
+a5fexj0Ceprano
+ag9eum0Ca' Savio
+a3hf4j0Genzano di Lucania
+a5vf4l0Mattinata
+a2zejv0Ossi
+ahcetf0Crocetta del Montello
+a9leq90Massa Marittima
+9ynf6m0Petilia Policastro
+ahbetd0Cornuda
+agvekb0Casorate Sempione
+ah7emu0Zogno
+a02f4w0Roggiano Gravina
+adeeu70Lido Adriano
+aibewa0Majano
+aedehm0Sommariva del Bosco
+ac8er80Barberino di Mugello
+aepeqa0Novi di Modena
+a6kexf0Luco dei Marsi
+a39f0s0Lanzara
+ae8ekm0Serravalle Scrivia
+ah3emo0Almenno San Salvatore
+agnemo0Ciserano
+aevegv0Volvera
+ah2emq0Almè
+ah2eke0Sumirago
+9vjeww0Piana degli Albanesi
+af7eqx0Ostiglia
+9ujexv0Cammarata
+9u1eyk0Serradifalco
+agxekg0Cavaria Con Premezzo
+aaoex30Filottrano
+adrers0Granarolo dell'Emilia e Viadagola
+aeieg50Airali
+a6aew80Olevano Romano
+a32f0e0Lettere
+acjeuf0Gatteo-Sant'Angelo
+afeefm0Susa
+abdepe0Vicopisano
+9twey20Grotte
+ae2eqx0Sant'Agata Bolognese
+ai8ewq0Tricesimo
+adoegs0Busca
+ahieuu0Brugnera
+afveka0Cilavegna
+agzeup0Salgareda
+a3hezy0Massa di Somma
+ae2ep30Bibbiano
+ah8ele0Tavernerio
+agoemm0Boltiere
+9yqej20Carloforte
+acret80Castrocaro Terme e Terra del Sole
+a7uetz0Soriano nel Cimino
+agmemv0Spirano
+ah1el20Guanzate
+a72euv0Capena
+ah9eni0Gandino
+afpepm0Goito
+ad7ej10Carcare
+a87eui0Amelia
+acdeqz0Vernio
+agqeno0Adro
+a0tfb10Corsano
+aglekm0Dairago
+a4gf390Ascoli Satriano
+akketa0Valle Aurina - Ahrntal
+a6kf120Montenero di Bisaccia
+ah7elc0Lipomo
+9ufez00Santa Caterina Villarmosa
+a6feun0Campo Marzio
+abbeus0Urbania
+a4iez90Calvi Risorta
+aeyegi0Cumiana
+agoenz0Passirano
+afmes80Ospedaletto Euganeo
+agxev40Ceggia
+a0ufaq0Presicce
+ai3etl0Sedico
+agyes40Breganze
+adlen50Borgo Val di Taro
+agzelk0Carugo
+ahzeuy0Aviano-Castello
+aekeqn0Cavezzo
+adiegg0Dronero
+aeweh40Candiolo
+ahbel50Monte Olimpino
+agbesx0Limena
+ahxewn0Pasian di Prato
+agdenh0Rudiano
+a8oetn0Orvieto
+agren90Bolgare
+aczem90Casarza Ligure
+agtend0Chiuduno
+ah9eiy0Varallo
+ajaetq0Cortina d'Ampezzo
+ag4enf0Soncino
+ac2evb0San Giovanni in Marignano
+ae0eou0Traversetolo
+a00f5w0Corigliano Calabro
+a1afa60Alezio
+afeefu0Bussoleno
+agsep60Vobarno
+a75eyf0Popoli
+af0en70Pontenure
+afwesz0Maserà di Padova
+agteko0Solbiate Olona
+a45ez60Grazzanise
+a3ef0v0Bracigliano
+aaxexn0Camerano
+aa3ey10Sant'Elpidio a Mare
+a2vf580Grassano
+ak9err0Vipiteno
+a43f1u0Grottaminarda
+ah0ekj0Carnago
+a2if8a0Monteiasi
+a9xesq0Torrita di Siena
+a9setg0Castiglione del Lago
+ag8epw0Castelnuovo del Garda
+a3zf0a0Arienzo
+ah4eqk0Ala
+agaeqr0Montorio
+ahtev20Roveredo in Piano
+9zoekr0Samassi
+ad5ejn0Albissola Marina
+a1kfaq0Corigliano d'Otranto
+af5eqd0San Benedetto Po
+a3qf0o0Mugnano del Cardinale
+aguenx0Iseo
+a3rf0d0Camposano
+aederx0Poggio Renatico
+agmeke0Vanzaghello
+afoeh10Nole
+ahceuh0Vazzola
+agmem80Cambiago
+a84eut0Narni
+afmepw0Marmirolo
+aczejf0Vado Centro
+agyekd0Besnate
+a7eett0Capranica
+ah5eld0Capiago-Intimiano-Olmeda
+a4keyp0Sessa Aurunca
+ahpekm0Lavena Ponte Tresa
+a2xf0o0Maiori
+aggetx0Zelarino
+ah9enz0Lovere
+ah1ekg0Albizzate
+ah9eo30Pisogne
+afwelk0Siziano
+afneht0Montanaro
+afyesm0Torreglia
+ah1ern0Santorso
+ag6erc0Monteforte d'Alpone
+9v4f220Linguaglossa
+agaek80Romentino
+agnenc0Palosco
+afaekr0Sannazzaro de' Burgondi
+afdepu0Eremo
+adgerk0Rastignano-Carteria di Sesto
+a6feuq0Castro Pretorio
+adtekv0Busalla
+afnehm0San Benigno Canavese
+ahteqx0Mattarello
+a3yf710Cellamare
+adaeng0Pontremoli
+afuehx0Caluso
+abjevw0Calcinelli
+9zyf670Rossano
+a3hezl0San Giuseppe
+agcent0Trenzano
+af8etz0Rosolina
+afxem40Tavazzano
+a2jf320Polla
+a1ffac0Neviano
+agven40Brusaporto
+ae7er70Decima
+abpeq80Lamporecchio
+aggekq0Casorezzo
+ahrex60Manzano
+aeheq00Rio Saliceto
+a64f1g0Larino
+ac7erj0Scarperia
+afzel20Rosate
+a4lez30Teano
+agueut0Noventa di Piave
+acheiv0Ceriale
+agqen80Calcinate
+9voexn0Altavilla Milicia
+agrel80Ceriano Laghetto
+agdeqe0Arbizzano-Santa Maria
+a4pf3t0Stornara
+a6ueuf0Formello
+9vgewm0San Cipirello
+a2gfa50Torchiarolo
+ai6emj0Cosio Valtellino
+afcehp0Castiglione Torinese
+abzeig0Diano Marina
+9vbeyd0Cerda
+9ysf6m0Cotronei
+agsemf0Bottanuco
+abfepi0Bientina
+abjerg0Bagno a Ripoli
+a4if0d0Telese Terme
+ah1elv0Barzanò
+agyel60Bregnano
+ahdelr0Canzo
+a7leu60Fabrica di Roma
+a8aexw0Montorio al Vomano
+aeqepb0Boretto
+9udf1z0San Gregorio di Catania
+a1bfaa0Tuglie
+a1nfal0Soleto
+a2bf8k0Fragagnano
+agaerm0Montebello Vicentino
+a8dez30Pineto
+aazev50Cagli
+a8meyc0San Nicolò a Tordino
+aibeu40Ponte nelle Alpi-Polpet
+af7et20Villadose
+9tpf050Mirabella Imbaccari
+a0tfax0Alessano
+a8zexv0Villa Pigna
+a44f780Torre a Mare
+agoep10Villanuova sul Clisi
+a7yeze0Villa Raspa
+a1hf3s0Lagonegro
+9zrf580Bisignano
+ai1ewi0Martignacco
+agfema0Pozzuolo Martesana
+a9xepd0Donoratico
+a5tex30Tecchiena
+aguekq0Gorla Maggiore
+a0ofb10Gagliano del Capo
+ag6er90Soave
+a73f0k0Casalbordino-Miracoli
+aglem20Caponago
+ag3eth0Fossò
+a41f6v0Ceglie del Campo
+a86eus0Narni Scalo
+afcegk0Almese-Rivera
+ac3ein0Marina di Andora
+9vyf240Terme
+ah8exl0Panzano
+§USA|TX|Texas
+98o6j4jHouston
+97q6afiSan Antonio
+9h26f3iDallas
+9gx6dohFort Worth
+9a36cihAustin
+9e85o7gEl Paso
+9gy6e9eArlington
+9386dgdCorpus Christi
+9hq6fedPlano
+92f67lcLaredo
+9ja612cLubbock
+9hf6fkcGarland
+9h56epcIrving
+9996i6cCypress
+9nu615cAmarillo
+9gz6ekcGrand Prairie
+8xy6d6bBrownsville
+9i86fmbMcKinney
+9i36f2bFrisco
+98h6jjbPasadena
+9h16fobMesquite
+9cg6cjbKilleen
+8ys6b5bMcAllen
+9hj6evaCarrollton
+9ew60gaMidland
+9dn6e5aWaco
+9i96e7aDenton
+9g566zaAbilene
+9ar6coaRound Rock
+99l6mmaBeaumont
+9eh5znaOdessa
+9hj6fbaRichardson
+9846jbaPearland
+9b36gfaCollege Station
+9k76afaWichita Falls
+9ht6elaLewisville
+9fv6jaaTyler
+9de650aSan Angelo
+98j6ig9Alief
+97z6jv9League City
+9hy6fh9Allen
+99s6ir9The Woodlands
+98a6id9Sugar Land
+8z26bc9Edinburg
+8yu6av9Mission
+9ga6ku9Longview
+9b76gb9Bryan
+8yr6ba9Pharr
+98m6k69Baytown
+98a6im9Missouri City
+9ce6dm8Temple
+9hp6ea8Flower Mound
+98i6bg8New Braunfels
+9h76dx8North Richland Hills
+9a76iu8Conroe
+9616ek8Victoria
+9ar6ca8Cedar Park
+99c6jm8Atascocita
+8yr6cm8Harlingen
+9ik6f68Celina
+9gg6e68Mansfield
+9b36co8Georgetown
+9906by8San Marcos
+9he6fs8Rowlett
+9ay6c78Leander
+9ak6cu8Pflugerville
+9916n28Port Arthur
+99k6iy8Spring
+9h86ec8Euless
+9a56ci7University of Texas
+9gj6ey7DeSoto
+9hh6ec7Grapevine
+9i46ex7The Trails of Frisco
+97e6ko7Galveston
+9h86e67Bedford
+9gj6eo7Cedar Hill
+97m6ke7Texas City
+9hq6fu7Wylie
+9hh6dv7Keller
+9h46dt7Haltom City
+9ge6do7Burleson
+9836b17Schertz
+9hh6g27Rockwall
+9hx6ev7The Colony
+9hj6ei7Coppell
+9bc6il7Huntsville
+9jg6fn7Sherman
+9gp6et7Duncanville
+8yo6bt7Weslaco
+9h66e37Hurst
+9gj6f87Lancaster
+9816jk7Friendswood
+9i46eq6Little Elm
+98q6jt6Channelview
+9iv6mr6Texarkana
+8yr6bc6San Juan
+98h6ia6Mission Bend
+9d26kv6Lufkin
+97k63q6Del Rio
+99b6c46Kyle
+9846hv6Rosenberg
+98f6k26La Porte
+9ds6l26Nacogdoches
+98j6js6Deer Park
+9846b56Cibolo
+9fz6ez6Waxahachie
+9dx5oq6Socorro
+9cg6c26Copperas Cove
+9hh6eu6Farmers Branch
+9fv6dh6Cleburne
+9hi6e76Southlake
+9ch6ce6Fort Cavazos
+9cc6cq6Harker Heights
+9fl6246Big Spring
+95r64u6Eagle Pass
+9h06cc6Weatherford
+9dw5or6Socorro Mission Number 1 Colonia
+9856bw5Seguin
+96n6ix5Lake Jackson
+9i26h15Greenville
+92g6c65Kingsville
+97q6jg5Alvin
+9hc6e45Colleyville
+9gx6fm5Balch Springs
+9ji6ik5Paris
+9h96f45University Park
+9hm6fo5Sachse
+9ha6dv5Watauga
+8yl6ct5San Benito
+9f66g15Corsicana
+9ge6lv5Marshall
+9js6fu5Denison
+99h68m5Kerrville
+98q6jn5Cloverleaf
+9au6d15Hutto
+9eg5za5West Odessa
+9gr6da5Benbrook
+9g86el5Midlothian
+9ha6dk5Saginaw
+9806aw5Converse
+9ar6ci5Brushy Creek
+9906b25Canyon Lake
+9i36ee5Corinth
+9ky61h5Plainview
+9hq6fn4Murphy
+9ca6da4Belton
+9fi6b84Stephenville
+99s6jj4New Caney
+9836az4Universal City
+97u6jz4Dickinson
+9716ix4Angleton
+9336bl4Alice
+99l6nm4Orange
+9e15oz4Horizon City
+8yq6bg4Alamo
+9826iv4Fresno
+9e36914Brownwood
+9ft6fl4Ennis
+98j6iu4Bellaire
+98a6ik4Stafford
+9gz6g14Forney
+9e86id4Palestine
+98m6i04Cinco Ranch
+9oq63k4Pampa
+96i6hf4Bay City
+98e6jg4South Houston
+9996mx4Nederland
+9h06da4White Settlement
+9gy6gk4Terrell
+9ax6df4Taylor
+8yn6c14Mercedes
+99t6g84Brenham
+8yp6bn4Donna
+97566t4Uvalde
+9jf6e74Gainesville
+98r6hu4Katy
+9ak6ce4Jollyville
+9hx6ef4Highland Village
+93g6do4Portland
+9i26ig4Sulphur Springs
+9i46k74Mount Pleasant
+9ic6f44Prosper
+98b6i34Pecan Grove
+97l6k74La Marque
+9go6fu4Seagoville
+9956j24Aldine
+8z16ax4Alton
+9976n44Groves
+98k6ix4West University Place
+9dc6ci4Gatesville
+99c6je4Humble
+9hk6f14Addison
+9856au4Live Oak
+9876i84New Territory
+9mq5zk3Hereford
+9pn60r3Dumas
+9fz6kg3Kilgore
+9n660w3Canyon
+9es6jd3Jacksonville
+9gi6dk3Crowley
+9h56bh3Mineral Wells
+8za69i3Rio Grande City
+9de6e03Hewitt
+9ac6bu3Lakeway
+9jb5zm3Levelland
+9fs5z53Andrews
+97x6ip3Sienna Plantation
+9846k13Seabrook
+8yi6b23Hidalgo
+99l6c83Buda
+98r69r3Boerne
+9fb6ko3Henderson
+98h6ae3Timberwood Park
+9906cp3Lockhart
+94w6ch3Beeville
+97m6jt3Santa Fe
+9p362c3Borger
+9gr6dt3Forest Hill
+9fg6hq3Athens
+99b6n03Port Neches
+9gi6dw3Rendon
+9a36mc3Lumberton
+95i6fl3Port Lavaca
+98f6ia3Four Corners
+96f6j43Freeport
+9866i03Richmond
+9al6co3Wells Branch
+9gf6ey3Glenn Heights
+9gc6f43Red Oak
+8yx6as3La Homa
+9gw63o3Snyder
+9ho6e23Trophy Club
+9he6d13Azle
+9746gl3El Campo
+9376cp3Robstown
+99m6ie3Tomball
+9836i83Greatwood
+9df6e93Robinson
+9hm6gf3Royse City
+9in6ft3Anna
+96m6j03Clute
+97y6a23Leon Valley
+98l6jh3Galena Park
+8zk6ce3Raymondville
+9826js3Webster
+9a469d3Fredericksburg
+9kq6a73Burkburnett
+99p6mu2Vidor
+9g76532Sweetwater
+98p6jh2Jacinto City
+9kw6892Vernon
+93u6ee2Rockport
+9i46fl2Fairview
+8zd68y2Roma
+9dr6e92Bellmead
+9ja6gu2Bonham
+96968q2Pearsall
+97n6a22Lackland Air Force Base
+9hi6ga2Fate
+96h6ag2Pleasanton
+8zd68y2Roma-Los Saenz
+9i65zx2Brownfield
+93g6dz2Ingleside
+9da5wj2Pecos
+9gy60t2Lamesa
+9g46cd2Granbury
+9r46402Perryton
+9h76f52Highland Park
+97j68m2Hondo
+9866ax2Selma
+9ab6dj2Elgin
+99i6ko2Liberty
+9dr5ot2San Elizario
+95o64v2Eidson Road
+9i66fy2Princeton
+9id6hm2Commerce
+9hz6a52Graham
+9dj6dz2Woodway
+9al6cb2Anderson Mill
+97f6h22Wharton
+9bt5y82Fort Stockton
+97z6k52Bacliff
+98669v2Helotes
+9ed5of2Fort Bliss
+97u6ap2Kirby
+93j6e52Aransas Pass
+9q65z92Dalhart
+9ex6e72Hillsboro
+9di5p42Fabens
+99n6do2Bastrop
+9h86g12Heath
+9fj6jh2Whitehouse
+9h66dx2Richland Hills
+9ba6k42West Livingston
+97w6ah2Alamo Heights
+97u6j41Manvel
+99e6nb1Bridge City
+9916ik1Jersey Village
+9i06eh1Lake Dallas
+9aa6jv1Cleveland
+9io6e31Sanger
+9h26dh1River Oaks
+9gp6dx1Kennedale
+9dr5y71Monahans
+9ca6ba1Lampasas
+97j6k21Hitchcock
+9bw6mw1Jasper
+9aa6d01Manor
+99h6kf1Dayton
+97y6db1Gonzales
+98u6jy1Highlands
+95o66p1Crystal City
+9af6h31Navasota
+9gw5yw1Seminole
+9ih6fr1Melissa
+98n6a01Fair Oaks Ranch
+9e06g01Mexia
+9ho6dx1Roanoke
+8yy6bh1Murillo Colonia
+8yo6ca1La Feria
+96x6bc1Floresville
+9ed5p41Homestead Meadows South
+9gj6gh1Kaufman
+96t6dr1Cuero
+99m6h41Hempstead
+9hd6dc1Eagle Mountain
+8y46d81Cameron Park
+8y56d81Cameron Park Colonia
+9hw6fq1Lucas
+9hx6e81Lantana
+9fc6ly1Carthage
+9a16cy1Hornsby Bend
+9ab6me1Silsbee
+8z16bt1Elsa
+9dv6ea1Lacy-Lakeview
+8yf6d81Los Fresnos
+9d06iu1Crockett
+9am6bt1Lago Vista
+9ib6cx1Decatur
+9ei5xn1Kermit
+9ge6ka1Gladewater
+98q6gw1Sealy
+99v6dr1Camp Swift
+9i96ch1Bridgeport
+99l6hd1Prairie View
+9gn6dr1Everman
+9gd6ki1White Oak
+9kb69x1Iowa Park
+9en5nw1Canutillo
+9ai6is1Willis
+9a76bx1Bee Cave
+9ay6b01Marble Falls
+9bg6b51Burnet
+8yv6bw1Mila Doce
+9g06do1Keene
+9ln65o1Childress
+9k85zs1Littlefield
+9iw61o1Slaton
+9g66dh1Joshua
+9h46fs1Sunnyvale
+9b66ak1Kingsland
+97d6e51Yoakum
+9ft6gx1Gun Barrel City
+9ac5w21Alpine
+8yh6bw1Progreso
+95866m1Carrizo Springs
+98h6hm1Fulshear
+9806aq0Windcrest
+96i6fj0Edna
+98g6cr0Luling
+93w6d50Sinton
+9dj6g60Center
+9gp6fd0Hutchins
+8yv6ar0Palmview
+9gc6iz0Lindale
+9cz6eu0Marlin
+9ho6d20Briar
+9ec6jp0Rusk
+9b66ek0Rockdale
+9hz6mg0Atlanta
+9h069a0Breckenridge
+8yu6aq0Palmview South
+9ci6820Brady
+8yz6bg0Nurillo
+8z26ay0Alton North (historical)
+9ew5nv0Anthony
+9iv6ml0Wake Village
+9bp6em0Cameron
+9cn6kq0Diboll
+8yu6ao0Perezville
+9i762e0Post
+9fw6co0Pecan Plantation
+97v6aj0Terrell Hills
+9ec6me0Center^Shreveport
+98x6kf0Mont Belvieu
+9gx6ka0Gilmer
+9l35yo0Muleshoe
+9bb6kb0Livingston
+9886960Lakehills
+9j86c70Bowie
+9eh5p30Homestead Meadows North
+98r6hh0Brookshire
+8yz6ap0Doffing
+90r6890Zapata
+9az6aq0Granite Shoals
+99u6eq0Giddings
+9dc6df0McGregor
+9416c90Mathis
+8yf6dz0Port Isabel
+99s6c60Shady Hollow
+§Zambia||
+5r7g2ljLusaka
+5ygg2dgKitwe
+5y0g3kfNdola
+5w5gepdChipata
+607fxbdSolwezi
+5tvg31dKabwe
+5z7g1gcChingola
+5xig2ycLuanshya
+65ngambKasama
+5kgfvtbLivingstone
+62wg49bMansa
+5z5g2gbMufulira
+5rgg2jaChunga
+5zog1aaChililabombwe
+5rnfo9aMongu
+5pyg13aMazabuka
+5q7g2aaKafue
+5ycg21aKalulushi
+5nbfyz9Choma
+5r9g2b9Namalombwe
+682gey9Nakonde
+5v7g3n9Kapiri Mposhi
+5rdg2t9Madido
+681g3t9Nchelenge
+615gbd8Mpika
+5otg0c8Monze
+5uggb08Petauke
+5rfg3o8Chongwe
+69ogaf8Mpulungu
+5qrg2j8Chilanga Township
+62gg647Samfya
+§Dominican Republic||
+8db8hvjSanto Domingo
+8g18fnhSantiago de los Caballeros
+8de8hkgSanto Domingo Oeste
+8dd8hzgSanto Domingo Este
+8d98jhcSan Pedro de Macorís
+8d68kfcLa Romana
+8da8hpbBella Vista
+8d68h9bSan Cristóbal
+8gz8fnbPuerto Plata
+8fl8gvaSan Francisco de Macorís
+8dq8l5aSalvaleón de Higüey
+8fe8g3aLa Vega
+8dm8m0aPunta Cana
+8cl8ei9Santa Cruz de Barahona
+8em8gf9Bonao
+8e98e59San Juan de la Maguana
+8d68hh8Bajos de Haina
+8cs8gn8Baní
+8fv8g48Moca
+8d98fj8Azua
+8de8hr8Cristo Rey
+8dc8hv7Villa Francisca
+§Togo||
+7f1dzejLomé
+7mydz5aSokodé
+7ojdzbaKara
+7ixdz59Atakpamé
+7h6dxr9Kpalimé
+7npdy68Bassar
+7s6dwl8Dapaong
+7fvdzd8Tsévié
+§Cuba||
+8q97j6jHavana|La Habana
+8hm81efSantiago de Cuba
+8le7vkdCamagüey
+8k1806dHolguín
+8hy833dGuantánamo
+8o97pvcSanta Clara
+8q77j2cAlmendares
+8q57j8cDiez de Octubre
+8q07j6cArroyo Naranjo
+8q37jacMantilla
+8k87y9cLas Tunas
+8il7z4cBayamo
+8px7j4cBoyeros
+8oa7fibPinar del Río
+8nj7ojbCienfuegos
+8py7j3bFontanar
+8qc7jbbCiudad Camilo Cienfuegos
+8q67jbbSan Miguel del Padrón
+8q97j7bCentro Habana
+8q17izbBalcón de la Lisa
+8q07lebMatanzas
+8mo7t8bCiego de Ávila
+8q87j5bPlaza de la Revolución
+8q37j1aMarianao
+8q77j6aCerro
+8ii7xsaManzanillo
+8mx7rcaSancti Spíritus
+8q97jeaGuanabacoa
+8qa7j5aVedado
+8i580xaPalma Soriano
+8qc7jgaAlamar
+8q07mf9Cárdenas
+8q97j99La Habana Vieja
+8je83t9Moa
+8kw7z89Puerto Padre
+8q17jj9Vedado del Cotorro
+8ie8088Contramaestre
+8pc7it8Güira de Melena
+8oj7g18Consolación del Sur
+8pg7k58Güines
+8pd7i48Artemisa
+8i381b8San Luis
+8nf7tl8Morón
+8p47na8Colón
+8lt7up8Florida
+8pd7pl8Sagua la Grande
+8mk7pu8Trinidad
+8p47ha8San Cristobal
+8nz7qr8Placetas
+8ps7jt8San José de las Lajas
+8ol7mn8Jagüey Grande
+8lu7xe8Nuevitas
+8k881o7Banes
+8i17ya7Bartolomé Masó
+8pu7o57Corralillo
+8ks7zk7Jesús Menéndez
+§France||
+appe2jjParis
+aaaeaygMarseille
+ah3e9hfLyon
+ab4e00fToulouse
+abeeg7dNice|Monaco
+al6drpdNantes
+apoe3cdMarne La Vallée
+aoyehjdStrasbourg
+aekduedBordeaux
+ab5e6scMontpellier
+aune4icLille
+apoe2ecParis 15 Vaugirard
+anndrdcRennes
+aqve77cReims
+arhdwbbLe Havre
+apqe2obParis 20 Ménilmontant
+aq8e1sbCergy-Pontoise
+apte2ibParis 18 Buttes-Montmartre
+apne2kbParis 13 Gobelins
+apse2mbParis 19 Buttes-Chaumont
+apne2kbParis 13e Arrondissement
+ag7e87bSaint-Étienne
+a9sechbToulon
+alvduhbAngers
+alfe9xbDijon
+apqe2cbParis 16 Passy
+apse2gbParis 17 Batignolles-Monceau
+afiebvbGrenoble
+abse84bNîmes
+ah6e4lbClermont-Ferrand
+aaxeb5bAix-en-Provence
+aphe1mbSaint-Quentin-en-Yvelines
+aofdjjbBrest
+ancdwkbLe Mans
+apqe2mbParis 11e Arrondissement
+asme2ebAmiens
+alndxybTours
+ahbdzhbLimoges
+apoe2sbParis 12e Arrondissement
+apqe2mbParis 11 Popincourt
+apoe2nbParis 12 Reuilly
+apne2haParis 14 Observatoire
+ah5e9kaVilleurbanne
+al9ecqaBesançon
+aqged5aMetz
+an2e1aaOrléans
+arcdz2aRouen
+amnegdaMulhouse
+apqe2saMontreuil
+a8me42aPerpignan
+aqndv0aCaen
+apoe28aBoulogne-Billancourt
+ap8ed6aNancy
+ah4e9haLyon 03
+apze29aArgenteuil
+aute4t9Roubaix
+auwe4s9Tourcoing
+apye2j9Saint-Denis
+ac3e9d9Avignon
+aaceb19Marseille 13
+apwe2c9Asnières-sur-Seine
+apte259Nanterre
+avre2m9Dunkirk
+ah2e9j9Lyon 08
+ajedwy9Poitiers
+apke1x9Versailles
+apue2a9Courbevoie
+apje2v9Créteil
+apre2k9Paris 10 Entrepôt
+apse2k9Paris 10e Arrondissement
+aabdv09Pau
+ah3e9g9Lyon 07
+apwe299Colombes
+apje2o9Vitry-sur-Seine
+apye2x9Aulnay-sous-Bois
+aa7eay9Marseille 08
+aaheav9Marseille 15
+aa5eb19Marseille 09
+ai8dst9La Rochelle
+apme2x9Champigny-sur-Marne
+apse239Rueil-Malmaison
+ab2efs9Antibes
+apne2m9Gare
+apje2x9Saint-Maur-des-Fossés
+aazefh9Cannes
+avje169Calais
+aaee4x9Béziers
+apwe2m8Aubervilliers
+aekdu78Mérignac
+akse2o8Bourges
+alcdpu8Saint-Nazaire
+ankegg8Colmar
+apne2j8Maison Blanche
+aete9n8Valence
+ancdkm8Quimper
+apxe2t8Drancy
+appe348Noisy-le-Grand
+aume4t8Villeneuve-d'Ascq
+a9qecc8La Seyne-sur-Mer
+apte2d8Levallois-Perret
+aaeeay8Marseille 14
+apoe2o8Picpus
+aglecg8Chambéry
+apme2c8Issy-les-Moulineaux
+apse2b8Neuilly-sur-Seine
+ao6e7d8Troyes
+ab1efr8Juan-les-Pins
+apfe2e8Antony
+ajnds18La Roche-sur-Yon
+aaaeb48Marseille 12
+amndmn8Lorient
+aq4e2m8Sarcelles
+aehdu98Pessac
+apme2m8Ivry-sur-Seine
+aq6dz78Évreux
+agye9l8Vénissieux
+aq8e1s8Cergy
+apue2f8Clichy
+apre2i8Paris 09 Opéra
+aa9eb48Marseille 11
+ashe558Saint-Quentin
+apoe2j8Paris 05 Panthéon
+aioduq8Niort
+amcef18Belfort
+a6geka8Ajaccio
+amedoc8Vannes
+apze238Sartrouville
+aple2s8Maisons-Alfort
+aq0e408Meaux
+am7dzp8Blois
+afge098Brive-la-Gaillarde
+abce8v8Arles
+arbe1s8Beauvais
+ak1e0p8Châteauroux
+akqdtk8Cholet
+aaneeq7Fréjus
+apte2p7Pantin
+ah5e9h7Lyon 06
+aosdob7Saint-Brieuc
+acadzr7Montauban
+as9e947Charleville-Mézières
+ac1e1z7Albi
+aa3dw77Tarbes
+appe2w7Fontenay-sous-Bois
+ah5e9c7Lyon 09
+ap3e2s7Évry
+apke2b7Clamart
+aa8eb27Marseille 10
+apze857Châlons-en-Champagne
+a9ye4c7Narbonne
+ap5dqf7Saint-Malo
+anjdtv7Laval
+a9sed17Hyères
+ah4e9f7Lyon 05
+aa2e2j7Carcassonne
+agtdwf7Angoulême
+ahjed17Annecy
+apue2x7Bondy
+apye2u7Le Blanc-Mesnil
+apje2k7Villejuif
+apqe2g7Paris 07 Palais-Bourbon
+abaef97Grasse
+apye317Sevran
+ab5e287Castres
+ajye9h7Chalon-sur-Saône
+aaaeb07Marseille 04
+atpe3q7Arras
+auwe0h7Boulogne-sur-Mer
+apse377Chelles
+abaefv7Cagnes-sur-Mer
+al5drf7Saint-Herblain
+atxe4k7Douai
+apze2g7Épinay-sur-Seine
+appe2s7Vincennes
+apqe2m7Roquette
+aalea27Martigues
+aaaeay7Marseille 03
+aideaj7Bourg-en-Bresse
+apve2t7Bobigny
+aiqe387Montluçon
+aa9ebh7Aubagne
+atwe5t7Valenciennes
+apre277Suresnes
+aple287Meudon
+aaaeb07Marseille 05
+aatdrx7Bayonne
+aave9v7Istres
+ar4ed47Thionville
+aq3e0s7Mantes-la-Jolie
+arae3v7Compiègne
+akje4s7Nevers
+aole057Chartres
+aa9eay7Marseille 06
+ab2efi7Le Cannet
+auue4y7Wattrelos
+ah7e9h7Caluire-et-Cuire
+adsecw7Gap
+aehdud7Talence
+acke7c7Alès
+apxe2e7Gennevilliers
+agye9q7Saint-Priest
+apre2y7Rosny-sous-Bois
+amse5x7Auxerre
+ab8ea57Salon-de-Provence
+apue1t7Saint-Germain-en-Laye
+a8mem97Bastia
+aaaeay7Marseille 01
+aake697Sète
+aatdrs7Anglet
+apse287Puteaux
+ap1e2x7Corbeil-Essonnes
+appe2h7Paris 06 Luxembourg
+aq1e2o7Garges-lès-Gonesse
+ahwe7b7Roanne
+ap8e2j7Savigny-sur-Orge
+apwe327Livry-Gargan
+anuedx7Épinal
+apve2h7Saint-Ouen
+al3drn7Rezé
+aphe1n7Montigny-le-Bretonneux
+apte2u7Noisy-le-Sec
+aove3d7Melun
+apke2f7Bagneux
+apde2c7Massy
+apmehn6Haguenau
+apme2f6Montrouge
+aure4k6Marcq-en-Barœul
+aaqeal6Vitrolles
+aayedy6Draguignan
+au3e3v6Lens
+apse316Gagny
+agce8j6Saint-Chamond
+ah2e9n6Bron
+ah7e9p6Vaulx-en-Velin
+aljdxv6Joué-lès-Tours
+aple2q6Alfortville
+apxe2o6La Courneuve
+ak2dxj6Châtellerault
+aq0e316Villepinte
+atee4z6Cambrai
+apxe1p6Poissy
+aq4e1u6Conflans-Sainte-Honorine
+appe2n6Sainte-Marguerite
+apoe2o6Bel-Air
+abxdum6Mont-de-Marsan
+apme1f6Plaisir
+ah6e9f6Lyon 04
+aa8eaw6Marseille 07
+aameah6Marignane
+asodz06Dieppe
+adre976Montélimar
+apze356Tremblay-en-France
+aphe2q6Choisy-le-Roi
+afiec06Saint-Martin-d'Hères
+aine9f6Mâcon
+apse2g6Paris 08 Élysée
+af5ea36Romans-sur-Isère
+aameet6Saint-Raphaël
+apke396Pontault-Combault
+a9pec66Six-Fours-les-Plages
+afjdxz6Périgueux
+aete2s6Aurillac
+appe336Neuilly-sur-Marne
+au2e3q6Liévin
+acsdxq6Agen
+aq2e276Franconville
+ap5e2g6Sainte-Geneviève-des-Bois
+atoe716Maubeuge
+apre2q6Bagnolet
+aladvs6Saumur
+aasdro6Biarritz
+a9xebk6La Ciotat
+affebv6Échirolles
+ahre946Villefranche-sur-Saône
+aphe2b6Châtenay-Malabry
+apze2m6Stains
+apke2d6Châtillon
+aghe9j6Vienne
+ap1ehj6Schiltigheim
+apqe2k6Paris 03 Temple
+aq3e1b6Les Mureaux
+appe2y6Le Perreux-sur-Marne
+aphe1r6Guyancourt
+apce296Palaiseau
+ap4e9r6Saint-Dizier
+aque2w6Creil
+ap6ed56Vandœuvre-lès-Nancy
+aitee06Thonon-les-Bains
+aude3c6Béthune
+ab5dzp6Colomiers
+ah3e9f6Lyon 02
+apre2l6Folie Méricourt
+apoe2w6Nogent-sur-Marne
+apbe2n6Athis-Mons
+ap7e2n6Viry-Châtillon
+apwe236Houilles
+ar6e586Soissons
+apedzt6Dreux
+apme2p6Charenton-le-Pont
+apde2t6Villeneuve-Saint-Georges
+apie1g6Élancourt
+apqe2m6Saint-Ambroise
+aojdw96Alençon
+ar9dz16Sotteville-lès-Rouen
+acme9d6Orange
+aeeduf6Villenave-d'Ornon
+aq9e1u6Pontoise
+apne336Villiers-sur-Marne
+apte206Chatou
+aq5e2v6Goussainville
+auoe4b6Lomme
+al6e1r6Vierzon
+aeqdu06Saint-Médard-en-Jalles
+apge2o6Thiais
+aceea16Carpentras
+apie2i6L'Haÿ-les-Roses
+abmegu6Menton
+ah5e9f6Lyon 01
+abbefz6Saint-Laurent-du-Var
+ah3du96Saintes
+ahmdtb6Rochefort
+apme2e6Malakoff
+ap8e2p6Draveil
+ajte8i6Saint-Leu
+al5dru6Saint-Sébastien-sur-Loire
+apme1w6Le Chesnay
+ab3dzo6Tournefeuille
+apve336Clichy-sous-Bois
+anneaa6Chaumont
+ar6dz26Saint-Étienne-du-Rouvray
+ah5e9w6Meyzieu
+apce2x6Yerres
+alzeew6Montbéliard
+appe246Saint-Cloud
+anwe546Sens
+aroe636Laon
+aupe4f6Lambersart
+aphe1m6Trappes
+ad7e356Rodez
+aeldxc6Bergerac
+aibedc5Annemasse
+a9secp5La Garde
+aq3e2a5Ermont
+ahae9m5Rillieux-la-Pape
+apse2y5Villemomble
+aq1e2k5Pierrefitte-sur-Seine
+aple2k5Le Kremlin-Bicêtre
+appe385Champs-sur-Marne
+agxecf5Aix-les-Bains
+apwe255Bezons
+apqe2j5Paris 04 Hôtel-de-Ville
+ab2efl5Vallauris
+aq7e265Taverny
+aotehg5Illkirch-Graffenstaden
+adzdst5La Teste-de-Buch
+aq8e705Épernay
+aq5e2o5Villiers-le-Bel
+ai5e5j5Vichy
+apse2l5Hôpital Saint-Louis
+aq1e295Sannois
+aq3e2t5Gonesse
+apae2p5Vigneux-sur-Seine
+abrea05Cavaillon
+ap4e135Rambouillet
+arwdri5Cherbourg
+aute405Armentières
+abce7i5Lunel
+apke2i5Cachan
+ar8dyx5Le Grand-Quevilly
+at7e145Abbeville
+apue295La Garenne-Colombes
+aqeed35Montigny-lès-Metz
+appe2l5Quinze-Vingts
+apme2d5Vanves
+aqde025Vernon
+aoxe365Savigny-le-Temple
+akteb95Dole
+adddxy5Villeneuve-sur-Lot
+ap8e215Les Ulis
+aaaeax5Marseille 02
+aiiebq5Oyonnax
+agze9d5Oullins
+ak1e8a5Le Creusot
+au1e485Hénin-Beaumont
+albdri5Orvault
+avqe2n5Coudekerque-Branche
+aq3e215Herblay-sur-Seine
+ap5e2p5Ris-Orangis
+aphe315Sucy-en-Brie
+ap5e2n5Grigny
+apge2g5Fresnes
+apte2r5Romainville
+apje2d5Fontenay-aux-Roses
+ah5e9s5Décines-Charpieu
+ao4efb5Saint-Dié-des-Vosges
+afjebt5Fontaine
+ab9dxn5Auch
+au8e335Bruay-la-Buissière
+aqjdwn5Lisieux
+aqfefn5Sarreguemines
+appe3d5Torcy
+aeddub5Gradignan
+amodmq5Lanester
+ap1e2f5Brétigny-sur-Orge
+aaqdzp5Muret
+apwe2b5Bois-Colombes
+ab8dzv5Blagnac
+aqpdv55Hérouville-Saint-Clair
+aerdvc5Libourne
+aemduc5Le Bouscat
+ab3e9w5Miramas
+akme9g5Beaune
+aq4e2c5Eaubonne
+ap9e2x5Brunoy
+apye395Villeparisis
+apue365Montfermeil
+apme265Sèvres
+aobdso5Fougères
+avre2i5Saint-Pol-sur-Mer
+aupe4k5La Madeleine
+ap8e1x5Gif-sur-Yvette
+aehduh5Bègles
+adhe005Cahors
+acie4k5Millau
+auwe325Hazebrouck
+avqe2e5Grande-Synthe
+a9uecm5La Valette-du-Var
+ajce595Moulins
+aredz15Mont-Saint-Aignan
+aoke205Étampes
+aune4o5Mons-en-Barœul
+aabe5o5Agde
+aq8e1w5Saint-Ouen-l'Aumône
+al1drx5Vertou
+apbe2t5Montgeron
+apze1z5Maisons-Laffitte
+af4e6t5Le Puy-en-Velay
+ar9dyy5Le Petit-Quevilly
+aeoduk5Lormont
+amye1a5Olivet
+aphe3f5Ozoir-la-Ferrière
+apje2b5Le Plessis-Robinson
+aemduj5Cenon
+ap6e355Combs-la-Ville
+abfdt35Dax
+aape6g5Frontignan
+ag0ebj5Voiron
+aule4e5Loos
+aote3b5Le Mée-sur-Seine
+apye2f5Villeneuve-la-Garenne
+as8dx15Fécamp
+aq1e245Cormeilles-en-Parisis
+ah1e9c5Sainte-Foy-lès-Lyon
+aqkeay5Verdun
+apie235Vélizy-Villacoublay
+aqgdsz5Saint-Lô
+aq0e1r5Achères
+aozee15Lunéville
+aq2e2h5Deuil-la-Barre
+appe1z5La Celle-Saint-Cloud
+ahked25Annecy-le-Vieux
+apie2d5Sceaux
+apddme5Lannion
+atte5f5Denain
+aaeeb85Allauch
+an0dl45Concarneau
+aeodu75Eysines
+ause4r5Croix
+aqnef55Forbach
+abrec35Manosque
+apoe2q5Saint-Mandé
+abceg05Plaine du Var
+aq3e2i5Montmorency
+apre2k5Porte Saint-Martin
+aapeb75Gardanne
+apse2q5Les Lilas
+an5e1c5Fleury-les-Aubrais
+aose3d5Dammarie-les-Lys
+apje3d5Roissy-en-Brie
+agye9b5Saint-Genis-Laval
+am7eh05Saint-Louis
+agydv35Cognac
+ap3e2f5Saint-Michel-sur-Orge
+ap9e2d5Longjumeau
+ak4dun5Bressuire
+aq7e1n5Vauréal
+ajoebg5Lons-le-Saunier
+ammdmh5Ploemeur
+apre3k5Lagny-sur-Marne
+as2e9q4Sedan
+apfe2n4Orly
+apse2k4Saint-Vincent de Paul
+akaedo4Pontarlier
+ah5e4j4Chamalières
+aflec24Meylan
+ajne854Montceau-les-Mines
+av3e4p4Halluin
+ahhe4n4Riom
+apge2j4Chevilly-Larue
+aple2j4Croulebarbe
+apte284La Defense
+aa6eb04Sainte-Marguerite^Marseille
+alle0v4Romorantin-Lanthenay
+aq1e0q4Mantes-la-Ville
+abdeba4Pertuis
+ap6e2j4Morsang-sur-Orge
+ambed24Vesoul
+an3e1i4Saint-Jean-de-Braye
+aalear4Les Pennes-Mirabeau
+apre2i4Paris 02 Bourse
+ahyee94Cluses
+aeve9l4Bourg-lès-Valence
+agpeab4Villefontaine
+aq1e2d4Saint-Gratien
+apve2z4Les Pavillons-sous-Bois
+aohe3i4Fontainebleau
+aupe4v4Hem
+aqve2v4Nogent-sur-Oise
+acoe8u4Bagnols-sur-Cèze
+al5dr84Couëron
+ah5e9a4Écully
+ahiecy4Cran-Gevrier
+aure4p4Wasquehal
+aazefa4Mandelieu-la-Napoule
+amrdyz4Vendôme
+aqqdz94Louviers
+ae0dt14Gujan-Mestras
+a9sec44Sanary-sur-Mer
+aqpe374Senlis
+agvedr4Albertville
+apee2x4Limeil-Brévannes
+aq5e1o4Jouy-le-Moutier
+admdwh4Marmande
+agrdt54Royan
+apge1d4Maurepas
+achedb4Digne-les-Bains
+ab4efg4Mougins
+ak5dqs4Challans
+ao2egp4Sélestat
+apoe224Garches
+apbe2g4Chilly-Mazarin
+apie2g4Bourg-la-Reine
+arxdrf4Équeurdreville-Hainneville
+ah2e4w4Cournon-d'Auvergne
+abfeg94Saint-Roch
+aple234Chaville
+apqe2z4Neuilly-Plaisance
+aphe2w4Bonneuil-sur-Marne
+ac9e9j4Sorgues
+abgefr4Vence
+aadeb04Saint-Barthélémy
+aple354Le Plessis-Trévise
+apheac4Bar-le-Duc
+ahhecx4Seynod
+aq2e3a4Mitry-Mory
+au9e484Carvin
+aq4e0u4Limay
+amidvs4La Flèche
+ab1dzm4Plaisance-du-Touch
+aledrp4La Chapelle-sur-Erdre
+au1e3v4Avion
+afoe8z4Annonay
+auke4l4Ronchin
+ab6e754Mauguio
+apke324Chennevières-sur-Marne
+akfe7y4Autun
+aqeeem4Saint-Avold
+arwdrn4Tourlaville
+auze2a4Saint-Omer
+apedvy4Argentan
+agne994Givors
+apne2v4Joinville-le-Pont
+aledrv4Carquefou
+aeadu44Cestas
+ab8e6u4Castelnau-le-Lez
+aq2e244Montigny-lès-Cormeilles
+a9vecv4La Crau
+ag3e7x4Firminy
+apae234Orsay
+au5e5j4Saint-Amand-les-Eaux
+aa9eb44La Pomme
+apte2o4Le Pré-Saint-Gervais
+aoke024Lucé
+apme1j4Les Clayes-sous-Bois
+alddpg4La Baule-Escoublac
+apoe2k4Salpêtrière
+atwe4p4Sin-le-Noble
+ap8ecd4Toul
+aageat4Marseille 16
+apee2o4Villeneuve-le-Roi
+aa5eb04Mazargues
+an3e164Saint-Jean-de-la-Ruelle
+aoydld4Morlaix
+ance3l4Montargis
+aq3e2e4Soisy-sous-Montmorency
+ap2ehj4Bischheim
+apeduf4Flers
+apre1s4Marly-le-Roi
+ab1e6u4Lattes
+alodxv4Saint-Cyr-sur-Loire
+aaoe9q4Fos-sur-Mer
+apke2h4Arcueil
+aowehc4Lingolsheim
+anodsn4Vitré
+apce8q4Vitry-le-François
+aqxdys4Elbeuf
+a9se0h4Pamiers
+aoee474Montereau-Fault-Yonne
+afre0x4Tulle
+ac0ea14L'Isle-sur-la-Sorgue
+arvdrg4Octeville
+ah3e9b4Tassin-la-Demi-Lune
+al2dri4Bouguenais
+aq1e1g4Verneuil-sur-Seine
+apfe2b4Verrières-le-Buisson
+anjdnr4Pontivy
+apte1x4Le Vésinet
+ahmeef4Sallanches
+arndwj4Montivilliers
+aq7e2h4Domont
+aerdu84Blanquefort
+anmdjz4Douarnenez
+aa9eaz4Le Camas
+aqbe1q4Osny
+apte1u4Le Pecq
+alhdp94Guérande
+aejduj4Floirac
+apke1r4Saint-Cyr-l'École
+ap8ed34Laxou
+aj3dtr4Fontenay-le-Comte
+ap3e384Moissy-Cramayel
+an7e184Saran
+apoe304Bry-sur-Marne
+anodrk4Cesson-Sévigné
+ac4e9i4Le Pontet
+agpe7b4Montbrison
+auie4j4Faches-Thumesnil
+apke204Viroflay
+aj6dr24Les Sables-d'Olonne
+aa8eb34Saint-Loup
+aq6e294Saint-Leu-la-Forêt
+agze9h4Saint-Fons
+aoldk74Landerneau
+alkdy24Saint-Avertin
+anjdzq4Châteaudun
+agie514Issoire
+amhe3b4Gien
+aqwdu24Bayeux
+aple2i4Gentilly
+aq9e5g4Château-Thierry
+aale9u4Port-de-Bouc
+afnebs4Saint-Égrève
+ap7ed34Villers-lès-Nancy
+ap9e394Brie-Comte-Robert
+apfe2z4Boissy-Saint-Léger
+ai9e174Guéret
+alde9w4Chenôve
+a9pdvv4Lourdes
+amtegd4Wittenheim
+arcdyu4Canteleu
+aule4b4Haubourdin
+aqre414Crépy-en-Valois
+au1e0c4Berck-Plage
+ak7dt64Les Herbiers
+ar4ed74Yutz
+auve0f4Outreau
+au0e0g4Berck
+ao6dub4Mayenne
+alwef14Audincourt
+ab5e064Balma
+atle6w4Hautmont
+apoe3b4Lognes
+ar1ecu4Hayange
+abceg04Les Moulins
+arye564Tergnier
+apze1o4Carrières-sous-Poissy
+ampegf4Illzach
+apvecu4Pont-à-Mousson
+aaydzq4Cugnaux
+aq6e1u4Éragny
+appe3a4Noisiel
+aaaeb14La Blancarde
+alndy34Saint-Pierre-des-Corps
+aple4k4Coulommiers
+apve1y4Montesson
+aapeca4Saint-Maximin-la-Sainte-Baume
+aaceb64Les Olives
+arqe4c4Noyon
+apqe2i4Paris 01 Louvre
+apre2j4Porte Saint-Denis
+aalecu3Brignoles
+aoge3k3Avon
+aaaduw3Billère
+auye3m3Bailleul
+ap1e2p3Courcouronnes
+aghe8u3Rive-de-Gier
+adoe5q3Mende
+auje4g3Wattignies
+abpe8w3Beaucaire
+abpe8y3Tarascon
+amwdv33Sablé-sur-Sarthe
+abgeg53Saint-Sylvestre
+aq1e2j3Montmagny
+ad0e973Bollène
+arkec03Longwy
+apeefm3Sarrebourg
+abjega3L'Ariane
+aoxe2s3Mennecy
+ao8e783La Chapelle-Saint-Luc
+apodtj3Vire
+aore6d3Romilly-sur-Seine
+ai5e5m3Cusset
+anedr53Bruz
+aajdre3Saint-Jean-de-Luz
+aqjeeu3Freyming-Merlebach
+abeeg93Quartier du Port
+atxe5q3Anzin
+apoe2m3Bercy
+aaceb13Saint-Just
+aqpeem3Creutzwald
+aagdr33Hendaye
+akfe1j3Issoudun
+aa7eb23Saint-Tronc
+abaefs3Villeneuve-Loubet
+agee7s3Saint-Just-Saint-Rambert
+apodrk3Granville
+amsdmw3Hennebont
+apme2r3Saint-Maurice
+ande3m3Châlette-sur-Loing
+aabeaz3Belle de Mai
+abwe9h3Châteaurenard
+asye793Fourmies
+aasead3Berre-l'Étang
+ad7e1o3Villefranche-de-Rouergue
+ac1e9j3Montfavet
+ao4e3h3Nemours
+a9uec93Ollioules
+aacduv3Lons
+at8e5h3Caudry
+aotdob3Plérin
+auxe283Longuenesse
+aadeb33La Rose
+aqvdzd3Val-de-Reuil
+aaaeb03Cinq Avenues
+aure4y3Lys-lez-Lannoy
+aojdjs3Guipavas
+ahee5v3Thiers
+aqye383Pont-Sainte-Maxence
+alzdud3Avrillé
+aqjed33Woippy
+atye5o3Raismes
+aredz43Bois-Guillaume
+acidz03Moissac
+aoddjv3Plougastel-Daoulas
+amnegk3Rixheim
+aq4e2j3Saint-Brice-sous-Forêt
+aa7eaz3Saint-Giniez
+aabeeg3Sainte-Maxime
+aiye6v3Saint-François
+au5e423Harnes
+aqre1x3Méru
+agoecb3La Motte-Servolex
+apge1p3Voisins-le-Bretonneux
+apke1m3Bois-d'Arcy
+afiebt3Seyssinet-Pariset
+ac5e9b3Villeneuve-lès-Avignon
+arndyo3Barentin
+abgeg83Pasteur
+ajde5b3Yzeure
+aj6dr63Château-d'Olonne
+auze4o3Roncq
+abiegm3Beausoleil
+ag3e803Le Chambon-Feugerolles
+auue4p3Mouvaux
+accdz33Castelsarrasin
+ahoeav3Ambérieu-en-Bugey
+apue303Le Raincy
+abce8b3Saint-Gilles
+aapeb13Bouc-Bel-Air
+arue4y3Chauny
+avne1x3Gravelines
+adye873Aubenas
+arpdxb3Bolbec
+ao8dya3Nogent-le-Rotrou
+aoedj63Plouzané
+an9e3p3Amilly
+aqoef93Stiring-Wendel
+aheecj3Rumilly
+able1j3Graulhet
+aladrw3Sainte-Luce-sur-Loire
+amkds63Châteaubriant
+aj0eca3Valfin-lès-Saint-Claude
+aetdun3Ambarès-et-Lagrave
+aq2e1q3Andrésy
+alqduk3Les Ponts-de-Cé
+akwdq63Pornic
+aa8eay3Périer
+ah1e9w3Genas
+apve223Carrières-sur-Seine
+ap9e2z3Épinay-sous-Sénart
+ab5e6l3Juvignac
+aq2e2q3Arnouville
+amnegh3Riedisheim
+adae923Pierrelatte
+apxe2s3Le Bourget
+amregd3Kingersheim
+aowe563Provins
+alpdyq3Amboise
+aeodub3Bruges
+abeega3Mont-Alban
+ab7efg3Valbonne
+abfeg23La Madeleine^Nice
+a9zdub3Oloron-Sainte-Marie
+aple1p3Fontenay-le-Fleury
+alueez3Valentigney
+abye1a3Gaillac
+aaze093Saint-Orens-de-Gameville
+aq2e1l3Triel-sur-Seine
+aaze033Ramonville-Saint-Agne
+an4eg03Guebwiller
+av0e4d3Comines
+apse3c3Vaires-sur-Marne
+aaoeeg3Roquebrune-sur-Argens
+aaieaw3Notre-Dame Limite
+apeegg3Saverne
+aace1f3Castelnaudary
+agve973Brignais
+aiveca3Saint-Claude
+auxe0i3Saint-Martin-Boulogne
+argdyu3Maromme
+aqddxo3Bernay
+ap8e2m3Juvisy-sur-Orge
+aqwe0y3Gisors
+aondp03Lamballe
+a9recq3Le Pradet
+ae2dsr3Arcachon
+amzdm53Quimperlé
+atwe543Somain
+aaceb23Montolivet
+apheht3Bischwiller
+ah3e4k3Beaumont
+amvdu13Château-Gontier
+aqyecz3Fameck
+amfdnq3Auray
+aateaj3Rognac
+aomdqb3Dinan
+aufe4f3Seclin
+abdeg33L'Archet
+a9rdy03Saint-Gaudens
+a9yebu3Saint-Cyr-sur-Mer
+aa8eaz3Rouet
+aote323Ponthierry
+abae043L'Union
+aomegs3Obernai
+aowe313Saint-Fargeau-Ponthierry
+alie9x3Talant
+aaaeb23Saint-Barnabé
+ah2e983Francheville
+a9zecs3Solliès-Pont
+agqeai3L'Isle-d'Abeau
+aque2s3Montataire
+aq0e2i3Villetaneuse
+aaceay3Saint-Mauront
+ap3dqa3Dinard
+ajse2y3Saint-Amand-Montrond
+au4e3l3Bully-les-Mines
+au8e3f3Nœux-les-Mines
+apfe2u3Valenton
+afcebu3Le Pont-de-Claix
+an9dwg3Allonnes
+abgeg83Cimiez
+aq0e153Aubergenville
+aohdjs3Le Relecq-Kerhuon
+aatdtv3Orthez
+abhdt33Saint-Paul-lès-Dax
+abkegs3Roquebrune-Cap-Martin
+apje363La Queue-en-Brie
+a5jels3Porto-Vecchio
+apcdzt3Vernouillet
+aote3h3Vaux-le-Pénil
+altdup3Trélazé
+ai0edt3Bonneville
+ai3ec63Bellegarde-sur-Valserine
+au0e5u3Bruay-sur-l'Escaut
+atve5v3Marly
+aibed93Gaillard
+ahkeem3Passy
+alpe453Cosne-Cours-sur-Loire
+abweb03Apt
+ajldvb3Parthenay
+aqldv43Mondeville
+au0e3y3Méricourt
+aopdo83Ploufragan
+aeqeeg3Briançon
+aawe063Castanet-Tolosan
+ab8e9d3Saint-Martin-de-Crau
+aaydry3Tarnos
+ahhdyi3Saint-Junien
+anae5g3Joigny
+aa9eb03Baille
+akidvf3Thouars
+abfeg93Riquier
+aaieac3Châteauneuf-les-Martigues
+ar1dz13Oissel-sur-Seine
+adxe1n3Figeac
+aate2l3Mazamet
+apme233Ville-d'Avray
+ague9r3Mions
+auae2v3Auchel
+auce0j3Étaples
+agje2f3Ussel
+apae2i3Morangis
+aete9j3Guilherand-Granges
+aaceay3Bon-Secours
+atxe5w3Saint-Saulve
+auue4l3Bondues
+aouehf3Ostwald
+arudy43Yvetot
+agsdwk3Soyaux
+ao5e793Saint-André-les-Vergers
+ao6e793Sainte-Savine
+aqfe273L'Isle-Adam
+ajadr33Olonne-sur-Mer
+a8me4e3Canet-en-Roussillon
+aaceb23Malpassé
+asoe7c3Hirson
+amtefy3Cernay
+aepdze3Sarlat-la-Canéda
+aafeb63Plan-de-Cuques
+apaed93Saint-Max
+auve0e3Le Portel
+aqne2v3Chantilly
+apye3h3Claye-Souilly
+ah3e4n3Aubière
+ar6e2p3Clermont
+aqaed33Marly^Metz
+am5ees2Héricourt
+atqe7e2Jeumont
+aq1e2g2Enghien-les-Bains
+aqtecx2Rombas
+aa6eb22Le Cabot
+aure4h2Saint-André-lez-Lille
+ap2ehk2Hœnheim
+alidxy2Chambray-lès-Tours
+abnefz2Carros
+ac8ea22Pernes-les-Fontaines
+a9le262Limoux
+ause4j2Marquette-lez-Lille
+acce9w2Monteux
+ahie8b2Tarare
+abde7w2Vauvert
+au6e5x2Vieux-Condé
+ahwe782Riorges
+ar0ed02Florange
+apse1y2Croissy-sur-Seine
+adbdsr2Biscarrosse
+au3e462Montigny-en-Gohelle
+apze2q2Dugny
+aflebq2Sassenage
+au2e3y2Sallaumines
+aleea92Chevigny-Saint-Sauveur
+ahkef32Chamonix-Mont-Blanc
+au6e4b2Oignies
+aswe3d2Albert
+albdpi2Pornichet
+af7e9f2Tournon-sur-Rhône
+abne9f2Saint-Rémy-de-Provence
+anudoc2Loudéac
+arfdyx2Déville-lès-Rouen
+aqee2z2Fosses
+aude452Annoeullin
+aole022Mainvilliers
+akme4q2Varennes-Vauzelles
+aa8eb12La Capelette
+abfeg62Vernier
+acde202Carmaux
+apae212Bures-sur-Yvette
+a8ne3w2Saint-Estève
+auoe2o2Aire-sur-la-Lys
+al9dpz2Saint-Brevin-les-Pins
+ag7e812Roche-la-Molière
+algea82Quetigny
+au6e472Courrières
+atqe5f2Douchy-les-Mines
+aote1l2Dourdan
+aa9eb72Saint-Marcel
+ap7ed82Jarville-la-Malgrange
+aebdsy2Andernos-les-Bains
+aqlefa2Behren-lès-Forbach
+amteg42Wittelsheim
+aakeax2Septèmes-les-Vallons
+au5e5z2Condé-sur-l'Escaut
+aftebn2Voreppe
+adae9v2Valréas
+anvdxt2La Ferté-Bernard
+aqte722Tinqueux
+affebz2Eybens
+abieg42Saint-Pancrace
+aqued12Amnéville
+abee112Lavaur
+aj1dsr2Luçon
+alndyb2Montlouis-sur-Loire
+abiegb2La Trinité
+ai6ecw2Saint-Julien-en-Genevois
+atte512Aniche
+auge2w2Lillers
+aqwdyu2Caudebec-lès-Elbeuf
+af3ea12Bourg-de-Péage
+aadeb22Saint-Jérôme
+anjef42Gérardmer
+aabeax2Saint-Lazare
+aqte4l2Villers-Cotterêts
+aume2u2Isbergues
+ahcdzn2Panazol
+a87e4e2Argeles
+apoe3i2Bussy-Saint-Georges
+ahzedi2La Roche-sur-Foron
+acye8x2Pont-Saint-Esprit
+abfeg82Carabacel
+apbe282Villebon-sur-Yvette
+agye9e2Pierre-Bénite
+apee262Igny
+aq1e1i2Vernouillet^Cergy-Pontoise
+aouegt2Molsheim
+aabeb52Saint-Julien
+apje322Ormesson-sur-Marne
+aa6eaz2Sainte-Anne
+apne1k2Villepreux
+apte3k2Thorigny-sur-Marne
+aahebn2Auriol
+a9de0h2Foix
+aqped42Maizières-lès-Metz
+aj1e7g2Paray-le-Monial
+abgeg62Saint-Maurice^Nice
+aa5ee52Cogolin
+adbdwv2Tonneins
+ause502Leers
+ampdm82Guidel-Plage
+arkdxi2Lillebonne
+aawdzx2Portet-sur-Garonne
+aa8eay2Marseille Vauban
+arfech2Villerupt
+aa8eb52La Valbarelle
+agve9m2Corbas
+aoze292Arpajon
+aaaeb52Les Caillols
+aapebs2Trets
+aaddut2Lescar
+aqheet2Hombourg-Haut
+alodxo2Fondettes
+ajke852Saint-Vallier
+ar3dxg2Pont-Audemer
+ante292Pithiviers
+aq9drz2Coutances
+aqtdzx2Les Andelys
+aoieha2Erstein
+ap1e2m2Bondoufle
+aqidv12Ifs
+ar4dyt2Grand-Couronne
+auxe2e2Arques
+aeae8s2Privas
+agve9i2Feyzin
+ac6e9m2Vedène
+afsedn2Saint-Jean-de-Maurienne
+an1e132La Chapelle-Saint-Mesmin
+aq6e242Beauchamp
+aldea22Longvic
+aqne2p2Gouvieux
+aq2e1n2Chanteloup-les-Vignes
+aa9eaz2La Conception
+ap7e2f2Épinay-sur-Orge
+aqle292Chambly
+aabeaz2Chutes-Lavie
+aqae232Méry-sur-Oise
+aadeaw2La Cabucelle
+atte5a2Escaudain
+ah8e512Pont-du-Château
+amddq82Redon
+a9uedb2La Londe-les-Maures
+apdehf2Brumath
+aa9eaw2Saint-Lambert
+aghe7u2Andrézieux-Bouthéon
+apze4p2La Ferté-sous-Jouarre
+acsdxo2Le Passage
+akue2j2Saint-Doulchard
+auze4s2Neuville-en-Ferrain
+amgee22Lure
+ajidxc2Buxerolles
+ah3e9t2Chassieu
+al1dwo2Chinon
+ahbe4q2Gerzat
+a8fe4f2Saint-Cyprien-Plage
+ajsdql2Saint-Hilaire-de-Riez
+anudrg2Betton
+aneeeb2Remiremont
+ab6efd2Mouans-Sartoux
+aq8e2y2Louvres
+amrdmi2Quéven
+aqje2b2Persan
+ap8ds82Avranches
+ahbe9r2Miribel
+aabeb02Les Chartreux
+aawdzq2Villeneuve-Tolosane
+ap2edo2Dombasle-sur-Meurthe
+atge6o2Aulnoye-Aymeries
+ap4e2k2Fleury-Mérogis
+ajuecf2Champagnole
+alie9y2Fontaine-lès-Dijon
+apbed52Maxéville
+apee1q2Magny-les-Hameaux
+amuedp2Luxeuil-les-Bains
+aafeav2Saint-Louis^Marseille
+aipecu2Gex
+a9pecv2Carqueiranne
+avje1e2Marck
+amjdmm2Larmor-Plage
+abbe062Saint-Jean
+aajeak2Gignac-la-Nerthe
+ah4ebt2Belley
+ab2e6n2Saint-Jean-de-Védas
+atze422Rouvroy
+aaeeb12Le Merlan
+aptdvg2Falaise
+aaaeay2Belsunce
+auoe3c2Merville
+afgdxx2Coulounieix-Chamiers
+a8ke462Cabestany
+aqtecs2Moyeuvre-Grande
+aqwdva2Ouistreham
+ab7eab2Pélissanne
+arddz72Darnétal
+auce3h2Beuvry
+aa0e3o2Lézignan-Corbières
+aqted42Hagondange
+afsecc2Crolles
+an1e1c2Saint-Jean-le-Blanc
+aowdn92Guingamp
+aise312Domérat
+aspe462Péronne
+aqie2d2Beaumont-sur-Oise
+apce322Villecresnes
+abue8d2Marguerittes
+a9mdwf2Bagnères-de-Bigorre
+aq7e2l2Ézanville
+aj4e722Digoin
+alndxv2La Riche
+amhdof2Saint-Avé
+apqe1y2Bougival
+ae9duc2Léognan
+aendu42Le Haillan
+agve9e2Irigny
+aa4ecv2Cuers
+aaheav2Verduron
+ai4e5g2Bellerive-sur-Allier
+arhdxl2Notre-Dame-de-Gravenchon
+a8te3z2Rivesaltes
+aa9eb12Saint-Pierre
+aq5e1b2Meulan-en-Yvelines
+au9e3y2Wingles
+aq8ei32Wissembourg
+ah1e4m2Romagnat
+ar6dyu2Petit-Couronne
+ab0e6z2Pérols
+ahre922Gleizé
+aordkp2Landivisiau
+alxe6v2Avallon
+ab5dz12L'Isle-Jourdain
+an1dkv2Fouesnant
+aaqe1k2Revel
+agbe842Villars
+abddzz2Castelginest
+aqkecc2Jarny
+atze602Onnaing
+ause4h2Wambrechies
+ap0e2a2Saint-Germain-lès-Arpajon
+apoe202Vaucresson
+aeoe9j2Portes-lès-Valence
+aa9eaz2Lodi
+aaqe5i2Pézenas
+amyeat2Langres
+aaaeax2La Joliette
+an9e5s2Migennes
+ak3e0q2Déols
+anwedw2Golbey
+adre902Le Teil
+ah9e972Dardilly
+anrdr32Pacé
+abde6l2Saint-Gély-du-Fesc
+apidnj2Paimpol
+aqwdyw2Saint-Pierre-lès-Elbeuf
+apce2u2Crosne
+arddz42Bihorel
+aa0ec42Le Beausset
+abeeg62Thiers^Nice
+aane612Mèze
+aq9e3g2Dammartin-en-Goële
+ac4e412Saint-Affrique
+a9uebz2Bandol
+aqke2t2Lamorlaye
+ahkecx2Meythet
+au2e422Billy-Montigny
+ae9e9y2Crest
+akldw82Loudun
+armec22Mont-Saint-Martin
+ah3eab2Charvieu-Chavagneux
+anidr82Saint-Jacques-de-la-Lande
+arje852Rethel
+aeqdu52Le Taillan-Médoc
+aaje9c2Port-Saint-Louis-du-Rhône
+aaaeay2Saint-Charles
+aqydyt2Saint-Aubin-lès-Elbeuf
+ajge7a2Gueugnon
+alsdq72Pontchâteau
+aaree92Le Muy
+amadoe2Séné
+ah3e942Craponne
+ag4e7v2Unieux
+au8e4e2Libercourt
+aeee9g2Livron-sur-Drôme
+amtefq2Thann
+at1dzy2Eu
+an5dpc2Ploërmel
+apee3a2Lésigny
+ab6dzl2Pibrac
+apge212Jouy-en-Josas
+ajpdt32Chantonnay
+aa2ebe2Cassis
+ampega2Pfastatt
+aaxe6q2Villeneuve-lès-Maguelone
+ai5dsw2Aytré
+agpe9b2Grigny-sur-Rhône
+ac3e992Les Angles
+ah5e4v2Lempdes
+arjdw82Sainte-Adresse
+apee3p2Tournan-en-Brie
+aabeax2La Villette
+ad9e8w2Bourg-Saint-Andéol
+a8te4b2Saint-Laurent-de-la-Salanque
+avoe2k2Cappelle-la-Grande
+arjdwk2Harfleur
+agze962Chaponost
+aoxe3a2Vert-Saint-Denis
+alwdr42Blain
+aowe4d2Nangis
+ao4dm32Carhaix-Plouguer
+abieg62Gairaut
+aatedo2Lorgues
+aa4eay2La Pointe Rouge
+apoe1q2Noisy-le-Roi
+aafebk2Roquevaire
+aiweeb2Évian-les-Bains
+agke7x2Veauche
+aa5eay2Vieille Chapelle
+aqsed52Talange
+atte5t2Aulnoy-lez-Valenciennes
+a81e3n2Ceret
+al6drx2Basse-Goulaine
+aradwn2Honfleur
+aafeb22Saint-Mitre
+afcebr2Claix
+ao1djj2Crozon
+aaoeay2Cabriès
+aute442Houplines
+apwe2k2Plaine 2
+ahbe4m2Cébazat
+agpeet2Bourg-Saint-Maurice
+anhdrk2Vern-sur-Seiche
+aahdu92Mourenx
+apbed62Malzéville
+apbedb2Essey-lès-Nancy
+al3dv82Doué-la-Fontaine
+ah8dzf2Isle
+ab9eam2Lambesc
+ag1e9d2Roussillon
+apbe1s2Saint-Rémy-lès-Chevreuse
+apldmg2Perros-Guirec
+anrdrb2Saint-Grégoire
+afte7l2Monistrol-sur-Loire
+auye4k2Linselles
+aocebu2Neufchâteau
+ad7e982Saint-Paul-Trois-Châteaux
+aq8e252Bessancourt
+ao1edu1Thaon-les-Vosges
+an4e131Ingré
+ag5e851La Ricamarie
+aaxeam1Velaux
+af8ec11Vizille
+asqe8w1Revin
+aizdyf1Montmorillon
+al3eaz1Auxonne
+aajedj1Le Luc
+abgeg41Saint-Pierre-de-Féric
+a8fe3o1Thuir
+aanedv1Vidauban
+ab4eb81Venelles
+apqe171Beynes
+anedwk1Coulaines
+aq3e2j1Groslay
+ah1e7r1Feurs
+agje6e1Ambert
+agfdzc1Saint-Yrieix-la-Perche
+afxebf1Moirans
+arjdrx1Valognes
+aa4dwa1Aureilhan
+anjeg91Wintzenheim
+aaqebg1Fuveau
+ac9e8a1Uzès
+alldsr1Ancenis
+au1e4h1Auby
+atye5p1Beuvrages
+apee3l1Gretz-Armainvilliers
+ahye7a1Mably
+argdyx1Notre-Dame-de-Bondeville
+ap7e311Quincy-sous-Sénart
+ansduw1Évron
+auhe461Wavrin
+aure491Pérenchies
+ap4e281Marcoussis
+aoxe211Breuillet
+aaydzf1Fonsorbes
+aiiecz1Ferney-Voltaire
+ab7efq1Biot
+abfeg61Libération
+au5e3a1Barlin
+abceg31La Californie
+ac4dx11Condom
+ah4edu1Ugine
+ap8eda1Tomblaine
+au7e4z1Orchies
+afueb91Tullins
+acmdwy1Nérac
+atne3o1Achicourt
+af4dvn1Coutras
+aesdut1Saint-Loubès
+av1e0h1Wimereux
+abwduk1Saint-Pierre-du-Mont
+amqe0j1Beaugency
+an1e1m1Chécy
+ap3edi1Saint-Nicolas-de-Port
+auue3w1Nieppe
+amze1h1Saint-Denis-en-Val
+ap8dkx1Saint-Pol-de-Léon
+au5e321Houdain
+ab9e6y1Le Crès
+aadea61Sausset-les-Pins
+a8pe451Bompas
+acrecj1Sisteron
+ap0e2q1Lisses
+ajbdwy1Saint-Benoît
+agwdwn1Ruelle-sur-Touvre
+affeas1Saint-Marcellin
+agpdwa1La Couronne
+au7e3k1Mazingarbe
+aoqdjp1Plabennec
+aq6e2m1Écouen
+aagdra1Urrugne
+aaaeax1Les Grands Carmes
+au3e5y1Fresnes-sur-Escaut
+ahue7d1Le Coteau
+anldri1Chantepie
+apbe2k1Paray-Vieille-Poste
+aowe391Cesson
+ap5e2t1Soisy-sur-Seine
+agde8c1Sorbiers
+aaxdrx1Boucau
+ajddxs1Chauvigny
+aaaeb31La Fourragère
+apqe1v1Louveciennes
+ae0dta1Biganos
+aeqduk1Bassens
+abhe581Lodève
+af3e4l1Saint-Flour
+atze4n1Waziers
+al0dsh1Vallet
+ap2e2x1Saint-Germain-lès-Corbeil
+ab1eaw1Éguilles
+au3e3z1Noyelles-sous-Lens
+ahjeag1Meximieux
+avqe2s1Téteghem
+ab8ef41Peymeinade
+aile3m1Commentry
+ahge9g1Neuville-sur-Saône
+abeeg71Jean-Médecin
+afte5e1Brioude
+atae9f1Givet
+atme701Louvroil
+amze261Châteauneuf-sur-Loire
+aadeax1Le Canet
+amhdtl1Segré
+aigecq1Saint-Genis-Pouilly
+aq4e271Le Plessis-Bouchard
+ajzdqa1Saint-Jean-de-Monts
+aoseh91Geispolsheim
+aqyed91Guénange
+afgebt1Seyssins
+aladrd1Sautron
+altebj1Gray
+afnecc1Villard-Bonnot
+alidxp1Ballan-Miré
+ab8ds11Capbreton
+aqyed31Uckange
+a99e151Lavelanet
+aozdv01La Ferté-Macé
+atqe6w1Feignies
+aafe031Auterive
+abgeg61Gorbella
+ab0e7c1La Grande-Motte
+ad8eaa1Nyons
+alsdvq1Jumelles
+aojdjc1Guilers
+ancdku1Ergué-Gabéric
+ajqe871Blanzy
+aaue2k1Aussillon
+aa3eb21Les Baumettes
+aq6e1z1Pierrelaye
+au7e2z1Divion
+afee7g1Yssingeaux
+ajqdql1Saint-Gilles-Croix-de-Vie
+adse291Decazeville
+akye251Mehun-sur-Yèvre
+ap7e2i1Villemoisson-sur-Orge
+agleb41La Tour-du-Pin
+amtdmq1Caudan
+aojdj61Saint-Renan
+apedyl1Verneuil-sur-Avre
+ahmdtj1Tonnay-Charente
+aq6e2b1Saint-Prix
+a7jelf1Corte
+ac8e9p1Entraigues-sur-la-Sorgue
+ah1e9d1La Mulatière
+am2eex1Bethoncourt
+amke1e1La Ferté-Saint-Aubin
+albds01Thouaré-sur-Loire
+aa9eay1Castellane
+au6e3r1Loos-en-Gohelle
+aoxdk01Lesneven
+aevdub1Parempuyre
+an9dr01Guichen
+apgebj1Commercy
+algdpx1Trignac
+akxdys1Loches
+ahce9g1Fontaines-sur-Saône
+aflebz1La Tronche
+afhe0c1Malemort-sur-Corrèze
+apged11Frouard
+am1dob1Sarzeau
+abeegb1Villefranche-sur-Mer
+adrdvb1Langon
+aameaj1Saint-Victoret
+abieg71Rimiez
+aqbe3g1Othis
+akke291Saint-Florent-sur-Cher
+aaaeay1Le Chapitre
+angdr91Chartres-de-Bretagne
+adsee21Embrun
+aqgef31Farébersviller
+ahmduk1Saint-Jean-d'Angély
+aqrecq1Jœuf
+apye2i1L'Île-Saint-Denis
+avje241Bourbourg
+ac1e9w1Le Thor
+alcdxq1Monts
+aoje031Luisant
+atye4h1Cuincy
+aa6ebg1Carnoux-en-Provence
+aa9dux1Jurançon
+anxdrt1Liffré
+aicedd1Ville-la-Grand
+aa9eay1Notre-Dame du Mont
+ab3ea91Lançon-Provence
+ajjdyy1Le Blanc
+aine9a1Charnay-lès-Mâcon
+ap3e331Lieusaint
+arbe3u1Margny-lès-Compiègne
+au3e431Fouquières-lès-Lens
+amkdux1Juigné
+a8ce491Elne
+a9edz71Saint-Girons
+aple3a1Émerainville
+ac2e9m1Morières-lès-Avignon
+aote2n1Ballancourt-sur-Essonne
+amvdn81Languidic
+ao6ed11Mirecourt
+ac3e251Saint-Juéry
+a9oech1Saint-Mandrier-sur-Mer
+aibdst1Lagord
+abdefq1La Colle-sur-Loup
+amtdlx1Moëlan-sur-Mer
+aage5t1Marseillan
+ab4dzf1Léguevin
+ap2ed51Ludres
+aqpef21Petite-Rosselle
+aqbe211Auvers-sur-Oise
+ap2ecz1Neuves-Maisons
+aqqecn1Homécourt
+an1eg31Soultz-Haut-Rhin
+ahme991Trévoux
+aq3e111Gargenville
+am6dzu1Vineuil
+aqydsj1Carentan
+ag8ecq1Pontcharra
+apded41Champigneulles
+aaqeel1Puget-sur-Argens
+af6ebr1Vif
+ahgdzg1Couzeix
+amzegf1Ensisheim
+amye8p1Châtillon-sur-Seine
+aa8e541Sérignan
+al4dt91Beaupréau
+abeeg51Gambetta
+aa9eax1Marseille Saint-Victor
+aeve9h1Saint-Péray
+ar9ed31Hettange-Grande
+a9xecs1La Farlède
+apee1g1Le Mesnil-Saint-Denis
+ab6e4s1Bédarieux
+aazea01Saint-Chamas
+anjdtp1Saint-Berthevin
+afkec71Domène
+ag1e9c1Le Péage-de-Roussillon
+afkdy61Trélissac
+abpegb1Contes
+abfeg81Don Bosco
+a9vedm1Bormes-les-Mimosas
+au4e4i1Leforest
+a8ee2q1Prades
+agwdwd1Saint-Yrieix-sur-Charente
+aehdtu1Saint-Jean-d'Illac
+aoqdog1Langueux
+aqkdzq1Gaillon
+asde971Nouzonville
+afaebs1Allières-et-Risset
+aaidrd1Ciboure
+aa1eb21Sormiou
+alcdr21Saint-Étienne-de-Montluc
+aeldtu1Martignas-sur-Jalle
+amzdka1Pont-l'Abbé
+agce8b1La Talaudière
+aageaw1La Viste
+ap9e311Boussy-Saint-Antoine
+an8dld1Rosporden
+amydlb1Trégunc
+aised11Divonne-les-Bains
+alkdqm1Savenay
+apze121Épône
+agkeck1La Ravoire
+ahyee71Scionzier
+alhdq11Montoir-de-Bretagne
+aeqdum1Carbon-Blanc
+al9ds51Saint-Julien-de-Concelles
+ar1e2v1Liancourt
+akodrg1Saint-Philbert-de-Grand-Lieu
+ahmdsd1Saint-Pierre-d'Oléron
+algdq81Donges
+aoye341Nandy
+abjdsb1Soustons
+ansdrm1Fouillard
+abme0p1Saint-Sulpice-la-Pointe
+au7e3z1Vendin-le-Vieil
+atye4x1Pecquencourt
+akzdrr1Les Sorinières
+al5du01Chemillé-Melay
+ar3ed11Terville
+amve0q1Meung-sur-Loire
+as2e3r1Roye
+aazeaf1La Fare-les-Oliviers
+avoe261Loon-Plage
+afpec71Saint-Ismier
+aageax1Les Aygalades
+abgefv1La Gaude
+abeeg41Magnan Beaumettes
+apwe381Courtry
+au5e3d1Hersin-Coupigny
+aoge3s1Champagne-sur-Seine
+aaze6i1Fabrègues
+a9tdx21Lannemezan
+ak3e5m1Decize
+anmdr01Le Rheu
+abfeg61Auguste Raynaud
+aemdum1Artigues-près-Bordeaux
+ah3edh1Faverges
+agkecd1Cognin
+aobdx11Mamers
+atze4t1Lallaing
+alhdrh1Treillières
+abae751Baillargues
+acsdsl1Mimizan
+abtdxu1Fleurance
+arxe351Montdidier
+apre3g1Saint-Thibault-des-Vignes
+ao3e7e1Saint-Julien-les-Villas
+alqdub1Bouchemaine
+ajudrj1Aizenay
+ahdea21Montluel
+ab1e7n1Aigues-Mortes
+apye1x1Le Mesnil-le-Roi
+apfecu1Liverdun
+anbe3k1Villemandeur
+auve4c1Quesnoy-sur-Deûle
+aj9ecr1Morez
+aqodv61Colombelles
+au5e3n1Grenay
+abldzl1Grenade
+asne2z1Corbie
+ankdqv1Mordelles
+aktdsg1Clisson
+aqqe791Cormontreuil
+abde9z1Eyguières
+aaudzn1Seysses
+ajjeai1Louhans
+alsdru1Nort-sur-Erdre
+aope231Étréchy
+ai7dsy1Périgny
+ambe3m1Briare
+ahieau1Lagnieu
+arge0s1Gournay-en-Bray
+aaheaw1Saint-Antoine
+ao3e3g1Saint-Pierre-lès-Nemours
+aadeab1Carry-le-Rouet
+akjdtd1Mortagne-sur-Sèvre
+apfe1f1La Verrière
+auie4o1Lesquin
+adcdxn1Sainte-Livrade-sur-Lot
+aogef01Raon-l'Étape
+aavdzp1Frouzins
+ap5e1s1Limours
+aiaeah1Péronnas
+ahkecu1Poisy
+ahce8u1L'Arbresle
+abeeg81Vieille Ville
+amedp71Questembert
+aagear1L'Estaque
+aoldjm1Gouesnou
+aaoe681Balaruc-les-Bains
+ar9dz71Le Mesnil-Esnard
+a8ke3r1Le Soler
+am8eh21Huningue
+ar4ect1Algrange
+afddzm1Terrasson-Lavilledieu
+aaye7i1Le Grau-du-Roi
+appduh1Condé-sur-Noireau
+atse5o1Trith-Saint-Léger
+ap4e2b1Montlhéry
+ab2e6g1Pignan
+aadeb51La Croix-Rouge
+ap4ehi1Souffelweyersheim
+akqeed1Morteau
+aohegp1Barr
+alhdrr1Sucé-sur-Erdre
+ao6e2p1Malesherbes
+acoe0a1Caussade
+aouegq1Mutzig
+ap5ed81Heillecourt
+aaeeav1La Calade
+an2dq41Guer
+ac5e911Rochefort-du-Gard
+agsea71Saint-Quentin-Fallavier
+aeqe9x1Chabeuil
+afiec31Gières
+asve5l1Bohain-en-Vermandois
+ai3e971Belleville
+atce2i1Doullens
+ab2dzj1La Salvetat-Saint-Gilles
+amoe2l1Sully-sur-Loire
+anhdru1Châteaugiron
+ajxdrt1Le Poiré-sur-Vie
+apve151Maule
+abqe8f1Manduel
+aq8e1k1Courdimanche
+aa8ebc1La Penne-sur-Huveaune
+aoyehd1Eckbolsheim
+arpdyn1Pavilly
+aaidsd1Hasparren
+apwe2i1Pleyel
+ap6e2b1La Ville-du-Bois
+agwdwh1Gond-Pontouvre
+aqxe2x1Villers-Saint-Paul
+abedva1Aire-sur-l'Adour
+apce1a1Les Essarts-le-Roi
+acwea31Vaison-la-Romaine
+ap9e161Le Perray-en-Yvelines
+agreab1La Verpillière
+au2e4e1Courcelles-lès-Lens
+abbdzz1Aucamville
+atze671Quiévrechain
+auae2z1Marles-les-Mines
+au5e3g1Sains-en-Gohelle
+ao1efy1Sainte-Marie-aux-Mines
+avoe1v1Grand-Fort-Philippe
+alzefg1Delle
+aoaeeg1Rambervillers
+amoeg81Lutterbach
+ajjdwv1Migné
+aqzdyv1Cléon
+aawe0c1Escalquens
+aa9eaw1Le Pharo
+anfdrd1Châtillon-sur-Seiche
+ap4e2d1Longpont-sur-Orge
+apve2k1Plaine 3
+ap1e2x1Saint-Pierre-du-Perray
+aavdza1Saint-Lys
+ao6dtf1Ernée
+apie1x1Buc
+acge7c1Saint-Christol-les-Alès
+ab9e6k1Grabels
+au9e2v1Calonne-Ricouart
+amxdrb1Bain-de-Bretagne
+ajpdx11Jaunay-Clan
+ai2e4w1Gannat
+adre551Marvejols
+agae8c1Saint-Jean-Bonnefonds
+acrdxv1Bon-Encontre
+apqe361Gournay-sur-Marne
+ajde9n1Tournus
+aope5q1Nogent-sur-Seine
+afzeba1Rives
+aaeeax1La Delorme
+abiea41Sénas
+at2dzu1Le Tréport
+ahzdsz1Châtelaillon-Plage
+aicdsr1Nieul-sur-Mer
+ak0e9d1Châtenoy-le-Royal
+aaxe6x1Palavas-les-Flots
+akjdqy1Machecoul
+ab4ef91Pégomas
+ap3e2a1Linas
+aluef21Seloncourt
+ajwe9g1Saint-Rémy
+abbdzu1Beauzelle
+aqce2y1Marly-la-Ville
+akwdt91Saint-Macaire-en-Mauges
+asme631Guise
+ahgedl1Thônes
+aude3t1La Bassée
+al3drc1La Montagne
+anqdqk1Montfort-sur-Meu
+anue3m1Souppes-sur-Loing
+aqwe791Bétheny
+a9ie4h1Port-La Nouvelle
+ance6c1Saint-Florentin
+ai9ede1Vétraz-Monthoux
+an5dwj1Arnage
+alxe2s1Aubigny-sur-Nère
+abae7m1Marsillargues
+aupe3l1Estaires
+avge181Coulogne
+aa1e2s1Trèbes
+aljdtw1Chalonnes-sur-Loire
+ahedzo1Le Palais-sur-Vienne
+arldyw1Malaunay
+aa7eeg1Saint-Tropez
+arfeck1Audun-le-Tiche
+an8dru1Janzé
+agbe861Saint-Priest-en-Jarez
+af7e9i1Tain-l'Hermitage
+apxe351Vaujours
+ajydto1Pouzauges
+aaqee01Les Arcs
+aqwdvq1Dives-sur-Mer
+apde2r1Ablon-sur-Seine
+aone3i1Bois-le-Roi
+a9uedp1Le Lavandou
+auce4u1Templeuve-en-Pévèle
+abadse1Saint-Vincent-de-Tyrosse
+aewdu51Le Pian-Médoc
+ai5edf1Reignier-Ésery
+agxe9z1Saint-Bonnet-de-Mure
+ai3dtx1Surgères
+ap1djh1Plouguerneau
+ai1ee21Marignier
+ahheeo1Saint-Gervais-les-Bains
+ah1e4i1Ceyrat
+au2e4m1Roost-Warendin
+aiheai0Viriat
+abae710Vendargues
+aaye2a0Labruguière
+ap4egp0Wasselonne
+ahqe980Jassans-Riottier
+atme730Ferrière-la-Grande
+apze860Saint-Memmie
+amje070Mer
+aqhe840Mourmelon-le-Grand
+a8je3v0Toulouges
+acge9t0Sarrians
+admdyp0Fumel
+amkegc0Brunstatt
+alqe1p0Salbris
+agvdtf0Saujon
+aebe9e0Loriol-sur-Drôme
+ag8e820Saint-Genest-Lerpt
+afkdtx0Pauillac
+atqe3q0Saint-Nicolas
+abce720Castries
+am7dyj0Château-Renault
+amqdnn0Pluvigner
+arcebl0Longuyon
+alddy20Veigné
+ap6ehr0La Wantzenau
+ae7dt40Lanton
+aqued50Mondelange
+au4e4b0Dourges
+aljedo0Baume-les-Dames
+aaqe9x0Saint-Mitre-les-Remparts
+ap7ehf0Vendenheim
+arje2r0Saint-Just-en-Chaussée
+ar5dw80Trouville-sur-Mer
+ap8dqv0Cancale
+ah8ea10Jonage
+apce6c0Sézanne
+anqdrr0Acigné
+amregh0Sausheim
+aeqe2u0Arpajon-sur-Cère
+aj3drk0Saint-Hilaire de Talmont
+amae820Montbard
+afoe7r0Sainte-Sigolène
+anwecj0Vittel
+aaaebn0Gémenos
+ache9k0Courthézon
+aboe8b0Bouillargues
+atpe3t0Saint-Laurent-Blangy
+aqpecy0Marange-Silvange
+abce020Launaguet
+aoxe1e0Saint-Arnoult-en-Yvelines
+as7e4j0Ham
+auce0f0Le Touquet-Paris-Plage
+apbe1n0Chevreuse
+akbe970Chagny
+avme1o0Oye-Plage
+au4e3x0Loison-sous-Lens
+ab0e6c0Cournonterral
+ahke4i0Châtel-Guyon
+ah7e9b0Champagne-au-Mont-d'Or
+alsdve0Beaufort-en-Vallée
+asfe530Gauchy
+anydra0Melesse
+akydrb0Bouaye
+aude3a0Annezin
+arydrb0Querqueville
+a9xee50Cavalaire-sur-Mer
+au0e4i0Flers-en-Escrebieux
+aq9egn0Bitche
+aakdry0Ustaritz
+ah8dz60Aixe-sur-Vienne
+af1dwg0Montpon-Ménestérol
+aq8e2e0Bouffémont
+aose2i0Itteville
+ajwdxc0Naintré
+a8qe440Pia
+aa3e4i0Coursan
+aqfe250Parmain
+anke560Villeneuve-sur-Yonne
+au2e4b0Noyelles-Godault
+ajve8f0Montchanin
+auge420Sainghin-en-Weppes
+acie8y0Laudun-l'Ardoise
+apve3t0Esbly
+atye2h0Saint-Pol-sur-Ternoise
+aageat0Saint-Henri
+afkebw0Saint-Martin-le-Vinoux
+apbede0Seichamps
+ar0e2g0Mouy
+atoe3l0Dainville
+apfe2j0Rungis
+arge400Thourotte
+abve060Villemur-sur-Tarn
+abfeg60Cessole
+ap4ehf0Mundolsheim
+ahbed40Saint-Jorioz
+au2e4u0Flines-lez-Raches
+amhdx60Château-du-Loir
+alxef80Beaucourt
+amaeg40Altkirch
+aq9eec0Faulquemont
+a8fem60Biguglia
+aoldod0Plédran
+atxe5f0Wallers
+anbdws0Changé
+apxehb0Reichshoffen
+aq1e0o0Magnanville
+a87em70Borgo
+aa9eay0Palais de Justice
+anfdlq0Scaër
+aivee60Publier
+au5e4f0Ostricourt
+ae4dt70Audenge
+aaneb30Simiane-Collongue
+aecdu70Canéjan
+arfdya0Le Trait
+aa6eb30La Panouse
+apxe420Nanteuil-lès-Meaux
+abgeg50Saint-Barthélemy^Nice
+agoe7z0Saint-Galmier
+ajie6h0Bourbon-Lancy
+aine550Saint-Pourçain-sur-Sioule
+aghe9n0Pont-Évêque
+a89ekc0Calvi
+a8je3a0Ille-sur-Têt
+abgear0La Roque-d'Anthéron
+al2e4e0La Charité-sur-Loire
+al8eai0Genlis
+agmecj0Saint-Alban-Leysse
+aqke0z0Magny-en-Vexin
+aoxdo60Pordic
+aerdu00Saint-Aubin-de-Médoc
+atve4o0Dechy
+albdp90Le Pouliguen
+ah9dzp0Feytiat
+aaudzt0Roques
+alwdnc0Quiberon
+ar2ect0Nilvange
+auce410Bauvin
+as5e000Neufchâtel-en-Bray
+alteex0Mandeure
+agpdt80Saint-Georges-de-Didonne
+afvdte0Lesparre-Médoc
+ambdon0Theix
+aqze690Fismes
+aovdr50Dol-de-Bretagne
+anze930Bar-sur-Aube
+aloduh0Mûrs-Erigné
+ai0ee60Thyez
+an0e170Saint-Pryvé-Saint-Mesmin
+aq7e1i0Menucourt
+abddzx0Saint-Alban
+anwdkn0Châteaulin
+aaeeay0Les Arnavaux
+aajdw50Vic-en-Bigorre
+aa3dux0Gan
+apve1o0Chambourcy
+aohdr50Combourg
+annds40Châteaubourg
+ankegj0Horbourg-Wihr
+amye710Tonnerre
+am1eez0Grand-Charmont
+atxe560Fenain
+avbe170Guînes
+aeadzu0Gourdon
+aphed10Pompey
+abje8j0Bellegarde
+ajfe080Argenton-sur-Creuse
+auwe2d0Blendecques
+auoe3k0La Gorgue
+al8ds90Le Loroux-Bottereau
+aptebf0Saint-Mihiel
+abne7z0Milhaud
+ag5e1p0Égletons
+aaaeay0Thiers^Marseille
+aige050La Souterraine
+ap0e2y0Saintry-sur-Seine
+aceea90Mazan
+akye9r0Nuits-Saint-Georges
+abheae0Mallemort
+aqbe3s0Saint-Pathus
+aibdt20Dompierre-sur-Mer
+acde9a0Roquemaure
+al4ds10Haute-Goulaine
+aqee010Saint-Marcel^Rouen
+afddu60Blaye
+aadect0Garéoult
+ad3e320Luc-la-Primaube
+ap1e0n0Épernon
+ahpe810Amplepuis
+aoye260Égly
+ab9dzp0Cornebarrieu
+ap9eat0Ligny-en-Barrois
+aafeay0Saint-Joseph
+anmdtt0Changé^Rennes
+ah3eaf0Tignieu
+aoudj20Ploudalmézeau
+ap9e2b0Saulx-les-Chartreux
+aqde9m0Sainte-Menehould
+adzdt60Le Teich
+abae6t0Clapiers
+aardtg0Salies-de-Béarn
+agme9d0Chasse-sur-Rhône
+ag1e7o0Aurec-sur-Loire
+amxe5y0Monéteau
+aktdrj0La Chevrolière
+avce2v0Wormhout
+abce6n0Saint-Clément-de-Rivière
+alhea40Saint-Apollinaire
+aauee10Trans-en-Provence
+aapdzw0Labarthe-sur-Lèze
+an0dnm0Baud
+ambdo60Arradon
+aq6dzu0Pacy-sur-Eure
+aqteci0Briey
+aube3v0Douvrin
+aodeh30Benfeld
+ahce9w0Beynost
+akddue0Nueil-les-Aubiers
+aeqec30La Mure
+agbdvl0Barbezieux-Saint-Hilaire
+aqxduy0Douvres-la-Délivrande
+albe9v0Marsannay-la-Côte
+asje2k0Longueau
+ahbe5e0Lezoux
+ap6edb0Laneuveville-devant-Nancy
+an3dmr0Plouay
+angefu0Munster
+ao8e7d0Pont-Sainte-Marie
+aa5eay0Bonneveine
+ap5ehj0Reichstett
+aajebi0Peypin
+adfdvf0Bazas
+amxdtd0Craon
+aheeee0Megève
+aa9eb10La Timone
+alwe810Semur-en-Auxois
+aakebj0La Bouilladisse
+au8e350Haillicourt
+ajwe0s0Le Poinçonnet
+artdrm0La Glacerie
+aabeb60Les Trois-Lucs
+aqcecv0Ars-sur-Moselle
+akwdrm0Pont-Saint-Martin
+agmduh0Pons
+abae6v0Jacou
+aure130Desvres
+aege9a0La Voulte-sur-Rhône
+abdeg50Rue de France
+ahme940Anse
+apze1r0Chêne Feuillu
+ancef20La Bresse
+alhdr60Vigneux-de-Bretagne
+avre2u0Leffrinckoucke
+anjdu20Bonchamp-lès-Laval
+aoee3r0Veneux-les-Sablons
+aoze2t0Villabé
+apwe1i0Orgeval
+aeddsv0Arès
+aq0e470Trilport
+ahae8y0Lentilly
+ause0j0Saint-Étienne-au-Mont
+akzedn0Valdahon
+ah0e4v0Le Cendre
+amkdno0Brech
+apye1j0Villennes-sur-Seine
+akhdsd0Montaigu
+auje480Santes
+an5dlq0Bannalec
+amfef00Valdoie
+agkeci0Barberaz
+akue2w0Saint-Germain-du-Puy
+atwe4i0Lambres-lez-Douai
+ad3dw90Casteljaloux
+agqe8z0Mornant
+acwdxt0Foulayronnes
+aa9dv10Bizanos
+au8e0i0Cucq
+apbe3z0Fontenay-Trésigny
+agie7n0Sury-le-Comtal
+almdxj0Luynes
+agee8o0La Grand-Croix
+abaeb30Le Puy-Sainte-Réparade
+acjdyh0Valence^Toulouse
+an2dk40Plonéour-Lanvern
+aoydlb0Saint-Martin-des-Champs
+ah4e950Saint-Genis-les-Ollières
+ahadsx0Marennes
+ab9e5v0Gignac
+aaodrl0Bidart
+apue400Quincy-Voisins
+asjdy10Saint-Valery-en-Caux
+atxe5o0Petite-Forêt
+aqgdsx0Agneaux
+apsect0Blénod-lès-Pont-à-Mousson
+acce9m0Bédarrides
+apje1a0Jouars-Pontchartrain
+aa8eav0Marseille Endoume
+a80e4p0Banyuls de la Marenda
+anqdlz0Gourin
+ahodzw0Ambazac
+adxdte0Mios
+§Syria||
+9qkgr8jAleppo
+9j3gotiDamascus
+9mggq1gHoms
+9opgnfgLatakia
+9pvgwdfAr Raqqah
+9nlgq4eḨamāh
+9mxgnpeŢarţūs
+9reh17eAl Ḩasakah
+9o6gzidDeir ez-Zor
+9sxh2jbAl Qāmishlī
+9r1gs8aAl Bāb
+9ptgpraIdlib
+9j9gp4aDūmā
+9izgouaal-Yarmūk
+9j1gozaJaramānā
+9rhgtf9Manbij
+9gmgoa9Dar’ā
+9n9gqx9As Salamīyah
+9pkgv39Al-Tabqa
+9iygon8Dārayyā
+9rngqx8I’zāz
+9o8gnt8Jablah
+9q8grt8As Safīrah
+9gvgpl8As-Suwayda
+9lph1o8Ālbū Kamāl
+9jdgov8At Tall
+9nah0d8Al Mayādīn
+9n1gq18Ar Rastan
+9r7gsd7Kabbasin
+9m0guc7Tadmur
+9izgox7Babīlā
+9shguj7’Ayn al ’Arab
+§Bolivia||
+5o68mpjLa Paz
+5kl90ijSanta Cruz de la Sierra
+5lq8s8gCochabamba
+5h58uqcSucre
+5k38pncOruro
+5lo8skbSacaba
+5lp8rwbQuillacollo
+5a68w7bTarija
+5fm8tdbPotosí
+63f8sj9Riberalta
+5lu90b9Montero
+5nr8ma9Viacha
+5st8vq9Trinidad
+58u8z49Yacuiba
+5lu8s28Tiquipaya
+5lp8rs8Vinto
+5lp8s07Colcapirhua
+§Republic of the Congo||
+6m5f2gjBrazzaville
+6kqesyhPointe-Noire
+6mcev7aDolisie
+6meewxaNkayi
+6mcewx8Kayes
+§Uzbekistan||
+a4mj8ajTashkent
+a3ajgzgAndijon
+a3wjf3gNamangan
+a05j20fSamarkand|Samarqand
+a4xj8geYunusobod
+a7yihldNukus
+a26jfedFergana
+a0hiuzdBukhara
+9xyiyrdQarshi
+a4oj86dChilanzar
+a2ljd2dQo’qon
+a2fjf8cMarg’ilon
+a3yjaucAngren
+9tej2wbTirmiz
+a1hj4fbJizzax
+a57j9abChirchiq
+a5fikfbUrganch
+a1cixmbNavoiy
+9yij1nbShahrisabz
+a3gj9caOlmaliq
+a4zijoaXiva
+a4gj8aaSergeli
+a3wjdwaChust
+a1yjfy9Quvasoy
+a2cjc59Beshariq
+a1qj8f9Bekobod
+a0vj039Kattaqo’rg’on Shahri
+a2ij729Guliston
+a9kifg9Qŭnghirot
+9wbj4m9Denov
+a33jg68Shahrixon
+9ygiy68Koson
+a7tih58Xo’jayli Shahri
+a5tikr8Beruniy
+9zij2u8Urgut Shahri
+a0divb8Kogon Shahri
+a2wjgo8Asaka
+a47j7t8Yangiyŭl
+a4pj9k8Parkent
+a9nifm8Oltinko’l
+a43jfi8Chortoq
+a3zj8o7Tŭytepa
+a4ljer7Kosonsoy
+a68ijr7Gurlan
+§Kazakhstan||
+aa5jtnjAlmaty
+aw6jehiAstana|Nur-Sultan
+a7jj9chShymkent
+atoiaxfAktobe
+ascjj2fKaragandy
+a96je9eTaraz
+aelixzeKyzylorda
+awdhuvdOral
+az8jttdPavlodar
+astk9hdUst-Kamenogorsk
+au2k2xdSemey
+akuhw4dAtyrau
+aa9j5mcTurkistan
+b1tisqcKostanay
+b6fj83cPetropavl
+at1jinbTemirtau
+b20j8rbKokshetau
+abahu5bAktau
+b15irbaRudnyy
+axojp8aEkibastuz
+af2jxpaTaldykorgan
+amrj43aZhezqazghan
+aaehyuaZhanaozen
+ak5joa9Balqash
+ag5k209Sarqant
+agqirw8Baikonur
+an2j3m8Satpayev
+aawj6a8Kentau
+atvkc07Ridder
+akfi227Qulsary
+§Sudan||
+857gedjKhartoum
+85gge8jOmdurman
+85hgedhKhartoum North
+7vhft4fNyala
+8gigrefPort Sudan
+84xgp4eKassala
+7ymg7yeEl Obeid
+80zgmaeAl Qadarif
+7ykgeqdKosti
+820gh4dWad Medani
+7tufwldEl Daein
+7zvfufcEl Fasher
+7yjgi9cSinga
+7urgjgbAd-Damazin
+7zdfmdbAl-Junaynah
+7ymgeyaRabak
+7zffmeaEl Geneina Fort
+7zpgh9aSennar
+81lgfnaAl Manāqil
+7tcftuaGereida
+8b6gifaAtbara
+7xag2zaAn Nuhūd
+8awgidaAd-Damir
+7slg6k9Kadugli
+80wgdr9Ad Douiem
+7s6ftw8Burām
+88dggv8Shendi
+84lgmw8New Halfa
+7vhg6d8Dilling
+7uzgjj8Er Roseires
+7xvgaq8Umm Ruwaba
+8fag8o8Dongola
+7zgfmh8'Ārdamatā
+7wrfrh8Kas
+819fuz7Mellit
+§Yemen||
+84nhatjSanaa
+7xihd4hAden
+7zqhaahTaiz
+80thaqgIbb
+834h7bgAl Ḩudaydah
+82ehogfMukalla
+82ehbdbDhamār
+85iha29’Amrān
+845hb48Sayyān
+81gh8c7Zabīd
+892h9k7Sa'dah
+§Guinea||
+7oicu0jConakry
+7oictzjCamayenne
+7jkd7icNzérékoré
+7qvd65cKankan
+7p1cuqcManéah
+7p7cugbDubréka
+7pycw9bKindia
+7tqd6jbSiguiri
+7ojcu1bDixinn
+7nid3yaKissidougou
+7rlcreaKamsar
+7tgcxwaLabé
+7ltd3v9Gueckedou
+7qucyf9Mamou
+7ozcuu9Coyah
+7pwd268Faranah
+7lqd5p8Macenta
+7qtcua8Fria
+7sdcsb8Boké
+7s0cs08Kolaboui
+7suctr8Sangarédi
+§Lebanon||
+9k5gmmjBeirut
+9k6gmkiRa’s Bayrūt
+9lngnkcTripoli
+9j8gm9bSidon
+9ifglraTyre
+9jxgmwaAley
+9iqgmkaNabatîyé et Tahta
+9itgmk9Habboûch
+9kegmy9Jounieh
+9k1gnq9Zahlé
+9kygp67Aarsâl
+9j4gm97Ghazieh
+§Romania||
+adffwjjBucharest|București
+adefwpeSector 3
+al1g0oeIaşi
+adgfwaeSector 6
+acqg3jdConstanţa
+adhfwldSector 2
+adafwkdSector 4
+ajxfpkdCluj-Napoca|Cluj
+adbfwfdSector 5
+agtfv5cBraşov
+ah3fizcTimişoara
+ad4fq4cCraiova
+adlfwdcSector 1
+ag8g1xcGalaţi
+ajafs8cTârgu Mureş
+akpfkwbOradea
+aevfwabPloieşti
+aiafj8bArad
+afrg1pbBrăila
+aelft3bPiteşti
+ajdfyraBacău
+ah8fr3aSibiu
+amsfniaSatu Mare
+amefphaBaia Mare
+afffyjaBuzău
+akcfx5aPiatra Neamţ
+afafrp9Râmnicu Vâlcea
+amnfy39Botoşani
+ambfwx9Suceava
+afufkt9Reşiţa
+adzfmx9Drobeta-Turnu Severin
+akxfs29Bistriţa
+af5foo9Târgu Jiu
+ah3fnm8Hunedoara
+akcfyt8Roman
+aifg0v8Bârlad
+ahgfnm8Deva
+aetfuq8Târgovişte
+agyfzi8Focșani
+afig418Tulcea
+ahzfpi8Alba Iulia
+adffrp8Slatina
+ajjg118Vaslui
+abxfw48Giurgiu
+ai9frn7Mediaş
+al4fo17Zalău
+ahffvm7Sfântu Gheorghe
+al9fy87Paşcani
+ag6fox7Petroşani
+ajdfq27Turda
+acxg2k7Medgidia
+agxfku7Lugoj
+afdfvh7Câmpina
+adsg007Slobozia
+ahdg077Tecuci
+an5fqd7Sighetu Marmaţiei
+ac6fud7Alexandria
+abqg3e7Mangalia
+ag2fz56Râmnicu Sărat
+akzfqb6Dej
+aimfua6Odorheiu Secuiesc
+ajyfso6Reghin-Sat
+aiefsv6Sighișoara
+airfvo6Miercurea-Ciuc
+ackfrn6Caracal
+ad4g3g6Năvodari
+adag1b6Feteşti
+afdfsj6Curtea de Argeş
+an7fxc6Dorohoi
+ahdftd6Făgăraș
+ag0fok6Lupeni
+adlfwp6Voluntari
+agqfvf6Săcele
+altfx26Fălticeni
+ajng1y6Huşi
+aewfta6Mioveni
+abjft36Turnu Măgurele
+aipfri6Târnăveni
+ainfpw6Aiud
+ag6flq5Caransebeş
+ackfte5Roșiorii de Vede
+ahofph5Sebeş
+amefsi5Borşa
+ajbfqc5Câmpia Turzii
+ag9fp25Petrila
+agkfuc5Zărnești
+ahcfox5Cugir
+aj4fxl5Moineşti
+amxfw05Rădăuți
+adeg1b5Fetești-Gară
+aknfqg5Gherla
+aiyfxg5Comăneşti
+acgfxz5Olteniţa
+aegfnt5Motru
+amgfmf5Carei
+ahbfog5Orăştie
+adsfw35Buftea
+ae1frf4Drăgăşani
+ad7fqy4Balş
+aeyfv84Moreni
+agyfup4Codlea
+al4fx94Târgu Neamţ
+aiafqg4Blaj
+ahsfwl4Târgu Secuiesc
+abmfs24Corabia
+af3fvt4Băicoi
+ajsfv44Gheorgheni
+ag2fon4Vulcan
+am1fv14Câmpulung Moldovenesc
+acafov4Băileşti
+adrfpc4Filiaşi
+ac7fnp4Calafat
+ad6g1v4Cernavodă
+ajsfy64Buhuşi
+afifvb4Breaza
+ak0fk54Salonta
+aj4fqy4Luduş
+ae8fxz4Urziceni
+amefpt4Baia Sprie
+ag1fkb4Bocşa
+adhfws4Pantelimon
+aljfuh4Vatra Dornei
+ai5fna4Brad
+am3fvy4Gura Humorului
+al7fnc4Şimleu Silvaniei
+af2fxh4Mizil
+amjfrv4Vişeu de Sus
+aiufq94Ocna Mureş
+adafwp4Popeşti-Leordeni
+agmfup4Râşnov
+abafug4Zimnicea
+ai2fzi4Adjud
+ah0fr33Cisnădie
+ae8fuc3Găeşti
+agzfv83Sânpetru
+af8fun3Pucioasa
+aitfxk3Dărmăneşti
+an5fvc3Vicovu de Sus
+ah0frq3Avrig
+aljfm13Marghita
+ahdfny3Simeria
+al4fz03Târgu Frumos
+abofqw3Dăbuleni
+amzfp33Negreşti-Oaş
+aeafk73Moldova Nouă
+acyg3c3Ovidiu
+afpfv73Comarnic
+aikfxx3Târgu Ocna
+ai0fhb3Sânnicolau Mare
+aenftb3Ştefăneşti
+ai9fij3Pecica
+adnfw63Chitila
+ah1fnu3Călan
+ae0g0u3Ţăndărei
+airfjq3Sântana
+ac0fo33Poiana Mare
+akcfuf3Topliţa
+adtfs73Scorniceşti
+ae8fm83Orşova
+af3fk93Oraviţa
+aesfoe3Rovinari
+acpfs53Drăgăneşti-Olt
+afifwb3Vălenii de Munte
+ad5fwg3Jilava
+akzg0y3Holboca
+afzfuz3Sinaia
+anufxu3Darabani
+akwg0w3Tomeşti
+ad0fuw3Videle
+am3fyn3Storeşti
+aeyfwv3Urlaţi
+adhfvk3Bolintin Vale
+ahdg0h3Matca
+adyfog3Strehaia
+aghfm53Oţelu Roşu
+ajeftn3Sovata
+af3fwb3Boldeşti-Scăeni
+ag6fx23Nehoiu
+alefz83Belceşti
+alrfyq3Hârlău
+agrg183Pechea
+afdg093Ianca
+alafom3Jibou
+ai1fka3Lipova
+aeifto3Topoloveni
+alrfxw3Dolhasca
+ahdfwq2Covasna
+agqg0g2Lieşti
+al2fr62Beclean
+acqg2y2Murfatlar
+afkfva2Breaza de Sus
+agqfnr2Haţeg
+ah7fhk2Jimbolia
+aiofxo2Dofteana
+ajnfm32Beiuş
+ae3ft42Costeşti
+ahpfse2Agnita
+alvfyo2Deleni
+ai9fjg2Vladimirescu
+afhfp02Bumbeşti-Jiu
+aeiftl2Călineşti
+amnfoo2Seini
+alcfrs2Năsăud
+aexfwn2Valea Călugărească
+adrfwf2Otopeni
+afog262Măcin
+aexfwg2Bucov
+akqfm82Aleşd
+allfsk2Cormaia
+ah1fsm2Victoria
+am0flj2Valea lui Mihai
+aklfyn2Săbăoani
+af0fvj2Filipeştii de Pădure
+aj3fys2Nicolae Bălcescu
+akpg0l2Ciurea
+aeqg3s2Babadag
+ae1fux2Titu
+ae5g1n2Hârşova
+aizfko2Ineu
+ak3g072Negreşti
+aicfza2Sascut
+ad9g322Mihail Kogălniceanu
+afyfob2Uricani
+ag4fux2Buşteni
+ai5fzn2Homocea
+amufrv2Poienile de sub Munte
+am5fws2Liteni
+ahlg072Munteni
+al6fzr2Podu Iloaiei
+ackg3d2Cumpăna
+acsg032Modelu
+agwg0g2Iveşti
+airfj62Curtici
+acvfxj2Budeşti
+aicfxy2Oituz
+aikftj2Cristuru Secuiesc
+ad5g132Borcea
+adefx02Cernica
+aijg102Zorleni
+acag3l2Eforie Sud
+amufvq2Marginea
+afsfy42Berca
+alwfmq2Tăşnad
+adxfn32Şimian
+ai0fv42Baraolt
+ak7fo12Huedin
+ad7fwb2Măgurele
+aexfrb2Băbeni
+aj1frd2Iernut
+an7fwf2Siret
+aeofwd2Bărcăneşti
+af3fum2Brăneşti
+altfxe2Preuteşti
+afhfyq2Vadu Paşii
+agwfwb2Întorsura Buzăului
+acgg2e2Cobadin
+ajxfxk2Borleşti
+amefs62Moisei
+aeifwg2Puchenii Mari
+ahpfhp2Lovrin
+ahgfzn2Mărășești
+ahifz82Panciu
+acpfx92Hotarele
+aevfvr2Ariceştii-Rahtivani
+aeqfsy2Bascov
+acpg332Valu lui Traian
+af8fkq2Anina
+ak3fxo2Roznov
+ak2fpz2Apahida
+amdfx92Salcea
+aevfpc2Târgu Cărbuneşti
+adhfx52Brăneşti^Sector 3
+adffzw2Dragalina
+adlfvt2Joiţa
+afmfy92Verneşti
+al9fwf2Pipirig
+agtfzp2Milcovul
+ah8fjq2Recaş
+afnfrl2Călimăneşti
+aenfw02Târgşoru Vechi
+ae4fox2Turceni
+aenfwa2Brazii de Sus
+amqfw82Milişăuţi
+ai3foj2Zlatna
+al7fma2Popeşti
+addfuy2Roata de Jos
+akcfwf2Bicaz
+acyfwp2Vidra
+aetfux2Răzvad
+adrfv22Potlogi
+akifyt2Tămăşeni
+abyfqj2Sadova
+ad9fw62Bragadiru
+adrfuu2Corbii Mari
+allfsj2Sângeorz-Băi
+aeifv72Băleni Sârbi
+al9fxe2Răuceşti
+acnfuc2Orbeasca de Sus
+aesfud2Dragomireşti
+aj9fjs2Chişineu-Criş
+aiffs92Dumbrăveni
+akzg0g2Miroslava
+an7fyn2Săveni
+amdfxe2Dumbrăveni^Piatra Neamţ
+ah0fvl2Prejmer
+adifw52Chiajna
+afwfx72Burueneşti
+ai9fhn2Nădlac
+ah6g0y2Cudalbi
+ak0fpc2Baciu
+ajgfyq2Mărgineni-Munteni
+ah5fz52Odobeşti
+ackfxt2Chirnogi
+aijfk31Şiria
+ag7fjj1Gătaia
+am3fxw1Vorona Teodoru
+aljfyy1Cotnari
+ajjfxr1Balcani
+acifpz1Segarcea
+aj3fxp1Poduri
+aitfo11Câmpeni
+aesfvm1Dărmăneşti^Ploieşti
+acgfog1Moţăţei
+ahig0q1Corod
+ak3fxf1Piatra Şoimului
+ad1fxh1Vasilaţi
+aipfyy1Răcăciuni
+ad1fwe11 Decembrie
+acdfto1Peretu
+acxg2p1Castelu
+aelfus1Văcăreşti
+aeyfvm1Filipeştii de Târg
+amlfx21Adâncata
+aesfz01Pogoanele
+ajdfsb1Sângeorgiu de Mureş
+agwg041Suraia
+af5fnt1Tismana
+ajtfow1Gilău
+af5fw31Plopeni
+acpfwn1Comana
+akfg1l1Răducăneni
+ahxfzz1Brăhăşeştii de Sus
+aicg1u1Murgeni
+akcfzx1Ţibăneşti
+af0fwa1Blejoi
+agtfk01Buziaş
+alofyr1Scobinţi
+aeefvv1Corneşti
+adlfvm1Ulmi
+ajefrq1Band
+am0fp71Şomcuta Mare
+afdfum1Fieni
+adyfzw1Amara
+amdfwv1Scheia
+af5fvm1Floreşti
+ad5fvz1Mihăileşti
+aglg1v1Tuluceşti
+aevg451Sarichioi
+akifz21Sagna
+aj0fxc1Asău
+ahkfyq1Vidra^Bacău
+ajvfp91Floreşti^Cluj-Napoca
+akffxo1Girov
+ajvfr51Sărmaşu
+an5fp01Bixad
+aknfyy1Doljeşti
+af2foi1Băleşti
+almfx91Vadu Moldovei
+aesg0o1Însurăţei
+alvfwn1Cornu Luncii
+ajlfvp1Bălan
+al4fx41Vânători-Neamţ
+alofsr1Măieru
+aebfxu1Armăşeşti
+amifw51Cajvana
+ae4fw91Periş
+adafwx1Glina
+agrfvj1Tărlungeni
+ae8fvt1Cojasca
+agffip1Ciacova
+airfyb1Helegiu
+aenfvt1Măneşti
+an9fny1Halmeu
+ae9fwv1Gruiu
+am5fxe1Udeşti
+ad0g3d1Lumina
+ajofy11Blăgeşti
+alvfwg1Mălini
+afdfy41Merei
+aipfka1Pâncota
+ahdflm1Făget
+akffyn1Cordun
+amqfob1Medieşu Aurit
+ah0g0b1Umbrăreşti
+aicfps1Teiuş
+ac6fqt1Dăneţi
+ak8fxf1Dumbrava Roşie
+akifzx1Ţibana
+afkfyg1Mărăcineni
+am8fxf1Vereşti
+amafyj1Copălău
+afifw31Vărbilău
+acdg3g1Techirghiol
+aljfle1Săcueni
+ah7fi21Cărpiniş
+afsg2j1Luncaviţa
+alvfoq1Ulmeni
+adrg3d1Cogealac
+aeifxe1Cioranii de Jos
+ae9fzs1Griviţa
+aeyfyl1Smeeni
+akrflo1Tileagd
+amufvy1Volovăţ
+ad0g291Mircea Vodă
+algfyj1Todireşti
+afpfw11Slănic
+alcfsc1Feldru
+ae4fxt1Coşereni
+an0fye1Ungureni-Jianu
+airfux1Vlăhiţa
+ae9fuf1Dragodana
+akzg0v1Dancu
+af3fu71Izvoarele
+amzfo91Livada
+adzfvh1Răcari
+aiyfyq1Cleja
+aiyfvj1Siculeni
+adhfys1Dor Mărunt
+aksfyj1Mirceşti
+aenfv91Bucşani
+adyfwk1Baloteşti
+ahvfza1Păuneşti
+afffvo1Doftana
+afdfua1Bărbuleţu
+alqfwu1Baia
+aleg0g1Popricani
+afffqq1Horezu
+adffnj1Vânju-Mare
+ajbftt1Praid
+amvfoo1Oraşu Nou
+amlfw11Arbore
+ajfg1y1Văleni
+aeifsp1Poiana Lacului
+adofwz1Afumaţi
+ajlg0m1Laza
+anafoi1Turţ
+ajefxw1Pârjol
+actfzv1Călăraşi
+adwfw11Crevedia
+adjfxo1Fundulea
+afyfrd1Brezoi
+al2g061Leţcani
+akwfx21Bălţăteşti
+abnfqs1Călăraşi^Craiova
+aj4fwu1Agăş
+adufud1Vişina
+adhfwq1Dobroeşti
+afwfwq1Starchiojd
+al7fve1Broşteni
+amifz71Albeşti
+aeefov1Plopşoru
+afifvl1Brebu Mânăstirei
+ahxfhz1Periam
+al2fvl1Borca
+al6g0e1Rediu
+adffyl1Lehliu-Gară
+aj9fmd1Ștei
+alefl41Diosig
+ahffzv1Cosmeşti
+amdfxu1Corni
+am1fvo1Frasin
+af7fvh1Măgureni
+acnfuy1Botoroaga
+abrfst1Lunca
+aglfzd1Gugeşti
+aj4frz1Ungheni
+akmfyi1Gherăeşti
+acpfw81Călugăreni
+acwfwx1Vărăşti
+am5fwf1Ciprian Porumbescu
+acbftt1Plosca
+aljfnf1Şărmăşag
+adafw01Domneşti-Sârbi
+anrfxm1Hudeşti
+afdfvm1Telega
+ambfnk1Ardud
+aj4fyy1Tamaşi
+ad9frf1Piatra Olt
+ahafv41Feldioara
+ajefvm1Sândominic
+af2g0y1Viziru
+acxfq21Podari
+ai7fpc1Ighiu
+ahxg0e1Ghidigeni
+ac8g3j1Tuzla
+aelfun1Lucieni
+ahufiw1Vinga
+aduft81Buzoeşti
+ajxft11Gurghiu
+acpfui1Băbăiţa
+amvfx01Zvoriştea
+am6fx41Bosanci
+amufqv1Bârsana
+ac6fqb1Valea Stanciului
+af3frd1Mihăeşti
+ag3fiy1Deta
+alvfvl1Stulpicani
+al1fnm1Crasna
+ahhfi81Biled
+ajyfup1Remetea
+al9fyl1Ruginoasa
+alqfsy1Rodna
+an4fvo1Gălăneşti
+af7fsm1Băiculeşti
+akcfkd1Cefa
+ae4g111Mihail Kogălniceanu^Brăila
+aimg261Fălciu
+ah4fin1Săcălaz
+aitflg1Sebiş
+akrg061Voineşti
+ajbfs51Sâncraiu de Mureş
+af7fu51Voineşti^Piteşti
+ahlfzv1Nicoreşti
+aiofkk1Târnova
+ag4ftx1Rucăr
+adifvq1Bolintin Deal
+allfy61Lespezi
+ae6fwq1Snagov
+alrfqr1Suciu de Sus
+acufyq1Mânăstirea
+aijfo21Abrud
+ainfvs1Sâncrăieni
+aj3fty1Corund
+ak2fxr1Zăneşti
+amlfra1Rozavlea
+aipfy91Gura Văii
+am1fyq1Frumuşica
+aiufj61Macea
+ahufi71Variaş
+ah5fuz1Hălchiu
+aljfzm1Focuri
+abgfss1Islaz
+adkfsh1Potcoava
+aeofm91Băile Herculane
+ae1fud1Petreşti
+aeefts1Leordeni
+ak5fxj1Săvineşti
+am5fvc1Vama
+afafvt1Scorţeni
+ajog1a1Tanacu
+ah3g0b1Barcea
+afnfyl1Poşta Câlnău
+aetfwk1Berceni
+afsfxr1Pârscov
+an2fvh1Vicovu de Jos
+akcfs41Teaca
+abzfnr1Ciupercenii Noi
+afffwb1Gura Viţioarei
+ae6fo11Corcova
+akmfrn1Lechinţa
+ahkfog1Geoagiu
+acifo11Cetate
+aexfun1Aninoasa
+aimfrb1Adămuş
+adtg1i1Făcăeni
+ajcfrz1Pănet
+ajig291Stănileşti
+ah6g0b1Drăgăneşti
+afift11Pietroşani
+ac3fr51Amărăştii de Jos
+ak2fuw1Ditrău
+agofz71Urecheşti
+agvfre0Tălmaciu
+actg090Roseţi
+afcftg0Mihăeşti^Piteşti
+ahffpi0Săsciori
+akufyg0Hălăuceşti
+amlfwn0Dărmăneşti^Piatra Neamţ
+aflfsj0Albeştii Pământeni
+alvfwb0Valea Moldovei
+ahkfy30Tulnici
+alvfzm0Şipote
+adffsu0Bârla
+ajnfsh0Gorneşti
+ajbfqg0Viişoara
+abmfvm0Vedea
+af5g1a0Tufeşti
+aihfu20Mugeni
+ahxfhu0Sânpetru Mare
+afug270Jijila
+amxfwk0Calafindeşti
+amifwb0Todireşti^Piatra Neamţ
+afcfo90Runcu
+acbfo60Maglavit
+ampfz20Truşeşti
+ai0fia0Secusigiu
+alyfps0Copalnic Mănăştur
+ahxfgw0Dudeştii Vechi
+aj9fsw0Miercurea Nirajului
+abofqe0Ostroveni
+ae8fum0Mătăsaru
+adyfv90Lunguleţu
+afmfz30Cochirleanca
+aevfwu0Albeşti-Paleologu
+adyfqj0Bălceşti
+aiufuh0Zetea
+aj3fy30Bereşti-Tazlău
+ah8fqd0Sălişte
+afmfwd0Drajna de Jos
+aj9fpz0Mihai Viteazu
+albfzn0Erbiceni
+aljfxw0Tătăruşi
+afafvl0Băneşti
+am3fw30Păltinoasa
+ajqfuu0Joseni
+acbfu50Mavrodin
+al4fyb0Stolniceni-Prăjescu
+ai4g0j0Tutova
+agefv10Predeal
+afufsh0Corbeni
+ahvfu20Rupea
+amsfzk0Ştefăneşti-Sat
+aeyfqc0Berbeşti
+ahffhs0Lenauheim
+aimg180Banca
+ai4fje0Fântânele
+aiug270Berezeni
+abqg2c0Negru Vodă
+acdfwe0Băneasa
+al1fxj0Petricani
+adwg0t0Săveni^Brăila
+ak5fly0Dobreşti
+alcfxa0Brusturi
+adhg0j0Perişoru
+ac5fw50Frăteşti
+ah1fzp0Vânători
+ak0fxy0Podoleni
+ackg010Ostrov
+an6fvs0Frătăuţii Noi
+aj6fs00Cristeşti
+aglg0t0Tudor Vladimirescu
+agrfum0Vulcan^Braşov
+anefyv0Avrămeni
+aevfx70Colceag
+aenfwl0Râfov
+afhfpa0Crasna^Sibiu
+akdfmu0Bratca
+afufyn0Zărneşti^Buzău
+aeefwg0Gorgota
+alcfrk0Nimigea de Sus
+adofv90Găiseni
+abyfod0Piscu Vechi
+adafx70Fundeni
+al4fn50Nuşfalău
+ad2fw70Novaci
+afafyy0Săgeata
+adcfw00Domnești
+af0fu70Tătărani
+ah5fwk0Zagon
+af7ft30Coşeşti
+aelfo40Mătăsari
+aj9fvj0Cârţa
+ai7g0t0Griviţa^Bacău
+achg3h0Agigea
+acqfqo0Leu
+agyfqv0Răşinari
+aeofv20Comişani
+abyfuh0Ţigăneşti
+ak5g010Todireşti^Iaşi
+akxfx90Grumăzeşti
+afig2f0Greci
+aifft10Albeşti^Târgu Mureş
+afrg330Isaccea
+af5frq0Budeşti^Piteşti
+ambfpc0Recea
+ahcfj70Giarmata
+aiafyt0Căiuţi-Sat
+anpfxe0Suharău
+aebfuw0Gura Şuţii
+agefzc0Sihlea
+adwfvt0Ciocăneşti
+acxfrk0Osica de Sus
+ai4frd0Copşa Mică
+al7fr30Căianu Mic
+am5fp30Satulung
+anpfyl0Coţuşca
+aegfw30Şirna
+an2fp70Certeze
+acag310Topraisar
+aikfzh0Corbasca
+afmg180Tudor Vladimirescu^Brăila
+acdfr10Celaru
+alrfrs0Telciu
+ageg0e0Măicăneşti
+ad9fmr0Gogoşu
+aijfy30Târgu Trotuş
+an4fuz0Straja
+adpfw80Mogoşoaia
+ahdfit0Sânandrei
+agkfix0Jebel
+ahpg130Drăguşeni
+afig1l0Chiscani
+acnfy80Ulmeni^Sector 3
+adkg1i0Borduşani
+aiwfxz0Berzunţi
+acfg0y0Băneasa^Constanţa
+afdfx70Sângeru
+acufoe0Pleniţa
+aimg0q0Perieni
+actfna0Gârla-Mare
+aiyfy90Livezi-Vale
+afdfvf0Poiana Câmpina
+aeofp00Ţicleni
+ajefwf0Ghimeş-Făget
+amxfnj0Lazuri
+altg0g0Trifeşti
+acvfzm0Grădiştea
+adxg0d0Bucu
+ahsfp70Vurpăr
+adyfv10Odobeşti^Sector 1
+agvg1z0Frumuşiţa
+af2fx40Ceptura de Sus
+ahdfza0Ţifeşti
+amlfrp0Vişeu de Jos
+altfwa0Slatina^Piatra Neamţ
+ah6g1v0Măstăcani
+amrfrh0Ruscova
+ajwfxs0Rediu^Piatra Neamţ
+adag3l0Corbu
+aggfuf0Bran
+ajefxe0Zemeş
+acsfxu0Curcani
+aeifx20Drăgăneşti^Ploieşti
+ajdfw60Lunca de Jos
+akufw50Poiana Teiului
+ampfxf0Bucecea
+ajqfkm0Batăr
+aizfyq0Faraoaní
+ajhfsg0Ernei
+am0fxz0Tudora
+amwfvq0Horodnic de Sus
+aedg470Jurilovca
+aexfoj0Drăguţeşti
+ajqg0j0Deleşti
+aknfxe0Bodeşti
+amdfrn0Săliştea de Sus
+ad2fx50Frumuşani
+ae6fxh0Dridu
+anafws0Dersca
+afwfwb0Ceraşu
+af5fwx0Moceşti
+ai4fir0Felnac
+ad0ft40Dobroteşti
+al9fxy0Moţca
+aeeft60Bradu
+abqfsi0Izbiceni
+af5ftd0Stâlpeni
+anjfy10Havârna
+aicg020Podu Turcului
+ajnfuz0Suseni
+ambfm10Sanislău
+amffqb0Cavnic
+af2fnh0Padeş
+af0fw40Păuleşti
+afffuw0Bezdead
+adufvp0Tărtăşeşti
+acsfxo0Radovanu
+al2fzf0Lungani
+ad6fw20Cornetu
+al6fzf0Bălţaţi
+agefz50Slobozia Bradului
+alyfot0Mireşu Mare
+aizg0d0Puieşti
+adpfu40Slobozia^Piteşti
+acnfrv0Fărcaşele
+afmfun0Moroeni
+an9fwn0Mihăileni
+ajvg1w0Duda
+acxfqh0Coşoveni
+akcfyi0Trifeşti^Piatra Neamţ
+amffyg0Băluşeni
+akdfwv0Viişoara^Piatra Neamţ
+aenfu30Ludeşti
+aizg010Răchitoasa
+ajefqo0Tritenii de Jos
+al6fsk0Josenii Bârgăului
+ageg110Piscu
+adbfwc0Odăi
+§Canada|QC|Quebec
+agf87ljMontréal
+ak18e7fQuébec|Quebec City
+agl87beLaval
+agc81qdGatineau
+agg87xcLongueuil
+aoi8elbSaguenay
+agi87jbRosemont–La Petite-Patrie
+agk87jbVilleray–Saint-Michel–Parc-Extension
+air8ahbTrois-Rivières
+ak08eabLévis
+agl87pbMercier–Hochelaga-Maisonneuve
+agl87daAhuntsic-Cartierville
+agi87taLe Vieux-Longueuil
+ag48caaSherbrooke
+agy871aSaint-Louis-de-Terrebonne
+ags87maRivière-des-Prairies–Pointe-aux-Trembles
+agy87faTerrebonne
+ajy8dzaSainte-Foy
+ak38e5aLa Cité-Limoilou
+agh87maLe Plateau-Mont-Royal
+age87naVille-Marie
+age87d9Saint-Laurent
+afv88i9Saint-Jean-sur-Richelieu
+agh8759Chomedey
+ak98dr9La Haute-Saint-Charles
+ago87h9Montréal-Nord
+agb87l9Le Sud-Ouest
+ah287z9Repentigny
+aka8dx9Charlesbourg
+age8829Saint-Hubert
+ak68e99Beauport
+agn87k9Saint-Léonard
+ak28e19Les Rivières
+age86w9Pierrefonds-Roxboro
+ag987x8Brossard
+aga87n8Verdun
+aoi8em8Chicoutimi
+agc87j8Notre-Dame-de-Grâce
+ag489z8Granby
+ag781p8Hull
+ahg8ao8Drummondville
+aga86r8Pierrefonds
+ag481f8Aylmer
+agl87i8Saint-Michel
+ah686g8Saint-Jérôme
+aoi8e38Jonquière
+agr89c7Saint-Hyacinthe
+agd86y7Dollard-Des Ormeaux
+agv86s7Blainville
+afp8637Salaberry-de-Valleyfield
+ag28757Châteauguay
+aol8lo7Rimouski
+agl86p7Saint-Eustache
+ahw88x7Sorel-Tracy
+ago87c7Val-des-Arbres
+agn8807Boucherville
+ajd89x6Shawinigan
+ak58du6Neufchâtel-Est–Lebourgneuf
+agm87d6Duvernay
+agk87a6Laval-des-Rapides
+ag08c06Rock Forest
+ahu8826Joliette
+agh87a6Cartierville
+ah387k6Mascouche
+agt8686Mirabel
+ahx8c36Victoriaville
+agh87h6Parc-Extension
+agd87h6Snowdon
+agb87d6Côte-Saint-Luc
+ai38fp6Saint-Georges
+ag987k6Ville-Émard
+ag986y6Pointe-Claire
+ag987m6Desmarchais-Crawford
+aov8cz6Alma
+agm88b6Sainte-Julie
+atg8rm6Sept-Îles
+ag187n5Saint-Constant
+agq86x5Boisbriand
+ag486d5Vaudreuil-Dorion
+ai18dx5Thetford-Mines
+anm7vw5Val-d'Or
+ags86x5Sainte-Thérèse
+agh8895Saint-Bruno-de-Montarville
+agg87k5Mile End
+agg87j5Outremont
+ao07si5Rouyn-Noranda
+ag687u5La Prairie
+ag988g5Chambly
+aqq8mp5Baie-Comeau
+agw8815Varennes
+agc87k4Westmount
+ag986t4Kirkland
+aga87p4Ile-des-Soeurs
+agd8214Templeton-Est
+ag48634Saint-Lazare
+agd86q4L'Île-Bizard–Sainte-Geneviève
+ag786t4Beaconsfield
+ag98754Dorval
+agg87f4Mont-Royal
+agl88n4Beloeil
+amv8iu4Rivière-du-Loup
+aox7v04Amos
+age87x4Laflèche
+ahd8734Saint-Lin-Laurentides
+agh86q4Deux-Montagnes
+afs85t4Les Coteaux
+aju8dj4Saint-Augustin-de-Desmaures
+ag487m4Sainte-Catherine
+agd87y4Greenfield Park
+agn82i4Buckingham
+ajz8dt4L'Ancienne-Lorette
+aio8af4Sainte-Catherine^Trois-Rivières
+ag287s4Candiac
+aha8814L'Assomption
+agb87k4Saint-Henri
+agl88p4Mont-Saint-Hilaire
+agh88g4Saint-Basile-le-Grand
+afr8bl4Magog
+ahx87x4Saint-Charles-Borromée
+agq87f4Saint-Vincent-de-Paul
+ag881i3Le Plateau
+apn8ww3Gaspé
+apn8og3Matane
+agl87b3Pont-Viau
+agr8703Rosemère
+apd8cf3Sainte-Monique
+agt87j3Duvernay-Est
+agc87p3Pointe-Saint-Charles
+aiz8er3Sainte-Marie
+ajb82a3Mont-Laurier
+aps8bd3Dolbeau-Mistassini
+akx8b83Laurentides
+alm9463Cap-aux-Meules
+afv86t3Beauharnois
+aki8g13Montmagny
+ajw8e43Saint Romuald
+aqo8me3Hauterive
+agh86n3Sainte-Marthe-sur-le-Lac
+afs89a3Farnham
+ag286i3Pincourt
+aiq8at3Bécancour
+ak98ch3Saint-Raymond
+alr89u3La Tuque
+agf87n2Milton-Parc
+afk89x2Cowansville
+ah486z2Sainte-Anne-des-Plaines
+ah08682Saint-Canut
+ahn8632Sainte-Adèle
+agl81i2Cantley
+ap58ar2Saint-Félicien
+aos8bd2Roberval
+ahx85o2Sainte-Agathe-des-Monts
+ahf8682Prévost
+afv8762Mercier
+agd87n2Petite-Bourgogne
+ag286l2L'Île-Perrot
+ag186n2Notre-Dame-de-l'Île-Perrot
+agw8722Lorraine
+agt85j2Lachute
+agt81t2Val-des-Monts
+agt88e2Saint-Amable
+ahh85y2Saint-Sauveur
+amd8h52La Malbaie
+aid84u2Mont-Tremblant
+ahg88g2Lavaltrie
+ajv8cu2Pont-Rouge
+agh88m2Otterburn Park
+agv8752Bois-des-Filion
+ak98ee2Boischatel
+ahx8812Notre-Dame-des-Prairies
+ahl86e2Saint-Hippolyte
+age81i1Chelsea
+ajh8dd1Saint-Apollinaire
+ag587c1Kahnawake
+aob8wc1Chandler
+ahi85z1Saint-Sauveur-des-Monts
+apk7s01La Sarre
+agt8af1Acton Vale
+ag287w1Saint-Philippe
+aso85f1Chibougamau
+agk87q1Ct 0014
+aps8bs1Pont Rouge
+ag988e1Carignan
+ag187p1Delson
+ajo8cs1Donnacona
+als8g61Baie-Saint-Paul
+aoq8cm1Pointe-du-Lac
+ah58c71Val-des-Sources
+afu85y1Coteau-du-Lac
+afd8ck1Coaticook
+agc87f1Hampstead
+afr87i1Saint-Rémi
+afp85r1Saint-Zotique
+agm87q1Ct 0012
+aie8co1Plessisville
+agw85a1Brownsburg-Chatham
+agp87r1Ct 0003
+aoy8ml1Mont-Joli
+asz8q91Port-Cartier
+agm87q1Ct 0011
+age86j1Pointe-Calumet
+aot8ek1Saint-Honoré
+aie8fe1Beauceville
+aom8op1Amqui
+agh86g1Saint-Joseph-du-Lac
+ai98811Saint-Félix-de-Valois
+ag58981Saint-Césaire
+agf86z1Roxboro
+agj88h1McMasterville
+aii89e0Louiseville
+agm8f40Lac-Mégantic
+agl87q0Ct 0013
+ai98cd0Princeville
+aif8ab0Nicolet
+agn87r0Ct 0007
+afm8ak0Lac-Brome
+aqg8rb0Sainte-Anne-des-Monts
+ag788r0Marieville
+ah087w0Charlemagne
+agf87q0Vieux-Montréal
+ahe87l0Saint-Roch-de-l'Achigan
+age89h0Saint-Pie
+agl8c00Windsor
+b3e7su0Chisasibi
+ag68d10Cookshire-Eaton
+ahv85u0Val-David
+ag888j0Richelieu
+ag586l0Sainte-Anne-de-Bellevue
+ahx8780Rawdon
+ag987f0Montréal-Ouest
+ag98610Hudson
+ak88dd0Shannon
+ajp8el0Saint-Henri^Lévis
+ak58d20Sainte Catherine de la Jacques Cartier
+aim8f50Saint-Joseph-de-Beauce
+§Belarus||
+b3qg0ljMinsk
+aznga2fHomyel'
+b34fq7eHrodna
+b7bg7weVitebsk
+b3rg8aeMahilyow
+ayrfpwdBrest
+b1ng55cBobruysk
+b1lfw9bBaranovichi
+b4ng37aBarysaw
+aysfwfaPinsk
+aykg56aMazyr
+b3ofuaaLida
+b5fg8gaOrsha
+b0ng0i9Soligorsk
+b89g3f9Novopolotsk
+b4wfyl9Maladziečna
+b85g3z9Polotsk
+b0xg7e9Zhlobin
+azgg8f8Rechytsa
+b4ag2p8Horad Zhodzina
+b07g6m8Svetlogorsk
+b1ag0i8Slutsk
+az1fro7Kobryn
+b1hfuc7Slonim
+b1ofrx7Vaukavysk
+aytg5h6Kalinkovichi
+b5cfxc6Smarhoń
+b1hg7h6Rahachow
+b34fzd6Dzyarzhynsk
+b23g3j6Osipovichi
+b4tga36Horki
+azxfte5Byaroza
+b2vfvq5Novogrudok
+b5dfyr5Vileyka
+b42g215Smaliavičy
+az5fyg5Luninyets
+b38gc35Krychaw
+b0ffue5Ivatsevichi
+b2ng274Mar’ina Gorka
+b3bfzx4Fanipol
+azzfrx4Pruzhany
+b74fyj4Pastavy
+azlgaz4Dobrush
+b76g0x4Hlybokaye
+b2kfya4Stowbtsy
+b6gg3q4Lyepyel’
+b41fzr4Zaslawye
+b3ug164Kalodzishchy
+b56fw24Oshmyany
+b2og7z4Bykhov
+b1ufy44Nesvizh
+ayvfux4Ivanovo
+az2g1e4Žytkavičy
+b4lg1d4Logoysk
+b5pfw44Astraviec
+b2wfsr4Shchuchyn
+b41g0y3Lyasny
+b2wgcs3Klimovichi
+b27gd13Kostyukovichi
+b4lg853Shklov
+ayzftw3Drogichin
+az0fqp3Zhabinka
+b2dfs63Mosty
+ay5fyk3Stolin
+b0kfxf3Hantsavichy
+ay7g7a3Khoyniki
+axvfqv3Malorita
+az2g0c3Mikashevichy
+b38fuu3Byarozawka
+b5ug4z3Novolukoml’
+b82g7a3Gorodok
+b0og1s3Lyuban’
+b3kg4j3Bierazino
+b1efy03Kletsk
+azrfty2Byelaazyorsk
+b3eg0n2Machulishchy
+b1cg2j2Staryye Dorogi
+b37g2z2Červień
+azyg9w2Kastsyukowka
+b2ifzl2Uzda
+b1cfwy2Lyakhovichi
+aytg362Petrikov
+b5cg872Baran’
+b42gc42Mscislau
+b49fxp2Volozhin
+b1nfz92Kopyl’
+b2vfrd2Skidel’
+b3hga12Chausy
+b40g6j2Belynichi
+b55g6h2Tolochin
+b8kfz62Braslav
+b2yg1i2Druzhny
+b10g9w2Chachersk
+axxg4z2Yel’sk
+azzgam2Vyetka
+b0gg8x2Buda-Kashalyova
+axwg5y2Narovlya
+b4wg4y2Krupki
+azkfq52Kamenets
+b3eg0s1Hatava
+b1zg5v1Kirovsk
+b56g1b1Plyeshchanitsy
+b0yg3o1Glusk
+b8ig0r1Miory
+b2tgb61Cherikov
+b2gga41Slawharad
+b2iful1Dyatlovo
+b6dg511Chashniki
+b4pg6s1Krugloye
+b1yfru1Krasnosel’skiy
+b2lg5i1Kličaŭ
+b7mg691Shumilino
+b09g481Aktsyabrski
+b5zfxo1Vishnyeva
+b69g6i1Senno
+b5lg991Dubrowna
+b3tfvm1Iwye
+b6gfyu1Myadzyel
+b6wg5u1Beshenkovichi
+b8yg1m1Verkhnedvinsk
+b6hg151Dokshytsy
+b4sg3w1Loshnitsa
+b6ug9k1Liozno
+b3xfz61Rakaw
+b20frt1Ross’
+b1nfsx1Zel’va
+b4gfzo1Radaškovičy
+b26gb81Krasnapollye
+ayag9j1Loyev
+b0hg0a1Starobin
+b7tg0b1Sharkovshchina
+b1bfqy0Svislach
+b7ag3i0Ushachi
+aymfzm0Davyd-Haradok
+b1sfqq0Vyalikaya Byerastavitsa
+b2sfwm0Korelichi
+b4ffub0Voronovo
+b9bg410Rossony
+b4rfzb0Chyst’
+b3bg1t0Smilavičy
+§Hungary||
+alyfcwjBudapest
+alyfd0hPest
+alyfcvfBuda
+am1fk2cDebrecen
+aihffzbSzeged
+anmfhqbMiskolc
+ai0fanbPécs
+alwfcwbBudapest XI. kerület
+am0fd3aZugló
+amgf90aGyőr
+am2fcxaBudapest III. kerület
+an8fkcaNyíregyháza
+am1fd0aBudapest XIII. kerület
+akbfepaKecskemét
+al3fb5aSzékesfehérvár
+am5fd0aÚjpest
+am4fd19Budapest IV. kerület
+alsfda9Budapest XVIII. kerület
+am0fcu9Budapest II. kerület
+alxfcz9Budapest VIII. kerület
+am4fd49Budapest XV. kerület
+alwfd69Kőbánya
+alwfdh9Budapest XVII. kerület
+al7f669Szombathely
+alxfcz9Józsefváros
+alqfcz9Budapest XXI. kerület
+al2fg48Szolnok
+alzfd98Budapest XVI. kerület
+am7fb28Tatabánya
+aitf9g8Kaposvár
+alsfd28Budapest XX. kerület
+alnfcj8Érd
+amhf638Sopron
+am3fd08Angyalföld
+alyfcz8Erzsébetváros
+ak4f6s8Zalaegerszeg
+altfd78Budapest XIX. kerület
+altfd68Kispest
+ajofim8Békéscsaba
+alwfd18Ferencváros
+alrfde8Pestlőrinc
+aktf9r8Veszprém
+alxfct8Budapest XII. kerület
+an2fgl8Eger
+alvfcv8Kelenföld
+alrfcw7Budapest XXII. kerület
+akgfcm7Dunaújváros
+aj1f777Nagykanizsa
+aiyfgh7Hódmezővásárhely
+alyfcz7Budapest VI. kerület
+al1ff07Cegléd
+am4fd46Rákospalota
+aiafcn6Baja
+am0fcx6Újlipótváros
+am2fd66Újpalota
+alrfd46Pesterzsébet
+amqfd66Vác
+anmff06Salgótarján
+airfbz6Szekszárd
+alvfd06Középső-Ferencváros
+am3fcv6Óbuda
+alhf8j6Pápa
+amqffd6Gyöngyös
+ao1fhb6Kazincbarcika
+am8fds6Gödöllő
+ajlfj46Gyula
+amffjs6Hajdúböszörmény
+ajrff46Kiskunfélegyháza
+akuf8s6Ajka
+ajdfhf6Orosháza
+amzf7z6Mosonmagyaróvár
+amcfd66Dunakeszi
+anyfge6Ózd
+aizfe46Kiskunhalas
+am1fd46Alsórákos
+amrfc26Esztergom
+ajmfga5Szentes
+alyffc5Jászberény
+aibfaq5Komló
+alqfcw5Budafok
+alyfcx5Budapest V. kerület
+alwfd75Óhegy
+aihfg15Újszeged
+aiefgw5Makó
+alufco5Budaörs
+alvfdi5Rákoskeresztúr
+alifcw5Szigetszentmiklós
+alxfcv5Naphegy
+alyfcw5Budapest I. kerület
+altfjg5Hajdúszoboszló
+amffd05Szentendre
+aknfey5Nagykőrös
+amdfaw5Tata
+am0fd85Rákosszentmihály
+akafa65Siófok
+al2fgq5Törökszentmiklós
+algfi55Karcag
+almfde5Gyál
+aljfe15Monor
+al4fae5Várpalota
+ajxfip5Békés
+aiufae5Dombóvár
+ajifce4Paks
+alofd34Budapest XXIII. kerület
+alxfav4Oroszlány
+amffeo4Hatvan
+alzfdd4Mátyásföld
+alvfcy4Lágymányos
+ajxf7w4Keszthely
+alpfdl4Vecsés
+akkfhb4Mezőtúr
+ammfac4Komárom
+an8fm04Mátészalka
+ahrfbx4Mohács
+ajrffy4Csongrád
+alpfcy4Csepel-Csillagtelep
+aj9fcp4Kalocsa
+anyflc4Kisvárda
+ak7fh34Szarvas
+amdfdm4Veresegyház
+anmfhg4Diósgyőr
+aoffk64Sátoraljaújhely
+amxfjj4Hajdúnánás
+amafjb4Balmazújváros
+amufh64Mezőkövesd
+ak8f8g4Tapolca
+alhfcm4Százhalombatta
+an5fik4Tiszaújváros
+aljfd24Dunaharaszti
+amafdb4Fót
+al3fdn4Dabas
+al3ffk4Abony
+algfio4Püspökladány
+alofd14Csepel-Királyerdő
+amgfd54Göd
+al9f724Sárvár
+am0fd94Sashalom
+akdfhv4Gyomaendrőd
+ajifdl4Kiskőrös
+amcfcv3Pomáz
+alxfdm3Rákoscsaba
+alvfd93Újhegy
+almfak3Mór
+al6fju3Berettyóújfalu
+alzfcl3Budakeszi
+am9fcj3Pilisvörösvár
+an9ff43Bátonyterenye
+aimfbh3Bonyhád
+alrfdw3Gyömrő
+alpfd43Soroksár
+anjfdm3Balassagyarmat
+an9fjb3Tiszavasvári
+alufdg3Rákoshegy
+amsfk83Újfehértó
+amvflh3Nyírbátor
+ak9fbq3Sárbogárd
+alsfd93Havanna-lakótelep
+alqfeu3Nagykáta
+alxfdq3Pécel
+akgf9n3Balatonfüred
+algfcs3Szigethalom
+amgfk73Hajdúhadház
+am6fcz3Rómaifürdő
+al6fhp3Kisújszállás
+amkfc23Dorog
+am3fdi3Kistarcsa
+aklf653Körmend
+alnfds3Üllő
+ahof8i3Barcs
+alufd43József Attila-lakótelep
+alyfcx3Lipótváros
+alofcr3Nagytétény
+aizfc63Tolna
+aj5feu3Kiskunmajsa
+ao8fjx3Sárospatak
+akifg93Tiszaföldvár
+al8fei3Albertirsa
+alsfcw3Albertfalva
+alyfd23Istvánmező
+alqfd43Pacsirtatelep
+akdffu3Tiszakécske
+alzfcv3Országút
+anyfhk3Sajószentpéter
+alrfcj3Törökbálint
+alnf5y3Kőszeg
+alufd53Wekerletelep
+alaf7n3Celldömölk
+am1fdw3Isaszeg
+am8fgc3Heves
+ak2fif3Mezőberény
+ahxf9h3Szigetvár
+ajef8d3Marcali
+alyfdl3Rákoscsaba-Újtelep
+aldfeb3Pilis
+alwfbs3Bicske
+ao6fhl3Edelény
+akmfec3Lajosmizse
+amafhp2Tiszafüred
+am8fkh2Hajdúsámson
+am9f7x2Csorna
+amzfko2Nagykálló
+am7fcy2Csillaghegy
+alpfcu2Budatétény
+ajvfje2Sarkad
+alpfdb2Újpéteritelep
+am7f7b2Kapuvár
+am2fd52Pestújhely
+alrfcz2Csepel-Belváros
+aiff882Nagyatád
+alxfd02Magdolnanegyed
+alrfd62Gubacsipuszta
+ahdfau2Siklós
+algfco2Tököl
+alsfds2Maglód
+an4feq2Pásztó
+ansfix2Szerencs
+akufhn2Túrkeve
+alpfd02Csepel-Erdősor
+aknfit2Szeghalom
+am4fdk2Kerepes
+alxfcz2Csarnoknegyed
+am0ffz2Jászapáti
+alufdm2Rákoskert
+aimfdp2Jánoshalma
+alxfcz2Palotanegyed
+ajjfas2Tamási
+alxfcy2Belső-Ferencváros
+ak4fgd2Kunszentmárton
+amufjq2Hajdúdorog
+anpflz2Vásárosnamény
+am7fcl2Solymár
+al0fcm2Ráckeve
+alxfd12Orczynegyed
+aljfjx2Derecske
+aj9fdh2Kecel
+alqfit2Nádudvar
+alefdf2Ócsa
+am4fco2Pesthidegkút
+ak1fcl2Dunaföldvár
+anafmk2Fehérgyarmat
+al3fct2Kiskunlacháza
+aknfd52Kunszentmiklós
+akff572Szentgotthárd
+aknfi92Dévaványa
+am6fch2Nagykovácsi
+alvfca2Biatorbágy
+alxfcz2Corvinnegyed
+allfhb2Kunhegyes
+ajif5y2Lenti
+al9fci2Ercsi
+akofa22Balatonalmádi
+amzfio2Polgár
+alcfcz2Dunavarsány
+am9feg2Tura
+altfe92Sülysáp
+alyfd82Felsőrákos
+amnfgq2Füzesabony
+amcffi2Jászárokszállás
+al5fbs2Gárdony
+allfcd1Tárnok
+amifkw1Nyíradony
+akef7g1Zalaszentgrót
+aisffu1Sándorfalva
+alwfd01Losoncinegyed
+ajefdv1Soltvadkert
+amofbk1Nyergesújfalu
+ai5fdp1Bácsalmás
+am3fdf1Csömör
+ao6fgr1Putnok
+akcfj31Vésztő
+alwfd41Gyárdűlő
+alrfd01Csepel-Szabótelep
+alxfd51Ligettelek
+alsfdd1Szemeretelep
+aj3ffi1Kistelek
+alaf9n1Zirc
+alkfcq1Halásztelek
+aj8fg31Mindszent
+alwfcx1Gellérthegy
+amjfa11Ács
+akdfao1Enying
+almfku1Létavértes
+anefk31Nyírtelek
+ahwf9z1Szentlőrinc
+am1fcw1Újlak
+anmfhz1Felsőzsolca
+alrfdd1Szent Imre-kertváros
+ak0fcs1Solt
+albfh11Fegyvernek
+amzfm71Nagyecsed
+ao9fip1Encs
+anofkb1Ibrány
+aiwfi41Mezőkovácsháza
+aleffs1Újszász
+aibfc01Bátaszék
+ampfkq1Balkány
+akif801Sümeg
+alrfdb1Gloriett-telep
+altfeh1Tápiószecső
+ak8fde1Szabadszállás
+aikfie1Battonya
+am0fdf1Cinkota
+akqfau1Polgárdi
+amufi41Mezőcsát
+aiyfhl1Tótkomlós
+ambfcb1Piliscsaba
+ankfe81Szécsény
+akufiy1Füzesgyarmat
+alyfd01Népszínháznegyed
+aljfj41Kaba
+akyfc51Pusztaszabolcs
+amkfk81Téglás
+amrf7m1Jánossomorja
+aiofhu1Mezőhegyes
+allfg11Jászladány
+aliff81Tápiószele
+amdfe41Aszód
+am1fdc1Árpádföld
+alpfcn1Diósd
+alhfcz1Taksony
+anefje1Tiszalök
+ak0fdr1Izsák
+akkfjq1Komádi
+amlfeo1Lőrinci
+anlfht1Martin Kertváros
+alyfct1Orbánhegy
+anjfi01Alsózsolca
+alqfd51Soroksár-Ujtelep
+amffea1Kartal
+amffdn1Erdőkertes
+akefe41Kerekegyháza
+ajyf901Balatonboglár
+anwfi51Szikszó
+aktfct1Dömsöd
+anpfkg1Nagyhalász
+alyfa40Kisbér
+alrfhs0Kunmadaras
+akvfad0Berhida
+ajxfhs0Kondoros
+aiefdu0Mélykút
+alqfd00Csepel-Kertváros
+altfg60Jászkisér
+aihf7i0Csurgó
+ajjfhv0Csorvás
+ajofhf0Nagyszénás
+ajefif0Újkígyós
+alifev0Tápiószentmárton
+ammfbt0Tát
+ambfi20Egyek
+angfij0Tiszalúc
+amhfdk0Őrbottyán
+aksfg70Rákóczifalva
+alnfkd0Hosszúpályi
+am3fc00Zsámbék
+am0fcb0Páty
+aj9fj10Elek
+am1fku0Vámospércs
+aieff90Mórahalom
+al7fd70Bugyi
+an5fhu0Emőd
+altfd90Lakatos-lakótelep
+amnfbe0Lábatlan
+alxfd30Laposdűlő
+alnfbb0Csákvár
+aipfg50Algyő
+al9fhg0Kenderes
+amwfn00Csenger
+ajuf8s0Fonyód
+anofjm0Rakamaz
+algfc70Martonvásár
+altfdc0Miklóstelep
+akuf8g0Devecser
+akxfdz0Örkény
+alsfda0Bókaytelep
+ak1ffk0Tiszaalpár
+amafgk0Átány
+ankfkl0Kemecse
+akhfik0Körösladány
+§Poland||
+az3fidjWarsaw|Warszawa
+at2ffegKraków|Cracow
+avyf7bgWrocław|Breslau
+axtfe3fŁódź
+azlf71fPoznań
+b4zfbtfGdańsk|Danzig
+b2ff0feSzczecin
+awdfmpdLublin
+b1kfa1dBydgoszcz
+b1lfocdBiałystok
+atmfcudKatowice
+b5gfbhdGdynia
+av4fd4cCzęstochowa
+atpfd2cSosnowiec
+awsfircRadom
+ayzfifcMokotów
+atqfbwcGliwice
+at0fl4cRzeszów
+b19fbocToruń
+avbfhbcKielce
+atsfc7cZabrze
+atvfclcBytom
+az4filbPraga Południe
+asefcxbBielsko-Biala
+b3efgxbOlsztyn
+ayvfihbUrsynów
+atmfcebRuda Śląska
+at6fbibRybnik
+az3fi8bWola
+az9fi6aBielany
+atafcpaTychy
+azcfi9aBiałołeka
+aurf9taOpole
+b4ffdxaElbląg
+azzferaPłock
+av1f58aWałbrzych
+az9fihaTargówek
+az5fi3aBemowo
+b09fczaWłocławek
+ayaf33aZielona Góra
+asxfibaTarnów
+attfdcaDąbrowa Górnicza
+b0hf2baGorzów Wielkopolski
+atrfcpaChorzów
+axsfa9aKalisz
+b4jf4xaKoszalin
+aw9f4waLegnica
+az3fieaŚródmieście
+avzf7g9Śródmieście^Wrocław
+b5af7b9Słupsk
+athfdj9Jaworzno
+assfbl9Jastrzębie Zdrój
+aw3f7c9Psie Pole
+az5fif9Praga Północ
+b2kfc39Grudziądz
+arufhi9Nowy Sącz
+az2fib9Ochota
+az2fap9Konin
+awtfeq9Piotrków Trybunalski
+b0ofaq9Inowrocław
+awsf509Lubin
+avef3p9Jelenia Góra
+az0fiu9Wawer
+ayxflx9Siedlce
+b1nf6i9Piła
+avhfjf9Ostrowiec Świętokrzyski
+attfcv9Siemianowice Śląskie
+axif9h9Ostrów Wielkopolski
+athfd98Mysłowice
+b26f1t8Stargard
+axifdr8Pabianice
+azxf8u8Gniezno
+b1nfah8Fordon
+b4bfnp8Suwałki
+ax5ffl8Tomaszów Mazowiecki
+asafn98Przemyśl
+auifl98Stalowa Wola
+auwfol8Zamość
+atvfan8Kędzierzyn-Koźle
+axif4o8Głogów
+b52fbp8Wrzeszcz
+ay0f618Leszno
+at1fby8Żory
+awpfds8Bełchatów
+b1qfla8Łomża
+au5fce8Tarnowskie Góry
+av8f5t8Świdnica
+aw2fp78Chełm
+b49fc68Tczew
+atyfcl8Piekary Śląskie
+atpfji8Mielec
+at5fam8Racibórz
+attfd58Będzin
+ay2fdx8Zgierz
+ayjfo88Biała Podlaska
+b3jfm48Ełk
+atqfck8Świętochłowice
+ayxfht8Pruszków
+b1hfjy8Ostrołęka
+avsfij8Starachowice
+au9fdy8Zawiercie
+az7fib7Żoliborz
+azkfi57Legionowo
+auhfk87Tarnobrzeg
+awufl17Puławy
+aswfbb7Wodzisław Śląski
+avzfhz7Skarżysko-Kamienna
+aybfg07Skierniewice
+az3fds7Kutno
+as1fkh7Krosno
+at1fjh7Dębica
+az0fi07Ursus
+au7f857Nysa
+b3wfbh7Starogard Gdański
+b5pfao7Wejherowo
+b0wfha7Ciechanów
+b5lfb37Rumia
+avvfe07Radomsko
+axcfcm7Zduńska Wola
+axcfc17Sieradz
+b4if3a7Kołobrzeg
+aw0f7c7Rejon placu Świętego Macieja
+ayrfj27Otwock
+at5ffn7Bieńczyce
+aylfgt7Żyrardów
+b3rezl7Świnoujście
+awef397Bolesławiec
+axwf3o7Nowa Sól
+awafn27Świdnik
+atafdw7Chrzanów
+atifbt7Knurów
+aroflp7Sanok
+atdfci7Mikołów
+b36f8s7Chojnice
+axgf227Żary
+b37f6e6Szczecinek
+az3fg86Sochaczew
+avaf8j6Brzeg
+as7fjn6Jasło
+atofed6Olkusz
+b38fcl6Kwidzyn
+ayyfjx6Mińsk Mazowiecki
+aw9f8b6Oleśnica
+b44fcv6Malbork
+azefj06Wołomin
+ayofie6Piaseczno
+ayyfi76Włochy
+avgflr6Kraśnik
+as7fbr6Cieszyn
+asyfn06Jarosław
+b5if9b6Lębork
+b58fbk6Sopot
+asnfcs6Czechowice-Dziedzice
+b2rf0h6Police
+atsfd06Czeladź
+aszfdd6Oświęcim
+auxf696Dzierżoniów
+argffn6Nowy Targ
+b36ffg6Ostróda
+auifdo6Myszków
+aw3f1p6Zgorzelec
+avjf816Oława
+b2wfed6Iława
+as1fdb6Żywiec
+aw2f7c6Karłowice-Różanka
+aw1f766Pilczyce-Kozanów-Popowice Północne
+aw0f7d6Ołbin
+b4yfbq6Chełm^Gdańsk
+ay9fm66Łuków
+aypf7a6Śrem
+aytfik6Kabaty
+b44fkg6Giżycko
+b4wfbo6Ujeścisko-Łostowice
+ayrfff6Łowicz
+b3kfnu6Augustów
+aw3f7j6Psie Pole Zawidawie
+ayifbe6Turek
+b1jfgm6Mława
+autf666Bielawa
+axmf8g6Krotoszyn
+astfgr6Bochnia
+azlf7h6Swarzędz
+at2ffh6Grzegórzki
+atbfbw6Czerwionka-Leszczyny
+azdf8t6Września
+aryfis6Gorlice
+b48fjq6Gierłoż
+aznfhk5Nowy Dwór Mazowiecki
+b48fje5Kętrzyn
+b1yfdw5Brodnica
+aqyfff5Zakopane
+b50fbm5Piecki-Migowo
+aw0f7e5Rejon placu Grunwaldzkiego
+auefn45Biłgoraj
+ayqfhb5Grodzisk Mazowiecki
+b03fjm5Wyszków
+b0lfof5Bielsk Podlaski
+azff6x5Luboń
+b2sfib5Szczytno
+avlfam5Kluczbork
+b20f5r5Wałcz
+b2dfb95Świecie
+axef2j5Żagań
+au3f6a5Kłodzko
+b0pf7s5Wągrowiec
+aydf8m5Jarocin
+asufcn5Pszczyna
+ausfkf5Sandomierz
+auif5u5Nowa Ruda
+aw1f755Gądów-Popowice Południowe
+b41f4f5Białogard
+b55fbo5Przymorze Wielkie
+avxf7a5Osiedle Powstańców Śląskich
+aypf695Kościan
+avtf4z5Jawor
+aurfbw5Lubliniec
+asuff35Skawina
+b4qfbs5Pruszcz Gdański
+az0fbs5Koło
+b4pfht5Bartoszyce
+az9fin5Ząbki
+b4zfbu5Środmieście^Gdańsk
+atsf8t5Prudnik
+b4cf9y5Kościerzyna
+ayyfhw5Piastów
+avaf5c5Świebodzice
+azcfim5Marki
+aw1f7b5Nadodrze
+b17fls5Zambrów
+awyfmt5Lubartów
+b31fme5Grajewo
+b2hf0i5Drzetowo-Grabowo
+b0ofku5Ostrów Mazowiecka
+awqfgc5Opoczno
+b2sf175Goleniów
+aw0f2h5Lubań
+b06fgm5Płońsk
+b0ifpi5Hajnówka
+atbfcc5Łaziska Górne
+b3mfj75Mrągowo
+ashfdq5Andrychów
+az6fis5Rembertów
+at2fb65Rydułtowy
+avyf785Gajowice
+az5f355Świebodzin
+az3f805Środa Wielkopolska
+av2f4j5Kamienna Góra
+awifnk5Łęczna
+b52fbp5Wrzeszcz Dolny
+awafbl5Wieluń
+ax2f4n5Polkowice
+axdf6u5Rawicz
+b1xf095Gryfino
+avuf785Krzyki-Partynice
+b1wfg15Działdowo
+b52fbo5Wrzeszcz Górny
+ay4f795Gostyń
+aw7fgp5Końskie
+avyf7d4Rejon ulicy Traugutta
+aycfdl4Ozorków
+b27fb74Chełmno
+avyf7d4Przedmieście Oławskie
+axyfdm4Aleksandrów Łódzki
+au5fp24Tomaszów Lubelski
+aubfau4Strzelce Opolskie
+az5fiy4Wesoła
+ax0fjl4Pionki
+avzf7h4Biskupin-Sępolno-Dąbie-Bartoszowice
+b4wfbq4Orunia Górna-Gdańsk Południe
+b18f704Chodzież
+at5fd14Bieruń
+b1mf8w4Nakło nad Notecią
+avmfod4Krasnystaw
+askfde4Kęty
+askfe54Wadowice
+b2zfkl4Pisz
+avwf7c4Gaj
+b2dfpa4Sokółka
+aw1f744Osiedle Kosmonautów
+b0efik4Pułtusk
+au0fbr4Pyskowice
+aznfe24Gostynin
+b0ufen4Sierpc
+atcfe34Trzebinia
+avxf7c4Huby
+asvffq4Wieliczka
+azof3a4Międzyrzecz
+av5fqd4Hrubieszów
+b05f624Szamotuły
+axbfd54Łask
+aw0f794Szczepin
+atcfc64Orzesze
+az5fj34Sulejówek
+b28f7c4Złotów
+b52ff24Braniewo
+axrfdp4Konstantynów Łódzki
+au8f9x4Krapkowice
+at3flr4Łańcut
+azlflt4Sokołów Podlaski
+b5pfaz4Reda
+ayof3f4Sulechów
+b09f6p4Oborniki
+ayufj04Józefów
+at6fdo4Libiąż
+b03f0p4Kostrzyn nad Odrą
+ax8fkp4Dęblin
+axsfg94Rawa Mazowiecka
+asfffe4Myślenice
+azefiw4Kobyłka
+ay6f9f4Pleszew
+azff0g4Słubice
+azafis4Zielonka
+at1fbc4Radlin
+au0fci4Radzionków
+ayffna4Międzyrzec Podlaski
+au7fhk4Busko-Zdrój
+axafjv4Kozienice
+b1cf5q4Trzcianka
+astfh94Brzesko
+auofge4Jędrzejów
+av0f504Boguszów-Gorce
+b4hf8l4Bytów
+b3sf284Gryfice
+b1afi04Przasnysz
+b33f204Nowogard
+aybf0x4Gubin
+b1ffdx4Rypin
+aypfio4Konstancin-Jeziorna
+b4dfh64Lidzbark Warmiński
+avff1k4Bogatynia
+b17fnk4Łapy
+avwf984Namysłów
+atafd54Lędziny
+b5mf6u4Ustka
+augfit4Staszów
+avkf5f4Strzegom
+axufmu4Radzyń Podlaski
+b2ff0b4Świerczewo
+b57fbb4Osowa
+b43fmj4Olecko
+ay6fk14Garwolin
+aw2f754Kozanów
+at2fmh4Przeworsk
+aysfhf4Milanówek
+aw2f7a4Różanka-Polanka
+b1pf2u4Choszczno
+b3df3u4Świdwin
+as4fc84Ustroń
+aucfli4Nisko
+aw1f484Złotoryja
+aymfdc4Łęczyca
+aznfni4Siemiatycze
+b1qfbo4Chełmża
+avqf844Jelcz Laskowice
+azdfi14Łomianki
+avqf844Jelcz
+at1fk14Ropczyce
+azcf4t4Nowy Tomyśl
+b1gfan4Solec Kujawski
+atsf8a4Głuchołazy
+aycfes4Głowno
+aujf6p3Ząbkowice Śląskie
+b4xfak3Kartuzy
+avbf3k3Cieplice Śląskie Zdrój
+axuf1l3Lubsko
+b55fbm3Przymorze Małe
+b67fb43Władysławowo
+ay2fhz3Grójec
+avzf743Nowy Dwór
+b0sfda3Lipno
+awgf9z3Kępno
+ascfc73Skoczów
+atufae3Koźle
+b3sffd3Morąg
+as3fgq3Limanowa
+b28fgr3Nidzica
+b55fbj3Oliwa
+b56fbl3Żabianka-Wejhera-Jelitkowo-Tysiąclecia
+az9f9n3Słupca
+axxf5c3Wschowa
+awvf9t3Ostrzeszów
+b17f2a3Barlinek
+awff4a3Chojnów
+b4vfbs3Orunia-Św. Wojciech-Lipce
+aw3f6y3Stabłowice
+aywfil3Wilanów
+at0fb33Pszów
+b0tf983Żnin
+azkfns3Szerszenie
+atmfma3Leżajsk
+b20fcn3Wąbrzeźno
+avyf7b3Przedmieście Świdnickie
+az3f5h3Grodzisk Wielkopolski
+b0if0u3Dębno
+b4vfly3Gołdap
+atgf9j3Głubczyce
+aysf4s3Wolsztyn
+b2vf9m3Tuchola
+b50f6c3Sławno
+au2fac3Zdzieszowice
+b33f883Człuchów
+axqff23Koluszki
+b2pf4h3Złocieniec
+b56f5l3Darłowo
+b2cf0s3Dąbie
+avzf7e3Plac Grunwaldzki
+avxf763Grabiszyn-Grabiszynek
+ax7fpf3Włodawa
+avyf723Muchobór Wielki
+artffh3Rabka-Zdrój
+avvf773Krzyki
+b1jfcx3Golub-Dobrzyń
+avefcm3Kłobuck
+b1nf1d3Pyrzyce
+asdfcz3Zlote Lany
+aw4f713Maślice
+ax9f363Szprotawa
+axjf5x3Góra
+aw2f7d3Karłowice
+atcfo83Lubaczów
+azkfl63Węgrów
+awff6f3Brzeg Dolny
+b4zfbq3Siedlce^Gdańsk
+b0af9w3Mogilno
+b54fbp3Zaspa-Rozstaje
+b3kf0l3Wolin
+av2f7e3Strzelin
+b53fbo3Zaspa-Młyniec
+az5f6t3Mosina
+ayufhk3Brwinów
+b0wfbx3Aleksandrów Kujawski
+axwfev3Brzeziny
+awmf683Wołów
+arafi83Krynica-Zdrój
+b46fem3Pasłęk
+awjf7e3Trzebnica
+az0fha3Błonie
+aylf1y3Krosno Odrzańskie
+awbfhy3Szydłowiec
+b10f1b3Myślibórz
+avyf7a3Powstańców Śląskich Zachód-Centrum Południow
+aw2f7l3Zgorzelisko
+ashfd73Kozy
+avwf793Borek
+b4mfke3Węgorzewo
+auvfm93Janów Lubelski
+aucfh13Pińczów
+atwffn3Miechów
+b0yf603Czarnków
+au3fkf3Nowa Dęba
+b0ff5i3Wronki
+avxf7a3Powstańców Śląskich Wschód
+b60fb53Puck
+aryfce3Wisła
+ax5f7z3Milicz
+avyf7i3Biskupin
+atdfib3Dąbrowa Tarnowska
+b2pf3x3Drawsko Pomorskie
+avxf773Grabiszynek
+axufiv3Warka
+b2efeg3Nowe Miasto Lubawskie
+b04f463Międzychód
+b23f9u2Koronowo
+b40f762Miastko
+b54fbr2Brzeźno Gdańskie
+asufd72Brzeszcze
+atmfe22Bukowno
+av3f402Kowary
+b0jf772Rogoźno
+at3fbe2Niedobczyce
+b0wfc82Ciechocinek
+awjf982Syców
+ayefiy2Góra Kalwaria
+aw5f7m2Zakrzów
+av9ffh2Włoszczowa
+b2dfkx2Kolno
+b30f3e2Łobez
+b2cfnc2Mońki
+b0sf3z2Drezdenko
+b3zfgo2Dobre Miasto
+asefcq2Wapienica
+atkfki2Kolbuszowa
+atqf682Bystrzyca Kłodzka
+b3mfi82Biskupiec
+b46f2e2Trzebiatów
+ayofj12Karczew
+axgfnm2Parczew
+b50fbd2Kokoszki
+avcfb62Olesno
+au4f542Kudowa-Zdrój
+azof202Sulęcin
+aw6flh2Poniatowa
+b04f332Skwierzyna
+b5bfbd2Wielki Kack
+b01f792Murowana Goślina
+b0ufim2Maków Mazowiecki
+b0wf352Strzelce Krajeńskie
+atafej2Krzeszowice
+ausfal2Ozimek
+assfc02Pawłowice
+av2fco2Blachownia
+aypfht2Nadarzyn
+b4lfd42Nowy Dwór Gdański
+as6fef2Sucha Beskidzka
+b3sfcv2Sztum
+axrf3b2Kożuchów
+avzf3b2Lwówek Śląski
+axffkx2Ryki
+arbfmr2Ustrzyki Dolne
+b23foo2Czarna Białostocka
+b4zfbo2Suchanino
+b0cfax2Kruszwica
+b1sfoh2Wasilków
+b4bffx2Orneta
+auvf622Pieszyce
+b3gf9y2Czersk
+at0fg62Niepołomice
+avtf7e2Jagodno
+aukf7c2Ziębice
+b2mfev2Lubawa
+b2hf8p2Sępólno Krajeńskie
+b19f9a2Szubin
+b10fmk2Wysokie Mazowieckie
+avtfhv2Suchedniów
+b0jfab2Janikowo
+atyfew2Wolbrom
+az9f6t2Puszczykowo
+avwf7e2Tarnogaj
+at6fdh2Chełmek
+b3xf112Kamień Pomorski
+b1fffb2Żuromin
+az4fej2Żychlin
+azbf5l2Opalenica
+azkf7v2Kostrzyn
+arofhb2Stary Sącz
+atxfcw2Wojkowice
+aw4f642Środa Śląska
+avzf7c2Stare Miasto
+ashfd22Hałcnów
+azmfiu2Radzymin
+aw3fl12Opole Lubelskie
+asjfkj2Strzyżów
+aw2f6t2Leśnica-Ratyń-Pustki
+au9fdq2Poręba
+awhfag2Wieruszów
+b3cf4q2Połczyn-Zdrój
+azsf812Pobiedziska
+augfch2Kalety
+auuf8a2Grodków
+b28f0k2Podjuchy
+asyfd42Wola^Tychy
+b2ff072Mierzyn
+b3cfdd2Prabuty
+b54fbv2Nowy Port
+b2ef6q2Jastrowie
+awif6z2Oborniki Śląskie
+aulfbc2Zawadzkie
+b3tfby2Pelplin
+ascfcv2Karpackie
+az1fhs2Ożarów Mazowiecki
+asjfcx2Komorowice Krakowskie
+awuf462Chocianów
+b1yff32Lidzbark
+au3fj42Połaniec
+avtfb92Praszka
+au6f792Paczków
+atbfdb2Imielin
+awofjz2Zwoleń
+aurfko1Gorzyce
+awyfde1Zelów
+asrfdi1Osiek
+at3fda1Bieruń Nowy
+b00f9i1Trzemeszno
+ay5fco1Poddębice
+as2fl61Brzozów
+azof9d1Witkowo
+azvf561Pniewy
+avzf7i1Sępolno
+b0vf9v1Barcin
+b2ufgc1Olsztynek
+avzf751Muchobór Mały
+arzffs1Mszana Dolna
+aznfjk1Tłuszcz
+b51fbl1Brętowo
+b03fht1Nasielsk
+aw1f7b1Kleczków
+b14f031Chojna
+axhfi71Białobrzegi
+b3jfhh1Barczewo
+avuf7d1Wojszyce
+b0xfb51Gniewkowo
+az1fn41Łosice
+az5f7h1Kórnik
+az5f491Zbąszyń
+au3fdv1Łazy
+axdfe91Tuszyn
+aywfi41Raszyn
+at3fka1Sędziszów Małopolski
+asafcx1Mikuszowice
+b4zf9p1Sierakowice
+b5qfai1Bolszewo
+b5lfab1Luzino
+auafcm1Miasteczko Śląskie
+aw0f771Gądów Mały
+ascfcu1Kamienica
+av7f341Szklarska Poręba
+au0f5v1Polanica-Zdrój
+aw5flw1Bełżyce
+avuf7b1Ołtaszyn
+b47fb81Skarszewy
+b2sf531Czaplinek
+as5fd61Łodygowice
+avef6i1Sobótka
+atqfdv1Sławków
+autf5h1Głuszyca
+asffct1Stare Bielsko
+atcfls1Rakszawa
+avrf2u1Gryfów Śląski
+awof8j1Twardogóra
+b0bf1e1Witnica
+avxf781Rejon ulicy Mieleckiej
+av4fjj1Opatów
+auhffq1Sędziszów
+au4flt1Rudnik nad Sanem
+b3kfca1Gniew
+ausf6i1Piława Górna
+aw2fcs1Pajęczno
+asbfcn1Jaworze
+avif5t1Żarów
+az5fcj1Kłodawa
+aslfih1Tuchów
+axzf8h1Koźmin Wielkopolski
+b4nf591Sianów
+aw3f721Maślice Małe
+azifi41Jabłonna
+awzf6z1Żmigród
+as8fd11Wilkowice
+av9f3c1Piechowice
+b4yfb01Żukowo
+azff171Rzepin
+ax5f3v1Przemków
+azxfk81Łochów
+auuf4g1Lubawka
+avwf7h1Księże
+asgff01Sułkowice
+awnff91Sulejów
+asqfcp1Goczałkowice Zdrój
+av1fep1Koniecpol
+auof8y1Niemodlin
+at4fa01Kietrz
+b0wf4h1Krzyż Wielkopolski
+asefcz1Lipnik
+asdfcu1Beskidzkie
+axkfdw1Ksawerów
+aydfh01Mszczonów
+atsfm21Nowa Sarzyna
+aw1f7b1Rejon ulicy Klęczkowskiej
+aw0fcf1Działoszyn
+avqfa51Wołczyn
+aw4f7c1Polanowice-Poświętne-Ligota
+arwfea1Zawoja
+atqf6v1Stronie Śląskie
+awofhb1Przysucha
+askfft1Dobczyce
+atffgd1Proszowice
+atuf6w1Lądek-Zdrój
+b31fc11Nowe
+azgf5w1Buk
+as4fkl1Korczyna
+b09f4o1Sieraków
+au9fa21Gogolin
+b0xf4x1Wieleń
+aseflr1Dynów
+b53fbb1Matarnia
+b31fov1Dąbrowa Białostocka
+b34f721Czarne
+arafgw1Szczawnica
+ayofpm1Terespol
+auzf8y1Lewin Brzeski
+b3hfkz1Orzysz
+arufi71Grybów
+b1if9s1Białe Błota
+b27f8l1Więcbork
+b07fah1Strzelno
+aw2fh51Stąporków
+atufec1Klucze
+b4bfov1Sejny
+awuf5n1Ścinawa
+azhf6p1Plewiska
+as4fcv1Szczyrk
+as5fci1Brenna
+b44f440Karlino
+asufkz0Boguchwała
+b1hfpr0Grudki
+asefcx0Biała Krakowska
+awdf1t0Pieńsk
+atgfcw0Murcki
+arcfhj0Piwniczna-Zdrój
+asefcv0Górne Przedmieście
+b0ofa90Pakość
+b06fbh0Radziejów
+atvf9m0Głogówek
+as5feo0Maków Podhalański
+aw4fk50Lipsko
+arffm10Lesko
+atnfgx0Kazimierza Wielka
+at7fdc0Chełm Śląski
+as4fk50Jedlicze
+az8f6e0Stęszew
+b38fdq0Susz
+av4f560Szczawno-Zdrój
+aw2f740Pilczyce
+aw0f730Kuźniki
+avvf7h0Księże Małe-Księże Wielkie
+ashfdh0Czaniec
+ayhf5x0Śmigiel
+b3sfdr0Dzierzgoń
+asjfe10Chocznia
+b3tf050Międzyzdroje
+atgfav0Kuźnia Raciborska
+asrfne0Radymno
+atbfl00Głogów Małopolski
+b1mfnv0Choroszcz
+azqf760Czerwonak
+avrf6l0Kąty Wrocławskie
+au7fdf0Siewierz
+avxf7d0Osiedle Henrykowskie
+aypfi50Lesznowola
+aw2f6x0Złotniki
+atxflh0Jeżowe
+ascfcy0Leszczyny
+avgf4q0Bolków
+avqfml0Bychawa
+atffc30Ornontowice
+b5ofaf0Gościcino
+as3fe80Stryszawa
+b1nf7z0Wyrzysk
+aw3f7l0Psie Pole Południe-Kiełczów
+autfnu0Szczebrzeszyn
+asefcv0Słoneczne
+b2qf7w0Debrzno
+avff5n0Jaworzyna Śląska
+au1f5p0Szczytna
+b45fir0Reszel
+b0dfl70Małkinia Górna
+arxff30Jordanów
+atdfnz0Oleszyce
+au7f7p0Otmuchów
+asyfbg0Markłowice
+atcflz0Żołynia
+azef6p0Komorniki
+azbf9i0Strzałkowo
+ayvfhu0Komorów
+arjflv0Zagórz
+aw4fj00Iłża
+axwf2c0Nowogród Bobrzański
+b0kf8l0Janowiec Wielkopolski
+av8f3u0Mysłakowice
+ayuf6k0Czempiń
+b53fbn0Strzyża
+az4f3y0Zbąszynek
+aw0f8r0Bierutów
+auwf5f0Jedlina-Zdrój
+askfbp0Zebrzydowice
+awnfnn0Ludwin
+azzfbe0Piotrków Kujawski
+ar4fi20Muszyna
+aslfds0Wieprz
+§Austria||
+anxf5hiVienna|Wien
+akrf2wdGraz
+ao7ezpcLinz
+ansf5icFavoriten
+anzf5qbDonaustadt
+ao1f5kbFloridsdorf
+amsew8bSalzburg
+alaernaInnsbruck
+anyf5aaOttakring
+anuf5naSimmering
+ajiezraKlagenfurt am Wörthersee
+anwf5j9Landstraße
+anwf579Penzing
+antf5d9Meidling
+ao0f5i9Brigittenau
+anwf5c9Fünfhaus
+ao1f5d9Döbling
+ajheyi8Villach
+anzf5b8Hernals
+anvf5f8Margareten
+alcf568Eisenzicken
+anvf5a8Hietzing
+anzf5e7Währing
+anyf5s7Aspern
+alpen27Dornbirn
+amsf537Wiener Neustadt
+anyf5g7Alsergrund
+angf026Steyr
+alberl6Hötting
+al8emo6Feldkirch
+akpf2x6Jakomini
+alberq6Pradl
+anwf5f6Neubau
+anwf5f6Mariahilf
+aksf2u6Lend
+alyen36Bregenz
+akqf2u6Gries
+andf535Baden
+anyezk5Traun
+ak4f185Wolfsberg
+aksf2w5Geidorf
+anxf5f5Josefstadt
+alremu5Lustenau
+anxf3g5Sankt Pölten
+anxf5w5Essling
+anlf594Mödling
+akrf2s4Eggenberg
+ajjezu4Sankt Peter
+ajiezo4Sankt Martin
+akvf2u4Andritz
+anxezp4Ansfelden
+alaern4Wilten
+anteyz4Wels
+alrevp4Saalfelden am Steinernen Meer
+anxf5h4Innere Stadt
+alkemx4Hohenems
+aoef524Stockerau
+aknf2s4Straßgang
+akrf2y4Sankt Leonhard
+akpf2s4Wetzelsdorf
+ao7f5d4Klosterneuburg
+anof1b4Amstetten
+alfeqr4Telfs
+akpf2z4Sankt Peter^Graz
+akzena4Bludenz
+anof573Perchtoldsdorf
+aohf3d3Krems an der Donau
+aknf2z3Liebenau
+alxeti3Wörgl
+aljesj3Schwaz
+alwemw3Hard
+alces03Hall in Tirol
+an4eyc3Gmunden
+aobf5d3Korneuburg
+ak0exi3Spittal an der Drau
+ao9f4m3Tulln
+anpf5r3Schwechat
+akrf2z3Waltendorf
+anxexh3Ried im Innkreis
+annf583Brunn am Gebirge
+albems3Rankweil
+ak3evh3Lienz
+al6f163Knittelfeld
+alhemr3Götzis
+amkf4o3Neunkirchen
+aoaf6g3Gänserndorf
+ajlezs3Annabichl
+akuf2s3Gösting
+alcerr3Arzl
+ajxezw2Sankt Veit an der Glan
+al9epu2Imst
+alwen12Lauterach
+ao8f6b2Strasshof an der Nordbahn
+anaeye2Laakirchen
+am6ett2Kufstein
+anxf082Enns
+anxf4y2Purkersdorf
+akuf2z2Mariatrost
+ao5f5r2Gerasdorf bei Wien
+am0eui2Sankt Johann in Tirol
+ajfezn2Viktring
+ankf5b2Wiener Neudorf
+akof232Voitsberg
+antf0c2Sankt Valentin
+al6f3e2Weiz
+amxf5w2Eisenstadt
+alcert2Rum
+anhf5b2Guntramsdorf
+alqf2g2Bruck an der Mur
+anif5c2Neu-Guntramsdorf
+an7f4r2Berndorf
+andey42Attnang-Puchheim
+anmf582Maria Enzersdorf
+aknf2v2Puntigam
+ajyf362Leibnitz
+al1f0r2Judenburg
+alven32Wolfurt
+ak2f2a2Deutschlandsberg
+ajiezp2Villacher Vorstadt
+ajceyj2Finkenstein am Faaker See
+anvez72Marchtrenk
+alteuf2Kitzbühel
+almf1x2Leoben
+an7f6s2Neusiedl am See
+ajheyh2Villach-Innere Stadt
+alber82Zirl
+ao6f5g2Langenzersdorf
+aluems1Höchst
+aorf0a1Freistadt
+aldes71Wattens
+ajhezw1Ebenthal
+alrf1p1Trofaiach
+akkf2s1Seiersberg
+akyepd1Landeck
+algevk1Zell am See
+ammf5m1Walbersdorf
+anceyo1Vorchdorf
+an9f511Bad Vöslau
+alqewq1Bischofshofen
+ajgezs1Sankt Ruprecht
+anwezl1Haid
+an7f531Kottingbrunn
+amkf4k1Ternitz
+amlf5k1Mattersburg
+aldf511Oberwart
+amgewe1Hallein
+alnesp1Jenbach
+aleerz1Absam
+anof5e1Vösendorf
+anzezn1Sankt Martin^Linz
+aovf4o1Hollabrunn
+anef6m1Bruck an der Leitha
+akxf2n1Gratkorn
+al9erh1Völs
+alweps1Reutte
+aljemt1Altach
+anwf5z1Groß-Enzersdorf
+andf591Traiskirchen
+am5ezj1Liezen
+anhez91Kremsmünster
+anrf731Hainburg an der Donau
+ajgeyg1Auen
+annf3d1Wilhelmsburg
+annewj1Mattighofen
+aluf2k1Hafendorf
+aobf021Gallneukirchen
+aoxf621Mistelbach
+al6emr1Frastanz
+akvf3n1Gleisdorf
+antf3e1Spratzern
+am3en31Hörbranz
+akpf4o1Fürstenfeld
+anqezj1Neuhofen an der Krems
+anuf4o1Pressbaum
+anreyw1Lichtenegg
+alef3z1Pöllau
+am9f3j1Mürzzuschlag
+am0etm1Kirchbichl
+an0ez91Micheldorf in Oberösterreich
+anpf4v0Breitenfurt bei Wien
+aksf310Ries
+ao1f0n0Perg
+an6evz0Oberndorf bei Salzburg
+akxf2n0Kirchenviertel
+almf4q0Gfangen
+al9erq0Amras
+anteyu0Wimpassing
+am1en30Lochau
+anof650Fischamend
+altets0Hopfgarten im Brixental
+ao3ezm0Hart
+alvf2k0Deuchendorf
+ap6f3i0Horn
+alof1y0Judendorf
+ajheyf0Völkendorf
+allf4s0Pinkafeld
+alcero0Mühlau
+anhezt0Neuzeug
+ankf5n0Himberg
+ajnezm0Wölfnitz
+angezh0Bad Hall
+alhesg0Vomp
+ao3ezn0Haag
+aolexc0Schärding
+ajieyh0Lind
+alteu80Kirchberg in Tirol
+an8f5l0Ebreichsdorf
+alyf2x0Kindberg
+akhf300Kalsdorf bei Graz
+al7erc0Axams
+anueyx0Oberhaid
+anof5j0Leopoldsdorf
+an2f550Sollenau
+§Uganda||
+6ywgeiiKampala
+6z0gedfNansana
+6z4geneKira
+6ypgegeBunamwaya
+6yugeadKyengera
+6wcg95cMbarara
+6z8gekcKasangati
+6yzgf0cMukono
+6z8gg6bNjeru
+75pgdqbGulu
+6y8ge7bKatabi
+6ymgedaKajansi
+6z1gfiaLugazi
+71zgb3aHoima
+6zkgb7aMubende
+749gfeaLira
+6xng8qaIbanda
+6x3gc5aMasaka
+6yig7kaKasese
+710giyaMbale
+72ngc4aMasindi
+6z6gcyaMityana
+6y6ge8aEntebbe
+6z8gg89Jinja
+6z4ge69Wakiso
+6wfg8e9Rutoma
+6wdg939Bwizibwera
+76agit9Kotido
+76eg9v8Arua
+6vyga48Nakivale Refugee Camp
+70ngg08Kamuli
+73igee8Apac
+6zpggz8Iganga
+6zbgip8Busia
+77hga08Koboko
+72rghd8Soroti
+6zug838Fort Portal
+6y4g6k8Mpondwe
+774gfd8Kitgum
+6ujg7b8Kabale
+71wgjp7Kapchorwa
+§USA|AZ|Arizona
+9ix58piPhoenix
+9fi5bvfTucson
+9iu59eeMesa
+9ij59cdChandler
+9in59hcGilbert
+9j658dcGlendale
+9j3596cScottsdale
+9j258ecMaryvale
+9ja588cPeoria
+9it595bTempe
+9jk58jbDeer Valley
+9it592bTempe Junction
+9jf57zbSurprise
+9j258jaAlhambra
+9gx51m9Yuma
+9im58y9Ahwatukee Foothills
+9i75a79San Tan Valley
+9iw57x9Avondale
+9iw57w9Goodyear
+9ns59v8Flagstaff
+9fs5bo8Casas Adobes
+9iw58q8Central City
+9j058o8Encanto
+9ls52g8Lake Havasu City
+9hc59k7Casa Grande
+9ip57a7Buckeye
+9fq5bw7Catalina Foothills
+9hu58r7Maricopa
+9fz5br7Oro Valley
+9dn5dm7Sierra Vista
+9m55807Prescott Valley
+9ly57l7Prescott
+9g45b17Marana
+9nn51r7Bullhead City
+9iu5a56Apache Junction
+9jc5856Sun City
+9id59x6Queen Creek
+9jd5806El Mirage
+9g95166San Luis
+9hr5al6Florence
+9nr5376Kingman
+9fa5bl5Drexel Heights
+9gq5275Fortuna Foothills
+9es5bs5Sahuarita
+9ji57y5Sun City West
+9jd59o5Fountain Hills
+9k358h5Anthem
+9eh5bp5Green Valley
+9d25bv4Nogales
+9df5bq4Rio Rico
+9h05a54Eloy
+9fl5ce4Tanque Verde
+9d25fp4Douglas
+9fp5bn4Flowing Wells
+9l35ar4Payson
+9gk51d3Somerton
+9k858i3New River
+9dd5du3Sierra Vista Southeast
+9i95983Sun Lakes
+9j55923Paradise Valley
+9ge5by3Saddlebrooke
+9hm5a83Coolidge
+9ff5bf3Tucson Estates
+9nz5393New Kingman-Butler
+9mi58v3Cottonwood
+9mf58v3Verde Village
+9mv59f3West Sedona
+9m059b3Camp Verde
+9mk57n3Chino Valley
+9l55ed2Show Low
+9h059t2Arizona City
+9mv59k2Sedona
+9f15ch2Vail
+9ih5au2Gold Camp
+9ip5ag2Gold Canyon
+9h75f92Safford
+9na5ci2Winslow
+9fv5az2Picture Rocks
+9f95bd2Valencia West
+9qd5b02Tuba City
+9nu52q2Golden Valley
+9gb5bw1Catalina
+9sj5ae1Page
+9ir5c91Globe
+9ix5861Tolleson
+9kd56v1Wickenburg
+9mm59k1Big Park
+9jb5821Youngtown
+9ip5901Guadalupe
+9mm59k1Village of Oak Creek (Big Park)
+9g45as1Avra Valley
+9io58f1Laveen
+9fg5br0South Tucson
+9et5ca0Corona de Tucson
+9lv5e80Snowflake
+9f45at0Three Points
+9j157w0Litchfield Park
+9md57e0Williamson
+9f35bt0Summit
+9jz5910Cave Creek
+9mx57l0Paulden
+9dd5en0Bisbee
+9s15dr0Kayenta
+9my5e00Holbrook
+§USA|PA|Pennsylvania
+a0z838iPhiladelphia
+a2c7psdPittsburgh
+a2t82baAllentown
+a717pj9Erie
+a228139Reading
+a5181u9Scranton
+a2v82n9Bethlehem
+a1e83t8Bensalem
+a188018Lancaster
+a0z8388Center City
+a1g83c8Abington
+a1k8457Levittown
+a1282t7Havertown
+a1v7yg7Harrisburg
+a0x8387Wharton
+a0w8387Whitman
+a1983h7Oxford Circle
+a2k7u97Altoona
+a2i7q87Penn Hills
+a107yv7York
+a3b7vq7State College
+a4l8187Wilkes-Barre
+a1883c7Olney
+a1b8376West Oak Lane
+a1g82q6Norristown
+a0p82o6Chester
+a0z8306Cobbs Creek
+a1g83n6Somerton
+a247pn6Mount Lebanon
+a1c83l6Bustleton
+a138306Overbrook
+a217po6Bethel Park
+a1882l6Wayne
+a1982o6Radnor
+a4k7y46Williamsport
+a2a7qd5Monroeville
+a307ph5Cranberry Township
+a1883l5Holmesburg
+a0z82v5Drexel Hill
+a1383e5Port Richmond
+a2i7qh5Plum
+a4u80w5Back Mountain
+a318325Easton
+a0x8395Pennsport
+a1a83i5Rhawnhurst
+a227zr5Lebanon
+a2z82a5Whitehall Township
+a3s80z5Hazleton
+a1983f5Lawndale
+a1583g5Frankford
+a0x82s5Springfield
+a1t81v5Pottstown
+a3w7ot5New Castle
+a178395Logan
+a0z8375Rittenhouse
+a2o7pw5Allison Park
+a1683i5Wissinoming
+a0y7wa5Chambersburg
+a2b7qm4Murrysville
+a247q54West Mifflin
+a118304Haddington
+a217ss4Johnstown
+a1d82k4King of Prussia
+a1081z4West Chester
+a227pu4Baldwin
+a128394Hartranft
+a1c83g4Fox Chase
+a0y8314Kingsessing
+a237q64McKeesport
+a227pk4Upper Saint Clair
+a1o7xl4Carlisle
+a1a8354East Mount Airy
+a1r8284Limerick
+a1783k4Tacony
+a1683a4Hunting Park
+a1583d4Juniata Park
+a0z8354University City
+a158384Nicetown-Tioga
+a0w8314Elmwood
+a0x8364Point Breeze
+a1d83r4Parkwood Manor
+a1h8294Phoenixville
+a1s82w4Lansdale
+a0w8384Lower Moyamensing
+a1183a4Fishtown
+a4j7oj4Hermitage
+a128364Strawberry Mansion
+a2c7q44Wilkinsburg
+a1i83c4Willow Grove
+a0k7y64Hanover
+a2v82d3Fullerton
+a1m83b3Horsham
+a0y8353Grays Ferry
+a198393Ogontz
+a1h82m3West Norriton
+a3w7zn3Bloomsburg
+a1y7r23Greensburg
+a2q7pj3Franklin Park
+a1x7z33Hershey
+a158363Allegheny West
+a188323Roxborough
+a2u7s53Indiana
+a1m80e3Ephrata
+a247pt3Whitehall
+a3180c3Pottsville
+a1j82q3East Norriton
+a4j7of3Sharon
+a1l7p33Washington
+a0z8383Washington Square
+a1y7pt3South Park Township
+a5281x3Dunmore
+a3i7q23Butler
+a1y7yn3Colonial Park
+a1281e3Coatesville
+a537ts3Saint Marys
+a5o7pd3Meadville
+a4m8163Kingston
+a127ym3Weigelstown
+a2p7qg3New Kensington
+a198343West Mount Airy
+a1t8303Montgomeryville
+a1582v3Ardmore
+a0w8303Paschall
+a317pf3Fernway
+a1c8363Cedarbrook
+a118303Carroll Park
+a2n7qg3Lower Burrell
+a0i81j3Landenberg
+a1j7z83Elizabethtown
+a1383a3West Kensington
+a0y82y3Yeadon
+a2k7p63Carnot-Moon
+a2m82a3Emmaus
+a1x7pz3Jefferson Hills
+a0w8363Girard Estate
+a277q23Munhall
+a0y8363Southwest Center City Philadelphia
+a127yo3Shiloh
+a407uj3Shiloh^Pittsburgh
+a108373Logan Square
+a4d8182Mountain Top
+a2u7qj2Natrona Heights
+a1c83p2Modena Park
+a0g7wi2Waynesboro
+a1983o2Torresdale
+a1282o2Broomall
+a1a8302Upper Roxborough
+a188362Germantown
+a0w82y2Darby
+a0y82x2Lansdowne
+a267qb2North Versailles
+a2180z2Wyomissing
+a177zi2Columbia
+a4h80w2Nanticoke
+a418092Berwick
+a3w8362East Stroudsburg
+a537ql2Oil City
+a0u7qk2Uniontown
+a1d83y2Croydon
+a1983b2East Oak Lane
+a0z8332Spruce Hill
+a1b83j2Pennypack
+a3182a2Northampton
+a1x7yl2Progress
+a1c8332Chestnut Hill
+a3d7vk2Park Forest Village
+a3i7yp2Sunbury
+a158352East Falls
+a4a7wv2Lock Haven
+a1b83p2Morrell Park
+a1e8432Bristol
+a257pv2Brentwood
+a0r82q2Woodlyn
+a2s7p62Economy
+a217qu2Jeannette
+a687s52Warren
+a158312Bala Cynwyd
+a128362Brewerytown
+a1w82l2Harleysville
+a118362Fairmount
+a1k8012Lititz
+a2w7p42Aliquippa
+a1o7yv2Middletown
+a1p7y32Mechanicsburg
+a2l7pv2Glenshaw
+a737pt2Northwest Harborcreek
+a1u7p92Canonsburg
+a2c82q2Quakertown
+a2a7q42Swissvale
+a0v82w2Collingdale
+a117yz2East York
+a2g7pi2Kennedy Township
+a0y8342Southwest Schuylkill
+a377ow2Beaver Falls
+a0z8312Cedar Park
+a1p8492Morrisville
+a5h82a2Carbondale
+a6k7tk2Bradford
+a2582v2Perkasie
+a1m8422Fairless Hills
+a287pp2Dormont
+a1h82h2Audubon
+a147zx2Millersville
+a2b8362Bedminster
+a1e8392Glenside
+a1t8202Sanatoga
+a118322Mill Creek
+a0t82r2Folsom
+a1z83b2Doylestown
+a2s7wj2Lewistown
+a2h7pn2Bellevue
+a227pw2Pleasant Hills
+a247pq2Castle Shannon
+a1s82q2Kulpsville
+a4c7pj2Grove City
+a207ri2Latrobe
+a0r82m2Brookhaven
+a1f7zi2Mount Joy
+a4x81n2Old Forge
+a1a83f1Ryers
+a1c82u1Conshohocken
+a1581q1Downingtown
+a297pk1Carnegie
+a1s7yc1Camp Hill
+a0q82h1Village Green-Green Ridge
+a308301Wilson
+a227qb1White Oak
+a4t81h1Pittston
+a167pu1Maple Glen
+a3i7oz1Ellwood City
+a0n7xh1Gettysburg
+a487t81DuBois
+a148341Wynnefield Heights
+a128041Willow Street
+a1z7q31Wilson^Pittsburgh
+a1e81y1Chester Springs
+a167qx1Connellsville
+a1j7q31Monessen
+a1z7z91Palmyra
+a2w82r1Middletown^Allentown
+a1l83d1Hatboro
+a188341Tulpehocken
+a1r7yg1New Cumberland
+a1d80e1Leola
+a0u82v1Glenolden
+a3b7zc1Shamokin
+a2c8171Blandon
+a0s82s1Ridley Park
+a2g7vb1Huntingdon
+a598261Archbald
+a3x7yj1Milton
+a3j7q01Homeacre-Lyndora
+a1c83b1Elkins Park
+a2r7p51Ambridge
+a108351Mantua
+a3c80z1Tamaqua
+a1z82r1Souderton
+a1m8361Maple Glen^Philadelphia
+a0i7y81Parkville
+a1r7ye1Lower Allen
+a2k7pp1West View
+a0x82u1Clifton Heights
+a1x7q41Clairton
+a2n8211Ancient Oaks
+a0t82w1Folcroft
+a1b7q31California
+a1483h1Bridesburg
+a1q83n1Richboro
+a2x82d1Catasauqua
+a1j8321Ambler
+a0t82t1Prospect Park
+a2a7q71Forest Hills
+a2k7q81Oakmont
+a6g7qs1Corry
+a0y8301Angora
+a1b83l1Blue Grass
+a188361Morton
+a6b7pf1Edinboro
+a588211Blakely
+a217yp1Linglestown
+a3v8321Arlington Heights
+a0u7z71Red Lion
+a507q91Franklin
+a4j7y41South Williamsport
+a3n7vy1Bellefonte
+a1a83a1Pittville
+a0u82p1Swarthmore
+a0z8391Old City
+a1981u1Lionville
+a1e82x1Plymouth Meeting
+a0p81p1Kennett Square
+a0y8381Bella Vista
+a0v8311Bell Road (historical)
+a1x7yb1Enola
+a4h7rh1Clarion
+a0x8391Queen Village
+a1j82x1Blue Bell
+a2g81y1Red Lion^Allentown
+a157sc1Somerset
+a3z7u41Clearfield
+a4z81p1Taylor
+a2f7pl1McKees Rocks
+a118391Northern Liberties
+a1s7yk1Steelton
+a118391Yorktown
+a0t82u1Norwood
+a357ox1New Brighton
+a5781z1Dickson City
+a2c7pl1Crafton
+a2p8251Wescosville
+a3q7sn1Punxsutawney
+a198300Shawmont
+a4k8120Plymouth
+a2q82q0Hellertown
+a507op0Greenville
+a3c7yi0Selinsgrove
+a2b7u90Hollidaysburg
+a3s7yg0Lewisburg
+a4v81m0Moosic
+a1j82k0Trooper
+a3c7zr0Mount Carmel
+a0v82x0Sharon Hill
+a1382w0Penn Wynne
+a3682t0Nazareth
+a1g8360Oreland
+a317p10Monaca
+a1i8370Dresher
+a4s81e0Exeter
+a1383b0Kensington
+a2k7pb0Coraopolis
+a1882c0Paoli
+a197wo0Shippensburg
+a267q60Duquesne
+a1c8350Wyndmoor
+a1i8330Fort Washington
+a3v8350Stroudsburg
+a1a83o0Academy Garden
+a1e80n0New Holland
+a6m7zg0Sayre
+a207yp0Paxtonia
+a0t8300Eastwick
+a5n7qp0Titusville
+a0j80y0Oxford
+a2j7q40Fox Chapel
+a0w82l0Media
+a2z7uo0Tyrone
+a3f81p0Lehighton
+a3c81z0Palmerton
+a198340Carpenter
+a1n82f0Collegeville
+a297q90Turtle Creek
+a1s7xm0Schlusser
+a1z80z0Shillington
+a2v80f0Schuylkill Haven
+a3j8330Bangor
+a1a8360Mount Pleasant
+a1u81g0Birdsboro
+a527q40Sugarcreek
+a578200Olyphant
+a247ph0Bridgeville
+a3n7q00Shanor-Northvue
+a2s7r00Vandergrift
+a2k81i0Kutztown
+a178310Glen Willow
+a1y7pj0Bryn Mawr
+§Cambodia||
+7u4lzgiPhnom Penh
+7sjlz2gTakeo
+7z4lwibSiem Reap
+7yeluoaBattambang
+7zylsw9Paoy Paet
+7tzlzd9Dangkao
+7w1lyr9Kampong Chhnang
+7rhlvl9Sihanoukville
+7wbm2k8Preaek Prasab
+7vbm0y8Kampong Cham
+81jlx48Anlong Veaeng
+7wulwo7Pursat
+7twlzj7Ta Khmau
+§New Zealand||
+43nrdgiAuckland
+3l3r7jeChristchurch
+3rbrdieWellington
+439rdseManukau City
+43srdfdNorth Shore
+412rewcHamilton
+41brhdbTauranga
+3elr1maDunedin
+3rirdwaLower Hutt
+3twrft9Palmerston North
+3xhrbk9New Plymouth
+3vwrj99Hastings
+3wbrjf8Napier
+402rhl8Rotorua
+3rrrdp8Porirua
+3d4qvn8Invercargill
+43brdo8Papatoetoe
+3rdr9c8Nelson
+46rrc87Whangarei
+§Zimbabwe||
+5khga9iHarare
+5e1g3egBulawayo
+5jzgaceChitungwiza
+5hbgercMutare
+5kbgajcEpworth
+5fzg6ubGweru
+5hfg6taKwekwe
+5j3g74aKadoma
+5kbgas9Ruwa
+5lrg7w9Chinhoyi
+5eag9n9Masvingo
+5kcg9a9Norton
+5jhgbn8Marondera
+5jng7q8Chegutu
+5djg7j8Zvishavane
+58ag7c8Beitbridge
+5lygb17Bindura
+§Liberia||
+7fid20iMonrovia
+7hgd5p9Gbarnga
+7ecd439Buchanan
+7i4d728Ganta
+7g5d397Kakata
+§Sweden||
+bitfa7iStockholm
+bebet9fGothenburg|Göteborg
+b8hew4eMalmö
+bkaf90bUppsala
+bg9f3ebLinköping
+binf29bÖrebro
+bj3f9vbSollentuna
+bvbfgaaUmeå
+bjmf5zaVästerås
+birfa8aSödermalm
+beiezcaJönköping
+b9pev9aHelsingborg
+bgrf4y9Norrköping
+bikf9y9Huddinge
+b8rewn9Lund
+c06flj9Luleå
+bidfae9Haninge
+bmjf7m9Gävle
+biuf9u8Bromma
+becevy8Borås
+bc0f158Växjö
+bigf8z8Södertälje
+bbfevq8Halmstad
+bitfa48Kungsholmen
+bixf5v8Eskilstuna
+biwfa08Solna
+ba0f3b8Karlskrona
+biyexi8Karlstad
+be6etd8Mölndal
+bivfa38Vasastaden
+bj4fa78Täby
+brbf838Sundsvall
+btif0o7Östersund
+bfweu57Trollhättan
+bixfad7Lidingö
+bm1f2w7Borlänge
+bigf9j7Tumba
+b9nezb7Kristianstad
+bh7f797Nyköping
+bbef5g6Kalmar
+bmcf3f6Falun
+bg7eyh6Skövde
+bjcf9r6Upplands Väsby
+biufa86Östermalm
+bxvfi76Skellefteå
+bg3et66Uddevalla
+biwf9x6Sundbyberg
+bcneu16Varberg
+bj8fau6Åkersberga
+bttfc06Örnsköldsvik
+bj0fa26Danderyd
+b97evn6Landskrona
+bjdfa86Vallentuna
+bgmf1s6Motala
+b7uewk6Trelleborg
+be9et46Majorna
+beeetn6Partille
+bitf0c5Karlskoga
+bjmf9l5Märsta
+beheu35Lerum
+bexeut5Alingsås
+birfag5Nacka
+brzf9u5Härnösand
+bmef6l5Sandviken
+bereta5Kungälv
+bc3eup5Falkenberg
+bitfas5Boo
+bj2f9k5Jakobsberg
+be4fau5Visby
+bhwf515Katrineholm
+ba8evq5Ängelholm
+bg6eu85Vänersborg
+behesv5Björlanda
+bzgfjo5Piteå
+bgjewk5Lidköping
+bjof7g5Enköping
+bejezq5Huskvarna
+begf685Västervik
+bitfb35Gustavsberg
+ba1f1a4Karlshamn
+bk0fby4Norrtälje
+bizf9t4Rinkeby
+ba0ey94Hässleholm
+bcvez04Värnamo
+biyf9h4Hässelby Villastad
+b7zeye4Ystad
+bdpetk4Kungsbacka
+b94ewy4Eslöv
+birez74Kristinehamn
+bjbf4f4Köping
+bd2f5p4Oskarshamn
+bkef8z4Gamla Uppsala
+be5f0u4Nässjö
+be6eto4Mölnlycke
+bflexn4Falköping
+bizf9q4Tensta
+c6ifg74Kiruna
+bixfa04Råsunda
+c0vfk94Boden
+biqfa54Årsta
+bi9f224Kumla
+bh3eye4Mariestad
+bphf7j4Hudiksvall
+bigf9q4Tullinge
+be5et54Västra Frölunda
+bbveyq4Ljungby
+b8kewp4Staffanstorp
+bl3f274Ludvika
+bdrev93Kinna
+b7xew03Höllviken
+bdxet53Billdal
+ba4euw3Höganäs
+bf8f1m3Tranås
+bhmf9v3Nynäshamn
+bjqeuz3Arvika
+boff5j3Bollnäs
+biyf7b3Strängnäs
+bisexf3Skoghall
+bdjf1w3Vetlanda
+bjhf8p3Bålsta
+bfbesu3Stenungsund
+bkgf653Sala
+b8aevw3Bunkeflostrand
+bbmf473Nybro
+bg1f203Mjölby
+bh3f3t3Finspång
+b8aewe3Oxie
+ba5f2g3Ronneby
+bnhf0e3Mora
+b8newb3Lomma
+bdjetf3Onsala
+boaf7e3Söderhamn
+b9dexm3Höör
+bl2f4w3Avesta
+bkof3v3Fagersta
+b87ews3Svedala
+bidfae3Handen
+bipf9h3Ekerö
+bg7exc3Skara
+bijf9l3Alby
+bgzf7i3Oxelösund
+bdxetk2Lindome
+bizf402Arboga
+bjlf532Hallstahammar
+bibfac2Jordbro
+bejex92Ulricehamn
+b9sevw2Bjuv
+biof9t2Segeltorp
+brlf852Timrå
+c4hfhd2Gällivare
+bj0f9u2Kista
+bd6exm2Gislaved
+be7f1l2Eksjö
+bj8f9b2Kungsängen
+becesp2Torslanda
+binf9o2Vårby
+b8sew62Bjärred
+b9cezo2Åhus
+bk6f962Sävja
+bjjf2b2Lindesberg
+bb3eza2Älmhult
+biofau2Saltsjöbaden
+bi1eva2Åmål
+b8zewf2Kävlinge
+binfai2Älta
+b9yevy2Åstorp
+bi9evx2Säffle
+b8jewb2Arlöv
+bjmf982Sigtuna
+b9pf0i2Sölvesborg
+bj2f5r2Torshälla
+bj0fa62Djursholm
+be9etx2Landvetter
+br1f8a2Kvissleby
+bc2f0g2Alvesta
+bxgfbv2Lycksele
+beqez82Bankeryd
+b9yewh2Klippan
+bgaezc2Tibro
+bjcf8z2Bro
+bfmeys2Tidaholm
+bj1f9r2Akalla
+bi2f1z2Hallsberg
+bipfap2Fisksätra
+b84exi2Skurup
+be7f422Vimmerby
+beketf2Gårdsten
+bivfak2Brevik
+bjxf9f1Knivsta
+beietg1Hammarkullen
+b8jey31Sjöbo
+b9sf071Bromölla
+bevez31Habo
+bfvers1Lysekil
+bjaewz1Kil
+bameyv1Osby
+bacf0d1Olofström
+bilf9m1Fittja
+c0xfoc1Kalix
+b9sev91Mariastaden
+b95exy1Hörby
+bggf5c1Söderköping
+bthf7z1Sollefteå
+blgf4f1Hedemora
+bief8f1Nykvarn
+biyfa31Bergshamra
+bprf4p1Ljusdal
+bikf031Degerfors
+bhqer11Strömstad
+bmhf7b1Valbo
+bemetg1Lövgärdet
+bk9f8w1Flogsta
+b7wevp1Skanör med Falsterbo
+bfof4g1Åtvidaberg
+bgzf4y1Åby
+b8aeyr1Tomelilla
+be1eth1Kållered
+b8cezv1Simrishamn
+bgkf321Ljungsbro
+c0wfr21Haparanda
+bjcf1s1Nora
+bi2f631Flen
+bstf9e1Kramfors
+bixf9y1Or
+bazew81Laholm
+b83ew61Vellinge
+b8xew61Löddeköpinge
+bjdexg1Forshaga
+bkkf971Storvreta
+b8sex31Södra Sandby
+b8nex31Dalby
+bmff8e1Skutskär
+bjvf521Surahammar
+bfyezp1Hjo
+bjvezd1Filipstad
+bmpf1o1Leksand
+bm7f591Hofors
+bdbeto1Åsa
+bi5f8t1Järna
+bk4fau1Nykvarn^Uppsala
+beoeu61Gråbo
+c4mfhd1Malmberget
+benete1Surte
+buzfgk1Holmsund
+b8lewf1Åkarp
+bb5f661Södra Sandby^Jönköping
+b9hevh1Rydebäck
+bj2f4q1Kungsör
+b9yex70Perstorp
+brff8e0Vi
+bhmf8r0Trosa
+blmf8o0Tierp
+bi1f830Gnesta
+bblf5a0Lindsdal
+bgdf1d0Vadstena
+bbdf5r0Färjestaden
+b9zeux0Viken
+beweyk0Mullsjö
+bdpf400Hultsfred
+bj3exb0Skåre
+bemew50Fristad
+bfrexx0Åkarp^Jönköping
+bf8evl0Vårgårda
+bdgf0q0Sävsjö
+bnsf0m0Orsa
+be9esd0Hönö
+bl2f2t0Smedjebacken
+b9uevf0Ödåkra
+baceww0Örkelljunga
+b7uew90Skåre^Malmö
+bn5f200Rättvik
+barevp0Båstad
+bdqezb0Vaggeryd
+bd4exv0Anderstorp
+bg9f340Malmslätt
+bgzf5h0Krokek
+bivewf0Grums
+bglexh0Götene
+bk8ewi0Sunne
+§Paraguay||
+4zr9fviAsunción
+4z69o7dCiudad del Este
+4zm9g9cSan Lorenzo
+4zk9gfcCapiatá
+4zl9fzaLambaré
+4zm9g8aFernando de la Mora
+5039gb9Limpio
+4zh9g69Nemby
+57d9l69Pedro Juan Caballero
+4u39kt9Encarnación
+4zz9g78Mariano Roque Alonso
+4zh9gp8Itauguá
+4zj9g18Villa Elisa
+50b9g78Villa Hayes
+4zh9ha8Caacupé
+4ze9g58San Antonio
+4z99ke8Caaguazú
+4z09ob8Presidente Franco
+4zb9j87Coronel Oviedo
+§Malaysia||
+76qlqhiKuala Lumpur
+723lw8gJohor Bahru
+76rlq1gKampung Baru Subang
+76nlq9gPetaling Jaya
+7aqlosgIpoh
+76llq1gShah Alam
+76glq6gSubang Jaya
+76ylq4fBukit Rahman Putra
+728lwefPelentong
+744ls0fMalacca
+71vlvufIskandar Puteri
+7f0ls0fKota Bharu
+78llv1fKuantan
+7djlmtfKota Kuala Muda
+7dpln5fSungai Petani
+771lqffSelayang Baru Utara
+722lwnfPasir Gudang
+729lvzfMukim Pulai
+7elmuffKota Kinabalu
+726lw6fKampung Larkin Lama
+76rlq6fKota Damansara
+7e8n04eSandakan
+7ctluieKuala Terengganu
+76wlqdeTaman Petaling
+7f0lmseAlor Setar
+729lw7eKampung Kangkar Teberau
+72bmeheKuching
+76clqaePuchong
+75llr6eSeremban
+79smzheTawau
+76xlqleSetapak
+73nlv0dKluang
+73olsxdMuar
+7a8mondMiri
+76plpmdKapar
+770lqgcBatu Caves
+76glpscKlang
+76blqrcKajang
+796lomcTeluk Intan
+76hlqpcKampong Baharu Cheras Batu Sebelas
+7etlrqcPasir Mas
+7cxlmkcPaya Terubong
+76xlq4cSungai Buloh
+726lwkcBandar Seri Alam
+7bhlntcTaiping
+76wlqmcWangsa Maju
+7cwln3cBukit Mertajam
+75hlqncSepang
+76jlq9cBandar Sunway
+76rlq9cBandar Utama
+76hlqgcBukit Jalil
+778lq6cRawang
+74emimcSibu
+77wlqecKuala Kubu Baharu
+7cwlncbKulim
+72alvybSkudai
+7d1lmqbGeorge Town
+735ltxbBatu Pahat
+79qlnqbSitiawan
+76tmlzbBintulu
+7awloybBercham
+76mlpubSetia Alam
+775lpvbBandar Tasik Puteri
+76llprbBandar Bukit Raja
+723lwkbKampung Pasir Gudang Baru
+7cxlmnbKampung Sungai Glugur
+725lwkbMasai
+7ctlmjbKampung Sungai Ara
+7e7lsgbPasir Puteh
+76nlqlaCheras
+7d8ln6aTasek Glugor
+7cqlmiaBayan Lepas
+76flqkaSeri Kembangan
+76rlqpaAmpang
+76ulqiaTitiwangsa
+76rlqjaBukit Bintang
+750lqsaPort Dickson
+77zlthaMaran
+7d0lmsaButterworth
+7byn0paLahad Datu
+7ddlrwaKuala Krai
+724lw0aPerling
+778lpoaIjok
+76ulqgaSentul
+79olnnaSeri Manjung
+76hlqsaBandar Mahkota Cheras
+76xlqn9Taman Melawati
+73zlth9Pagoh
+7coms59Labuan
+7eoln49Pendang
+76hlqc9Bandar Kinrara
+7cxlu69Kuala Nerus
+767lqw9Semenyih
+79mmpk9Marudi
+7clln59Val Dor
+7aulor9Kampung Manjoi
+76xlqc9Kepong
+76wlq79Damansara Damai
+77ilp19Kampung Sungai Kajang
+79tlva9Cukai
+73ilts9Parit Sulung
+764lqe9Cyberjaya
+7ehmue9Putatan
+7efmui9Donggongon
+7cumuo9Keningau
+72glwe9Ulu Tiram
+72glvw9Taman Senai
+76xlpw8Bandar Saujana Utama
+77clq88Serendah
+74zltm8Segamat
+76flqn8Kampung Baru Balakong
+7e4lmt8Yan Besar
+788lq08Tanjong Malim
+72alwd8Johor Jaya
+7cylmu8Perai
+75hlrb8Taman Senawang Indah
+721lvr8Gelang Patah
+7fwlmc8Kangar
+72mlvs8Kulai
+7czlmo8Jelutong
+7fflmy8Jitra
+7agn1h8Semporna
+72blw28Kempas
+75hlr38Seremban 2
+7agloc8Parit
+7ddlnd8Kampong Sidam
+72blw48Setia Tropika
+76blq58Putra Heights
+76olq78Ara Damansara
+724lvy8Bukit Indah
+77llsi8Temerluh
+733luz8Simpang Renggam
+76ylpg8Kampong Dungun
+719mf58Serian
+7brlnj8Simpang Empat
+77blp98Kuala Selangor
+746ls58Kampung Bukit Baharu
+76nlqt8Hulu Langat
+7coms58Bandar Labuan
+7cvln08Bukit Tengah
+76dlpq8Pandamaran
+72ulwm7Kota Tinggi
+71ymdz7Bau
+7dblnb7Padang Serai
+766lqh7Putrajaya
+76jlqh7Sri Petaling
+76ylqk7Taman Melati
+76klqh7Kuchai Lama
+§Nepal||
+92ykh0iKathmandu
+94jkd9fPokhara
+92wkekeBharatpur
+92wkgzdPātan
+912kfsdBirgañj
+8zikmfcBiratnagar
+95qk3vcDhangaḍhi̇̄
+927kg7cHetauda
+909kipcJanakpur
+92xkbtcButwāl
+90hkmgbDharān
+93xk6qbNepalgunj
+95gk6qbBirendranagar
+92wkh7aMadhyapur Thimi
+908kk8aLahān
+96gk2q9Bhimdatta
+90fkku8Triyuga
+8zxkm38Inaruwa
+8zqkkz8Rājbirāj
+92rkhk8Banepā
+92ekbt8Siddharthanagar
+94dk5z7Gulariyā
+936ki37Chautārā
+§Chad||
+7vnf1siN'Djamena
+7ltf4ocMoundou
+80ffhvbAbéché
+7nffb2bSarh
+7nvf3x9Kelo
+7sofgc9Am Timan
+7m2f6t8Doba
+7o0f1f8Pala
+7qkf2p8Bongor
+7vzfjh8Goz Beida
+7msf8r8Koumra
+7vvfbx8Mongo
+7zff0v7Bol
+818f2j7Mao
+7p4f577Déressia
+§Madagascar||
+5hhhk2iAntananarivo
+5jlhp8dToamasina
+5ethindAntsirabe
+5qchgodMahajanga
+5afhitcFianarantsoa
+555h9bbToliara
+5zshoxbAntsiranana
+5udhrd9Sambava
+5hahjg9Imerintsiatosika
+5smhro8Antalaha
+50hhii8Tôlanaro
+5ffhjg8Antanifotsy
+502hg18Ambovombe
+5xcho98Ambilobe
+5w1hml8Ambanja
+5hdhlz8Moramanga
+5i5hby8Antsalova
+5dnhb48Morondava
+5wshm38Hell-Ville
+5hshjw7Ivato
+5khhmi7Ambatondrazaka
+§Cameroon||
+799emyiDouala
+78res0iYaoundé
+7ekeo7eBamenda
+7d8eoyeBafoussam
+7rfezsdMaroua
+7idexqcNgaoundéré
+7awem9cKumba
+7brenmbNkongsamba
+79jelobBuea
+7vkf1rbKousséri
+7aqey0bBertoua
+796ellaLimbe
+7dxeqaaFoumban
+7f8epnaKumbo
+78keo5aEdéa
+762eqzaÉbolowa
+7d4enx9Dschang
+79cem09Tiko
+766enj9Kribi
+77sery9Mbalmayo
+7pleyr9Guider
+765eta9Sangmélima
+7c8eno9Melong
+7dbepj9Foumbot
+7b7er79Bafia
+7dneoh8Mbouda
+79delv8Mutengene
+7speza8Mora
+7g4ezq8Meïganga
+7qqf2b8Yagoua
+7b4en28Loum
+7cceoa8Bafang
+7rueyc7Mokolo
+§Niger||
+7zje1viNiamey
+7ziefqeMaradi
+80dekzdZinder
+83deanbTahoua
+895ei7bAgadez
+8e2egjaArlit
+89aeia9Alaghsas
+80ceal9Birni N Konni
+7y9e4v9Dosso
+7v0e5l8Gaya
+808ei78Tessaoua
+7z0ev18Diffa
+7zwe777Dogondoutchi
+§Canada|AB|Alberta
+avt533iCalgary
+b2r54thEdmonton
+as256maLethbridge
+az753waRed Deer
+awi5389Airdrie
+b2o5588Sherwood Park
+b794q08Grande Prairie
+bbl5am8Fort McMurray
+at05ck8Medicine Hat
+b2z54c8St. Albert
+b2p53k7Spruce Grove
+avr53u6Chestermere
+aw65216Cochrane
+b1z5ee6Lloydminster
+aux53e6Okotoks
+avs5355Beltline
+aw35345Panorama Hills
+aw153h5Saddle Ridge
+avd53e5Cranston
+avh5325Evergreen
+b1a56k4Camrose
+aw052o4Tuscany
+aw45304Evanston
+b2q54o4Wîhkwêntôwin
+avd53g4Auburn Bay
+b2p53c4Stony Plain
+aw053i4Taradale
+avf53f4McKenzie Towne
+azb5344Sylvan Lake
+aw55364Coventry Hills
+b1z54l4Leduc
+aw152x4Edgemont
+b3655j3Fort Saskatchewan
+aw053g3Martindale
+aui5973Brooks
+aui53p3High River
+azr5423Lacombe
+avg53j3Copperfield
+avw4zl3Canmore
+ave53k3Mahogany
+avt5513Strathmore
+avf53e3McKenzie Lake
+aw05353Huntington Hills
+avq52v3Signal Hill
+avi53d3Douglasdale
+avg53h3New Brighton
+aw453g3Skyview Ranch
+b155533Wetaskiwin
+ave5313Bridlewood
+avd5393Chaparral
+b2q54q3Downtown
+avx52w3Varsity
+b5b5dy3Cold Lake
+aw252q3Royal Oak
+avu52s3West Springs
+aw35313Hidden Valley
+aw15343Beddington Heights
+avw53f3Whitehorn
+azi53x3Blackfalds
+avq53d2Dover
+avw52v2Bowness
+avv53f2Rundle
+avx53h2Temple
+avw53j2Monterey Park
+aw152s2Arbour Lake
+avy53i2Falconridge
+aw352u2Citadel
+avi5372Lake Bonavista
+avl5362Acadia
+b2c4td2Hinton
+avv53h2Pineridge
+b3g54b2Morinville
+avr52t2Springbank Hill
+ave5382Sundance
+b2o54p2Garneau
+avs52t2Aspen Woods
+b2l5482The Hamptons
+aw652y2Sage Hill
+axu5322Olds
+avm53b2Riverbend
+aw152v2Hawkwood
+avf5342Shawnessy
+aw553g2Redstone
+b2o54s2Strathcona
+avu53f2Marlborough
+b4f4yn2Whitecourt
+aw652v2Nolan Hill
+avi52z2Woodbine
+avy5352Thorncliffe
+avy52t2Silver Springs
+avz52w2Dalhousie
+awy56x2Drumheller
+b2e54n2Rutherford
+ave5332Somerset
+avn53b2Ogden
+aw64yz2Banff
+avu53i2Marlborough Park
+avt53j2Penbrooke Meadows
+avt5352Downtown Commercial Core
+as45762Coaldale
+aw252o2Rocky Ridge
+asb58h2Taber
+b2i5522Silver Berry
+b2j5522Wild Rose
+ava53c1Legacy
+b2e54u1Summerside
+b2u4wk1Edson
+avc5351Silverado
+aw052q1Scenic Acres
+aw35371Harvest Hills
+ayj53h1Innisfail
+avb5391Walden
+b2g54i1South Terwillegar
+aw052u1Ranchlands
+avi5341Canyon Meadows
+avy52z1Brentwood
+b2754y1Beaumont
+b2r54o1Queen Mary Park
+aw252x1Hamptons
+avq5321Altadore
+b565dv1Grand Centre
+avr52x1Glenbrook
+avs53f1Forest Lawn
+avv52r1Cougar Ridge
+aw452z1Kincora
+avl5341Haysboro
+b2r54s1Boyle Street
+b2c54n1Allard
+ba84u71Peace River
+b7k5171Slave Lake
+avs53k1Applewood Park
+avq53f1Erin Woods
+avs53c1Albert Park/Radisson Heights
+b0c54i1Ponoka
+avg5341Millrise
+b2k5501Kiniski Gardens
+avt5301West Hillhurst
+b2h54i1Terwillegar Towne
+b2t54s1Alberta Avenue
+avu5381Renfrew
+avq52x1Glamorgan
+b295421Devon
+azh50s1Rocky Mountain House
+aw452x1Sherwood
+avg5361Midnapore
+b2g54n1Twin Brooks
+b2x54l1Cumberland
+b2y54n1Dunluce
+avv5341Mount Pleasant
+b0r5c31Wainwright
+b2s54m1Inglewood
+avu5351Crescent Heights
+b2f54g1Ambleside
+avz53g1Castleridge
+b1u50l1Drayton Valley
+avk5341Southwood
+b2m5491Glastonbury
+avt53f1Forest Heights
+b4r5ce1Bonnyville
+avk52z1Cedarbrae
+avu53b1Mayland Heights
+avu53j1Abbeydale
+b2n54c1Lymburn
+b2r54m1Westmount
+b2p54x0Ottewell
+avi5310Woodlands
+aw25330Sandstone Valley
+b3y5av0St. Paul
+b2m58r0Vegreville
+avj5310Braeside
+b2x54v0Kilkenny
+b2x54s0Evansdale
+avo5300Lakeview
+avl52z0Oakridge
+b2f54n0MacEwan
+avy53j0Coral Springs
+b2m54e0Callingwood South
+at45ca0Redcliff
+aw152i0Bearspaw
+b2f54u0Ellerslie
+azc56w0Stettler
+avt5330Hillhurst
+avy52m0Valley Ridge
+b2m54c0Ormsby Place
+b2o54c0Aldergrove
+b2z54q0Baturyn
+avr5310Richmond
+b2v5510Belmont
+b2y54y0Hollick-Kenyon
+b2y54z0Brintnell
+b2k54q0Empire Park
+avv5360Tuxedo Park
+avr5320Bankview
+b2q54c0La Perle
+avk5360Willow Park
+b2i54q0Ermineskin
+b2v54w0Belvedere
+§Libya||
+9hdewniTripoli
+9f7ffrgBenghazi
+9fyf1xeMisratah
+9g7f0hcZliten
+9gpezmcAl Khums
+9h0evdcAz Zāwīyah
+9gzevdbZawiya
+9h6ew6bJanzūr
+914f03bSabha
+9f5fqjbTobruk
+9bgfg7aAjdabiya
+9h0eueaAl Ajaylat
+9h0fkgaAl Bayḑā’
+915f00aAl Jadīd
+9cpf63aSirte
+9h1fmwaDarnah
+9h9etiaAl Jumayl
+9gsewmaQaşr Bin Ghashīr
+9hcex3aTājūrā’
+9g9fhv9Al Marj
+9h3eup9Şabrātah
+9h0ev79Al Ḩurshah
+9h0eux9Şurmān
+9giez09Msalātah
+9gwewb8As Sawānī
+9g4exv7Tarhuna
+9gdew67Al ’Azīzīyah
+§Jordan||
+9esgnviAmman
+9f3go9gZarqa
+9gggnlfIrbid
+9eygo5dRusseifa
+9evgnkcḨayy Khildā
+9ekgnsbKhuraybat as Sūq
+9ergnibWādī as Sīr
+9gggo1bAr Ramthā
+9eygnkbṢuwayliḥ
+9ftgnba’Ajlūn
+9f0gn9aAs Salţ
+981gl99Aqaba
+9ijgvi9Rukban
+9emgnl9Marj Al Hamam
+9e4gnf9Mādabā
+9fugol8Mafraq
+9f8gos7Az̧ Z̧ulayl
+99wgn97Ma'an
+§Serbia||
+aegfgviBelgrade|Beograd
+aacfkucNiš
+afpff4cNovi Sad
+aelfgobZemun
+acafi4bKragujevac
+abxfgjaČačak
+ai2fenaSubotica
+a9gfkz9Leskovac
+a9ufgz9Novi Pazar
+abhfhh9Kraljevo
+ag2fgm9Zrenjanin
+aenfhc9Pančevo
+ab2fj99Kruševac
+abuff58Užice
+ae2fi58Smederevo
+ad0ffa8Valjevo
+a87fku8Vranje
+aebfep8Šabac
+abyflu7Zaječar
+ab6fic7Trstenik
+ah5fd37Sombor
+ahbfgv7Kikinda
+adyfiv7Požarevac
+a9vfmr7Pirot
+acffle7Bor
+aeyfeh7Sremska Mitrovica
+afcfj66Vršac
+ac6fj26Jagodina
+af1ff26Ruma
+afpfdw6Bačka Palanka
+aa3fjz5Prokuplje
+ad9fi85Smederevska Palanka
+aglfek5Vrbas
+agqffn5Bečej
+ab1flu5Knjazevac
+af5ffs5Inđija
+ad3fh45Aranđelovac
+acbfgu5Gornji Milanovac
+adbfga5Lazarevac
+ae4fgn5Sremčica
+ac1fjd4Ćuprija
+ahlffs4Senta
+adpfdg4Loznica
+agvfcq4Apatin
+afofer4Futog
+acvfml4Negotin
+ae1fg44Obrenovac
+aezfg04Stara Pazova
+ahafej4Bačka Topola
+aeufg64Nova Pazova
+aebfia3Kovin
+afmff43Sremska Kamenica
+afpff83Petrovaradin
+aeffgc3Surčin
+afuffe3Kać
+ae0fh03Ripanj
+aeqfji2Bela Crkva
+afpfew2Veternik
+ab7fi22Vrnjačka Banja
+ahzffp2Kanjiža
+adffkz2Majdanpek
+agbffr2Čurug
+ae3fh72Vrčin
+agzffs2Bačko Petrovo Selo
+afkffd2Sremski Karlovci
+ac5fed2Bajina Bašta
+agufe12Crvenka
+aeufgr2Padinska Skela
+ag1ffq2Žabalj
+ahxffu2Novi Kneževac
+ah4ffx1Mol
+ah0fge1Novo Miloševo
+aggfgg1Melenci
+aejfg61Dobanovci
+acqfim1Lapovo
+afbfha1Kovačica
+ag0fef1Bački Petrovac
+aekfe41Bogatić
+abjffu1Arilje
+aehfhj1Starčevo
+aecfha1Vinča
+ahlfgp1Mokrin
+af7fh81Debeljača
+afdffr1Beška
+afcfhl1Padina
+af5fie1Banatski Karlovac
+aflfgd1Titel
+abufjh1Paraćin
+aecfgs1Filmski Grad
+agnfd21Sonta
+aeffdt1Badovinci
+aghffn0Bačko Gradište
+ae4fge0Umka
+ahmfd90Stanišić
+ai3few0Palić
+ah1fhh0Srpska Crnja
+ahmffy0Čoka
+af1fhc0Crepaja
+ae0fg00Zvečka
+afwfgs0Ečka
+afnffm0Kovilj
+af3fhz0Vladimirovac
+aeifi00Bavanište
+ae1fga0Barič
+agwfd10Prigrevica
+afrfe80Čelarevo
+§Uruguay||
+4929jxiMontevideo
+4it9f0aSalto
+4929ndaMaldonado
+4k59lp9Rivera
+4g89eo9Paysandú
+49j9ju8Las Piedras
+4hw9ki8Tacuarembó
+4g39pk8Melo
+§Mozambique||
+4xvgeiiMaputo
+4xwge6hMatola
+5s0gx3gNampula
+5ewgksgBeira
+5gwgh0eChimoio
+5p4ghbeTete
+5kcgqhdQuelimane
+5x1glwdLichinga
+5tkh11cNacala
+5xzh0kcPemba
+5n8gqrcMocuba
+5r1gqqbGurúè
+50fghgbXai-Xai
+53qgm7aMaxixe
+5u5gn1aMandimba
+4zcgcwaRessano Garcia
+5oxgyvaAngoche
+53qgma9Inhambane
+5swgpi9Cuamba
+5xjgwc9Montepuez
+5fjgki9Dondo
+51fgh59Chibuto
+4zggf58Manhiça
+51vgfm8Chokwé
+5s9h158Mozambique
+5qcgxa7Nametil
+5skgzy7Monapo
+§Haiti||
+8di8b2hPort-au-Prince
+8dh8awfCarrefour
+8di8b6eDelmas
+8df8b7ePétionville
+8he89pdPort-de-Paix
+8f38a2dSaint-Marc
+8dm8bdcCroix-des-Bouquets
+8fi8akbDessalines
+8co8aibJacmel
+8gw8bgaCap-Haïtien
+8df8a9aLéogâne
+8e58alaArcahaie
+8cj875aLes Cayes
+8d789laTigwav
+8dt8649Jérémie
+8ft8b39Saint-Michel de l'Atalaye
+8d988z9Miragoâne
+8g18a39Gonaïves
+8dt8br7Thomazeau
+§Mauritania||
+8c9cnmhNouakchott
+8k6ckobNouadhibou
+886d0c8Kiffa
+8cbcnr8Dar Naim
+886dbu8Néma
+862dfx8Mbera
+8cacno8Ksar
+86vcuh8Kaédi
+8p6cxd8Zouérat
+§Czechia||
+at5f02hPrague|Praha
+aqof65eBrno
+asffasdOstrava
+as7ex6bPilsen
+av1f1uaLiberec
+arsf7x9Olomouc
+aq1f079České Budějovice
+athf3z9Hradec Králové
+auqeyz9Ústí nad Labem
+at0f3u9Pardubice
+aqnf659Brno střed
+asafb89Havířov
+aqrf939Zlín
+atbez68Kladno
+auaexw8Most
+at1ezs8Stodůlky
+asqf9q8Opava
+at4f058Žižkov
+as0faz8Frýdek-Místek
+auoeye7Teplice
+ar8f3b7Jihlava
+at0f0a7Chodov
+at3f047Královské Vinohrady
+ashfbi7Karviná
+au6exa7Chomutov
+av2ezh7Děčín
+auwf257Jablonec nad Nisou
+atjevr7Karlovy Vary
+au1f1e7Mladá Boleslav
+arff7j7Prostějov
+aref8h7Přerov
+as0fbv6Třinec
+at4f0b6Staré Strašnice
+at6f056Holešovice
+at3f066Vršovice
+autf0e6Česká Lípa
+ar9f0q6Tábor
+at7f076Libeň
+apqf4l6Znojmo
+at2f0a6Záběhlice
+at2f046Nusle
+at3f006Smíchov
+aqpf446Třebíč
+asxf016Modřany
+aszf286Kolín
+at4eud6Cheb
+as1eyx6Příbram
+augf476Trutnov
+aqzezb6Písek
+astf756Šumperk
+aqyf8b5Kroměříž
+ashfb75Orlová
+arff9x5Valašské Meziříčí
+at0f055Krč
+at4f025Nové Město
+at8f055Kobylisy
+arrfa15Nový Jičín
+apgf6w5Břeclav
+as7fbr5Český Těšín
+ar2fa05Vsetín
+aqbf8i5Uherské Hradiště
+aqpf6d5Líšeň
+audez95Litoměřice
+artf3a5Havlíčkův Brod
+aqrf635Královo Pole
+asrf3w5Chrudim
+appf7l5Hodonín
+at0f005Hlubočepy
+arsfae5Kopřivnice
+at6ezz5Dejvice
+asofay5Starý Bohumín
+aqif1o5Jindřichův Hradec
+ar8ewy5Klatovy
+aqrf5x5Bystrc
+at5f965Krnov
+at6f0i5Černý Most
+at3ezq5Řepy
+aukexu5Litvínov
+aqueym5Strakonice
+at0f0d5Háje
+ateev45Sokolov
+at9f0c5Letňany
+asrf2f5Kutná Hora
+assez35Beroun
+at1f065Michle
+au2f4w5Náchod
+aqwf785Vyškov
+arof4a4Žďár nad Sázavou
+asmfb04Bohumín
+atff0q4Brandýs nad Labem-Stará Boleslav
+ar4f684Blansko
+aqpf614Žabovřesky
+auaexd4Jirkov
+atvf074Mělník
+at1f0c4Hostivař
+attexn4Žatec
+aqof694Židenice
+atyewv4Kadaň
+atweyc4Louny
+arnf994Hranice
+aszf024Braník
+at7f0c4Vysočany
+aqpf8q4Otrokovice
+atkezr4Kralupy nad Vltavou
+arefae4Rožnov pod Radhoštěm
+asvf0p4Říčany
+asaf0t4Benešov
+at8f0b4Prosek
+arbf2a4Pelhřimov
+at9f024Bohnice
+atmf0c4Neratovice
+aq7f914Uherský Brod
+au4f2n4Jičín
+au3f3x4Dvůr Králové nad Labem
+at3ezw4Košíře
+as8f5r4Svitavy
+at9f094Střížkov
+at6ey54Rakovník
+atrevy4Ostrov
+at1f0h4Horní Měcholupy
+ataf204Poděbrady
+astf5j4Ústí nad Orlicí
+atjez54Slaný
+asvf8i3Bruntál
+asmf5o3Česká Třebová
+avff0m3Varnsdorf
+auif233Turnov
+aufeya3Bílina
+as6exr3Rokycany
+atff1s3Nymburk
+at8f023Troja
+at7f0l3Horní Počernice
+atjf1d3Milovice
+asmfaj3Hlučín
+at7f0e3Hloubětín
+atzewm3Klášterec nad Ohří
+asseva3Mariánské Lázně
+auseyi3Krupka
+at2f023Podolí
+aqtf623Řečkovice
+askf6v3Zábřeh
+as5f823Šternberk
+au3ezm3Roudnice nad Labem
+aunf3d3Vrchlabí
+atwf483Jaroměř
+aplezs3Český Krumlov
+atietv3Aš
+ascev33Tachov
+atkevf3Chodov^Pilsen
+arhf6a3Boskovice
+atcf0z3Čelákovice
+asrf4w3Vysoké Mýto
+at5f053Karlín
+as3f1e3Vlašim
+apzf8a3Veselí nad Moravou
+aqlf623Bohunice
+aqyf5x3Kuřim
+ar4f4h3Velké Meziříčí
+atcf573Rychnov nad Kněžnou
+ar1f8u3Holešov
+aqnf5y3Kohoutovice
+aqkf603Starý Lískovec
+av0f0g3Nový Bor
+as9f7k3Uničov
+at4f0b3Malešice
+aqpf6a3Vinohrady
+aq5eyw3Prachatice
+at6ezu3Vokovice
+aszf0k3Uhříněves
+arcevx2Domažlice
+armf2o2Humpolec
+avjf0g2Rumburk
+aqrexk2Sušice
+aq5f7k2Kyjov
+arnfal2Frenštát pod Radhoštěm
+astf0b2Jesenice
+atjf7s2Jeseník
+at4f0q2Újezd nad Lesy
+as8f472Hlinsko
+as4fa82Studénka
+asjf5b2Litomyšl
+atuf4v2Nové Město nad Metují
+arof4n2Nové Město na Moravě
+asxf082Kunratice
+as2f7g2Litovel
+at6f0f2Kyje
+asnf2r2Čáslav
+aqef5i2Ivančice
+as4f3j2Chotěboř
+asnf652Lanškroun
+arrfb02Frýdlant nad Ostravicí
+asuezz2Zbraslav
+asaf702Mohelnice
+aqmf602Nový Lískovec
+as8f6a2Moravská Třebová
+ardezw2Milevsko
+ar3f5m2Tišnov
+au9f342Nová Paka
+aucez12Lovosice
+au5ezx2Štětí
+atcf002Roztoky
+aspf7z2Rýmařov
+aqmf6d2Slatina
+as3f572Polička
+arkf562Bystřice nad Pernštejnem
+aq4f112Třeboň
+asaezd2Dobříš
+atbf0c2Čakovice
+arwfae2Příbor
+at4ezm2Hostivice
+aukey72Duchcov
+aswf522Choceň
+at0f382Přelouč
+atsevd2Nejdek
+atxf3f2Hořice
+asvezx2Radotín
+au8f4p2Červený Kostelec
+audf1l2Mnichovo Hradiště
+aqqf022Týn nad Vltavou
+aujf5d2Broumov
+atgf172Lysá nad Labem
+at5ezr2Ruzyně
+aqaeya2Vimperk
+aukf2m2Semily
+ar8f931Bystřice pod Hostýnem
+av9f181Hrádek nad Nisou
+arlf8v1Lipník nad Bečvou
+atpf161Benátky nad Jizerou
+aryf031Sedlčany
+asjfb21Rychvald
+assezs1Černošice
+as8ew41Stříbro
+aqlf661Brno-jih
+auteyb1Dubí
+at2ezp1Zlíčín
+aplf681Mikulov
+at1ezy1Jinonice
+apef091Kaplice
+at3f0x1Úvaly
+at3f1a1Český Brod
+ar7f0s1Sezimovo Ústí
+as8fa21Bílovec
+asffb31Petřvald
+aryf9j1Odry
+aqjeze1Vodňany
+avgf1w1Frýdlant
+aquf0w1Soběslav
+aqjf6w1Slavkov u Brna
+aqqf5z1Komín
+at9f0f1Kbely
+atkf311Nový Bydžov
+atseus1Kraslice
+aqcf2w1Dačice
+arnf611Letovice
+aqlf6h1Šlapanice
+aq9f3x1Moravské Budějovice
+atpf4w1Dobruška
+aqdf9n1Slavičín
+aqlf8n1Napajedla
+as3ewp1Nýřany
+auyf2j1Tanvald
+aqjf781Bučovice
+aspfa01Kravaře
+aqmf5j1Rosice
+auqf0w1Mimoň
+aqmf681Černovice
+araeyk1Blatná
+at5ezw1Veleslavín
+at6ezy1Střešovice
+ataf031Čimice
+aqcf8f1Staré Město
+atjf011Odolena Voda
+aqmf0u1Veselí nad Lužnicí
+au8f4y1Hronov
+auof2d1Železný Brod
+asjezm1Mníšek pod Brdy
+asgeym1Hořovice
+ar0f8i1Hulín
+ar3f821Kojetín
+arzf2s1Světlá nad Sázavou
+as9fav1Vratimov
+arpex11Přeštice
+at5f001Malá Strana
+atbf4o1Týniště nad Orlicí
+at5f021Staré Město^Prague
+ataezy1Suchdol
+atjex91Podbořany
+at3f4f1Holice
+as9f9b1Vítkov
+apwf7h1Dubňany
+at0f5u1Letohrad
+at8f511Kostelec nad Orlicí
+aq2f5w1Pohořelice
+at5f5r1Žamberk
+at8f8a1Vrbno pod Pradědem
+av6f1l1Chrastava
+as2f2g1Ledeč nad Sázavou
+aqxf301Třešť
+aqof6w1Rousínov
+audf2p1Lomnice nad Popelkou
+apyf6i1Hustopeče
+apuf841Strážnice
+aqmf2x1Telč
+ataevl0Horní Slavkov
+asreyz0Králův Dvůr
+arqfc40Jablunkov
+arxewx0Dobřany
+aulf330Jilemnice
+aqgf640Modřice
+aszf0f0Petrovice
+asff0j0Týnec nad Sázavou
+ar0ey20Horažďovice
+avof050Šluknov
+atbeym0Nové Strašecí
+aq9f5b0Moravský Krumlov
+aqpf5t0Žebětín
+atgf4f0Třebechovice pod Orebem
+at8eub0Františkovy Lázně
+aqqf6a0Maloměřice
+aqef9c0Luhačovice
+asxf060Libuš
+atbeys0Stochov
+at0ezj0Rudná
+aqxf530Velká Bíteš
+av4f020Česká Kamenice
+as3f9q0Fulnek
+asbfb20Šenov
+aq8f8j0Kunovice
+asjeve0Planá
+aubf4i0Úpice
+arffa90Zubří
+as2exf0Starý Plzenec
+atzf4k0Česká Skalice
+aqdfa20Brumov-Bylnice
+au8f1i0Bakov nad Jizerou
+ateeuv0Habartov
+asmfb70Dolní Lutyně
+av0ez60Jílové
+at5ez90Unhošť
+atbf2y0Chlumec nad Cidlinou
+asmf090Jílové u Prahy
+asjf9o0Hradec nad Moravicí
+aqifa10Valašské Klobouky
+aqsf610Medlánky
+ar4f880Chropyně
+arff1o0Pacov
+aqjf6b0Tuřany
+arwfc00Bystřice
+aqxewi0Nýrsko
+aseex70Třemošná
+atbf050Dolní Chabry
+augf0q0Doksy
+asgf4g0Skuteč
+arhf3o0Polná
+§Denmark||
+b8oeuxhCopenhagen|København
+ba0eoddÅrhus|Aarhus
+b7weovbOdense
+bchenkbAalborg
+b8oeut9Frederiksberg
+b83ejh8Esbjerg
+bauenw8Randers
+b85emb8Kolding
+b96end8Horsens
+b8remi8Vejle
+b8keuo8Hvidovre
+b7ces88Klinteby Frihed
+b8jeum8Avedøre
+b8ketk7Roskilde
+b9yeky7Herning
+ba1emj7Silkeborg
+b98euq7Hørsholm
+b8eeu67Greve
+b8xemy7Hedensted
+b8neur7Valby
+b7feso7Næstved
+batem47Viborg
+b8den37Fredericia
+b8oeul7Rødovre
+b8veux7Charlottenlund
+b8teuc7Ballerup
+b82etu6Køge
+b8oeup6Vanløse
+b9deu66Hillerød
+b8leu66Taastrup
+b9oev16Helsingør
+bakejy6Holstebro
+b7werj6Slagelse
+b9weo76Viby
+b8meuc6Albertslund
+b8sesj6Holbæk
+b6jen75Sønderborg
+b6yeph5Svendborg
+b8oeux5Indre By
+b97euc5Allerød
+bdmenq5Hjørring
+bcienk5Nørresundby
+b8neug5Glostrup
+b80esr5Ringsted
+bdkepa5Frederikshavn
+b7hemd5Haderslev
+b95euj5Birkerød
+b91euc4Farum
+bb5el34Skive
+b8leuh4Brøndbyvester
+b8xetw4Stenløse
+b65esz4Nykøbing Falster
+b8ieub4Ishøj
+b6tet34Vordingborg
+b7nepz4Nyborg
+b89ety4Solrød Strand
+b94etj4Frederikssund
+b97eub4Lillerød
+b8ieuf4Vallensbæk
+b6lekn4Tønder
+b6wem64Aabenraa
+b87en14Middelfart
+b8oeqt4Kalundborg
+ba3eo34Tilst
+b9yelg3Ikast
+b7peqy3Korsør
+baqeq83Grenaa
+b8iejk3Varde
+b72f0v3Rønne
+b8letw3Hedehusene
+b9nenl3Skanderborg
+bc8ek53Thisted
+b8yeud3Værløse
+b9hete3Frederiksværk
+bd3enm3Brønderslev
+b6beqy3Nakskov
+b9heo73Odder
+b8fev73Dragør
+b6seq43Tranekær
+b90emy3Løsning
+b7oet83Haslev
+bbcen73Hobro
+b8ieui3Brøndby Strand
+ba0eo53Gjellerup
+b9jeuv3Espergærde
+baxejv3Struer
+b8metv3Fløng
+b8xeuq2Kongens Lyngby
+bayep32Lystrup
+ba8eog2Lystrup^Århus
+b8nev02Christianshavn
+b8vetm2Jyllinge
+b8jev02Tårnby
+b9teiw2Ringkøbing
+b5uesk2Alholm
+b8wekt2Grindsted
+b8ueu62Smørumnedre
+bc1enc2Støvring
+bbrekl2Nykøbing Mors
+b9geut2Humlebæk
+b9ieug2Fredensborg
+bd9ep82Sæby
+bddemz2Løkken
+b8weu82Måløv
+babeon2Løgten
+b9metw2Helsinge
+b94euu2Trørød
+b9gesx2Hundested
+b84ele2Vejen
+bbsemf2Aars
+bapeoc2Hørning
+b9tenw2Hørning^Århus
+b7pekd2Ribe
+bahenx2Hadsten
+bblel62Hinnerup
+babeny2Hinnerup^Århus
+b7zes41Sorø
+b9deuq1Nivå
+bc9end1Svenstrup
+bb8enm1Svenstrup^Aalborg
+becepe1Skagen
+b8meuo1Vigerslev
+b7helv1Vojens
+b9eeld1Brande
+b9veo21Hasselager
+bamemu1Bjerringbro
+bb3ej31Lemvig
+b9ueo61Tranbjerg
+ba3epo1Ebeltoft
+b9ten51Ry
+b9fejm1Skjern
+b83ek61Bramming
+b72eog1Faaborg
+baaene1Hammel
+b95etu1Slangerup
+b9weu71Gilleleje
+b8telb1Billund
+b7gep41Ringe
+b7herd1Skælskør
+bcsen11Åbybro
+b9oeoc1Malling
+bageoo1Hornslet
+b7jeni1Assens
+b6zely1Rødekro
+b9reuw0Hellebæk
+b9seuu0Ålsgårde
+b81epm0Kerteminde
+b66ery0Maribo
+b6yen20Nordborg
+b91euh0Stavnsholt
+b7sep10Neder Holluf
+b82epb0Munkebo
+bdzeno0Hirtshals
+b7qeoo0Bellinge
+bcaems0Nibe
+b90ets0Ølstykke
+b9teum0Hornbæk
+b8fett0Tune
+b88eow0Otterup
+bbjeo40Hadsund
+b9venz0Kolt
+b9reo80Mårslet
+b9cesf0Nykøbing Sjælland
+§Bulgaria||
+a8mfoshSofia
+a73fsrdPlovdiv
+aa2g1jdVarna
+a83g0bcBurgas
+a7vfv8aStara Zagora
+abtfw3aRuse
+aamfse9Pleven
+a8lfx59Sliven
+a8cfnz9Pernik
+aa7fys8Shumen
+ab0g1b8Dobrich
+a6pfo68Blagoevgrad
+a6hfv08Haskovo
+a80fxm8Yambol
+a9ofv78Veliko Tŭrnovo
+a78frl8Pazardzhik
+a6qft38Asenovgrad
+aa1fpg7Vratsa
+a93fuc7Gabrovo
+a8efuk7Kazanlak
+aalfoi7Montana
+a7gfn17Kyustendil
+a5pfuh7Kardzhali
+a6tfv46Dimitrovgrad
+ac7fnk6Vidin
+aa5fxt6Targovishte
+a7efo86Dupnitsa
+a9tfve6Gorna Oryahovitsa
+a50foh6Petrich
+a5hfsn6Smolyan
+a8ffsw6Karlovo
+ab6fuf6Svishtov
+ackfzq6Silistra
+aaxfxo6Razgrad
+a5hfoo6Sandanski
+a9tfso5Lovech
+a9yg1h5Asparuhovo
+a7mfpg5Samokov
+a9iftq5Sevlievo
+a80fwa5Nova Zagora
+a95fso5Troyan
+a8mfzp5Aytos
+a97fq35Botevgrad
+a5hfpx4Gotse Delchev
+a6rfqn4Velingrad
+a8hfyy4Karnobat
+a82fr74Panagyurishte
+a6hfvy4Harmanli
+a6rfri4Peshtera
+abrfok4Lom
+a6yfu24Parvomay
+a61fws4Svilengrad
+aaffwv4Popovo
+a7hftd4Rakovski
+a78fud4Chirpan
+aa4fo93Berkovitsa
+a7ifw13Radnevo
+a87fnt3Radomir
+a7wfq63Ihtiman
+a93fuu3Tryavna
+a9yg073Provadia
+a88g0r3Pomorie
+a8ig123Nesebar
+aaffzk3Novi Pazar
+aa8fqw3Cherven Bryag
+aamg283Balchik
+a6dfp73Razlog
+a8yfoi3Kostinbrod
+a71fs53Stamboliyski
+a9ufpv3Mezdra
+aahftt3Levski
+abmfpx3Kozloduy
+aaog2q3Kavarna
+aa4fuc3Pavlikeni
+a8zfqo3Etropole
+a98frf2Teteven
+a75fxt2Elhovo
+aarfqh2Byala Slatina
+aa0fr52Lukovit
+aa9g1w2Zlatni Pyasatsi
+abgfyj2Isperih
+a7nfzi2Sredets
+a9xfyi2Veliki Preslav
+a68fp92Bansko
+acdfxx2Tutrakan
+a9qfxe2Omurtag
+abofxm2Kubrat
+a9dfov2Svoge
+a6tfrz2Krichim
+a9rfvh2Lyaskovets
+a71fvt2Gŭlŭbovo
+a6nfqx2Rakitovo
+a9efus2Dryanovo
+aa2g0l2Devnya
+a8mfr62Pirdop
+a7afr02Septemvri
+a68fwg2Lyubimets
+a9zg0y1Beloslav
+a82fsm1Hisarya
+abeg1w1General Toshevo
+a91fo01Slivnitsa
+a9zfop1Varshets
+ab9ftt1Belene
+a5yfrs1Devin
+a6rfvr1Simeonovgrad
+a8jfpk1Elin Pelin
+a4yftq1Zlatograd
+a9fg101Dolni Chiflik
+aa6g1a1Aksakovo
+aaufqw1Knezha
+abjg051Tervel
+abqfzf1Dulovo
+a6cfo81Simitli
+a8mfvy1Tvarditsa
+a6wfx51Topolovgrad
+a7ffs71Saedinenie
+a94fxh1Kotel
+a8cfp81Lozen
+a7ofnw1Bobov Dol
+a75g1d1Tsarevo
+a99fvw1Elena
+a6rfps1Yakoruda
+a8cfy40Straldzha
+a8ofr10Zlatitsa
+aa3fw50Strazhitsa
+ab7fn00Belogradchik
+aahfv80Polski Trambesh
+a5afta0Madan
+a5xfsk0Chepelare
+a6tfs70Perushtitsa
+a9lfzz0Dalgopol
+a57fv90Krumovgrad
+aakfrv0Dolni Dabnik
+abdfp50Valchedram
+abefwz0Vetovo
+a9ifo10Godech
+a56fto0Nedelino
+abifqk0Oryahovo
+§Armenia||
+a1mhbnhYerevan
+a1lhbhbMalatia-Sebastia
+a1khbkbShengavit
+a1ohbtbNor Nork
+a1mhbnaKentron
+a1hhbpaErebuni
+a1ohbjaAjapnyak
+a1phbmaArabkir
+a3bh9taGyumri
+a3dhbm9Vanadzor
+a1qhbq9Kanaker-Zeytun
+a1phbu8Avan
+a1qhbk7Davtashen
+a1vhbz7Abovyan
+§Rwanda||
+6slg7ihKigali
+6tag5abGisenyi
+6tug6bbMusanze
+6ueg88aNyagatare
+6s9g6o9Gitarama
+6seg6j9Muhanga
+6qsg6m8Butare
+§Malawi||
+5v7ghvhLilongwe
+5q6gl9gBlantyre
+625giicMzuzu
+5r9gm4aZomba
+66fgi98Karonga
+5xtgh08Kasungu
+5tsgly8Mangochi
+§Norway||
+bkfepvhOslo
+blreasdBergen
+bu7eowcTrondheim
+bhtebxbStavanger
+bfjei8aKristiansand
+bjyeocaDrammen
+bkkeqp9Lillestrøm
+bhheby9Sandnes
+biieqd9Fredrikstad
+bi9eoe8Sandefjord
+bk7ep08Asker
+bioeqv8Sarpsborg
+bineox8Tønsberg
+brjed37Ålesund
+bihemp7Skien
+bj3epm7Moss
+cbhfco7Tromsø
+bj1ean7Haugesund
+blkeav6Nesttun
+biaemu6Porsgrunn
+c4wezy6Bodø
+bgeekd6Arendal
+bhlebp6Sola
+bmveqr6Hamar
+bnsep36Lillehammer
+bj2ep45Horten
+bljeao5Ytrebygda
+bg2ejv5Grimstad
+btbehh5Kristiansund
+bi1enw5Larvik
+bsaefw5Molde
+bi8ern5Halden
+c94f5y5Harstad
+bv3ere4Levanger
+bh5ebu4Time
+c27eza4Mo i Rana
+cbhfcu4Tromsdalen
+bjremt4Kongsberg
+bmwepp4Gjøvik
+bubeqd4Stjørdalshalsen
+ccdfon4Alta
+c84f8f3Narvik
+bk2eba3Leirvik
+bl5eoi3Hønefoss
+bi1ech3Strand
+bvtery3Steinkjer
+bubeqc3Stjørdal
+bfvei53Vennesla
+bjweq43Ski
+bn4es43Elverum
+bjier03Askim
+bh6ebp3Bryne
+bl2er23Jessheim
+bjgelq3Notodden
+bl7etc3Kongsvinger
+cawfag3Lenvik
+biieom3Stokke
+bioear3Kopervik
+ceafps3Hammerfest
+bgdeco3Egersund
+bkjeql3Strømmen
+bjqepj3Drøbak
+bf7egp3Mandal
+bn4eqe3Brumunddal
+bkaepm2Nesoddtangen
+bqnecv2Volda
+c8uf2s2Sortland
+bopeca2Førde
+bh9ebn2Kleppe
+bkfepz2Ensjø
+c0wewn2Mosjøen
+bs2edc2Haram
+bfyeei2Flekkefjord
+bp4e9z2Florø
+bfdehm2Søgne
+blger22Råholt
+bx3ery2Namsos
+bv7erw2Verdal
+btvend2Orkanger
+bfteja1Lillesand
+bjqepz1Ås
+bineag1Sæveland
+bmpeph1Raufoss
+bhbebu1Orstad
+bgzebo1Nærbø
+bhyecs1Jørpeland
+bpyeeo1Stryn
+bkveqo1Ask
+blueb71Indre Arna
+bkger01Fetsund
+bu7epo1Malvik
+btteok1Melhus
+bhqebh1Tananger
+bqsed11Ørsta
+bj9eoo1Holmestrand
+bguekt1Tvedestrand
+bfzefc1Kvinesdal
+c4uf2r1Fauske
+bkveqy1Kløfta
+bhwenv1Stavern
+bkner81Sørumsand
+bm7eao1Knarvik
+br6ec90Ulsteinvik
+c1eev30Sandnessjøen
+bhpec90Hommersåk
+brterm0Røros
+bmfedt0Voss
+bjferh0Mysen
+bu5epz0Hommelvik
+bjlepv0Vestby
+bk5eoi0Tranby
+booegq0Luster
+bkzeac0Austevoll
+bhjem50Kragerø
+bzvetx0Brønnøysund
+bimeaf0Åkrehamn
+§Georgia||
+a5thcjhTbilisi
+a5oh3nbBatumi
+a7fh6laKutaisi
+a5ghcyaRustavi
+a9hh1v8Sokhumi
+§Turkmenistan||
+9vfie6hAshgabat
+9yjismcTürkmenabat
+a68iilcDaşoguz
+9ufinrbMary
+a16hz49Türkmenbaşy
+9zri319Balkanabat
+9uiiop8Bayramaly
+9tuik38Tejen
+§Ireland||
+b25denhDublin
+b21deedSouth Dublin
+ay6d8hcCork
+b0ad82aLimerick
+b1zd6v9Galway
+b21deb9Tallaght
+az6dc98Waterford
+b38ded7Drogheda
+b40de67Dundalk
+b2ideq7Swords
+b31ddg6Navan
+b1sdf26Bray
+b21dey6Dún Laoghaire
+b0sd715Ennis
+b0sdcr5Carlow
+ay3d8l5Douglas
+az7d525Tralee
+b1bdbq5Portlaoise
+b2ed9y5Athlone
+b1qdd45Droichead Nua
+b2odbm5An Muileann gCearr
+b6ndaj5Letterkenny
+b1zdep5Sandyford
+b1mdf65Greystones
+b2xdeu5Balbriggan
+b09dbv5Kilkenny
+azdde25Wexford
+b1uddh5Naas
+b4rd8h4Sligo
+b26ddu4Celbridge
+b2bdei4Finglas
+ay4d864Ballincollig
+azgdam4Cluain Meala
+axxd8o4Carrigaline
+b22deh4Templeogue
+b22dek4Rathfarnham
+b2bddp4Maynooth
+b2hdex4Malahide
+b2bdea4Blanchardstown
+b1zdb74Tullamore
+b29ddy4Leixlip
+b2cdew4Donaghmede
+b28de34Lucan
+b1idf43Kilquade
+b0bd893Castletroy
+b20def3Knocklyon
+b24de83Clondalkin
+aymd5l3Killarney
+b1vdf03Shankill
+ay1d8z3Cobh
+aytd813Mallow
+b0ndex3Arklow
+b3ld663Castlebar
+b16df73Wicklow
+b1zdev3Foxrock
+b2nde83Ashbourne
+ay8d9a3Midleton
+b21dem3Dundrum
+b3zdbk3Cavan
+b24deh3Crumlin
+b27dea3Palmerstown
+b24dem3Rathmines
+b29deo3Marino
+b39dac2Longford
+b34deo2Laytown
+b20de72Jobstown
+b23deq2Donnybrook
+b4cd6j2Ballina
+aywdc52Trá Mhór
+b0ed7e2Shannon
+b2udf12Skerries
+b1zdew2Cabinteely
+b0ud982Nenagh
+b0bdej2Gorey
+b20deb2Oldbawn
+azudds2Enniscorthy
+b17dcm2Athy
+b2od7f2Tuam
+b20deg2Ballyboden
+b2sdd52Trim
+b2edey2Portmarnock
+b2odf22An Ros
+b20deo2Balally
+b2nde22Ratoath
+b25deq2Sandymount
+ay8d8o2Glanmire
+b22deu2Blackrock
+b1odct2Kildare
+b2bdep2Beaumont
+b26ded2Ballyfermot
+b1zden2Ballinteer
+b23del2Rathgar
+b29dec2Castleknock
+b2bdf52Howth
+b26dep2Ringsend
+b2cdez2Baldoyle
+azkdcq2New Ross
+b1sdf01Little Bray
+aybda71Youghal
+b0cdac1Thurles
+b26dea1Cherry Orchard
+b4pdcn1Monaghan
+b22deq1Mount Merrion
+b1odc11Portarlington
+b2pdew1Lusk
+b23dej1Terenure
+b29der1Donnycarney
+aypdat1Dungarvan
+b2ldex1Donabate
+b26dcf1Edenderry
+b21ddf1Clane
+b2ede11Dunboyne
+b2bdeu1Raheny
+b22des1Booterstown
+axrd7q1Bandon
+b20dey1Sallynoggin
+b25dei1Greenhills
+b20dee1Firhouse
+b25dee1Walkinstown
+b75dbb1Buncrana
+b2sdd71Newtown Trim
+b0wd981Nenagh Bridge
+b25d961Ballinasloe
+b20df21Dalkey
+azpd6u1Newcastle West
+ayud901Fermoy
+b2zd9a1Roscommon
+b1odcn1Cherryville
+b2cdel1Ballymun
+b3gd5k1Westport
+b2bde51Hartstown
+ay3d8u0Passage West
+b2gdes0Kinsealy-Drinan
+azfdbf0Carrick-on-Suir
+b1hda10Birr
+b2bdf10Sutton
+b2cdet0Darndale
+b1sd870Loughrea
+b21dex0Monkstown
+b2cddh0Kilcock
+b1pddv0Blessington
+b13dac0Roscrea
+b2addz0Confey
+b1sddq0Eadestown
+b2bder0Artane
+b27dee0Chapelizod
+b1xddh0Sallins
+axnd8b0Kinsale
+b29des0Killester
+ay7d920Carrigtwohill
+b28deu0Dollymount
+b3xddc0Carrickmacross
+§Belgium||
+av9e83hBrussels|Bruxelles
+awae88fAntwerp
+avte6cdGent|Ghent
+au1e8ccCharleroi
+aunebhcLiège
+av8e7zbAnderlecht
+avbe86aSchaerbeek
+aw9e4yaBrugge
+au7e9jaNamur
+avce92aLeuven
+av9e7z9Molenbeek-Saint-Jean
+au5e6z9Mons
+av7e859Ixelles
+av4e829Uccle
+awae8f9Deurne
+avheau9Hasselt
+avie789Aalst
+avre8g9Mechelen
+au9e7n9La Louvière
+av7e529Kortrijk
+aule5f8Tournai
+awae458Ostend
+aw5e7i8Sint-Niklaas
+avleba8Genk
+auieba8Seraing
+av8e8b8Woluwe-Saint-Lambert
+av6e818Forest
+avje4o8Roeselare
+aujeca7Verviers
+avbe817Jette
+auye4x7Mouscron
+av7e827Saint-Gilles
+av7e877Etterbeek
+aw9e8c7Borgerhout
+avre7e7Dendermonde
+aw9e7u7Beveren
+awde8d7Merksem
+awke9q7Turnhout
+aw7e8b7Berchem
+avbe887Evere
+avye737Lokeren
+aw5e887Wilrijk
+avteaj7Beringen
+av9e7u7Dilbeek
+avwe956Heist-op-den-Berg
+av6eaf6Sint-Truiden
+ause856Braine-l'Alleud
+awhe8h6Brasschaat
+avhe856Grimbergen
+avhe8b6Vilvoorde
+auqebm6Herstal
+avlebt6Maasmechelen
+avde5j6Waregem
+au0e8l6Châtelet
+av9e416Ieper
+av7e776Ninove
+aw5e9v6Geel
+auxe7r6Halle
+aw6e836Hoboken
+auwe8s6Wavre
+av6e8b6Auderghem
+awne536Knokke-Heist
+awde8i6Schoten
+aw1e8p6Lier
+aw7ea86Mol
+avue6f6Sint-Amandsberg
+au1e7k6Binche
+awbear6Lommel
+av4e4o6Menen
+av9e616Oudenaarde
+av5e9q6Tienen
+avze6b6Evergem
+avseao6Heusden
+av4e4t6Wevelgem
+av1e6s6Geraardsbergen
+av2e7s6Sint-Pieters-Leeuw
+avde966Kessel-Lo
+avde946Blauwput
+avreax6Houthalen
+avueay6Helchteren
+av2eb66Tongeren
+avme5t6Deinze
+auve886Waterloo
+avbebc6Bilzen
+aure8t6Louvain-la-Neuve
+au6e856Courcelles
+avfe7o6Asse
+avce8f5Zaventem
+avne9g5Aarschot
+av9e855Saint-Josse-ten-Noode
+auqebc5Ans
+aune6i5Ath
+awje8c5Kapellen
+avfe4x5Izegem
+as0ec65Arlon
+aw1e7p5Temse
+av9e575Harelbeke
+aw6e9f5Herentals
+avyec25Maaseik
+avbe7y5Berchem-Sainte-Agathe
+av4e895Watermael-Boitsfort
+aukeb45Flémalle-Haute
+auie7b5Soignies
+avbe805Ganshoren
+avdebp5Lanaken
+aw5e8d5Mortsel
+au4e8c5Jumet
+avbe6l5Zottegem
+auze605Ronse
+auke815Nivelles
+au9ea65Andenne
+atze8c5Marcinelle
+auvebp5Oupeye
+avxe6b5Wondelgem
+av1e8l5Overijse
+av5e5a5Zwevegem
+awge8a5Ekeren
+avae925Heverlee
+av1e7y5Beersel
+avpe6s5Wetteren
+avye7i5Hamme
+avue845Willebroek
+aunebd5Saint-Nicolas
+avxe9o5Westerlo
+avnea15Diest
+au5e6m5Saint-Ghislain
+auae7s5Manage
+aw9e5l5Maldegem
+au8e8n5Fleurus
+avae815Koekelberg
+aw2e4q5Zedelgem
+aw0e3c5Koksijde
+aw4e8d5Edegem
+auge925Gembloux
+auve8l5Rixensart
+aw3e4z5Oostkamp
+avme8e5Zemst
+aumebl5Grivegnée
+auiebn5Chaudfontaine
+aw4e8z5Nijlen
+av6e8j4Tervuren
+au1e6u4Frameries
+awce8q4Schilde
+aw1e8d4Kontich
+avve784Zele
+aule7j4Braine-le-Comte
+au3e6j4Boussu
+au2e8g4Gilly
+avye7s4Bornem
+aw5ead4Balen
+auceaj4Huy
+au1e6q4Colfontaine
+avneax4Zonhoven
+aw7e524Assebroek
+avye6n4Lochristi
+au6e9j4Jambes
+av9e3l4Poperinge
+avve8l4Sint-Katelijne-Waver
+aw8e4u4Sint-Andries
+avoe594Tielt
+avfe8z4Herent
+aw7e5w4Eeklo
+avve4m4Torhout
+avxe5l4Aalter
+au1e8h4Montignies-sur-Sambre
+awse984Hoogstraten
+avie814Meise
+au4e6r4Quaregnon
+awae814Zwijndrecht
+au6e7t4Morlanwelz-Mariemont
+avuean4Koersel
+aunecs4Eupen
+aute7o4Tubize
+awje4p4Blankenberge
+auze844Sint-Genesius-Rode
+aw7e3u4Middelkerke
+avde8m4Kortenberg
+awce9t4Kasterlee
+avfeb24Diepenbeek
+auve6o4Lessines
+awae7g4Sint-Gillis-Waas
+atle8c4Walcourt
+awqe8g4Kalmthout
+aw7e8p4Ranst
+avoe7h4Lebbeke
+av2e4g4Wervik
+awle854Stabroek
+avqear4Zolder
+au1e8k4Châtelineau
+avfe744Haaltert
+avve684Mariakerke
+auyebu4Visé
+aw9e784Stekene
+avde7c4Denderleeuw
+au0e6i4Dour
+atjeau4Marche-en-Famenne
+avue6k4Destelbergen
+avle734Lede
+avne6f4Merelbeke
+aube5z4Péruwelz
+avvea54Tessenderlo
+auoec34Herve
+avde6t4Herzele
+awke9h4Beerse
+awbeb44Neerpelt
+avye8j4Duffel
+aw9e514Sint-Kruis
+aumebs4Fléron
+avve7x4Puurs
+aube854Pont-à-Celles
+avse6h4Gentbrugge
+avxe854Boom
+av5ebk4Riemst
+aw1eb64Peer
+avre3y4Diksmuide
+awce9e4Lille
+auhecb4Heusy
+avlebt4Mechelen-aan-de-Maas
+av9e5z4Bevere
+avte8v4Putte
+aulebz4Soumagne
+au1e884Marchienne-au-Pont
+avje943Rotselaar
+awre8s3Wuustwezel
+auoeb73Hollogne-aux-Pierres
+arpec43Aubange
+awbe4a3Bredene
+atpea63Ciney
+aw5e7z3Kruibeke
+atue7x3Thuin
+avge5l3Zulte
+avje7r3Merchtem
+avbe7l3Ternat
+avwe8a3Rumst
+aw2e5a3Beernem
+auzea43Landen
+awne553Knokke
+avfe7z3Wemmel
+aswebw3Bastogne
+aw2ebk3Bree
+au7e7w3Chapelle-lez-Herlaimont
+auje9n3Éghezée
+au9e7m3Houdeng-Goegnies
+aule8d3Genappe
+avhe4t3Rumbeke
+aw1e873Aartselaar
+aw0eal3Leopoldsburg
+aurea43Hannut
+awne8w3Brecht
+av8e5o3Anzegem
+auue8h3Basse Lasne
+avre743Berlare
+auleb83Flémalle-Grande
+auueam3Waremme
+avfe843Strombeek-Bever
+avne933Tremelo
+avneaf3Lummen
+aulec93Dison
+avye4e3Ichtegem
+avce9g3Lubbeek
+awpe9v3Ravels
+at1e8h3Couvin
+avqe7o3Buggenhout
+aueebh3Esneux
+awbe6f3Assenede
+avte9k3Herselt
+aw6e4l3Jabbeke
+aufe6d3Beloeil
+aw9eb23Overpelt
+aufear3Amay
+av8e8h3Wezembeek-Oppem
+avje6k3Oosterzele
+avte663Drongen
+avqe7f3Sint-Gillis-bij-Dendermonde
+awme503Heist
+aubebq3Sprimont
+aueeah3Wanze
+avue533Wingene
+atme9n3Dinant
+avae8f3Kraainem
+atze893Mont-sur-Marchienne
+aurebx3Blégny
+au3ecr3Malmédy
+av9e543Kuurne
+auoebl3Bressoux
+auye923Grez-Doiceau
+awke9u3Oud-Turnhout
+aw5ebi3Bocholt
+aw9e8y3Zandhoven
+aw7e4x3Sint-Michiels
+avfe8c3Machelen
+awkea43Arendonk
+avge793Erembodegem
+aw4e8h3Boechout
+avle7m3Opwijk
+atse8y3Mettet
+avve3f3Veurne
+avbe7d3Liedekerke
+atceai3Rochefort
+aukebe3Ougrée
+aw3eby3Kinrooi
+avre4g3Kortemark
+avsead3Paal
+auwe9j3Jodoigne
+aw8e8k3Wommelgem
+aw7e6l3Zelzate
+avhe663Gavere
+av8e503Heule
+awfe4f3De Haan
+au1e6p3Wasmes
+aumebr3Beyne-Heusay
+avre6p3Laarne
+au1e7v3Anderlues
+au7e653Bernissart
+audec53Theux
+avbe4b3Zonnebeke
+avme8p3Boortmeerbeek
+aviead3Herk-de-Stad
+au3e8m3Farciennes
+aupebb3Montegnée
+avieaq3Kuringen
+atye9j3Profondeville
+aute783Enghien
+atze8e3Couillet
+aumeba3Jemeppe-sur-Meuse
+av9e5b3Deerlijk
+arpebd3Virton
+avse5v3Nevele
+aw4e483Gistel
+aude7u3Seneffe
+au7e8b3Gosselies
+avpe723Wichelen
+avje552Meulebeke
+ause942Chaumont-Gistoux
+awae7w2Melsele
+aure622Frasnes-lez-Buissenal
+avcear2Alken
+awde542Damme
+au1e8r2Aiseau
+avke5z2Nazareth
+avce7v2Zellik
+aw1e3n2Nieuwpoort
+au5e6t2Jemappes
+avle4d2Staden
+auoeba2Grâce-Berleur
+au8ecb2Spa
+aw6e6f2Ertvelde
+aw7e962Grobbendonk
+atle8t2Florennes
+avde4i2Moorslede
+avge9k2Tielt-Winge
+avoe6l2Melle
+aulebk2Angleur
+au7ebs2Aywaille
+awne982Rijkevorsel
+aupebn2Jupille-sur-Meuse
+avge522Ingelmunster
+avge8j2Steenokkerzeel
+av8e8y2Oud-Heverlee
+aw3e7d2Belsele
+avze7d2Waasmunster
+aw0e8y2Berlaar
+aw8e8h2Borsbeek
+avle5t2Petegem-aan-de-Leie
+awje9l2Vosselaar
+av1e8f2Hoeilaart
+atveb62Durbuy
+auwecp2La Calamine
+avmebv2Eisden
+aupe7f2Rebecq-Rognon
+avne652De Pinte
+awfe932Zoersel
+awze8f2Essen
+au4e6w2Cuesmes
+av5eau2Borgloon
+aured02Raeren
+avme4k2Hooglede
+avde922Wilsele
+au2e862Monceau-sur-Sambre
+auhe7l2Écaussinnes-d'Enghien
+avye372De Panne
+aurebb2Alleur
+avxebu2Neeroeteren
+at1e802Chimay
+ause7v2Braine-le-Château
+auyeck2Plombières
+auie8l2Villers-la-Ville
+aure8p2Ottignies
+auhec42Pepinster
+au8e9g2Saint-Servais
+aw2e822Hemiksem
+aude6v2Jurbise
+avsebi2Opglabbeek
+aute8q2Limal
+atre7f2Erquelinnes
+aune8p2Court-Saint-Étienne
+aw1ea42Meerhout
+auue532Estaimpuis
+avye612Lovendegem
+av9eb92Hoeselt
+av9e7b2Pamel
+avae8v2Bertem
+avqe9a2Begijnendijk
+aulebl2Chênée
+avme4w2Ardooie
+avge6q2Sint-Lievens-Houtem
+av3e8q2Huldenberg
+atoed12Saint-Vith
+av2e5l2Avelgem
+avge982Holsbeek
+au0e922Fosses-la-Ville
+auwe4y2Herseaux
+avbe8d2Sint-Stevens-Woluwe
+auqecl2Welkenraedt
+awdebf2Hamont
+av7e982Bierbeek
+au4e872Roux
+av3e7f2Gooik
+avme472Houthulst
+atye862Montigny-le-Tilleul
+awbe8k2Wijnegem
+av8e4w2Gullegem
+au7e7g2Strépy-Bracquegnies
+au7e7g2Bracquegnies
+avpe842Kapelle-op-den-Bos
+avee5d2Wielsbeke
+av5e7l2Sint-Martens-Lennik
+au6e8g2Ransart
+au3e6n2Hornu
+aw6e4c2Oudenburg
+au1e802Fontaine-l'Évêque
+aujecd2Stembert
+avxeai2Beverlo
+avze812Niel
+aureb62Awans
+avre6k2Heusden^Gent
+avjea72Halen
+aw0e3g2Oostduinkerke
+awie8p2Sint-Job-in-'t-Goor
+au3e8d2Lodelinsart
+au7e6u2Ghlin
+awje882Hoevenen
+au5e8v2Auvelais
+avse6e2Ledeberg
+av3e4v2Lauwe
+avae8h2Sterrebeek
+auvebd2Juprelle
+avxe4a2Koekelare
+avpe642Sint-Martens-Latem
+auxe562Dottignies
+auwe8h2Genval
+at7e9s2Beauraing
+atze8t2La Bruyère
+avee5t2Kruishoutem
+awie912Westmalle
+atte9k2Yvoir
+avre4r2Lichtervelde
+aw0e5w2Zomergem
+av0ebl2Bassenge
+avbe7t2Groot-Bijgaarden
+au1e6q2Pâturages
+au4e7u2Carnières
+asieam2Bertrix
+atge8m2Philippeville
+avje7z2Wolvertem
+avaeaz2Kortessem
+aroec82Athus
+awfea41Retie
+auae7f1Le Roeulx
+aw3e8f1Hove
+awoe9j1Merksplas
+auze711Galmaarden
+auzea91Gingelom
+av2e4c1Comines
+av7ea61Zoutleeuw
+aw2e5h1Knesselare
+aupe6w1Silly
+avye6h1Oostakker
+awje4q1Uitkerke
+aw3e611Waarschoot
+as4ebm1Habay-la-Vieille
+av8e9f1Boutersem
+awhe4v1Lissewege
+atxe6y1Quévy-le-Petit
+auwe7q1Lembeek
+augecl1Jalhay
+aw1e821Schelle
+au6e7p1Haine-Saint-Pierre
+avue7p1Sint-Amands
+aw1e671Sleidinge
+aube8b1Brunehault
+aw2e8v1Kessel
+av5e4z1Marke
+au1e7e1Estinnes-au-Val
+auhebu1Trooz
+au8e7j1Houdeng-Aimeries
+au3e8t1Tamines
+auhe5l1Antoing
+aw8e821Burcht
+avoe9j1Langdorp
+avge5a1Oostrozebeke
+au3e981Floreffe
+aurebi1Vottem
+aude8s1Sombreffe
+auxe8h1La Hulpe
+auoe5g1Kain
+avze9o1Tongerlo
+avoe6b1Zwijnaarde
+avfea21Kortenaken
+auae9k1Vedrin
+atoecg1Vielsalm
+au6e7n1Haine-Saint-Paul
+avpebi1As
+au7e8r1Wanfercée-Baulet
+awce8w1Halle^Antwerp
+au1e6r1La Bouverie
+avme9u1Scherpenheuvel
+arrec61Messancy
+atre9k1Anhée
+auke601Leuze
+avte7e1Grembergen
+aulecc1Andrimont
+av3e7y1Ruisbroek
+aw1e4f1Eernegem
+awie951Oostmalle
+ausebf1Rocourt
+avte9a1Booischot
+avhebi1Zutendaal
+av4e7x1Negenmanneke
+aw5e6r1Wachtebeke
+avye891Reet
+avwe9y1Vorst
+av8eau1Wellen
+aukeaw1Saint-Georges-sur-Meuse
+au6e811Trazegnies
+av5e4k1Geluwe
+avme6h1Lemberge
+au2e8b1Dampremy
+auzeaq1Heers
+awne901Sint-Lenaarts
+atueac1Hamois
+au1ecz1Waimes
+awce5s1Sint-Laureins
+au0ech1Stavelot
+atke7s1Beaumont
+ause7c1Lettelingen
+avbe7j1Sint-Katherina-Lombeek
+aw1eax1Hechtel
+avne521Pittem
+avee651Zingem
+au2e9i1Wépion
+au1e681Quiévrain
+aune8t1Mont-Saint-Guibert
+av4e6g1Brakel
+aukebn1Vaux-sous-Chèvremont
+avoe9u1Zichem
+au2e7r1Leval-Trahegnies
+aw9e5q1Adegem
+avaeaf1Nieuwerkerken
+auwe771Herne
+av6e6o1Sint-Maria-Lierde
+awce4e1Klemskerke
+avoe8n1Hever
+avqe671Sint-Denijs-Westrem
+asgeb41Neufchâteau
+auvebx1Dalhem
+au3e681Hensies
+awee8o1's-Gravenwezel
+auye7t1Buizingen
+aw5e5a1Oedelem
+avse7j1Baasrode
+au5e7k1Saint-Vaast
+av2e991Beauvechain
+aw4e781Sinaai
+aw8e431Stene
+atxe9y1Assesse
+aule8w1Chastre-Villeroux-Blanmont
+au6e791Havré
+avee8o1Erps-Kwerps
+awae9o1Lichtaart
+avge741Nieuwerkerken^Anderlecht
+au0ea31Gesves
+au8e6n1Baudour
+au7e8z1Jemeppe-sur-Sambre
+aujebl1Embourg
+awae621Kaprijke
+av8e4s1Moorsele
+avsebw1Dilsen
+aw7e7m1Nieuwkerken-Waas
+avue8z1Beerzel
+aurebq1Wandre
+auieam1Villers-le-Bouillet
+auje6l1Chièvres
+au9e7r1Fayt-lez-Manage
+auoe7u1Ittre
+aw3e711Eksaarde
+av8e7o1Schepdaal
+avbe761Denderhoutem
+aune921Walhain-Saint-Paul
+auue8f1Ohain
+auye821Alsemberg
+avoe971Baal
+avke771Hofstade
+avye951Itegem
+avse4x1Zwevezele
+av6e781Meerbeke
+av4e7j1Sint-Kwintens-Lennik
+aw5e6x1Moerbeke
+avye4x0Ruddervoorde
+auaea50Seilles
+avdea70Geetbets
+aw3eaz0Eksel
+atse8d0Nalinnes
+avse6w0Kalken
+avoe8q0Rijmenam
+aune9m0Ramillies
+avve9v0Veerle
+auieb00Engis
+avie9t0Bekkevoort
+au4e6t0Flénu
+aupec60Battice
+aw3e7y0Bazel
+aujeb70Ivoz-Ramet
+auneab0Braives
+avyebc0Meeuwen
+au4e800Forchies-la-Marche
+avue8q0Onze-Lieve-Vrouw-Waver
+auleci0Limbourg
+auhebe0Boncelles
+avyeaa0Kwaadmechelen
+auye680Ellezelles
+aszeax0Saint-Hubert
+aw4e3p0Westende
+avle9l0Rillaar
+au3ed90Butgenbach
+augebo0Beaufays
+avdeb80Beverst
+as2ebz0Heinsch
+auxe7y0Dworp
+au4e9c0Malonne
+atve7v0Lobbes
+as2ear0Florenville
+augebi0Tilff
+ause8p0Limelette
+auqe8k0Céroux-Mousty
+avde500Lendelede
+avpe8j0Muizen
+awdeb80Achel
+aw9e580Sijsele
+asbea30Bouillon
+au1ede0Bullange
+avge710Mere
+avce5a0Beveren-Leie
+avyeae0Oostham
+av6e4z0Bissegem
+au7ebi0Comblain-au-Pont
+avfe7f0Hekelgem
+auiebs0Prayon
+auiebu0Forêt
+avde5c0Desselgem
+arzebk0Étalle
+atved50Amblève
+avye4s0Veldegem
+asze7l0Momignies
+avke8i0Elewijt
+avke640Eke
+aw2e9g0Noorderwijk
+atie9e0Hastière-Lavaux
+avse5f0Ruiselede
+avje7e0Moorsel
+au6e7e0Maurage
+aw7e4q0Varsenare
+at9eau0Nassogne
+avfe440Langemark
+avbe9s0Glabbeek
+au7eak0Marchin
+avre910Schriek
+avie710Erpe
+avie9n0Tielt^Leuven
+auseat0Remicourt
+avye7v0Hingene
+avde990Linden
+asmeaa0Paliseul
+auae9m0Champion
+auie940Sauvenière
+avee8b0Diegem
+§USA|FL|Florida
+9a97l6hJacksonville
+8xl7p9fMiami
+93n7iyeTampa
+95a7lydOrlando
+9357icdSt. Petersburg
+8xu7p0cHialeah
+9ak7dwcTallahassee
+8yk7pebFort Lauderdale
+8zs7kdbCape Coral
+8y87p6bPembroke Pines
+91t7otbPort Saint Lucie
+8y97pdbHollywood
+98d7jcbGainesville
+8y77p5bMiramar
+8yz7p1aCoral Springs
+9087pnaWest Palm Beach
+93v7o5aPalm Bay
+93p7i0aClearwater
+8y27p3aMiami Gardens
+8yw7pgaPompano Beach
+93w7kdaLakeland
+93m7jfaBrandon
+8ye7p5aDavie
+9547ir9Spring Hill
+8z87pk9Boca Raton
+8yl7p59Plantation
+8xn7pf9Miami Beach
+96a7ma9Deltona
+8zz7la9Lehigh Acres
+9407o39Melbourne
+8yl7ph9Sunrise
+9867mf9Palm Coast
+93j7i19Largo
+8wr7og9Homestead
+8xc7ow9Kendall
+8z47pi9Deerfield Beach
+93t7im9Town 'n' Country
+95c7mf9Alafaya
+8xq7os9Doral
+8zy7ko9Fort Myers
+8zp7pl9Boynton Beach
+9757my8Daytona Beach
+8ym7p78Lauderhill
+93f7jb8Riverview
+8yi7oo8Weston
+94m7lu8Kissimmee
+8zi7pl8Delray Beach
+8yt7p38Tamarac
+8y27p38Carol City
+90t7pj8Jupiter
+9027p48Wellington
+8xx7p98North Miami
+9147jk8North Port
+8ya7pa8West Hollywood
+95c7lr8Pine Hills
+96y7n08Port Orange
+8xl7ot8Fountainebleau
+8yx7pa8Coconut Creek
+9737ju8Ocala
+9607m98Sanford
+9407i48Palm Harbor
+8yw7p78Margate
+8xf7on8Kendale Lakes
+8xk7oo8Tamiami
+91y7ir8Sarasota
+92e7in8Bradenton
+90y7jz8Port Charlotte
+8xp7p68Allapattah
+9aj75u8East Pensacola Heights
+9ai75q8Pensacola
+8xl7p58Little Havana
+9467lq8Poinciana
+90i7pe7Palm Beach Gardens
+8z67ku7Bonita Springs
+93c7ia7Pinellas Park
+96d7kc7The Villages
+8xg7p17Coral Gables
+8xb7ok7The Hammocks
+8xk7ow7Flagami
+95o7ll7Apopka
+8y37ow7Country Club
+8x27ou7Cutler Bay
+95h7nj7Titusville
+9297ov7Fort Pierce
+8yp7pf7Oakland Park
+94g7jb7Wesley Chapel
+8y17pc7North Miami Beach
+8yu7p57North Lauderdale
+95d7li7Ocoee
+95m7lz7Altamonte Springs
+93z7j07University
+97d7mu7Ormond Beach
+93z7is7Carrollwood Village
+95d7ld7Winter Garden
+99k7lh7St. Johns
+8y67pd7Hallandale Beach
+9037kk7North Fort Myers
+8wy7on7Princeton
+90f7p16The Acreage
+95n7mf6Oviedo
+99s7a26Panama City
+93u7kz6Winter Haven
+8y47pe6Aventura
+9077p56Royal Palm Beach
+8zy7pl6Lake Worth Beach
+93u7jx6Plant City
+8x47oq6South Miami Heights
+93u7i36Dunedin
+8xf7ok6Kendall West
+8x57ol6Richmond West
+93m7jk6Valrico
+9a07lx6Ponte Vedra Beach
+8ye7p16Cooper City
+93u7it6Egypt Lake-Leto
+94h7m86Saint Cloud
+8yp7p76Lauderdale Lakes
+95q7m56Winter Springs
+94s7nv6Merritt Island
+8xu7p46West Little River
+90e7pm6Riviera Beach
+93x7iv6Carrollwood
+8xz7p86Golden Glades
+8zy7pf6Greenacres City
+9ag78h6Santa Rosa Beach
+95b7kv6Clermont
+94e7iy6Land O' Lakes
+8yd7pe6Dania Beach
+9ag76q6Navarre
+8xz7ox6Miami Lakes
+9437ib6East Lake
+99p7kv6Lakeside
+8zg7kr6Estero
+96n7m66DeLand
+8z37p46Parkland
+95g7m26Winter Park
+8xj7ov6Westchester
+99n7l86Fruit Cove
+9ar75r6Ferry Pass
+93z7ix6Lake Magdalene
+99l7l05Fleming Island
+95o7m35Casselberry
+8xj7or5University Park
+8x27ot5Cutler Ridge
+9b175e5Cantonment
+8wu7ol5Leisure City
+94p7l75Four Corners
+94q7m15Buenaventura Lakes
+8u87ku5Key West
+93w7j55Temple Terrace
+94v7lz5Meadow Woods
+94r7nr5Rockledge
+9477i45Tarpon Springs
+8x67ow5Palmetto Bay
+8xj7oy5Coral Terrace
+96n7n75New Smyrna Beach
+9407in5Citrus Park
+8z77pd5Boca Del Mar
+8ze7lu5Immokalee
+9487ii5Keystone
+93a7oh5Sebastian
+8yr7l25Golden Gate
+8xv7ow5Hialeah Gardens
+8y37p75Norland
+94p7ic5Bayonet Point
+93r7ky5Eloise
+9am75h5Bellview
+9bg77j5Crestview
+9am77c5Wright
+91h7p15Palm City
+92q7on5Vero Beach South
+9a57lx5Jacksonville Beach
+8ym7kv5East Naples
+9437la5Haines City
+8xb7oo5The Crossings
+93q7j65East Lake-Orient Park
+93h7jk5Bloomingdale
+9537lu5Oak Ridge
+94b7i65Holiday
+9007pi5Palm Springs
+91a7iz5Venice
+92a7im5South Bradenton
+8y37pg5Sunny Isles Beach
+9437ir5Greater Northdale
+9417it5Northdale
+95q7lt5Wekiwa Springs
+9617kk5Leesburg
+93a7ib5West and East Lealman
+9ai77e5Fort Walton Beach
+9an75o5Brent
+93y7ij5Westchase
+96j7na5Edgewater
+8ym7ks5Naples
+9aj75k5West Pensacola
+93k7j65Palm River-Clair Mel
+8xk7or5Sweetwater
+93z7nz5West Melbourne
+8zy7pi4Lake Worth Corridor
+9as75l4Ensley
+99t7ko4Oakleaf Plantation
+9a17a34Lynn Haven
+8xf7p24Coconut Grove
+9b075w4Pace
+99u7lx4Palm Valley
+9687m54DeBary
+9657l34Eustis
+93a7ic4Lealman
+8y47pa4Ives Estates
+8xb7ox4Pinecrest
+9477iy4Lutz
+9307j94Sun City Center
+96l7jq4Marion Oaks
+94l7ib4Jasmine Estates
+93i7ko4Bartow
+90s7k04Punta Gorda Isles
+9047nx4Belle Glade
+92m7op4Florida Ridge
+93c7i14Seminole
+90t7k34Punta Gorda
+8x67ox4Cutler
+8y37pd4Ojus
+94v7nq4Cocoa
+8y27l04Marco Island
+95j7m04Maitland
+93r7ib4Safety Harbor
+9307j14Ruskin
+8xf7ov4Glenvar Heights
+8zj7ks4San Carlos Park
+8z67p94Sandalfoot Cove
+8xy7p34Opa-locka
+8xv7p64Pinewood
+91k7p34Stuart
+8xf7ot4Sunset
+92s7oo4Vero Beach
+9277il4Bayshore Gardens
+9ah76b4Midway
+95w7m44Lake Mary
+8x77ol4Country Walk
+94v7ly4Southchase
+9ai75h4Myrtle Grove
+94g7i84New Port Richey
+93i7ld4Lake Wales
+9607kz4Tavares
+9567li4Lake Butler
+8zo7kc4Iona
+8xq7p44Brownsville
+8y67p84West Park
+8x87oo3Three Lakes
+93z7kt3Auburndale
+8y57kz3Marco
+90w7j93Englewood
+96c7kg3Lady Lake
+9as77s3Niceville
+94f7jq3Zephyrhills
+9ae75l3Warrington
+8xq7oz3Miami Springs
+8y27p53Scott Lake
+99r7ab3Callaway
+91v7iw3Sarasota Springs
+94s7lu3Hunters Creek
+93d7j63Gibsonton
+93v7id3Oldsmar
+93d7jn3Fish Hawk
+95q7m23Longwood
+9357j33Apollo Beach
+94z7la3Horizon West
+94e7i83Elfers
+99s79u3Upper Grand Lagoon
+9157j23South Venice
+95n7ls3Forest City
+9607im3Homosassa Springs
+9af77q3Destin
+9607l83Mount Dora
+8ww7om3Naranja
+8x67os3Palmetto Estates
+8xh7os3Olympia Heights
+9567m33Conway
+99u7ky3Bellair-Meadowbrook Terrace
+94p7l83Citrus Ridge
+9ay75j3Gonzalez
+92g7in3Palmetto
+91x7iy3Fruitville
+9a97lw3Atlantic Beach
+8wp7og3Florida City
+95i7ls3Lockhart
+93y7je3Thonotosassa
+99j7km3Middleburg
+8xd7pc3Key Biscayne
+9917m53Saint Augustine
+96w7jf3On Top of the World
+99u79n3Panama City Beach
+9717n03South Daytona
+95a7m63Azalea Park
+8yo7pe3Wilton Manors
+9b77lq3Fernandina Beach
+9337ia3Gulfport
+9547nl3Port Saint John
+8xf7oz3South Miami
+8zh7pe3Kings Point
+99v7ig3Lake City
+94s7ib3Hudson
+95h7m73Goldenrod
+90i7pk3North Palm Beach
+9787mw3Holly Hill
+8zq7ki3Cypress Lake
+8xh7or3Westwood Lake
+91p7p53Jensen Beach
+94o7o33Cocoa Beach
+8zr7kl3Villas
+8xs7p43Gladeview
+95c7kn3Groveland
+94x7iq3Shady Hills
+9167pe3Hobe Sound
+9b37lb3Yulee
+8x07oq3Goulds
+8x17ov3Lakes by the Bay
+92i7oo3Lakewood Park
+93q7jd3Mango
+96f7m63Orange City
+8zv7pn3Lantana
+8z07pj3Lighthouse Point
+9b276a3East Milton
+93o7kd3Lakeland Highlands
+9517ln2Doctor Phillips
+91p7it2Gulf Gate Estates
+94a7ic2Trinity
+93p7kk2Highland City
+8xu7p92Miami Shores
+9537lz2Pine Castle
+94i7nt2Viera East
+95d7kx2Minneola
+9477it2Cheval
+94a7o52Satellite Beach
+8x57os2West Perrine
+92e7ls2Sebring
+8vp7oj2Key Largo
+98d7l82Palatka
+9767k22Silver Springs
+95f7lx2Fairview Shores
+91e7p82Port Salerno
+92o7ll2Avon Park
+8yr7pe2North Andrews Gardens
+94i7ib2New Port Richey East
+94x7o42Cape Canaveral
+8y57p72Andover
+95d7m72Union Park
+98n7j22Alachua
+8xw7p42Westview
+9b37682Milton
+91s7iw2Bee Ridge
+96e7ix2Pine Ridge
+92w7on2Gifford
+99r7a72Springfield
+9317i62Saint Pete Beach
+9bh7b92Marianna
+96a7j72Hernando
+93g7oe2Micco
+93v7k72Winston
+8y57p42Lake Lucerne
+93r7l32Cypress Gardens
+93p7kb2Medulla
+8xt7pe2Isle of Normandy
+90o7jf2Rotonda West
+93j7k82Fuller Heights
+8un7mr2Marathon
+99t7l12Orange Park
+99h7kq2Asbury Lake
+96k7ix2Citrus Springs
+9077po2Palm Beach
+8x77or2Richmond Heights
+90g7pl2Lake Park
+95b7io2North Weeki Wachee
+9477o52Indian Harbour Beach
+96c7iy2Beverly Hills
+8zu7kx2Gateway
+8xt7pd2North Bay Village
+95t7it2Sugarmill Woods
+95b7mp2Bithlo
+91e7iy2Laurel
+9067pi1West Gate
+95c7j51Brooksville
+8ye7ou1Southwest Ranches
+91m7km1Arcadia
+92i7io1Memphis
+9az7d21Quincy
+95l7m11Fern Park
+94x7ls1Williamsburg
+9477j91Pebble Creek
+93q7jg1Seffner
+94k7jm1Pasadena Hills
+90b7n71Clewiston
+8yj7p91Melrose Park
+9697j11Citrus Hills
+94p7lj1Celebration
+8zs7kh1McGregor
+97j7mt1Ormond-by-the-Sea
+98t7m51Saint Augustine Shores
+99b7l41Green Cove Springs
+9a77lw1Neptune Beach
+94b7il1Odessa
+9257ie1Longboat Key
+8zh7k61Sanibel
+9647jb1Inverness
+94d7i41Beacon Square
+8z07ph1Pompano Beach Highlands
+91v7it1Southgate
+8x57ou1East Perrine
+92s7of1West Vero Corridor
+8v87o11Islamorada
+8yi7p71Broadview Park
+9177j31Venice Gardens
+95n7ng1Mims
+99o7fu1Perry
+9ak77j1Lake Lorraine
+9am77m1Eglin Village
+8zh7kd1Fort Myers Beach
+9217is1North Sarasota
+94s7jo1Dade City
+9a57hi1Live Oak
+9357i31Treasure Island
+93k7k61Willow Oak
+9557ms1Wedgefield
+9527m01Belle Isle
+94h7nr1Viera West
+9677k41Wildwood
+91r7ip1Siesta Key
+91j7kn1Southeast Arcadia
+9607ja1Inverness Highlands South
+96u7k61Silver Springs Shores
+93a7jm1Boyette
+9a47jw1Macclenny
+92b7os1Fort Pierce North
+8yr7pi1Lauderdale-by-the-Sea
+93w7kv1Inwood
+92z7je1Wimauma
+8yv7kr1Pelican Bay
+8y77pb1Pembroke Park
+9447k61Kathleen
+9ac75w1Gulf Breeze
+8z67ls1Ave Maria
+9207ox1Indian River Estates
+98x7m91Saint Augustine Beach
+9527lx1Sky Lake
+9ad7841Miramar Beach
+95a7lq1Orlovista
+91k7iv1Osprey
+9137of1Indiantown
+90i7nx1Pahokee
+8xx7pf1Bay Harbor Islands
+8xw7pf1Surfside
+9337ks1Fort Meade
+8yy7kr1Naples Park
+8xk7oy1West Miami
+94s7nn1Cocoa West
+95w7lz1Heathrow
+9657iv1Lecanto
+94c7o31South Patrick Shores
+94f7jn1Zephyrhills West
+98v7ik0High Springs
+9bc78s0DeFuniak Springs
+97p7jx0Citra
+95m7ll0South Apopka
+91t7iu0South Gate Ridge
+90w7pj0Tequesta
+91o7nh0Okeechobee
+92b7io0West Samoset
+93y7kh0Combee Settlement
+93t7kv0Jan-Phyl Village
+98d7ij0Newberry
+8yh7kz0Naples Manor
+93x7km0Fussels Corner
+9ak77f0Ocean City
+8y67pa0Lake Forest
+93w7kh0Crystal Lake
+9357o40Fellsmere
+9077kx0Fort Myers Shores
+9417l00Lake Alfred
+95e7kj0Mascotte
+9967jx0Starke
+93i7j80Progress Village
+9537ik0Timber Pines
+9ar7kr0Nassau Village-Ratliff
+94d7jp0Zephyrhills South
+8y27ov0Palm Springs North
+91v7ot0River Park
+8yh7p10Pine Island Ridge
+95v7je0Floral City
+91u7p60Hutchinson Island South
+93k7i90South Highpoint
+9027ns0South Bay
+93n7kz0Wahneta
+9347i60South Pasadena
+93a7i80Kenneth City
+9257ot0Fort Pierce South
+9167ji0Warm Mineral Springs
+96p7mu0Samsula-Spruce Creek
+9ar77q0Valparaiso
+§Guatemala||
+82o6wlhGuatemala City
+82d6wdfVilla Nueva
+82n6wbeMixco
+84z6wzcCobán
+8386tsbQuetzaltenango
+82o6y1bJalapa
+81q6vtbEscuintla
+8286wjbVilla Canales
+81o6ybbJutiapa
+83i6uxbChichicastenango
+82w6w8bSan Juan Sacatepéquez
+82a6wgaPetapa
+81u6v6aSanta Lucía Cotzumalguapa
+8346z9aChiquimula
+82u6suaCoatepeque
+82u6wmaChinautla
+83f6u8aTotonicapán
+85p71waPuerto Barrios
+82q6vq9Chimaltenango
+83f6sa9Malacatán
+82e6tc9Retalhuleu
+82h6wm9Santa Catarina Pinula
+82f6wv9San José Pinula
+84k6tx9Huehuetenango
+83r6ut9Santa Cruz del Quiché
+82d6tu9Mazatenango
+84s6z08Panzos
+8286w98Amatitlán
+8206w28Palín
+83y6x48Salamá
+82e6ub8Chicacao
+83l6zb8Zacapa
+83x6t58Comitancillo
+8276ws8Fraijanes
+8326wr8San Pedro Ayampuc
+82s6v78Patzún
+83i6u08San Francisco El Alto
+83b6ti7Ostuncalco
+§Nicaragua||
+7vp78fhManagua
+7wk76obLeón
+7v978uaMasaya
+7x375zaChinandega
+7xx79caMatagalpa
+7yd7849Estelí
+7v57999Granada
+7w077x8Mateare
+7yd7948Jinotega
+7x675v8El Viejo
+7uh7de7Nueva Guinea
+7vw78u7Tipitapa
+7vn7av7Juigalpa
+7vs7867Ciudad Sandino
+§Israel||
+9e9gluhJerusalem
+9f4gkmeTel Aviv
+9eaglueWest Jerusalem
+9h5gl8dHaifa
+9etgkndRishon LeTsiyyon
+9f5gkxcPetaẖ Tiqva
+9ftgkucNetanya
+9ebgk9cAshdod
+9f4gkrcBnei Brak
+9exgkmcH̱olon
+9ctgknbBeersheba
+9f4gkpbRamat Gan
+9elgkpbReẖovot
+9dzgk1bAshkelon
+9eygkjaBat Yam
+9e5gl7aBet Shemesh
+9fdgkzaKfar Saba
+9f1gkjaJaffa
+9fdgkr9Herzliya
+9g4gky9Hadera
+9elgla9Modi’in Makkabbim Re’ut
+9gugm29Nazareth
+9ergkx9Lod
+9epglc9Modiin Ilit
+9epgku9Ramla
+9fegkv9Ra'anana
+9f6gl49Rosh Ha’Ayin
+9fcgkx8Hod HaSharon
+9dtgkk8Kiryat Gat
+9f3gkp8Givatayim
+9h5glj8Qiryat Ata
+9hpgli8Nahariyya
+9gcgln8Umm el Faḥm
+984gl37Eilat
+9hhglg7Acre
+9epgko7Ness Ziona
+§Jamaica||
+8c07yphKingston
+8c17yqfNew Kingston
+8bz7y8bSpanish Town
+8bx7yfaPortmore
+8db7vk9Montego Bay
+§USA|OH|Ohio
+a107hghColumbus
+a5a7l2eCleveland
+9yp7d9dCincinnati
+a5q7fwdToledo
+a447lkcAkron
+a0g7e5aDayton
+a507l09Parma
+a3c7ly8Canton
+a467nz8Youngstown
+a557jq8Lorain
+9zg7d48Hamilton
+a0w7f78Springfield
+a097e78Kettering
+a4x7jx8Elyria
+a587ks7Lakewood
+a497lo7Cuyahoga Falls
+9zs7dk7Middletown
+a1a7j47Newark
+a5j7lj7Euclid
+a5r7m27Mentor
+a387is7Mansfield
+a0b7ei7Beavercreek
+a1e7h57Dublin
+a5c7lg7Cleveland Heights
+a4r7ko7Strongsville
+9zb7d47Fairfield
+a407fn7Findlay
+a4k7ni7Warren
+a0b7ik7Lancaster
+a0s7h77Grove City
+a1h7hn6Westerville
+a0o7ec6Huber Heights
+a1y7h96Delaware
+a367ed6Lima
+a0z7hz6Reynoldsburg
+a2r7h36Marion
+a3y7ny6Boardman
+a137ha6Upper Arlington
+a4c7ls6Stow
+a4k7ko6Brunswick
+a167hs6Gahanna
+a5g7lf6Collinwood
+a177h06Hilliard
+a0m7em6Fairborn
+9zc7dt6Mason
+a4z7k66North Ridgeville
+a567kg6Westlake
+a3c7lk6Massillon
+a527kg6North Olmsted
+a4x7fn6Bowling Green
+a4r7l06North Royalton
+a4b7m06Kent
+a467no6Austintown
+a527lb5Garfield Heights
+a577li5Shaker Heights
+a3d7ke5Wooster
+a4a7km5Medina
+a3x7lb5Barberton
+a087ev5Xenia
+a3r7lo5Green
+a187e45Troy
+a0y7k75Zanesville
+a557i95Sandusky
+9z97jy5Athens
+a0i7ec5Riverside
+a0k7dt5Trotwood
+a037e85Centerville
+a5d7la5Glenville
+a5b7k55Avon Lake
+a4z7ls5Solon
+a1s7gf5Marysville
+a527lf5Maple Heights
+a5o7lv5Willoughby
+a557k45Avon
+a4k7ls5Hudson
+9zr7cl5Oxford
+a3o7mp5Alliance
+a3z7kz5Wadsworth
+a5c7lk5South Euclid
+9z97hi5Chillicothe
+a5g7fp5Perrysburg
+a1w7e85Sidney
+a1i7e05Piqua
+9zk7e44Lebanon
+9xl7hg4Portsmouth
+a587ko4Rocky River
+a3j7jc4Ashland
+a4z7kw4Parma Heights
+a5o7g34Oregon
+a047dv4Miamisburg
+9ys7de4Norwood
+a5w7mb4Painesville
+a0s7i54Pickerington
+a4r7l34Broadview Heights
+9yx7d04White Oak
+a5w7fh4Sylvania
+a4x7kn4Berea
+a4r7ls4Twinsburg
+a5c7lq4Mayfield Heights
+a507ks4Brook Park
+a117hr4Whitehall
+9z57da4Forest Park
+a4e7nn4Niles
+a6b7nl4Ashtabula
+a5p7lr4Eastlake
+a257o14Steubenville
+9zv7e14Springboro
+a567l14Clark-Fulton
+a477gy4Tiffin
+a467ls4Tallmadge
+a2h7lr4New Philadelphia
+a3k7lw4North Canton
+a587kz4Detroit-Shoreway
+a5d7le4East Cleveland
+a4k7ii4Norwalk
+a4o7do4Defiance
+a277iv4Mount Vernon
+a547km4Fairview Park
+a5b7l84Hough
+a4k7m14Streetsboro
+a4v7h44Fremont
+a4s7m14Aurora
+a567k64Avon Center
+a4w7kr4Middleburg Heights
+a587kg4Bay Village
+a147id4Pataskala
+a0t7e44Vandalia
+a1d7he3Worthington
+9yr7cw3Bridgetown
+a3q7li3New Franklin
+9zu7g83Washington Court House
+a5n7lp3Willowick
+a5g7fn3Maumee
+9zi7lr3Marietta
+a007hl3Circleville
+9z37dj3Sharonville
+a5c7ln3Lyndhurst
+a117hm3Bexley
+a467l83Copley
+a547li3Warrensville Heights
+a0s7du3Englewood
+a4s7l93Brecksville
+9zk7do3Monroe
+a077dz3West Carrollton City
+a5a7li3University Heights
+a4c7ga3Fostoria
+a0q7do3Clayton
+a247fc3Bellefontaine
+a1e7cx3Greenville
+a1k7h83Powell
+a2k7lp3Dover
+a4z7li3Bedford
+9yw7d83Finneytown
+a6j7o93Conneaut
+9z37dy3Loveland
+a5l7lr3Wickliffe
+9zl7f53Wilmington
+9zo7de3Trenton
+9yz7dm3Blue Ash
+a507jm3Amherst
+a3z7l83Norton
+a3m7ne3Salem
+9yv7d03Monfort Heights
+a3d7hi3Bucyrus
+9zw7du3Franklin
+a567ll3Beachwood
+a507l43Seven Hills
+a4r7ll3Macedonia
+9yz7e83Goshen
+a4c7mc3Ravenna
+9ys7cv3Mack
+a1f7fd3Urbana
+a0m7e13Shiloh
+a1o7hf3Lewis Center
+9z57db3Springdale
+a1v7km3Coshocton
+a537jc3Vermilion-on-the-Lake
+9x27ic2Ironton
+a547ky2Brooklyn
+a2u7o62East Liverpool
+a3j7d22Van Wert
+9z17d22Northbrook
+a527lj2Bedford Heights
+9yk7dq2Forestville
+9yz7dp2Montgomery
+9yv7cv2Dent
+a167j02Heath
+a5f7ll2Richmond Heights
+a527j82Vermilion
+a177ld2Cambridge
+a2n7d32Celina
+a417o32Struthers
+9yy7dg2Reading
+a357i12Galion
+a0t7g72London
+a107e72Tipp City
+9z27ce2Harrison
+a1c7hz2New Albany
+a2p7e52Wapakoneta
+a4b7nu2Girard
+a5k7lu2Willoughby Hills
+9yy7d52North College Hill
+9zb7dg2Beckett Ridge
+a3g7ma2Louisville
+a3k7ie2Shelby
+a0d7e72Oakwood
+a0z7h32Lincoln Village
+a597jy2Sheffield Lake
+9yv7do2Madeira
+a4y7kh2Olmsted Falls
+a0v7hu2Blacklick Estates
+a4z7eb2Napoleon
+a677mu2North Madison
+a3g7kw2Orrville
+a0l7e42Northridge
+a3c7lp2Perry Heights
+a577d52Bryan
+9yz7dd2Wyoming
+a5f7lo2Highland Heights
+a4p7jm2Oberlin
+a2m7dl2Saint Marys
+9ys7cz2Cheviot
+a0e7cw2Eaton
+a2x7fr2Kenton
+a4n7hw1Bellevue
+a447o41Campbell
+a0o7i01Canal Winchester
+a4c7o71Hubbard
+a137fa1Northridge^Dayton
+a5v7m01Mentor-on-the-Lake
+a497lb1Fairlawn
+9z17d11Northgate
+a3z7no1Canfield
+a127hc1Grandview Heights
+a5f7ea1Wauseon
+9ym7dr1Dry Run
+a4x7l81Independence
+9zu7j31Logan
+a047eh1Bellbrook
+a3g7dq1Delphos
+a507io1Huron
+9yi7dv1Withamsville
+9yx7dn1Kenwood
+a3x7lj1Portage Lakes
+a4t7nr1Cortland
+9yu7dv1Milford
+a5n7m01Kirtland
+9yy7d11Groesbeck
+a1e7ns1Martins Ferry
+9z77dw1Landen
+a3u7ku1Rittman
+9yw7fr1Hillsboro
+a3f7go1Upper Sandusky
+a5l7fw1Rossford
+a4p7nf1Champion Heights
+9z37lf1Belpre
+a0u7dt1Union
+9yo7cz1Covedale
+a067j11Geneva
+9xl7hu1Wheelersburg
+a0b7e21Moraine
+a4l7np1Howland Center
+9yp7dc1Walnut Hills
+a3l7nv1Columbiana
+a4q7hi1Clyde
+9yh7ig1Jackson
+a587lq1Pepper Pike
+a4n7k31Grafton
+a387il1Ontario
+a417i71Willard
+a657n51Geneva^Cleveland
+9yz7d51Mount Healthy
+a5b7hm1Port Clinton
+a0o7dj1Brookville
+a397f60Ada
+9yu7dq0The Village of Indian Hill
+a1b7is0Granville
+a0s7hs0Groveport
+a0y7el0New Carlisle
+9yx7dl0Deer Park
+a5a7fg0Waterville
+a037dn0Germantown
+9yo7ir0Wellston
+a3l7lc0Canal Fulton
+a2f7ff0Northwood
+a277m10Uhrichsville
+a5l7g50Northwood^Toledo
+9yl7cz0Delhi Hills
+9zy7ds0Carlisle
+9zm7jl0Nelsonville
+a1c7na0Saint Clairsville
+a4b7l80Montrose-Ghent
+a5l7ml0Chardon
+9yn7dm0Turpin Hills
+a1s7hu0Sunbury
+9ym7dv0Summerside
+9z27d40New Burlington
+a2c7j90Apple Valley
+a4a7ls0Munroe Falls
+§USA|NC|North Carolina
+9nv7nghCharlotte
+9pd7tkfRaleigh
+9pf7tidWest Raleigh
+9q77qddGreensboro
+9pz7sudDurham
+9qa7p4cWinston-Salem
+9nd7swcFayetteville
+9pf7t6bCary
+9l47vhaWilmington
+9pw7praHigh Point
+9ow7ip9Asheville
+9ox7x39Greenville
+9od7o69Concord
+9ny7mh9Gastonia
+9mj7wx8Jacksonville
+9pr7se8Chapel Hill
+9pu7vx8Rocky Mount
+9od7ng7Huntersville
+9qa7rc7Burlington
+9p87vk7Wilson
+9ol7o27Kannapolis
+9p97sz7Apex
+9p97m27Hickory
+9py7tx6Wake Forest
+9ng7nx6Indian Trail
+9ou7nj6Mooresville
+9oa7vd6Goldsboro
+9n77o96Monroe
+9p37oh6Salisbury
+9p17t16Holly Springs
+9nk7ns6Matthews
+9nj7y06New Bern
+9nm7sj6Fort Bragg
+9ok7s26Sanford
+9ol7ne5Cornelius
+9p77tn5Garner
+9po7pk5Thomasville
+9pe7nb5Statesville
+9p77qb5Asheboro
+9nq7nz5Mint Hill
+9ou7t45Fuquay-Varina
+9pi7t15Morrisville
+9qc7pl5Kernersville
+9m67sj5Lumberton
+9ny7wi5Kinston
+9pr7sc5Carrboro
+9mw7ye4Havelock
+9o17li4Shelby
+9q27oq4Clemmons
+9pi7p34Lexington
+9p17u24Clayton
+9qm7l54Boone
+9qt8074Elizabeth City
+9l67v84Leland
+9pr7li4Lenoir
+9pb7l44Morganton
+9n57sp4Hope Mills
+9o77p84Albemarle
+9ns7r94Pinehurst
+9ml7ra4Laurinburg
+9rd7qf4Eden
+9ra7wb4Roanoke Rapids
+9qx7u84Henderson
+9nh7nv4Stallings
+9ky7vr3Masonboro
+9q77rg3Graham
+9o47ny3Harrisburg
+9pf7u03Knightdale
+9la7vr3Murraysville
+9o27my3Mount Holly
+9qz7qq3Reidsville
+9o47iy3Hendersonville
+9qa7rt3Mebane
+9qa7om3Lewisville
+9np7rh3Southern Pines
+9n07nq3Waxhaw
+9mg7x83Piney Green
+9np7sn3Spring Lake
+9p37me3Newton
+9om7ng3Davidson
+9on7ue3Smithfield
+9pr7pv3Archdale
+9pq7wm3Tarboro
+9oj7mb2Lincolnton
+9ql7q22Summerfield
+9nx7m22Kings Mountain
+9nw7mw2Belmont
+9na7no2Weddington
+9re7o32Mount Airy
+9qa7r52Elon
+9ol7hh2Waynesville
+9or7xz2Washington
+9o37tn2Dunn
+9op7x02Winterville
+9mg7yv2Morehead City
+9n27qf2Rockingham
+9kt7vo2Myrtle Grove
+9n87ug2Clinton
+9pc7m92Saint Stephens
+9qv7tp2Oxford
+9ng7nb2Pineville
+9p87ra2Siler City
+9n97nx2Wesley Chapel
+9mr7wu2Half Moon
+9r37sm2Roxboro
+9oy7jc2Black Mountain
+9l67vq2Kings Grant
+9p77me2Conover
+9p47k71Marion
+9qd7t81Butner
+9nv7i71Brevard
+9np7sj1Pope Air Force Base (historical)
+9of7iu1Fletcher
+9k87uw1Oak Island
+9nl7rd1Aberdeen
+9o57kl1Forest City
+9ob7in1Mills River
+9qs7os1King
+9q381s1Kill Devil Hills
+9o47il1Etowah
+9qb7r21Gibsonville
+9l77vu1Ogden
+9qh7pt1Oak Ridge
+9pp7pt1Trinity
+9nh7od1Unionville
+9mw7qn1Hamlet
+9q87sa1Hillsborough
+9oz7im1Woodfin
+9oq7uk1Selma
+9ps7u21Rolesville
+9pe7ub1Wendell
+9o37gy1Cullowhee
+9n77nj1Marvin
+9kk7vn1Carolina Beach
+9oa7ly1Cherryville
+9nh7y11James City
+9kj7v50Boiling Spring Lakes
+9k77v00Long Beach
+9kv7vl0Silver Lake
+9le7te0Whiteville
+9n57pk0Wadesboro
+9o07m80Bessemer City
+9pl7xy0Williamston
+9px7vf0Nashville
+9qo7pu0Stokesdale
+9nu7mf0South Gastonia
+9pp7o80Mocksville
+9pi7s80Briar Chapel
+9pi7lp0Sawmills
+9ov7n40Lake Norman of Catawba
+9oj7wy0Ayden
+§Kyrgyzstan||
+a93jn7gBishkek
+a2lji8dOsh
+a3qjiraManas
+a81jxr9Karakol
+a90jp68Tokmok
+§USA|IN|Indiana
+a0h78ogIndianapolis
+a497bjdFort Wayne
+9vh74saEvansville
+a5s78faSouth Bend
+a1278s9Carmel
+9yt77n9Bloomington
+a5i74y9Hammond
+a5j75d9Gary
+a107939Fishers
+a2a76o8Lafayette
+a1n7at8Muncie
+9zn7578Terre Haute
+a197938Noblesville
+a2h78r8Kokomo
+a0178t8Greenwood
+a1f7a08Anderson
+a5s7967Elkhart
+a5q78o7Mishawaka
+a0o7917Lawrence
+9wc79u7Jeffersonville
+9yw79c7Columbus
+a2b76l7West Lafayette
+a5i75u6Portage
+a1878r6Westfield
+9wd79m6New Albany
+a0n7c76Richmond
+a5875f6Merrillville
+a5i79l6Goshen
+a577666Valparaiso
+a5v76m6Michigan City
+a0a7806Plainfield
+a5z78t6Granger
+a2o7a26Marion
+a5275b6Crown Point
+a587536Schererville
+a5o7536East Chicago
+a5d75m6Hobart
+a0z78e5Zionsville
+a0o7805Brownsburg
+9zo78z5Franklin
+a5g74x5Munster
+a5f7535Highland
+a5l7755La Porte
+9we79s5Clarksville
+a0j79r5Greenfield
+a0n7825Fairfield Heights
+9y879f4Seymour
+9zs79q4Shelbyville
+9xg74v4Vincennes
+a377844Logansport
+a0x7av4New Castle
+a3k7ai4Huntington
+a0r78q4Broad Ripple
+a0g7804Avon
+a5d7564Griffith
+a1w77p4Frankfort
+a5974w4Dyer
+a1876p4Crawfordsville
+a1977t4Lebanon
+a437bv4New Haven
+9wn76j4Jasper
+a557513Saint John
+a0c78v3Beech Grove
+a4k79j3Warsaw
+a5l7663Chesterton
+9xy77r3Bedford
+a047bi3Connersville
+a4x7bq3Auburn
+9xp7as3North Madison
+a0k78d3Speedway
+9xe75v3Washington
+a5i75o3Lake Station
+9xm7au3Madison
+a4w7543Cedar Lake
+9za7ak3Greensburg
+9zj77x3Martinsville
+a1l7aj3Yorktown
+a3778x3Peru
+a0476q2Greencastle
+a3c79m2Wabash
+a4u7892Plymouth
+a367bf2Bluffton
+a547b62Kendallville
+a5k76l2Otis
+a017832Mooresville
+a0g77n2Danville
+a3f7c32Decatur
+a4p7562Lowell
+a4c7aj2Columbia City
+9wo79t2Sellersburg
+a5n7bw2Angola
+9wk74r2Princeton
+a1w79k2Elwood
+9zs75z2Brazil
+9wt7a12Charlestown
+9vf76z1Tell City
+a2z79m1Mount Vernon
+a5175r1Lakes of the Four Seasons
+9zs78n1Bargersville
+a547941Nappanee
+9xh79r1Scottsburg
+9yd7a61North Vernon
+9z67ba1Batesville
+9vd73u1Mount Vernon^Evansville
+9yz77e1Ellettsville
+a4v7bi1Garrett
+a5o79c1Dunlap
+9x978u1Salem
+a2b7by1Portland
+9vp75l1Boonville
+a017an1Rushville
+a4278i1Rochester
+9we76h1Huntingburg
+a147851Whitestown
+a2d7av1Hartford City
+a5u78g1Notre Dame
+a3w79r1North Manchester
+a2h7a71Gas City
+a3q75x1Rensselaer
+9zw78u1New Whiteland
+a0v79c0McCordsville
+9yy7ca0Bright
+a5e76m0Westville
+a2y78p0Grissom Air Force Base
+a0i7980Cumberland
+a5175k0Winfield
+9ys7cc0Hidden Valley
+a4j7bf0Huntertown
+a377700Monticello
+9yf75v0Linton
+a5e75y0South Haven
+9wf79y0Oak Park
+a1w7900Tipton
+a1u7a00Alexandria
+§Netherlands||
+ay8e8ggRotterdam
+azhe9lgAmsterdam
+ayoe7yeThe Hague|Den Haag
+aypea8eUtrecht
+b1uee9cGroningen
+awweb8cEindhoven
+ax8ea5cTilburg
+axbe9abBreda
+ay0ec9bNijmegen
+azheahbAlmere Stad
+azie8wbHaarlem
+ayeecfbArnhem
+axmeaqb's-Hertogenbosch
+az2ef6bEnschede
+azpe9dbZaanstad
+ayweazbAmersfoort
+az1eclaApeldoorn
+azae91aHoofddorp
+azvecxaZwolle
+b1sec5aLeeuwarden
+av9ebtaMaastricht
+aywe8haLeiden
+axxe8zaDordrecht
+ayme8haZoetermeer
+awped5aVenlo
+az6ed49Deventer
+ayhe849Delft
+b07e979Alkmaar
+avcecm9Heerlen
+azbe9t9Amsterdam-Zuidoost
+az2eae9Hilversum
+az7eev9Hengelo
+azve9s9Purmerend
+azveb89Lelystad
+azae9i9Amstelveen
+ax5e8f9Roosendaal
+axtebc9Oss
+ay8e879Schiedam
+ay1e819Spijkenisse
+ax0ebq9Helmond
+ay7e829Vlaardingen
+azgeei8Almelo
+ayie938Gouda
+azoe9f8Zaandam
+ayte8y8Alphen aan den Rijn
+b08ea28Hoorn
+b18ee88Assen
+azqe8x8Velsen-Zuid
+ayjebq8Ede
+ax2e7x8Bergen op Zoom
+ay9e8q8Capelle aan den IJssel
+ayjea48Nieuwegein
+ayjebg8Veenendaal
+aypeaj8Zeist
+b14e988Den Helder
+b02eee8Hardenberg
+b0mef78Emmen
+axhe9i7Oosterhout
+aydedh7Doetinchem
+avbecu7Kerkrade
+aypea17Leidsche Rijn
+b00ecf7Kampen
+awdebv7Weert
+aype9k7Woerden
+avoecb7Sittard
+b0be9h7Heerhugowaard
+ayke817Rijswijk
+ax2e617Middelburg
+b0febz7Emmeloord
+axye8v7Zwijndrecht
+axkea37Waalwijk
+awwe5x7Vlissingen
+ay3e8s7Ridderkerk
+b1jecy7Drachten
+ayxeap7Soest
+aw7ecn7Roermond
+b14ecg7Heerenveen
+b0lea77Medemblik
+azaeak7Huizen
+ay5eb37Tiel
+azeebm7Harderwijk
+ayuea07Maarssen
+azve8z7Heemskerk
+ax5ecm7Venray
+b0gee06Hoogeveen
+ay2e8l6Barendrecht
+az2eb96Nijkerk
+ayne846Voorburg
+azse8y6Beverwijk
+ax2e6t6Goes
+ayued86Zutphen
+aydebr6Wageningen
+azze8z6Castricum
+ayuebi6Barneveld
+ay2e846Hoogvliet
+ay0e9t6Gorinchem
+axiebm6Uden
+ayiea06IJsselstein
+azfecm6Epe
+b1bebq6Sneek
+avlec76Geleen
+ay8e7t6Maassluis
+axxebx6Wijchen
+azqe8t6IJmuiden
+axze916Papendrecht
+az6e8v6Nieuw-Vennep
+azbef96Oldenzaal
+az7eac6Bussum
+awneb66Valkenswaard
+b0eed76Meppel
+ayke856Ypenburg
+b0be926Bergen
+aydeeo6Winterswijk
+axbeat6Boxtel
+avjecl6Brunssum
+ayteb36Leusden
+ax3eaz6Best
+ay8e8s6Krimpen aan den IJssel
+b25ef86Delfzijl
+b1jef45Veendam
+ay4e8n5Groot IJsselmonde
+azxebw5Dronten
+awme6n5Terneuzen
+awuebg5Geldrop
+azbee45Rijssen
+az4e9f5Uithoorn
+ayceaj5Culemborg
+azvede5Dalfsen
+axxeak5Zaltbommel
+ay9ecv5Zevenaar
+axaeaf5Oisterwijk
+aywe8l5Leiderdorp
+ay4eap5Geldermalsen
+azfe8u5Heemstede
+ay2ec15Beuningen
+aybecp5Duiven
+axfe9q5Dongen
+ayve885Wassenaar
+axeebf5Veghel
+azgeeb5Wierden
+ayle8x5Waddinxveen
+ayce8n5Ommoord
+axheap5Vught
+azgedz5Nijverdal
+avgech5Hoensbroek
+az1eap5Baarn
+az3e8c5Noordwijk-Binnen
+azee9s5Diemen
+azre965Assendelft
+b04e915Heiloo
+ayweeq5Haaksbergen
+azaeer5Borne
+axye9a5Sliedrecht
+axae805Steenbergen
+axye895Oud-Beijerland
+ayteag5Bilthoven
+axeeb35Schijndel
+awzebf5Nuenen
+az6ebl5Putten
+ayqe7w5Scheveningen
+axfea45Loon op Zand
+az6e985Aalsmeer
+ax4ea35Goirle
+ayte8d5Voorschoten
+az6efg5Losser
+az6e8o5Lisse
+awue6d5Borssele
+b0aebk5Urk
+ayoea05De Meern
+azuea35Volendam
+axze7h5Hellevoetsluis
+azpec85Elburg
+b1oees5Hoogezand
+ayped45Brummen
+ayye8f5Oegstgeest
+ay0e8w5Hendrik-Ido-Ambacht
+axme9i5Geertruidenberg
+ay5ea55Leerdam
+ay8ec84Elst
+azleeu4Tubbergen
+awmed24Tegelen
+ayfe8g4Berkel en Rodenrijs
+azjedg4Raalte
+az0e884Katwijk aan Zee
+b17efb4Stadskanaal
+awiebj4Cranendonck
+ayfea54Vianen
+b0ne9c4Schagen
+ayaech4Huissen
+awxebc4Tongelre
+b1oedq4Leek
+ayfee94Lichtenvoorde
+ay9edu4Wisch
+aziec34Nunspeet
+ayoe974Bodegraven
+ayge7l4's-Gravenzande
+ay9eea4Aalten
+azdebe4Zeewolde
+ayle884Nootdorp
+ayoe8m4Benthuizen
+axueci4Groesbeek
+ayie8b4Pijnacker
+ayleao4Driebergen-Rijsenburg
+b1mefj4Winschoten
+az9e8q4Hillegom
+ay3e8y4Alblasserdam
+ay2e8a4Rhoon
+awoeas4Eersel
+awkeaw4Bergeijk
+aycebh4Rhenen
+ayaed14Didam
+azbea04Weesp
+ayfe7p4Naaldwijk
+aygecl4Velp
+axse7l4Middelharnis
+aydeau4Wijk bij Duurstede
+b0eeap4Enkhuizen
+az2efd4Glanerbrug
+b0ned04Steenwijk
+azaeac4Naarden
+ax9eb64Sint-Oedenrode
+azhe8l4Zandvoort
+b1vee94Korrewegwijk
+axmecl4Gennep
+ayfe8i4Bergschenhoek
+ayye8j4Merenwijk
+ayqeeh4Eibergen
+ayce8f4Schiebroek
+axbe9o4Rijen
+axpeaq4Maaspoort
+axzec34Lindenholt
+b1peb24Harlingen
+axde9b4Hoge Vucht
+ax8ebt4Gemert
+awped34Blerick
+b09ed94Staphorst
+az3e8k4Sassenheim
+azne8y4Velserbroek
+az1e9i4Mijdrecht
+ayoe8y4Boskoop
+aygebs4Bennekom
+b0xe964Julianadorp
+azee9b4Badhoevedorp
+aylecy3Dieren
+b0aeeq3Coevorden
+aykebo3Veldhuizen
+ayxe9w3Breukelen
+ayde9r3Lopik
+azqeco3Wezep
+ay3e8k3Lombardijen
+ay4e8k3Vreewijk
+ay6e8i3Bloemhof
+az4ecy3Twello
+axbe8l3Oudenbosch
+azxecy3Aalanden
+awxect3Horst
+azue9d3Wormer
+b0weco3Wolvega
+b15ec43Joure
+b04edy3Dedemsvaart
+axseby3Grave
+b1rebe3Franeker
+ayle943Reeuwijk
+axpebd3Heesch
+az9ecl3Vaassen
+b00ech3IJsselmuiden
+b24eco3Dokkum
+ax7ea33Korvel
+aypebm3Lunteren
+ay4e8h3Zuidwijk
+ay6e7t3Rozenburg
+axhecj3Boxmeer
+b24ef23Appingedam
+aywedt3Lochem
+aybe9h3Schoonhoven
+azleee3Vriezenveen
+b1aeeb3Marsdijk
+ay5ece3Bemmel
+b0geff3Klazienaveen
+ay3e8f3Pendrecht
+azsecu3Hattem
+az6e8h3Noordwijkerhout
+ayee7t3De Lier
+azwedu3Ommen
+axke9b3Made
+av2ebw3Eijsden
+azxe933Uitgeest
+aymea93Lunetten
+axye723Goedereede
+ayje7m3Monster
+az6eaj3Laren
+b1tec83Camminghaburen
+ayhed23Doesburg
+az3eeb3Goor
+b1tee23Hoogkerk
+ayoeb23Woudenberg
+avlec13Stein
+ay5e8g3Carnisse
+axxe9l3Werkendam
+b0fe9q3Opmeer
+ayfec93Oosterbeek
+axce932Prinsenbeek
+awrebv2Someren
+ayyeax2Hoogland
+b1ueeb2Oosterpark
+ayhe8l2Bleiswijk
+axhe6w2Zierikzee
+ay5edq2Ulft
+ax3ear2Oirschot
+aysee42Borculo
+ayjeav2Doorn
+ay8e8c2Spangen
+azaebm2Ermelo
+axxec72Hatert
+ayrecu2Eerbeek
+b0tebv2Lemmer
+ayde8t2Nieuwerkerk aan den IJssel
+aytedb2Leesten
+aykeed2Groenlo
+ay8e8n2's-Gravenland
+awqebh2Heeze
+awceck2Haelen
+ayje912Bloemendaal
+ax5e7v2Halsteren
+ayje9j2Oudewater
+ayyeb62Hoevelaken
+awpeai2Bladel
+ay9e9f2Liesveld
+azge9p2Dapperbuurt
+b1recn2Burgum
+ayzebl2Voorthuizen
+b06ecs2Genemuiden
+ayxe932Ter Aar
+ay5e912Nieuw-Lekkerland
+awsebz2Asten
+b0uee32Beilen
+ayoe9x2Veldhuizen^Utrecht
+ayeebx2Renkum
+awwebm2Mierlo
+ayee7h2Hoek van Holland
+b1peed2Haren
+axre8n2Strijen
+aype7w2Statenkwartier
+az3e972Kudelstaart
+b17edh2Oosterwolde
+ayuedb2Warnsveld
+ay2ecb2Lent
+b1febd2Bolsward
+b0kef42Bargeres
+azre9d2Zaandijk
+axue8u2s-Gravendeel
+b1rec52Huizum
+ayreae2De Bilt
+azjecs2Heerde
+ayoeb92Scherpenzeel
+b0ue9g2Anna Paulowna
+ax0ed62Arcen
+ay5e8s2Slikkerveer
+ax1e702Kapelle
+ax7e8r2Sint Willebrord
+az2ea32Loosdrecht
+axae962Princenhage
+azqee92Vroomshoop
+aviec42Beek
+aype9s2Harmelen
+b1oeev2Sappemeer
+ay2ee12Dinxperlo
+az1e9y2Loenen aan de Vecht
+awfe6v2Axel
+b0pefl2Emmer-Compascuum
+avnec62Lindenheuvel
+axmeam2De Kruiskamp
+ayze8c1Rijnsburg
+axheb81Heeswijk-Dinther
+azae9n1Ouderkerk aan de Amstel
+azie971Zwanenburg
+awfebi1Budel
+ax1eaa1Hilvarenbeek
+b0mef91Angelslo
+az8e9c1Oosteinde
+b22eec1Bedum
+avzecb1Echt
+ayteed1Neede
+ax6ea51Groenewoud
+axdeaa1Udenhout
+ay6e8q1Bolnes
+av8ebx1Heer
+b1iefh1Oude Pekela
+az9eea1Enter
+ayseap1Soesterberg
+ax5e7q1Tholen
+b13ecf1De Greiden
+ax7ea51Broekhoven
+ayhecr1Rheden
+azvea11Edam
+b0nefa1Emmerhout
+ayhe7q1Honselersdijk
+b11efi1Musselkanaal
+b1yec01Stiens
+b01e911Limmen
+ay7e8j1Feijenoord
+axde9e1Teteringen
+avjec11Elsloo
+ay6e8d1Delfshaven
+awhebz1Nederweert
+awweb11Meerhoven
+ayveb01Randenbroek
+b1xeds1Zuidhorn
+awoead1Reusel
+b19ecu1Gorredijk
+ayced91Wehl
+b1medu1Roden
+axzecc1Hengstdal
+b0jeai1Andijk
+av1ecq1Vaals
+b03ecy1Hasselt
+ayre9y1Vleuten
+az6een1Delden
+az7e9t1Abcoude
+awxe9p1Baarle-Nassau
+awze8y1Zundert
+awlecm1Panningen
+azmecc1t Harde
+ayae8b1Overschie
+b1aee81Peelo
+axme9j1Raamsdonksveer
+axrea91Aalburg
+axteat1Kerkdriel
+ax1e791Yerseke
+av9ebx1Scharn
+avaebx1Amby
+b1wee71Selwerd
+axtebh1Berghem
+b1de9c1Den Burg
+b01ebo1Swifterbant
+azoedb1Heino
+b1mee81Eelde
+awreb41Waalre
+awdece1Heythuysen
+az0ech1Orden
+ayheb31Leersum
+az1ecp1Woudhuis
+awwebb1De Doornakkers
+ayneag1Bunnik
+b1iecv1De Drait
+ax6e9q1Gilze
+axlec21Mill
+ay5ebl1Druten
+av6ebw1De Heeg
+az4ea71Kortenhoef
+ayle8h1Driemanspolder
+azdea31Muiden
+ax1e631Dauwendaele
+b0de9d1Zuid-Scharwoude
+azxecv1Frankhuis
+awgecw1Reuver
+ax8ea11De Reit
+b1uec41Bilgaard
+axmebg1Nistelrode
+b0ae9a1Sint Pancras
+b1seea1Helpman
+b0ge961Warmenhuizen
+ax7ea01De Blaak
+ayme8j1Palenstein
+b0oef51Emmermeer
+axrebn1Schaijk
+az0eaa1Nieuw-Loosdrecht
+aypedx1Ruurlo
+ayze8a1Katwijk aan den Rijn
+aype7u1Duindorp
+axxe6x1Ouddorp
+axge971Terheijden
+ayzeco1Matenveld
+axye9r1Sleeuwijk
+az5edh0Bathmen
+awue810Hoogerheide
+ayie7q0Poeldijk
+b1pec80Zuiderburen
+ayhedn0Zelhem
+az0e9m0Wilnis
+b0be9d0Broek op Langedijk
+b0ce9n0Obdam
+aw2ecd0Maasbracht
+b0ee9d0Noord-Scharwoude
+az2eaa0Kerkelanden
+b1hec80Grou
+avdebz0Meerssen
+azjed10Wijhe
+aycecl0Westervoort
+ay4ecl0Gendt
+ay9edn0Gaanderen
+awjed00Belfeld
+b21eco0Damwâld
+b1qed50Surhuisterveen
+awted50Velden
+awkeco0Helden
+b20ed30Kollum
+ayle9r0Montfoort
+aveebx0Bunde
+ayleak0Odijk
+axcebs0Boekel
+ay9ebn0Opheusden
+ayaedy0Varsseveld
+ayue8e0Noord-Hofland
+axje8l0Klundert
+az3eb50Doornsteeg
+awweb20Grasrijk
+ax9e9b0Ginneken
+ax9e9f0Bavel
+avaebp0Malberg
+awueb00Veldhoven
+axze9h0Neder-Hardinxveld
+axbe8e0Oud Gastel
+ax9e9a0Zandberg
+awuebh0Coevering
+awueb20Zeelst
+axcect0Nieuw-Bergen
+axze9g0Giessendam
+az0ecp0Matendonk
+awlecx0Baarlo
+ayseb10Leusden-Zuid
+ax0eb70Woenselse Heide
+ax0eba0Vaartbroek
+ax5ebn0Beek^Eindhoven
+awmecc0Meijel
+b1mede0Marum
+axbe9e0Heusdenhout
+ayle8x0Groenswaard
+ayoe7t0Vogelwijk
+azce8s0Bennebroek
+ax3ebo0Aarle-Rixtel
+axle9q0Waspik
+b1xed20Buitenpost
+b0gee30Krakeel
+axge850Dinteloord
+aygeb60Amerongen
+ax2e680Arnemuiden
+az7eak0Blaricum
+aywe8e0Hoge Mors
+awoect0Maasbree
+awtecs0Sevenum
+b1yecs0De Westereen
+azqebt0Biddinghuizen
+b00e950Akersloot
+§Honduras||
+81475rgTegucigalpa
+85373hgSan Pedro Sula
+80z77icDanlí
+85s76ycLa Ceiba
+85z73rbPuerto Cortez
+83979fbCatacamas
+85d73pbCholoma
+82k741aSiguatepeque
+85077jaOlanchito
+85k794aTocoa
+84s744aEl Progreso
+83m73v9Santa Cruz de Yojoa
+7yz75u9Ciudad Choluteca
+82m7158San Pedro de Copán
+82674k8Comayagua
+85u73g8Omoa
+84k74e7El Negrito
+§Gabon||
+6z3em9gLibreville
+6w0ekebPort-Gentil
+6thexqaFranceville
+6yteme9Owendo
+72ges69Oyem
+6tnewo8Moanda
+6z3en48Ntoum
+§Mongolia||
+an3m4wgUlan Bator|Ulaanbaatar
+aq7lx49Erdenet
+arhm289Darhan
+§Laos||
+8bxlt0gVientiane
+881lz0aSavannakhet
+8adlz79Thakhèk
+840m1w9Pakse
+8ijlm18Ban Khoan
+8iqlx18Xam Nua
+8h9lrr8Luang Prabang
+§Central African Republic||
+7a4fbjgBangui
+79ufb6dBimbo
+7adfbhdBégoua
+7bqf44aCarnot
+79uf3vaBerbérati
+7e1fhg9Bambari
+7ehf3c8Bouar
+7g1f8i8Bossangoa
+7hffdb8Kaga-Bandoro
+7b6fne8Bangassou
+§Sierra Leone||
+7llcv8gFreetown
+7jwd0xcKenema
+7k4czecBo
+7m0d1jaKoidu
+7mpcyk9Makeni
+7l6cvp8Waterloo
+§Oman||
+8riie9gMuscat
+8rridneSeeb
+8riie8eBawshar
+8qji90b’Ibrī
+89ai29bŞalālah
+8t5ia1bŞaḩam
+8qzibiaRustaq
+8tni9jaSohar
+8s9ibkaAs Suwayq
+8rsict9Barkā’
+8qqicz9Samā’il
+8tdi6z9Al Buraymī
+8ppibt8Nizwá
+8opihd8Sur
+8qmifo8Qurayyāt
+8puib68Bahlā’
+8slial7Al Khābūrah
+§USA|WA|Washington
+am94g7gSeattle
+aih4owcTri-Cities
+ame4ttcSpokane
+al94fwcTacoma
+ags4facVancouver
+am94gkbBellevue
+alm4ghaKent
+ana4gkaEverett
+alw4giaRenton
+alg4g99Federal Way
+amf4uc9Spokane Valley
+ajg4l99Yakima
+amg4gj9Kirkland
+apg4fr9Bellingham
+aid4p29Kennewick
+alf4gh9Auburn
+aig4p68Pasco
+anh4gm8Marysville
+amf4gs8Redmond
+al14fo8Lakewood
+ako4em8Olympia
+amo4g68Shoreline
+ail4oo8Richland
+aky4gd7South Hill
+amc4gw7Sammamish
+alv4g57Burien
+akn4eu7Lacey
+am84h07City of Sammamish
+amo4gj7Bothell
+amt4g27Edmonds
+al34gb7Puyallup
+am54fd7Bremerton
+amu4g86Lynnwood
+ai64ei6Longview
+am14h16Issaquah
+al04fx6Parkland
+aoi4g76Mount Vernon
+am64gu6West Lake Sammamish
+alq4lt6Wenatchee
+al84fl6University Place
+ajt4ui6Pullman
+ahy4ra6Walla Walla
+alo4g86Des Moines
+ane4gy6Lake Stevens
+alp4gn6East Hill-Meridian
+alt4gb5SeaTac
+aku4fx5Spanaway
+amu4gm5North Creek
+amd4uc5Opportunity
+aln4gz5Maple Valley
+am54gi5Mercer Island
+amb4fo5Bainbridge Island
+akp4gb5Graham
+amy4gb5Picnic Point-North Lynnwood
+amk4gh5Inglewood-Finn Hill
+ao54fc5Oak Harbor
+amm4gw5Cottage Lake
+akx4oo5Moses Lake
+amo4gg5Kenmore
+agn4g05Camas
+an64ga5Mukilteo
+anb4gu5West Lake Stevens
+amr4g95Mountlake Terrace
+amz4go5Silver Firs
+an24gm4Eastmont
+amy4gk4Mill Creek
+alv4ge4Tukwila
+al24gl4Bonney Lake
+agz4fb4Salmon Creek
+agv4fk4Orchards
+ano4d54Port Angeles
+agv4fa4Hazel Dell
+ah64fn4Battle Ground
+amc4f74Silverdale
+alk4gs4Covington
+akl4el4Tumwater
+alt4go4Fairwood
+akk4l54Ellensburg
+am44gc4Columbia City
+anw4gr4Arlington
+amg4h14Union Hill-Novelty Hill
+aku4g44Frederickson
+agw4fi4Five Corners
+aor4ff4Anacortes
+amy4h74Monroe
+ajs4eh4Centralia
+amt4gg4Bothell West
+aio4mn4Sunnyside
+aki4c24Aberdeen
+amw4gl4Mill Creek East
+alx4gg4Bryn Mawr-Skyway
+amx4gg4Martha Lake
+agm4g54Washougal
+akp4g03Elk Plain
+ant4fn3Camano
+aim4og3West Richland
+alq4lv3East Wenatchee
+am24fc3Port Orchard
+apz4fv3Lynden
+am04g53White Center
+amo4gc3Lake Forest Park
+alh4gm3Lea Hill
+am14hl3Snoqualmie
+aml4gm3Kingsgate
+app4fh3Ferndale
+alh4gc3Lakeland North
+ajf4kz3West Valley
+ale4fe3Artondale
+amh4g53Greenwood
+ai74el3Kelso
+amn4go3Woodinville
+al44h53Enumclaw
+alc4gc3Lakeland South
+alx4te3Cheney
+aky4gp3Prairie Ridge
+am24go3Newcastle
+aih4my3Grandview
+alw4gt3East Renton Highlands
+akv4fi3Joint Base Lewis McChord
+amt4gt2Maltby
+aoq4gg2Sedro-Woolley
+am54h32Klahanie
+alt4fu2Vashon
+alh4gu2Lake Morton-Berrydale
+amm4fb2Poulsbo
+amd4uf2Veradale
+ame4u82Dishman
+al84g42Fife
+al64e22Shelton
+al94gb2Edgewood
+agv4fg2Walnut Grove
+agu4fd2Minnehaha
+al44gg2Sumner
+an34gu2Snohomish
+aku4fd2DuPont
+ano4f02Port Townsend
+anj4gb2Tulalip
+ahx4r52College Place
+aiu4lt2Toppenish
+al14g02Midland
+amg4uo2Liberty Lake
+alr4lw2East Wenatchee Bench
+an04g72Picnic Point
+alh4fi2Gig Harbor
+al94g92Milton
+aoo4g72Burlington
+amt4ge2Alderwood Manor
+ake4ff2Yelm
+apw4f22Birch Bay
+aki4bv2Hoquiam
+alg4nx2Ephrata
+amt4gm1Bothell East
+al04g41Summit
+al44g31Waller
+amp4tu1Fairwood^Spokane
+ags4fr1Mill Plain
+ah14fd1Mount Vista
+ak34oy1Othello
+an04ge1Lake Stickney
+ajl4l71Selah
+amm4h51Duvall
+aku4gk1Orting
+ajm4eg1Chehalis
+agz4f51Felida
+al74n31Quincy
+aiy4uv1Clarkston
+amp4u11Mead
+aky4g51Summit View
+am14ff1Parkwood
+ala4gf1Pacific
+ajh4lg1Terrace Heights
+ank4e21Sequim
+ao04g31Stanwood
+al84fo1Fircrest
+aly4hp1North Bend
+als4g61Normandy Park
+amq4gd1Brier
+alb4fi1Wollochet
+amc4td1Airway Heights
+agx4f71Lake Shore
+aha4f21Ridgefield
+apc4g51Sudden Valley
+alw4gb1Riverton
+aiv4us1Clarkston Heights-Vineland
+alq4h71Hobart
+amj4us1Otis Orchards-East Farms
+al14fg1Steilacoom
+amk4f51Bangor Trident Base
+ajc4lc1Union Gap
+ai74pd1Finley
+am04fe1East Port Orchard
+akp4ey1Tanglewilde-Thompson Place
+akp4ey1Tanglewilde
+aid4nb1Prosser
+ahi4f20Woodland
+amn4tw0Country Homes
+akh4b40Ocean Shores
+agx4fg0Barberton
+an04he0Woods Creek
+aia4ek0West Side Highway
+ajm4pu0Connell
+am44fl0Manchester
+alz4g80Boulevard Park
+aiw4uu0West Clarkston-Highland
+am94fa0Tracyton
+alo4fk0Maplewood
+aj14li0Wapato
+aq34f10Blaine
+§Burundi||
+6omg5kgBujumbura
+6ohg748Gitega
+6pxg6v8Ngozi
+6p7g5o8Mpanda
+6mzg5s8Rumonge
+§Canada|MB|Manitoba
+ask6e5gWinnipeg
+asb6e48Fort Garry South
+ash66d7Brandon
+asl6dx5St. James-Assiniboia East
+arl6fg4Steinbach
+b8u6c63Thompson
+ast6az3Portage la Prairie
+aqm6by3Winkler
+asb6e63Fort Richmond
+ata6ew2Selkirk
+aqn6bi2Morden
+aw36632Dauphin
+asa6e32Richmond West
+asa6e21South Pointe
+asx6e61West St. Paul
+ask6dz1King Edward
+b656111Flin Flon
+b3y6c90Norway House
+asl6dt0Booth
+asd6e50Montcalm
+b3i62s0The Pas
+ask6dv0Silver Heights
+asc6e20Bridgwater Forest
+asd6e30Waverley Heights
+§Latvia||
+bc7fqzgRiga
+b98fxp9Daugavpils
+bayfid8Liepāja
+bbdfpv8Jelgava
+bc9fq17Jūrmala
+bdffjw6Ventspils
+bazfzy5Rēzekne
+bdufun5Valmiera
+bbufsd5Ogre
+bayfvu5Jēkabpils
+bc3fqt4Mārupe
+bbyfrp4Salaspils
+bc7fr54Dārzciems
+bc9foc4Tukums
+bd7fu73Cēsis
+bcffqu3Bolderaja
+bcrft23Sigulda
+bc9frb3Mežciems
+bcgfqs2Daugavgrīva
+bc9fl02Kuldīga
+bapfr72Bauska
+bbsfqi2Olaine
+bbefmh2Saldus
+badfy82Preiļi
+bd1fmq2Talsi
+bbafoo2Dobele
+bbkfk02Aizpute
+bcafr51Čiekurkalns
+bb3fid1Karosta
+bbvfs21Ikšķile
+bb1g101Ludza
+bc6frc1Dreiliņi
+b9afzh1Krāslava
+bajfwq1Līvāni
+bc0fr01Baloži
+bcjfrm1Ādaži
+bcufyb1Gulbene
+bb8fu61Aizkraukle
+bazfvu1Krustpils
+bbxfwu1Madona
+bdrfso1Limbaži
+bdifz51Alūksne
+bc6fri1Ulbroka
+bbkfsx1Lielvārde
+bcpfzr0Balvi
+bbvfrb0Ķekava
+bbqg0x0Kārsava
+bdifvy0Smiltene
+§USA|CO|Colorado
+a0e5segDenver
+9xv5sueColorado Springs
+a0d5steAurora
+a2r5s4bFort Collins
+a0a5s4bLakewood
+a0r5sfaThornton
+a0o5s8aWestminster
+a0k5s3aArvada
+9zy5soaCentennial
+9w95tfaPueblo
+a2a5t5aGreeley
+a155rlaBoulder
+9zv5sf9Highlands Ranch
+a1l5s29Longmont
+a285s59Loveland
+a0w5s38Broomfield
+9yi5ih8Grand Junction
+9zd5sq8Castle Rock
+a0l5sj8Commerce City
+9zs5t07Parker
+a015sa7Littleton
+9zz5sh7Southglenn
+a0t5sd7Northglenn
+a135su6Brighton
+a025ry6Dakota Ridge
+a055sd6Englewood
+9xn5t56Security-Widefield
+a2g5sm6Windsor
+9zy5s16Ken Caryl
+a0h5s46Wheat Ridge
+9wj5t46Pueblo West
+9xg5t65Fountain
+a135s35Lafayette
+9zy5sm5Castlewood
+9zz5s55Columbine
+a195s75Erie
+a265t75Evans
+a125rz4Louisville
+a0g5rq4Golden
+9yl5ir4Clifton
+9ww5kc4Montrose
+a0o5sc4Sherrelwood
+9tk5kc4Durango
+9ws5ro4Cañon City
+9xy5t64Cimarron Hills
+a025sh4Greenwood Village
+a225sl3Johnstown
+a0o5sg3Welby
+a2v5xb3Sterling
+9xm5sx3Fort Carson
+9zv5sn3Lone Tree
+9yd5t63Black Forest
+a0z5rv3Superior
+9ys5hz3Fruita
+a2g5n93Steamboat Springs
+a0p5sc3Federal Heights
+a1f5si3Firestone
+a1e5si3Frederick
+a1t5vo3Fort Morgan
+a0k5s93Berkley
+a015sq3Cherry Creek
+9zm5t32The Pinery
+9zn5sn2Castle Pines North
+a045nx2Edwards
+9zv5lw2Glenwood Springs
+9u35px2Alamosa
+9zt5km2Rifle
+a1a5rv2Gunbarrel
+9zn5s32Roxborough Park
+a035rg2Evergreen
+9zt5sw2Stonegate
+a2k5l92Craig
+9xm5jt2Delta
+9ym5sr2Woodmoor
+9tr5id2Cortez
+9yk5i82Redlands
+9t95tq2Trinidad
+9zh5r12Bailey
+a1c5sv1Fort Lupton
+a325sb1Wellington
+a0o5sk1Derby
+9yk5im1Fruitvale
+9vt5yy1Lamar
+9yb5s61Woodland Park
+a0g5rw1Applewood
+9vj5we1La Junta
+a055mx1Gypsum
+9xp5sy1Stratmoor
+9yv5na1Aspen
+9yh5ij1Orchard Mesa
+9yb5sq1Air Force Academy
+a065n91Eagle
+9zg5m71Carbondale
+9yh5su1Gleneagle
+a045sg1Cherry Hills Village
+a035o41Avon
+9yl5sp1Monument
+a215sq1Milliken
+a265qw1Estes Park
+a0m5sc1Twin Lakes
+9x35mz1Gunnison
+a055s91Sheridan
+a1z5s41Berthoud
+9x15pk0Salida
+a045oj0Vail
+a1u5w60Brush
+a155t40Lochbuie
+9xy5sk0Manitou Springs
+a0f5s60Edgewater
+9zy5st0Dove Valley
+a0a5sj0Glendale
+a0p5s80Shaw Heights
+§Bosnia and Herzegovina||
+abtfb0gSarajevo
+aeef7tcBanja Luka
+acsf9qbZenica
+adqfbvbTuzla
+aaef9haMostar
+aeif439Bihać
+abrfav8Ilidža
+adqfbh7Lukavac
+acef8h7Bugojno
+aenfca7Brčko
+aecfdd6Bijeljina
+aeyf6f6Prijedor
+a8nfay6Trebinje
+acvf936Travnik
+ae9fa95Doboj
+aexf4a5Cazin
+afif3x4Velika Kladuša
+ac7fai4Visoko
+abbfcq4Goražde
+ab9f9w4Konjic
+ae6fav4Gračanica
+aeofb74Gradačac
+aeof4v4Bosanska Krupa
+adef7g3Mrkonjić Grad
+aavfc63Foča
+adhfaf3Zavidovići
+adhfbt3Živinice
+aedf6b3Sanski Most
+afef7x3Gradiška
+a94fb73Bileća
+aclfac3Kakanj
+abrf793Livno
+af2faw3Odžak
+aeuf4i2Stijena
+ad0f7h2Šipovo
+abqf8x2Prozor
+acpf922Novi Travnik
+aa0f8r2Ljubuški
+afif6p2Kozarska Dubica
+aeyf9r2Derventa
+ad6f7z2Jajce
+af9f492Todorovo
+aaif8v2Široki Brijeg
+afef9z2Brod
+aewfau2Modriča
+af5f5i2Novi Grad
+ac2fc82Sokolac
+aenfbb2Mionica
+adffa42Žepče
+ac2fa82Kiseljak
+aalf9o2Potoci
+ac4f9q2Fojnica
+acpfd12Milići
+abyfay2Vogošća
+acnf9f2Vitez
+adbfd22Zvornik
+acmf8c1Donji Vakuf
+a9sf941Čapljina
+abgf7v1Tomislavgrad
+a9of9w1Stolac
+aemf7w1Trn
+adxf9z1Tešanj
+abqfbl1Pale
+adrfaa1Maglaj
+afaf8o1Srbac
+aa6fab1Nevesinje
+ad9f851Divičani
+adpf6m1Ključ
+af5f4j1Bužim
+addfbh1Banovići
+acofax1Vareš
+abqfal1Hadžići
+aenf921Prnjavor
+ac2f8v1Gornji Vakuf
+adlf8a1Kneževo
+afgf4b1Vrnograč
+acvfbx1Kladanj
+ae7fbd1Srebrenik
+ae8f841Čelinac
+afhf431Podzvizd
+aeyf3u1Tržačka Raštela
+aewf4y1Otoka
+adkfc71Tojšići
+af9f4i1Varoška Rijeka
+af5f461Pećigrad
+aepf6y1Omarska
+aerf821Laktaši
+ac5fa61Gromiljak
+adhfal1Kovači
+adxf9m1Teslić
+ad2fce1Šekovići
+aarf851Posušje
+abaf9c1Jablanica
+abmfdl1Višegrad
+afdf411Mala Kladuša
+ac3far1Ilijaš
+addfah0Gostovići
+abgf780Podhum
+a9tf9m0Crnići
+adcf9u0Željezno Polje
+aa3f960Čitluk
+adlf9i0Blatnica
+adxf680Sanica
+ae3fa10Tešanjka
+acqf5g0Bosansko Grahovo
+ae1fb10Orahovica Donja
+af4fbv0Donja Mahala
+ae3fdh0Janja
+aerf4a0Ostrožac
+aecf7r0Mejdan - Obilićevo
+ae1f9w0Jelah
+af1f430Ćoralići
+aabf9g0Rodoč
+adyf890Kotor Varoš
+ac9faq0Mahala
+acef9u0Kačuni
+af6f3u0Šturlić
+§Tunisia||
+9saeo9gTunis
+9miepwdSfax
+9pjepkcSousse
+9sgeohbSukrah
+9p4eo2bKairouan
+9tjenfbBizerte
+9mneq1aSakiet ed Daier
+9rzeodaEl Mourouj
+9seeobaAryanah
+9k4eo2aGabès
+9s4eo4aSejoumi
+9r4epiaHammamet
+9moepwaSakiet ez Zit
+9lmeke9Gafsa
+9sheob9La Gazelle
+9peeq39Monastir
+9sgeoo9La Marsa
+9p9epe9Msaken
+9k4eq69Houmt Souk
+9s3eoe9Ben Arous
+9sceoo9Le Kram
+9i2er69Ben Gardane
+9npekk9Kasserine
+9sbeo39Ettadhamen
+9sbeo19Douar Hicher
+9j2eqv9Zarzis
+9n3ejt9Feriana
+9s5eoj8Radès
+9s9eo58Le Bardo
+9inep78Medenine
+9raepu8Nabeul
+9hhep18Tataouine
+9rveo88La Mohammedia
+9sbenw8Oued Lill
+9rmeq68Korba
+9pdepz8Skanes
+9jyeqj8El Mgarsa
+9pnepa8Kelaa Kebira
+9sdeqt8Kélibia
+9ozeqa8Moknine
+9s1eli8Béja
+9r9epw8Douane
+9t7en78Menzel Bourguiba
+9sdeo38Mnihla
+9p1eq98Ksar Hellal
+9oyepw8Djemmal
+9qhek68El Kef
+9omeqq7Mahdia
+9reeke7Jendouba
+§USA|DC|District of Columbia
+9y27y0gWashington
+9y17y27Downtown DC
+9y57y16Columbia Heights
+9y57y06Mount Pleasant
+9y67y15Central 14th Street / Spring Road
+9y27y35Northwest One
+9y37y05Dupont Circle
+9y27xy5Foggy Bottom
+9y27y25Mount Vernon Triangle
+9y27y45H Street NE
+9y57y15Pleasant Plains
+9y27y35NoMa
+9y77y24Petworth
+9y07y44Capitol Riverfront
+9y57y24Park View
+9y37y04Golden Triangle
+9y37y24Shaw
+9y87y14Brightwood
+9y47y04Adams Morgan
+9y87y24Kennedy Street
+9y07y24Southwest Waterfront
+9y17y43Capitol Hill
+9y07y53Barracks Row
+9y37y43Union Market
+9y27xy3Georgetown
+9xz7y63Anacostia
+9y87y13Colorado Triangle
+9y47y63Brentwood Village
+9y07y23The Wharf
+9y67y13Central 14th Street / WMATA Northern Bus Barn
+9y67xy2Van Ness
+9y17ya2Benning Road
+9xy7y82Hillcrest
+9y27yb2Deanwood
+9y57xy2Woodley Park
+9y67xx2Cleveland Park
+9xv7y22Bellevue
+9ya7xw2Chevy Chase
+9y77y52Riggs Park
+9y27y92Benning
+9y17yb2Lincoln Heights
+9y57y62Brookland
+9y97y12The Parks At Walter Reed
+9xw7y42Congress Heights
+9y47xw2Glover Park
+9ya7y11Georgia Avenue / Walter Reed
+9y37ya1Kenilworth
+9y17yc1Capitol Gateway
+9y57y71Woodridge
+9y47y81Fort Lincoln
+9y77xv0Tenleytown
+9y37y60Ivy City
+9xz7y80Pennsylvania Avenue SE
+§USA|TN|Tennessee
+9qh76ygNashville
+9nh6xufNew South Memphis
+9nn6xvfMemphis
+9pw7ewcKnoxville
+9nd7b1bChattanooga
+9rh75cbClarksville
+9pl781bMurfreesboro
+9nf7b7bEast Chattanooga
+9pt76p8Franklin
+9no6ym8Cordova
+9ox71b8Jackson
+9qv7j98Johnson City
+9ns6yd8Bartlett
+9qu77e8Hendersonville
+9rj7io7Kingsport
+9nc6yy7Collierville
+9py77o7Smyrna
+9no7c87Cleveland
+9q376y7Brentwood
+9nh6yj7Germantown
+9qk77e6Hermitage
+9oy7686Columbia
+9pb76j6Spring Hill
+9q277i6La Vergne
+9r377v6Gallatin
+9qg7ai6Cookeville
+9qk77o6Mount Juliet
+9q376y6Brentwood Estates
+9ql78b6Lebanon
+9ql7gn6Morristown
+9q17dx6Oak Ridge
+9pc7er6Maryville
+9ro7jp5Bristol
+9nv6yh5Ellendale
+9po7e95Farragut
+9ok77u5Shelbyville
+9n97b75East Ridge
+9o878j4Tullahoma
+9qw7754Goodlettsville
+9rf76o4Springfield
+9q36zp4Dyersburg
+9pn7fw4Sevierville
+9q87594Dickson
+9n87bh4East Brainerd
+9qg7hx4Greeneville
+9qz7jn3Elizabethton
+9p479r3McMinnville
+9og7d13Athens
+9nw7bd3Soddy-Daisy
+9ns7be3Middle Valley
+9nv6yq3Lakeland
+9rm77o3Portland
+9nj7b33Red Bank
+9o26yy3Arlington
+9oh76x3Lewisburg
+9pv7bt3Crossville
+9rb77b3White House
+9o66ya3Millington
+9qy7172Martin
+9pp7fg2Seymour
+9nd7br2Collegedale
+9r670m2Union City
+9nw75f2Lawrenceburg
+9ok78v2Manchester
+9qu72n2Paris
+9qa7eb2Clinton
+9rm7iv2Bloomingdale
+9ov7022Brownsville
+9p77802Christiana
+9qm7ib2Chuckey
+9pf7er2Alcoa
+9pg7dy2Lenoir City
+9og6ym2Atoka
+9os6yz2Covington
+9nr78t2Winchester
+9nk7ay2Signal Mountain
+9qc7g32Jefferson City
+9py7602Fairview
+9pi7102Humboldt
+9pb6zb2Ripley
+9p172h1Lexington
+9ps71g1Milan
+9nj7bi1Harrison
+9ns7691Pulaski
+9nv6zc1Oakland
+9r27ec1LaFollette
+9ol7bv1Dayton
+9nn77j1Fayetteville
+9nu72v1Savannah
+9q07c71Fairfield Glade
+9pv7791Nolensville
+9rd7iu1Colonial Heights
+9nj7c71South Cleveland
+9px7gx1Newport
+9r776w1Greenbrier
+9rg7i91Church Hill
+9r17751Millersville
+9qm77l1Green Hill
+9og71s1Henderson
+9pt7d51Harriman
+9pf7fx1Pigeon Forge
+9o07831Lynchburg
+9oh6yi1Munford
+9qf7j21Erwin
+9ow7de1Sweetwater
+9po7d90Kingston
+9p47dy0Tellico Village
+9p97dr0Loudon
+9rj7ie0Mount Carmel
+9pn7cs0Rockwood
+9om73j0Mount Carmel^Clarksville
+9qd7240McKenzie
+9qt7ix0Jonesborough
+9o97at0Dunlap
+9pt7am0Sparta
+9ny70t0Bolivar
+9pg7ev0Eagleton Village
+9q776s0Forest Hills
+§USA|OK|Oklahoma
+9oj6d4gOklahoma City
+9qf6hdeTulsa
+9nu6dcaNorman
+9q56hxaBroken Arrow
+9m56ap9Lawton
+9p16d89Edmond
+9o66d78Moore
+9oh6dg8Midwest City
+9r46c47Enid
+9qc6ee7Stillwater
+9pb6j36Muskogee
+9s36he6Bartlesville
+9qr6hr6Owasso
+9o56er6Shawnee
+9on6cg5Yukon
+9kx6e65Ardmore
+9rz6eb5Ponca City
+9pu6ho5Bixby
+9lu6bw5Duncan
+9og6dc5Del City
+9q26hf5Jenks
+9q06h14Sapulpa
+9oa6ck4Mustang
+9qe6h14Sand Springs
+9oo6ct4Bethany
+9m86834Altus
+9qv6ie4Claremore
+9op6bw4El Reno
+9n16hz4McAlester
+9ml6fg4Ada
+9kf6gb4Durant
+9ps6k74Tahlequah
+9nd6by4Chickasha
+9sf6kg3Miami
+9pw6hb3Glenpool
+9r767x3Woodward
+9od67w3Elk City
+9oy6hg3Okmulgee
+9om6dt3Choctaw
+9op69t3Weatherford
+9rw6243Guymon
+9po6dd3Guthrie
+9oo6cu2Warr Acres
+9oo6932Clinton
+9pv6ib2Coweta
+9qv6j82Pryor Creek
+9nx6cw2Newcastle
+9os6d12The Village
+9nd6l62Poteau
+9pw6j32Wagoner
+9qv6j82Pryor
+9oi6kp2Sallisaw
+9nm6cq2Blanchard
+9r16hc1Skiatook
+9pz6f71Cushing
+9nu6fh1Seminole
+9qj6i11Catoosa
+9p06ch1Piedmont
+9k66kl1Idabel
+9s86ds1Blackwell
+9o16cb1Tuttle
+9rn6kr1Grove
+9nf6b41Anadarko
+9nm6dh1Noble
+9ny6eq1Tecumseh
+9r06hs1Collinsville
+9n96dk1Purcell
+9mi6dy1Pauls Valley
+9ol6e41Harrah
+9og6he0Henryetta
+9ng6g80Holdenville
+9rs6jp0Vinita
+9kh6ip0Hugo
+9ky6du0Lone Grove
+9s869x0Alva
+9qt6dr0Perry
+9lv6en0Sulphur
+§Tajikistan||
+9x2j72gDushanbe
+a1hjc7dIsfara
+a0vj7odIstaravshan
+9vbj9ucKŭlob
+a1xjbncKonibodom
+a1wj9ecKhujand
+9v4j72aBokhtar
+§Benin||
+7fpe2qgCotonou
+7fxe2keAbomey-Calavi
+7g2e38dPorto-Novo
+7nye3bcParakou
+7fre2jcGodomè
+7hye1jaAbomey
+7oze0n9Djougou
+7hye1r9Bohicon
+7fre329Ekpé
+7pme4x8Nikki
+7uze5e8Malanville
+7sxe468Kandi
+7s3e1u8Kérou
+7qmdzu8Natitingou
+§Greece||
+9vifpxgAthens|Athina
+a2wfnpdThessaloníki|Salonica
+9w9fkebPátra|Patras
+9vefppbPiraeus
+a03fmabLárisa
+9vmfptbPeristéri
+9o5ftubIrákleion|Heraklion
+9vffpuaKallithéa
+9vsfpx9Acharnés
+a2qfnr9Kalamariá
+9vhfpp9Níkaia
+9v6fq09Glyfáda
+9zdfnr9Volos
+9vnfpu9Ílion
+9vdfq19Ilioúpoli
+9vgfpm9Keratsíni
+a2zfnn9Évosmos
+9vmfq49Khalándrion
+9vffpv9Néa Smýrni
+9vpfq48Maroúsi
+9vdfpx8Agios Dimitrios
+9vifq18Zográfos
+9vifps8Aigáleo
+9vofq08Néa Ionía
+a06fhx8Ioánnina
+9vdfpu8Palaió Fáliro
+9vifpp8Korydallós
+9zvfkh8Tríkala
+9vgfpz8Výronas
+9vmfq78Agía Paraskeví
+9vmfpz8Galátsi
+9wufpk8Chalkída
+9vofps8Petroúpolis
+a44fpf8Sérres
+9r8g2e8Ródos|Rhodes
+9swflf8Kalamata
+a3qfrt8Kavála
+9onfqr8Chaniá
+a1vfmj8Kateríni
+a3hfvw7Alexandroupoli|Alexandroupolis
+9y2fmb7Lamía
+9vpfq17Irákleio
+a49ft57Xánthi
+9vufpr7Fylí
+9vrfq57Kifisiá
+9xafjh7Agrínio
+a2zfnq7Stavroúpoli
+9vlfpr7Chaïdári
+a48ful7Komotiní
+a2xfnr7Sykiés
+a4bfr37Dráma
+a2kflo7Véroia
+9vbfpw7Álimos
+a02ffc7Corfu|Kerkyra
+a2zfnr7Políchni
+a37fo36Lagkadás
+a2sfnv6Pylaía
+a1yfkj6Kozáni
+9vnfpw6Ágioi Anárgyroi
+9vbfpz6Argyroúpoli
+9vsfpu6Áno Liósia
+9zcfkw6Kardítsa
+9o9fs06Rethymno
+9whfos6Thívai
+9zefnp6Néa Ionía^Lárisa
+9vkfq46Cholargós
+9vnfq76Vrilissia
+9vqfpj6Asprópyrgos
+9vefnr6Kórinthos
+a2jfk86Ptolemaḯda
+a35fms6Chalkidóna
+9vmfqa6Gérakas
+9vrfq06Metamórfosi
+9vqfpv6Kamaterón
+9v4fq26Voúla
+9ynfxs6Mytilene
+a3bfm95Giannitsá
+a2yfnm5Elefthério - Kordelió
+9u7fm65Trípoli
+9vjfpq5Agía Varvára
+9vgfq15Kaisarianí
+a2xfnq5Neapoli
+9vnfpy5Néa Filadélfeia
+9vffps5Moskháton
+9vhfph5Pérama
+9vgfpa5Salamína
+9vofpe5Elefsína
+9wlfwm5Chios
+9vjfou5Mégara
+a3vfnj5Kilkís
+9vffpx5Dhafní
+9vpfq75Melíssia
+9uofjk5Pýrgos
+9ujfn55Árgos
+9vhfqo5Artémida
+9ysfib5Árta
+9wsfnk5Livadeiá
+9vqfq35Péfki
+a35fno5Oraiókastro
+9w9flc4Aígio
+a2vflb4Náousa
+9shfzt4Kos
+9vafqb4Koropí
+a3cfl94Édessa
+9vtfq64Néa Erythraía
+a2ifnp4Peraía
+9vtfqm4Néa Mákri
+a2tfo64Chortiátis
+a3afjh4Flórina
+a2rfnz4Panórama
+9y8fhn4Préveza
+9v0fjb4Amaliáda
+9v3fq44Vári
+9v9fpy4Ellinikó
+9szfmb4Sparta
+a5afxp4Orestiáda
+a31fnr4Efkarpía
+9vgfpr4Agios Ioannis Rentis
+9vhfpt3Távros
+a44fvd3Arrianá
+9vlfqc3Pallíni
+9o6ftw3Néa Alikarnassós
+9vgfq93Paianía
+9udfnd3Náfplio
+9v1fqm3Keratéa
+9v4fqh3Kalývia Thorikoú
+a2nfny3Thérmi
+a2yfnm3Meneméni
+9wefkj3Río
+9vjfq33Papágou
+9vffpm3Drapetsóna
+a2vfmc3Alexándreia
+9y6flg3Makrakómi
+a2yfnv3Péfka
+9wnfkn3Náfpaktos
+a2kfj23Kastoria
+a34fn53Ágios Athanásios
+9wlfjj3Mesolóngi
+9r5g283Ialysós
+9o5ftn3Gázi
+9n9fvi3Ierápetra
+9snfyy3Kálymnos
+a07fm83Giánnouli
+9vmfqp3Rafína
+a04fhz3Anatolí
+a31fni3Diavatá
+9vifnu3Loutráki
+9uyfi23Zakynthos
+9nrfvg3Ágios Nikólaos
+9u0fta3Ermoúpolis
+9vrfpa3Mándra
+9ulfk33Archaía Olympía
+9vffpz3Ymittos
+a0eflx2Týrnavos
+a2efni2Néa Michanióna
+9z5fgo2Párga
+9u1fud2Mykonos
+9vlfq22Néo Psychikó
+a1cfjj2Grevená
+9v9fqo2Limín Mesoyaías
+9z5fm62Fársala
+9x0fpn2Néa Artáki
+9uzfy62Néon Karlovásion
+a1zfo22Néa Kallikráteia
+a1sfoo2Néa Moudhaniá
+a26fp42Polýgyros
+a2ufnt2Triandría
+a2bfnp2Epanomí
+9vrfpw2Zefyri
+9vzfqa2Ágios Stéfanos
+9w2fgx2Argostólion
+9vlfn72Kiáto
+9vnfpx2Néa Chalkidóna
+9vrfq22Lykóvrysi
+a2gfoa2Vasiliká
+9vlfq12Psychikó
+9v8fqh2Markópoulo
+9zqfgb2Igoumenítsa
+9wxfnu2Orchomenós
+a2zfnd2Síndos
+9vgfqg2Spáta
+a1lfmg2Díon
+a2vfn52Chalástra
+9w4fka2Paralía
+a3vfsl2Chrysoúpolis
+9ntfwi2Sitia
+9xvfhi2Lefkáda
+a3hfrd2Eleftherés
+9nnfu72Arkalochóri
+a4vfxl2Didymóteicho
+a0afk32Kalampáka
+9v5fj12Gastoúni
+a2wfml1Platý
+9yufn81Almyrós
+a3afmp1Koufália
+9vwfqa1Drosiá
+9onfzl1Karpathos
+9qlg231Archángelos
+9yzfwt1Kalloní
+9vkfqi1Pikérmi
+9upfyu1Pythagóreio
+a2dfj21Argos Orestiko
+9vnfq21Filothéi
+9vxfq01Thrakomakedónes
+9vlfp21Néa Péramos
+a0efm51Ampelóna
+a31flz1Krýa Vrýsi
+9rffo21Neápoli^Piraeus
+a02fml1Platýkampos
+9zufhp1Dodóni
+9vzfqk1Marathónas
+9urfqu1Lávrio
+9t3fui1Náxos
+a3vfmp1Polýkastro
+a0tfln1Elassóna
+9w4fgs1Lixoúri
+9vffpd1Ampelákia
+9vqfqa1Néa Pentéli
+9y3fkk1Karpenísi
+9uvfp31Aegina
+9szfk41Gargaliánoi
+9x1fm61Ámfissa
+a2wfns1Ágios Pávlos
+9sxfl51Messíni
+9olfqv1Soúda
+a2ffnt1Trílofos
+a1efmi1Litóchoro
+9xbfqy1Kými
+9vxfqa1Anoixi
+9wrfpr1Vasilikón
+a3tfla1Aridaía
+a2wfnz1Asvestochóri
+9xbfjg1Áyios Konstandínos
+a3lfwp1Féres
+9w3fkd1Ovriá
+9ndft31Moíres
+a2kfm81Melíki
+a1vfms1Paralía^Thessaloníki
+9wsfjb1Aitolikó
+9utfqi1Anávyssos
+9v6fix1Vartholomió
+a3uflh1Exaplátanos
+9wnfqc1Amárynthos
+9wrfma1Itéa
+9qyg2c1Faliraki
+9vjfqa1Leondárion
+9u4fk51Zacháro
+a2ifnn1Néoi Epivátes
+9z4fne1Néa Anchiálos
+9x6fpo0Psachná
+9vzfjv0Káto Achaḯa
+9znflc0Palamás
+9x2fik0Astakós
+9vufqc0Diónysos
+9ziffr0Lefkímmi
+a1ufju0Siátista
+9w4flo0Diakoptó
+9okfqs0Nerokoúros
+9vvfq80Ekáli
+9qtg280Afántou
+9zafnx0Agriá
+9wqfkx0Efpálio
+9vsfmv0Xylókastro
+a31fnw0Fíliro
+9o7frv0Atsipópoulo
+a0rftm0Mýrina
+9t8fjz0Filiatrá
+9okfqp0Mourniés
+9vyfq70Kryonéri
+9t0ftv0Páros
+9nffst0Tympáki
+9twfli0Megalópoli
+9wpfwl0Vrontádos
+9wqfqr0Alivéri
+a02fi10Katsikás
+a4jfoz0Sidirókastro
+a3rfmd0Gouménissa
+9vlfru0Kárystos
+a2ffns0Plagiári
+9uafni0Asíni
+9thfk70Kyparissía
+9wofpk0Vathí
+9wwfpf0Dhrosiá
+§Croatia||
+ah9f4egZagreb
+aavf5obSplit
+afxf04aRijeka
+agjfbx9Osijek
+ackf2b8Zadar
+ahbf4s8Sesvete
+aeneyh7Pula
+afgfa27Slavonski Brod
+agdf377Karlovac
+ah9f4e6Centar
+aimf5e6Varaždin
+abhf456Šibenik
+agzf4o6Velika Gorica
+aftfc85Vinkovci
+agbf5i5Sisak
+a8gfab5Dubrovnik
+ahif6t5Bjelovar
+ai8f6r5Koprivnica
+afzfcs5Vukovar
+aayf5t5Solin
+ahef3x4Zaprešić
+ah8f3o4Samobor
+afvfb54Đakovo
+afyf954Požega
+aiuf5n4Čakovec
+a9lf913Metković
+ahbf8b3Virovitica
+ag8f593Petrinja
+aaaf7a3Makarska
+agcf6m3Kutina
+af8exv3Rovinj
+ah9f543Dugo Selo
+abef682Sinj
+ahuf5y2Križevci
+ag2ezv2Kastav
+aavf552Trogir
+afqf8a2Nova Gradiška
+af8fby2Županja
+aatf5z2Podstrana
+afnexs2Poreč
+agyf962Slatina
+agzf5k2Ivanić-Grad
+accf502Knin
+aggfbm1Čepin
+afzf031Drenova
+agnf7v1Daruvar
+afrf2b1Ogulin
+agdfa91Našice
+aazf5f1Kaštel Stari
+ag7exk1Umag
+abkf3u1Vodice
+aazf5n1Kaštel Sućurac
+aazf5e1Kaštel Novi
+adrf2p1Gospić
+agufb61Valpovo
+ah5fbo1Beli Manastir
+agefc31Tenja
+afif0t1Crikvenica
+aaof6d1Omiš
+afyf761Novska
+aglfbp1Višnjevac
+ahwf7f0Đurđevac
+afaez80Labin
+afyezr0Opatija
+a8jfac0Nova Mokošica
+ac2f2x0Biograd na Moru
+adpf070Mali Lošinj
+ag9f320Duga Resa
+agwfb50Belišće
+ah4fah0Donji Miholjac
+agvf3h0Jastrebarsko
+ab0f5h0Kaštel Lukšić
+aftfbw0Ivankovo
+aazf5i0Kaštel Kambelovac
+§Canada|BC|British Columbia
+aqt4e0gVancouver
+aqf4etfSurrey
+aok4dddVictoria
+aqv4ehcBurnaby
+aql4dycRichmond
+aqh4erbNewton
+aqw4eybCoquitlam
+ask4o3bKelowna
+aqa4gfbAbbotsford
+aqe4faaLangley
+aov4dbaSaanich
+aur4lsaKamloops
+aqm4epaWhalley
+aqd4e7aDelta
+aql4h9aChilliwack
+aql4bq9Nanaimo
+ar04e59North Vancouver
+aqq4fg9Maple Ridge
+aqv4e69East Hastings
+b3s4f19Prince George
+aqp4el9New Westminster
+aq94ex9South Surrey
+aqf4f39Cloverdale
+aql4ew8Fleetwood
+aqn4ew8Guildford
+aql4dz8Brighouse-City Centre
+aqw4e08Downtown Vancouver
+aql4ek8North Delta
+aqv4ez8Port Coquitlam
+aqr4ec7Metrotown
+aqt4e87Renfrew-Collingwood
+aqt4e57Kensington-Cedar Cottage
+aqw4dz7West End
+aol4cy7Langford
+aoj4dc7Victoria-Downtown
+ar14dw7West Vancouver
+aqv4dv7Kitsilano
+aqh4ga7Mission
+aqh4eo7Strawberry Hill
+atn4op7Vernon
+ase4o46Okanagan Mission
+aqq4e26Sunset
+asm4od6Rutland
+aqw4e96Hastings-Sunrise
+arg4nt6Penticton
+aqu4dz6Fairview
+aqn4er6Surrey City Centre
+asy4846Campbell River
+aqv4e26Mount Pleasant
+aqu4e26Mt Pleasant
+aqk4h86Chilliwack-Downtown
+aqh4f86Willoughby
+aqq4e56Victoria-Fraserview
+apo4cf6North Cowichan
+aqr4e86Killarney
+aqw4e56Grandview-Woodlands
+asi4nu6West Kelowna
+as148t6Courtenay
+aqp4dz5Marpole
+aqw4eu5Port Moody
+aqk4fc5Walnut Grove
+aqu4eo5Coquitlam West
+aqh4du5Steveston
+aqo4ey5Fraser Heights
+aqu4dy5South Granville
+aqw4ew5Coquitlam Town Centre
+aqw4e15Chinatown
+as24dw5Squamish
+aq64ew5White Rock
+aqj4dz5Broadmoor
+aqd4e45Ladner
+aqt4eo5Cariboo
+aqe4h75Vedder Crossing
+aqs4e35Riley Park
+aqp4ei5Edmonds
+api4ce5Duncan
+aq64e45Tsawwassen
+ba94kb5Fort St. John
+aoo4dg5Gordon Head
+aqs4dt5Dunbar-Southlands
+aqa4g45Townline
+aqq4fg5Haney
+aqs49c5Port Alberni
+aqt4e94Renfrew Heights
+ari4yf4Cranbrook
+aqy4ex4Westwood Plateau
+aqz4e54Lower Lonsdale
+aqq4eb4Maywood
+b5g3ys4Terrace
+auu4op4Salmon Arm
+aqq4f74Pitt Meadows
+ar14e54Central Lonsdale
+aqw4e34Downtown Eastside
+aon4d94Carey
+aqk4dw4Blundell
+aol4di4Oak Bay
+aok4d74Esquimalt
+aox4d64Central Saanich
+aqu4do4University Endowment Lands
+aoj4cz4Colwood
+auv4lj4Brocklehurst
+aqj4du4Seafair
+aqs4ep4Maillardville
+asx4oc4Lake Country
+aqu4es4Central Coquitlam
+aqt4en4Lougheed
+aqt4dv4Arbutus Ridge
+aod4cb4Sooke
+aqg4f63East Clayton
+aql4dv3Thompson
+aqv4eo3Burquitlam
+as048y3Comox
+b4w3u03Prince Rupert
+aqw4e03Yaletown
+aqw4dy3English Bay
+aqr4ed3Marlborough
+ayu4gq3Williams Lake
+aqr4dw3Kerrisdale
+aqw4dz3Davie Village
+aup4lr3Sahali
+aqb4f93Brookswood
+asf4a43Powell River
+aqh4f43West Clayton
+aqv4ds3West Point Grey
+aoi4da3James Bay
+aqr4e03Oakridge
+aqq4ec3South Slope
+aqq4fb3Hammond
+aqr4es3Cape Horn
+aqw4e33Strathcona
+aol4df3Shelbourne
+aqw4eb3Willingdon Heights
+aup4ln3Aberdeen
+aqn4fk3Albion
+aqa4ft3Aldergrove
+b8w4m03Dawson Creek
+ap54d83Sidney
+aqm4e03West Cambie
+aqx4f03Burke Mountain
+ar04ao3Parksville
+ar14dy3Ambleside
+aqp4e93Champlain Heights
+aqu4el3Cameron
+aqe4ha3Promontory
+aqb4ge3Clayburn
+aoi4dd3Fairfield
+ars4nl3Summerland
+aom4d33View Royal
+aqv4ey3Glenwood
+aqc4fe3Murrayville
+aqh4e23Shellmont
+aqg4f13Surrey Centre
+ati4ow3Coldstream
+aqb4g83Fairfield^Abbotsford
+ap74d63North Saanich
+aqx4eu3Eagle Ridge
+aqm4ej3Queensborough
+auu4ln3North Kamloops
+aqm4e32East Cambie
+av14lp2Westsyde
+ari4u72Nelson
+aqo4ek2Brow of the Hill
+aqw4ed2Brentwood Park
+aqx4e02Coal Harbour
+aqy4ez2Hockaday
+aq84gg2Whatcom
+aqs4ee2Douglas-Gilpin
+aoj4de2Fernwood
+aqx4e12Gastown
+aq84g72South Clearbrook
+aqr4ec2Garden Village
+aol4d82Tillicum
+aq84ga2Marshall-McCallum
+aqh4h92Sardis
+ay84e82Hanceville
+aq94gb2Historic Downtown
+aqg4em2Sunshine Hills
+b164fr2Quesnel
+aqv4e12Olympic Village
+ar34ac2Qualicum Beach
+aqp4ek2Uptown
+aq84gd2McMillan
+aqu4f22Riverwood
+b453yn2Kitimat
+aoo4da2Royal Oak
+arg4c82Sechelt
+aqj4bp2Harewood
+at84eh2Whistler
+aq34c22Ladysmith
+aqv4eg2Lochdale
+aqw4ey2New Horizons
+aqt4dz2Shaughnessy
+aqp4ee2Clinton-Glenwood
+aoj4da2Victoria West
+ar04t62Castlegar
+aqw4ec2Burnaby Heights
+aos4db2Cordova Bay
+aqk4g92Cedar Valley
+aqj4dx2Woodwards
+aqt4e01South Cambie
+aqu4ev1Ranch Park
+aqe4t21Trail
+aqh4ev1East Newton South
+aqe4fb1Douglas
+aok4dc1Hillside-Quadra
+aok4de1Oaklands
+aoy4d31Brentwood Bay
+avo4ro1Revelstoke
+aqx4ew1Canyon Springs
+aqi4e01South Arm
+aqt4ea1Cascade Heights
+arz4xu1Kimberley
+aqw4eo1College Park
+aqq4eg1Kingsway-Beresford
+aqi4ev1East Newton North
+aqw4er1Inlet Centre
+ap54ct1Mill Bay
+aqp4dz1Marpole South
+at74kh1Merritt
+aqr4fh1Yennadon
+aok4da1Burnside-Gorge
+ar84cx1Gibsons
+ar64io1Hope
+aqp4fg1Port Haney
+aqo4bm1Departure Bay
+aqv4b11Nanoose Bay
+aqr4e21Punjabi Market
+aqw4ee1Capitol Hill
+aqr4en1Sapperton
+aqr4hr1Agassiz
+aqh4e21Ironwood
+aqw4f01Oxford Heights
+ash4nl1Glenrosa
+aqp4eg1Stride Hill
+app4cy1Ganges
+aqx4e61Cedar Cove
+aql4e01Garden City
+aqm4ho0Rosedale
+aqs4dx0Quilchena
+aqq4ek0Second Street
+aqe4we0Creston
+aq74o70Osoyoos
+aql4ef0Hamilton
+aq84gc0Highway 11
+aol4db0Saanich Core
+aql4dt0Terra Nova
+aqv4em0Lyndhurst
+b6642r0Smithers
+ar24dt0Dundarave
+au54ow0Armstrong
+aoj4df0Jubilee
+ari50d0Fernie
+aqm4nx0Oliver
+aqp4eq0Bridgeview
+aoe4cu0Metchosin
+au04ou0Spallumcheen
+aoq4d50Rural Saanich
+as94nd0Peachland
+§Finland||
+bl5ftafHelsinki
+bl9fshdEspoo
+boufq3dTampere
+blhftkcVantaa
+bylfurcOulu
+blxflvcTurku
+bl9ftobEast Helsinki
+bqwfvgbJyväskylä
+bspg0waKuopio
+bnefvaaLahti
+bosfkj9Pori
+brwg6o9Joensuu
+bn3fy69Kouvola
+bnmg2b9Lappeenranta
+btafk28Vaasa
+bngfry8Hämeenlinna
+bsffnf8Seinäjoki
+c2qfvd8Rovaniemi
+blrfvb7Porvoo
+bpdfzr7Mikkeli
+blqfo97Salo
+blzfyv7Kotka
+bvcfo97Kokkola
+blzftp7Järvenpää
+bldfqv7Lohja
+blyfsx7Nurmijärvi
+bmfft37Hyvinge
+blsftj7Tuusula
+bl0frw7Kirkkonummi
+bl9ftu7Vuosaari
+bntfjr7Rauma
+blsftr6Kerava
+bltfm56Kaarina
+borfpa6Nokia
+bwfg116Kajaani
+blbftq6Mellunkylä
+boqfqw6Kangasala
+bp0fpk6Ylöjärvi
+bpvg486Savonlinna
+blaftq6Vartiokylä
+blufrk6Vihti
+bmqfsu6Riihimäki
+bl9fsx6Leppävaara
+blaft65Haaga
+bl6ftb5Kallio
+bkmfp45Raseborg
+bldft45Kaarela
+bl7ftk5Herttoniemi
+bm1fll5Raisio
+bopfq95Hervanta
+bocfpz5Lempäälä
+bnxg3v5Imatra
+boffnn5Sastamala
+blbftc5Oulunkylä
+bxofs05Raahe
+blqfu75Sibbo
+bm4fyt5Karhula
+bngfuu5Hollola
+bl4fsq5Matinkylä
+bl6ftj5Laajasalo
+bt8g0v5Siilinjärvi
+boqfpn5Pirkkala
+blqfsr5Klaukkala
+bmffuc5Mäntsälä
+c0xfr35Tornio
+bo6fqr5Valkeakoski
+bm3fme5Lieto
+bukfzj4Iisalmi
+blzfl64Naantali
+bl4ft34Lauttasaari
+blgfti4Suutarila
+buvfn24Jakobstad
+br4g1f4Varkaus
+bryfma4Kurikka
+c0mfs84Kemi
+bm9fzk4Hamina
+bpuftz4Jämsä
+brdfw34Laukaa
+blfft14Myyrmäki
+blaft24Pitäjänmäki
+bo1fwc4Heinola
+bl3fsh4Espoonlahti
+brwfvh4Äänekoski
+bl8ft44Munkkiniemi
+bz2fuf4Haukipudas
+br2fzd4Pieksämäki
+btbfk84Korsholm
+bl5fsp4Olari
+bmkfyj4Anjala
+bodfnm4Vammala
+blfftl4Suurmetsä
+bmxfpm4Forssa
+bopfq94Pohjois-Hervanta
+bn6fsc4Janakkala
+bmwfvh4Orimattila
+blifly4Väståboland
+bw0fs74Ylivieska
+bl6ft84Taka-Töölö
+bn1fo24Loimaa
+blafti4Viikki
+bscg6x4Kontiolahti
+btafo34Kauhava
+bl7ftd3Sörnäinen
+bnbfw13Nastola
+c18g533Kuusamo
+bmwfjh3Uusikaupunki
+bl5ft93Etu-Töölö
+bl4ft83Jätkäsaari
+bl4ft73Länsisatama
+bklfp33Ekenäs
+blyfwv3Lovisa
+bleftg3Tapaninkylä
+bybfuu3Kempele
+blcfto3Kontula
+bsxfnx3Lapua
+blfft13Martinlaakso
+bl6fsx3Tapiola
+bl6ftl3Yliskylä
+blcft53Kannelmäki
+bl8ft93Pasila
+blaftn3Myllypuro
+borfqc3Kaukajärvi
+bpofma3Kankaanpää
+bl9ft63Etelä-Haaga
+brfflm3Kauhajoki
+bs9fmp3Ilmajoki
+blgftq3Hakunila
+bonfkr3Ulvila
+bwhfqj3Kalajoki
+bl5ft93Kamppi
+byxfvo3Kiiminki
+bljfly3Pargas
+brpg5l3Liperi
+bl7ftb3Alppiharju
+bopfq83Hervanta luode
+butfn03Pedersöre
+blcfss3Laaksolahti
+blyfn13Paimio
+bllft03Kivistö
+bl4fse3Saunalahti
+bntflh3Eura
+bl4fsj3Nöykkiö
+bl4ftb2Ullanlinna
+blcftb2Pakila
+brufpm2Alavus
+bqlfvb2Muurame
+bnsg372Joutseno
+blbfsx2Lintuvaara
+blafsu2Kilo
+bvkftd2Nivala
+bl7ftc2Vallila
+blbftb2Patola
+bp8fog2Hämeenkyrö
+bt0fq62Älajärvi
+bm1flt2Runosmäki
+bl9fsp2Kauniainen
+by1fum2Liminka
+bw5g2y2Sotkamo
+blhftc2Pakkala
+btwg7e2Lieksa
+bk7fnr2Hanko
+bzgfuh2Ii
+blbft62Pohjois-Haaga
+bm9fle2Masku
+bnyfn22Huittinen
+blbftj2Latokartano
+bl6ftb2Linjat
+brjfja2Närpes
+bydful2Oulunsalo
+bqig7r2Kitee
+bl7ftk2Herttoniemenranta
+blsfo42Halikko
+blcfts2Mellunmäki
+bl8ft42Vanha munkkiniemi
+bl4fta2Punavuori
+boofqa2Etelä-Hervanta
+bqzfsm2Keuruu
+c2sfvl2Saarenkylä
+bo0fkd2Eurajoki
+brlg162Leppävirta
+bl5fss2Niittykumpu
+buig4y2Nurmes
+bu1g042Lapinlahti
+bkvfpq2Karis
+bpcfro2Orivesi
+bs6fu52Saarijärvi
+blhftk2Tikkurila
+blxfm42Varissuo
+bmofxj2Elimäki
+bl9ftd2Toukola
+blgfti2Tapulikaupunki
+brlfn82Jalasjärvi
+bl9ftk2Länsi-Herttoniemi
+bleftd2Tuomarinkylä
+blkftn2Havukoski
+blcftf2Pukinmäki
+bl3ft42Vattuniemi
+bldft22Malminkartano
+bn4fka2Laitila
+bl7fst2Mankkaa
+blffsw2Hämeenkylä
+bmefpd2Somero
+bl3fsf2Kivenlahti
+bm5fr92Karkkila
+bnxfq82Toijala
+bnxfqb2Akaa
+blgfte2Siltamäki
+by1fw72Muhos
+bljftj2Simonkylä
+blxflw2I kaupunginosa
+bl9ftb2Käpylä
+bl2fsj2Soukka
+c5afxw2Sodankylä
+bl8ftv2Aurinkolahti
+bsyfl51Laihia
+bmtfmz1Pöytyä
+blhfth1Viertola
+blefte1Tapaninvainio
+bmuft91Hausjärvi
+bo2fuu1Asikkala
+bl8ftm1Roihuvuori
+blyfsx1Nurmijärven kirkonkylä
+bynfur1Tuira
+bl7fsp1Henttaa
+bl4ft41Kotkavuori
+byofuo1Toppila
+bmofrx1Loppi
+blbft91Maunula
+c0sfs61Keminmaa
+blcftq1Vesala
+blxflv1VI kaupunginosa
+bugfml1Nykarleby
+bonfq51Vuores
+bq0ftx1Jämsänkoski
+bw5g601Kuhmo
+blcfth1Pihlajamäki
+blnfto1Korso
+butfxy1Kiuruvesi
+boofq81Hervanta lounas
+bl9fte1Arabianranta
+bzmfys1Pudasjärvi
+bl5ftc1Kruununhaka
+brfg791Pyhäselkä
+bomfyo1Mäntyharju
+c9ffz31Inari
+bl7fsw1Pohjois-Tapiola
+blyflz1Nummi
+by9g4b1Suomussalmi
+blcft91Länsi-Pakila
+bl8ft71Ruskeasuo
+c3bg071Kemijärvi
+bl3fsl1Kaitaa
+bshg7r1Eno
+bwjfsw1Oulainen
+bl7ftu1Kallahti
+blfftl1Puistola
+bplfo31Ikaalinen
+bl8ft61Pikku-Huopalahti
+bo6fm41Kokemäki
+c5yft51Kittilä
+bldfth1Ylä-Malmi
+bryfzd1Suonenjoki
+bocflh1Harjavalta
+bygfux1Kaakkuri
+blufmk1Piikkiö
+bl7ftd1Hermanni
+bxwfv91Tyrnävä
+bm7ftc1Jokela
+bv3fud1Haapajärvi
+btlg201Nilsiä
+bqbfsf1Mänttä
+boufqd1Linnainmaa
+blcft01Konala
+blxfls1Port Arthur
+bn5fx61Iitti
+bs9g4m1Outokumpu
+bm5flq1Rusko
+bm9fxi1Jokiniemi
+bw5fuh1Haapavesi
+bv1fnz1Kronoby
+bmkfl31Mynämäki
+bteflt1Vörå
+bl2frb1Siuntio
+bnjfm11Säkylä
+bodfrf1Pälkäne
+blefti1Tapanila
+bw6g2k1Vuokatti
+bqxfq21Virrat
+blnftp1Metsola
+bqzfje1Kristinestad
+bl7fsc1Kauklahti
+c4bfzm1Pyhäjärvi
+bqafny1Parkano
+bp3fkr1Noormarkku
+byxfug1Kello
+blaftr1Vartioharju
+blfft31Kaivoksela
+boufq21Tammela
+bv3fn71Larsmo
+bldft91Paloheinä
+bl4fst1Haukilahti
+bldfts1Länsimäki
+bpzg5c0Kerimäki
+bmxfq10Tammela^Tampere
+bl8fo90Perniö
+bt7fvv0Viitasaari
+blkftm0Koivukylä
+bldfth0Ala-Malmi
+bl7fte0Kalasatama
+blbfss0Karakallio
+bnofti0Lammi
+bpyg1d0Juva
+blefto0Jakomäki
+boufq10Tampella
+bllftl0Asola
+bsufjx0Malax
+bt6g2p0Juankoski
+blgft70Ylästö
+bo1fq10Viiala
+boxfpv0Lentävänniemi
+bqafs20Vilppula
+bktfqo0Ingå
+bl8ft80Länsi-Pasila
+brsfvt0Suolahti
+bl3fsi0Espoonlahden keskus
+boufpy0Amuri
+bliftk0Hiekkaharju
+bl8fts0Meri-Rastila
+bkyfpd0Pojo
+bvifqe0Kannus
+bl7ft60Meilahti
+blbfsq0Viherlaakso
+brrfqu0Ähtäri
+bovfzp0Ristiina
+boufq50Kaleva
+bylfur0Vanhatulli
+bq7fy10Kangasniemi
+bqafuz0Korpilahti
+bl9ft40Munkkivuori
+blbftm0Kivikko
+bytfvd0Jääli
+§USA|MA|Massachusetts
+a7o8emfBoston
+a7l8enfSouth Boston
+a7e8ckcWorcester
+a6y8adbSpringfield
+a8f8dwaLowell
+a7q8ehaCambridge
+a5o8ezaNew Bedford
+a7i8el9Dorchester
+a6w8eq9Brockton
+a5u8ec9Fall River
+a7d8es9Quincy
+a7z8ex9Lynn
+a7m8e79Newton
+a7r8ei9Somerville
+a8n8ec9Lawrence
+a7g8dm8Framingham
+a7i8dk8Framingham Center
+a7q8e48Waltham
+a8u8ek8Haverhill
+a7v8el8Malden
+a7l8eg8Brookline
+a7u8eh8Medford
+a6e8ej8Taunton
+a738ab8Chicopee
+a768ac8North Chicopee
+a7a8ey8Weymouth
+a7t8er8Revere
+a858ez7Peabody
+a8p8e97Methuen
+a838ex7South Peabody
+a5u8gq7Barnstable
+a7t8en7Everett
+a7n8ec7Brighton
+a6i8dz7Attleboro
+a7x88j7Pittsfield
+a7q8eo7East Boston
+a848f27Salem
+a7u8ec7Arlington
+a7189x7Westfield
+a858co7Leominster
+a888f47Beverly
+a788aa7Holyoke
+a8a8ck7Fitchburg
+a878f77Beverly Cove
+a888e17Billerica
+a7p8ak7Amherst
+a7n8d97Marlborough
+a808ed7Woburn
+a7r8ep7Chelsea
+a7m8ei6Fenway/Kenmore
+a7j8eg6Jamaica Plain
+a788es6Braintree
+a7f8ej6Mattapan
+a8c8dr6Chelmsford
+a7i8ct6Shrewsbury
+a7g8dt6Natick
+a748eo6Randolph
+a7p8ea6Watertown
+a7e8eg6Hyde Park
+a7x8e66Lexington
+a6w8do6Franklin
+a7g8ed6West Roxbury
+a7g8el6Ashmont
+a8d8fq6Gloucester
+a8d8e56Tewksbury
+a7g8e56Needham
+a8j8dy6Dracut
+a7o8ef6Allston
+a6v8ab6Agawam
+a778e86Norwood
+a7l8a86Northampton
+a8m8ee5North Andover
+a7y8el5Melrose
+a7i8dz5Wellesley
+a6z8aa5West Springfield
+a7h8eg5Roslindale
+a7d8el5Milton
+a718ei5Stoughton
+a7y8er5Saugus
+a8a8ez5Danvers
+a5v8gx5Yarmouth
+a728dc5Milford
+a838el5Wakefield
+a858ei5Reading
+a7s8ea5Belmont
+a7c8eb5Dedham
+a828e85Burlington
+a7l8eb5Chestnut Hill
+a6q8ef5Easton
+a6r8e65Mansfield
+a6d8f15Middleborough
+a878eb5Wilmington
+a748ao5Ludlow
+a748ee5Canton
+a8a8dk5Westford
+a808ei5Stoneham
+a7x8ee5Winchester
+a818dl5Acton
+a7q8em4Charlestown
+a8a8c04Gardner
+a828f64Marblehead
+a6l8e94Norton
+a8b8ac4Greenfield
+a7q8ak4Amherst Center
+a6w8bx4Southbridge
+a7l8eh4Mission Hill
+a928ez4Amesbury
+a748b34Palmer
+a618ef4Somerset
+a8x8f44Newburyport
+a718f04Rockland
+a7e8af4South Hadley
+a7q8eu4Winthrop
+a7n8ej4Back Bay
+a7q8dm4Sudbury
+a7n8ce4Holden
+a6z8fb4Hanover
+a7y8dt4Concord
+a6l8dw4North Attleborough Center
+a778cg4Auburn
+a7f8a54Easthampton
+a798cv4Grafton
+a5z8e94Swansea
+a5o8f24Fairhaven
+a6y8ex4Abington
+a7e8di4Ashland
+a6t8ae4Longmeadow
+a7r8es4Orient Heights
+a7l8ej4Roxbury Crossing
+a6u8al4East Longmeadow
+a6s8fp3Duxbury
+a7r8es3Suffolk Downs Station
+a7r8d73Hudson
+a5p8g83Mashpee
+a5m8em3Head of Westport
+a6w8ey3Whitman
+a7q8ei3Union Square
+a5p8gs3Hyannis
+a8a8ek3North Reading
+a738cz3Northbridge
+a798e63Westwood
+a6r8ew3East Bridgewater
+a788dm3Holliston
+a658du3Seekonk
+a7z8f03Swampscott
+a778co3Millbury
+a7o8ei3Cambridgeport
+a8m88x3North Adams
+a7o8ds3Wayland
+a6j8el3Raynham
+a7p8ek3East Cambridge
+a5t8hc3Harwich
+a728do3Medway
+a7p8eh3Mid-Cambridge
+a728c33Charlton
+a6w8d13Uxbridge
+a7s8ei3Winter Hill
+a818e03Bedford
+a6n8fk3Kingston
+a6c8fg3Carver
+a7p8dy3Weston
+a868en3Lynnfield
+a688e33Rehoboth
+a6t8cc3Webster
+a8k8dm3Tyngsboro
+a7n8e83Newtonville
+a6v8dv3Wrentham
+a6t8c73Dudley
+a5r8h23South Yarmouth
+a7d8c93Leicester
+a5s8f12Acushnet
+a748er2Holbrook
+a748fd2Norwell
+a708dv2Norfolk
+a7i8f12Hull
+a6w8f42Hanson
+a7p8en2North End
+a7v8dj2Maynard
+a7k8e82Newton Highlands
+a7p8ej2Kendall Square
+a8c8eq2Middleton
+a7j8dc2Southborough
+a7o8e82Nonantum
+a6t89v2Southwick
+a7n8e52West Newton
+a7o8el2Beacon Hill
+a738co2Sutton
+a5p8gl2Centerville
+a6q8da2Blackstone
+a7g8eg2Clarendon Hills
+a7p8ep2Jeffries Point
+a8i8ee2Andover
+a868ai2Montague
+a6y8b42Monson
+a618ep2Freetown
+a7e8cn2Hamilton Worcester
+a8c8bd2Athol
+a7v8dy2Lincoln
+a7r8ek2East Somerville
+a758ds2Millis
+a7p8eg2West Cambridge/Harvard Square
+a5q8ge1Marstons Mills
+a7r8eh1Spring Hill
+a6n8eu1Bridgewater
+a6o8dv1Plainville
+a6n8f61Halifax
+a7p8cl1West Boylston
+a7j8e61Newton Upper Falls
+a7y8cx1Lancaster
+a6k8fp1Plymouth
+a7p8e81Bemis
+a4o8ha1Nantucket
+a7u8cw1Clinton
+a7c8fc1Cohasset
+a7w8co1Sterling
+a6q8e61Mansfield Center
+a6d8ez1Middleborough Center
+a7m8ee1Beaconsfield
+a788881Great Barrington
+a6t8cq1Douglas
+a858e51Pinehurst
+a7s8ej1Ten Hills
+a878c91Westminster
+a7z88r1Dalton
+a7h8e91Oak Hill Park
+a7n8e31Auburndale
+a888bt1Templeton
+a7t8eg1Tufts University
+a7t8aj1North Amherst
+a6q8er1West Bridgewater
+a7e8ei1Milton Upper Mills
+a6z8cx1Whitinsville
+a7o8ef1Lower Allston
+a7k8ds1Cochituate
+a7h8ec1Brook Farm
+a7m8ei1West Fens
+a7o8ee1North Brighton
+a778dx1Medfield
+a7s8eg1West Somerville/Davis Square
+a5q8fa1Mattapoisett
+a658eg1Dighton
+a7d8eh1Fairmount
+a7l8eh1Back of the Hill
+a8z8es1Merrimac
+a7e8bc1Ware
+a7k8d01Northborough
+a8s8ep1Groveland
+a708ce1Oxford
+a828d61Harvard
+a5i8g01East Falmouth
+a7y8do1West Concord
+a5p8gw1West Yarmouth
+a7w8dd1Stow
+a728e31Walpole
+a7l8ed1Reservoir
+a698ek0Berkley
+a7d8ek0Milton Center
+a7c8c10Spencer
+a708ea0Sharon
+a7c8f30Hingham
+a8g8c90Ashburnham
+a6v8e30Foxborough
+a678hn0Eastham
+a8e88w0Adams
+a7b89z0Southampton
+a7p8em0VA Boston Healthcare System, Brockton Campus
+a6z8d90Mendon
+a8a8ff0Manchester-by-the-Sea
+a7p8ea0Watertown Square
+a5u8gv0Yarmouth Port
+a7j8em0Savin Hill
+a5l8ey0Bliss Corner
+a7h8ed0Bellevue
+a6u8av0Hampden
+a7j8el0Grove Hall
+a788fj0Scituate
+a5u8fg0Marion
+a7n8eg0Coolidge Corner
+a7f8el0Milton Village
+a7a8fd0North Scituate
+a7o8e80Newton Corner
+a7c8ee0Readville
+a7h8ec0Highland
+§USA|OR|Oregon
+agg4f8fPortland
+acd4e3bEugene
+aeu4e8bSalem
+age4fxaGresham
+agg4edaHillsboro
+agd4ew9Beaverton
+ace4j09Bend
+a7l4eo9Medford
+acd4ea8Springfield
+ads4dm8Corvallis
+ae04e17Albany
+ag74ez7Tigard
+agd4ep7Aloha
+ag64f96Lake Oswego
+aez4e96Keizer
+a7w4df6Grants Pass
+ag04ff6Oregon City
+afl4ds6McMinnville
+acz4jf6Redmond
+ag24f05Tualatin
+ag14ff5West Linn
+afe4eq5Woodburn
+agg4e15Forest Grove
+afu4ef5Newberg
+afu4ez5Wilsonville
+aa24de5Roseburg
+a7a4hq5Klamath Falls
+a774f55Ashland
+ag94fc5Milwaukie
+agk4ep5Bethany
+agc4fj4Lents
+aez4ee4Hayesville
+ag04es4Sherwood
+a794hu4Altamont
+ag94fn4Happy Valley
+a7q4ek4Central Point
+afq4f74Canby
+ahc4on4Hermiston
+agv4q14Pendleton
+agi4g14Troutdale
+ag64fc4Oak Grove
+adq4el4Lebanon
+aah4ay4Coos Bay
+aet4ee4Four Corners
+agn4je4The Dalles
+aes4dg4Dallas
+agg4ev3Cedar Mill
+ag54fg3Oatfield
+afw4rz3La Grande
+ahe4ev3Saint Helens
+ae44be3Agate Beach
+agg4e63Cornelius
+ag24fh3Gladstone
+agi4es3Oak Hills
+acb4v43Ontario
+ag64fu2Damascus
+ag44ge2Sandy
+ae04bf2Newport
+ael4dp2Monmouth
+abo4e62Cottage Grove
+af14ey2Silverton
+aed4sp2Baker City
+aal4ay2North Bend
+aib4c12Astoria
+ad24kd2Prineville
+agj4eo2Rockcreek
+agi4fx2Fairview
+adc4f22Sweet Home
+ael4dt2Independence
+aff4fi2Molalla
+a7z4ew2Eagle Point
+ac64ba2Florence
+aew4bi2Lincoln City
+age4ew2Cedar Hills
+agg4ez1West Haven-Sylvan
+a7w4et1White City
+aeg4ex1Stayton
+aaj4dh1Sutherlin
+agz4ig1Hood River
+a9w4db1Green
+ag34ff1Jennings Lodge
+ahl4r51Milton-Freewater
+ahk4oi1Umatilla
+agm4f81Kenton
+agp4f61North Portland
+ah34eo1Scappoose
+ag54fj1Clackamas
+aga4f01Garden Home-Whitford
+adz4jj1Madras
+age4f01West Slope
+ahr4bs1Seaside
+a6t4as1Brookings
+a7d4ex1Talent
+afa4d91Sheridan
+agg4ez1West Haven
+aa74dd1Roseburg North
+agc4f01Raleigh Hills
+acu4dr0Junction City
+a9s4d70Winston
+ai94bs0Warrenton
+ac04ea0Creswell
+ac74iw0Deschutes River Woods
+§Macao||
+8nomnffMacau
+8nkmngaTaipa
+8nnmnf7Sé
+§Sri Lanka||
+7hak1tfColombo
+7h0k1vcDehiwala-Mount Lavinia
+7h1k21cMaharagama
+7ovk29bJaffna
+7gtk1wbMoratuwa
+7i1k1sbNegombo
+7h5k1yaPita Kotte
+7h4k1zaSri Jayewardenepura Kotte
+7i9k3zaKandy
+7luk5naTrincomalee
+7ilk7baKalmunai
+7etk2t9Galle
+7pak2v9Point Pedro
+7jfk6x9Batticaloa
+7hxk1x9Katunayaka
+7f0k529Ambalantota
+7pak2p9Valvedditturai
+7ejk3q9Matara
+7h6k209Battaramulla South
+7juk418Dambulla
+7h9k1w8Kolonnawa
+7h9k1z8Kotikawatta
+7l3k3d8Anuradhapura
+7mbk3m8Vavuniya
+7etk498Beliatta
+7hfk1w8Hendala
+7fck2d8Ambalangoda
+§USA|MI|Michigan
+a7l7hbfDetroit
+a9c7a1cGrand Rapids
+a817hfaWarren
+a8a7hdaSterling Heights
+a7g7feaAnn Arbor
+a8p7d4aLansing
+a8b7hoaClinton Township
+a9h7fj9Flint
+a7k7gy9Dearborn
+a7p7gh9Livonia
+a7j7g49Canton
+a8d7h19Troy
+a7k7gc9Westland
+a817ge9Farmington Hills
+a7h7a99Kalamazoo
+a8l7gb9Waterford
+a9779x9Wyoming
+a8j7hd9Shelby
+a8i7h19Rochester Hills
+a7z7gu9Southfield
+a897ge8West Bloomfield Township
+a7c7gp8Taylor
+a8g7gn8Pontiac
+a827hr8Saint Clair Shores
+a817h28Royal Oak
+a807g48Novi
+a7m7gp8Dearborn Heights
+a7k7be7Battle Creek
+a937a47Kentwood
+a7q7gm7Redford
+aam7et7Saginaw
+a8q7dc7East Lansing
+a787aa7Portage
+a827hm7Roseville
+ab67dz7Midland
+aa378f6Muskegon
+a7d7gy6Lincoln Park
+ab37ez6Bay City
+a8v78t6Holland
+a7d7dk6Jackson
+a7z7hk6Eastpointe
+a817h56Madison Heights
+a7y7gy6Oak Park
+a9d7j26Port Huron
+a797gx6Southgate
+a9g7fq6Burton
+a7e7gv5Allen Park
+a7l7gj5Garden City
+ab47cj5Mount Pleasant
+a9c7aj5Forest Hills
+a797h15Wyandotte
+aaq7en5Saginaw Township North
+a7h7gl5Inkster
+a9g79r5Walker
+a9x78e5Norton Shores
+a8g7d85Holt
+a8q7cy5Waverly
+a7a7gc5Romulus
+a8l7gt5Auburn Hills
+a7r7hb5Hamtramck
+a8o7dh5Okemos
+aja7585Marquette
+a877gv5Birmingham
+a6e7ek5Adrian
+a7y7h34Ferndale
+a6g7gc4Monroe
+a7c7fr4Ypsilanti
+a8r7dk4Haslett
+a727gy4Trenton
+a9d7994Allendale
+a7g7gd4Wayne
+a7y7h64Hazel Park
+a9779p4Jenison
+a8c7hs4Mount Clemens
+a9779s4Grandville
+a7w7hp4Grosse Pointe Woods
+a827gy4Berkley
+aec7a64Traverse City
+a9g7e63Owosso
+a867hl3Fraser
+a9l7a83Northview
+a907a23Cutlerville
+a7v7ho3Harper Woods
+aj67dp3Sault Ste. Marie
+a847fy3Wixom
+a8k7h33Rochester
+a727gs3Woodhaven
+a8k7i63New Baltimore
+ah37663Escanaba
+a757gy3Riverview
+a857h13Clawson
+a7y7fn3South Lyon
+a8w7fi3Fenton
+a9f7bp3Ionia
+a717h23Grosse Ile
+a6778f3Niles
+a9a7a73East Grand Rapids
+a7q7hm3Grosse Pointe Park
+a9m78h3Grand Haven
+a7t7h62Highland Park
+a647aq2Sturgis
+a6i7bw2Coldwater
+aa078g2Muskegon Heights
+a7y7ge2Farmington
+a7g7gy2Melvindale
+abe7ak2Big Rapids
+acx7as2Cadillac
+a847gu2Beverly Hills
+a9p7fj2Beecher
+af67g92Alpena
+a9k7a12Comstock Park
+a7077v2Benton Harbor
+a617fp2Lambertville
+a6y7gn2Flat Rock
+a977iv2Marysville
+a8d7ev2Howell
+a7c7h12Ecorse
+a9o7a72Belmont
+a7t7hr2Grosse Pointe Farms
+aai7cu2Alma
+a757fa2Saline
+a887cc2Charlotte
+a7p7g52Plymouth
+a9l7gk2Lapeer
+a7i7a52Westwood
+a627fv2Temperance
+a9y7b72Greenville
+a8a7dg2Mason
+afb74n2Menominee
+a6o7eu2Tecumseh
+a6z77s2Saint Joseph
+a817hd2Center Line
+a7c7cl2Albion
+a6g7cx2Hillsdale
+a9m7f32Flushing
+ac477v2Ludington
+a997fp1Grand Blanc
+akw71z1Houghton
+a9g7d41Saint Johns
+a8r7cl1Grand Ledge
+a6i7a51Three Rivers
+a6x77u1Fair Plain
+a857fa1Brighton
+a7f7h31River Rouge
+aha73d1Iron Mountain
+aal7cz1Saint Louis
+a9379h1Hudsonville
+a8h7b31Hastings
+a867g41Walled Lake
+a7f7c01Marshall
+aax7ec1Freeland
+aag7f01Bridgeport
+aam7ey1Buena Vista
+aam7ei1Shields
+aaq7ev1Carrollton
+aj574h1Ishpeming
+a8b7fs1Milford
+a6e7ga1South Monroe
+a7w7fd1Whitmore Lake
+a7i7ad1Eastwood
+a807gz1Huntington Woods
+a8v7fp1Holly
+a9s7ac1Rockford
+acw7881Manistee
+a7v7g41Northville
+a6x7fk1Milan
+a8x7i41Richmond
+a6m78t0Dowagiac
+a8x79w0Byron Center
+a9q7b90Belding
+ag07bo0Bay Harbor
+ag17c00Petoskey
+a8x7920Zeeland
+a9c7f50Swartz Creek
+a917fh0Lake Fenton
+a8y7iv0Saint Clair
+a7k7ag0Comstock Northwest
+a7r7hp0Grosse Pointe
+a837cu0Eaton Rapids
+a7k7em0Chelsea
+a7l7b80Springfield
+a9p7e90New Haven
+a8579i0Allegan
+ah773d0Kingsford
+aad7fe0Frankenmuth
+aj16xj0Ironwood
+§USA|NV|Nevada
+9qh506fLas Vegas
+9q450mdHenderson
+9zt4n7dReno
+9qk508cNorth Las Vegas
+9qa505cParadise
+9ql50dcSunrise Manor
+9qb4zwbSpring Valley
+9q34zwaEnterprise
+9zt4nd9Sparks
+9ys4nb8Carson City
+9qa50g6Whitney
+9ql4xu6Pahrump
+9qd5085Winchester
+9qc4zn5Summerlin South
+a3f4yg4Elko
+a014or4Fernley
+a004na4Sun Valley
+9s95354Mesquite
+9py5114Boulder City
+a054nh4Spanish Springs
+a354yx3Spring Creek
+9y14ne3Gardnerville Ranchos
+9z04nt2Dayton
+9z14mr2Incline Village
+a084mq2Cold Springs
+9zn4q22Fallon
+a3t4sy1Winnemucca
+9np51r1Laughlin
+9rm5211Moapa Valley
+9yh4ng1Johnson Lane
+9y64nd0Gardnerville
+9yl4na0Indian Hills
+9zi4ou0Silver Springs
+a044n40Lemmon Valley
+§Kuwait||
+96shlkfAl Aḩmadī
+97hhlfbḨawallī|Kuwait City
+97hhlkbAs Sālimīyah
+97ahlibŞabāḩ as Sālim
+97chl89Al Farwānīyah
+96shlp8Al Faḩāḩīl
+97lhl98Kuwait City
+97fhlj8Ar Rumaythīyah
+96zhll7Ar Riqqah
+§Moldova||
+aklg46fChisinau
+ak4g6bbTiraspol
+amog1laBălţi
+ak3g5waBender
+ampg4l8Rîbniţa
+ahig2c6Cahul
+al5g186Ungheni
+ansg2k5Soroca
+akmg3w5Durleşti
+alng435Orhei
+albg515Dubăsari
+ailg3m5Comrat
+antfzu5Edineţ
+ahyg435Ceadîr-Lunga
+ajkg5p5Căuşeni
+akyg3h4Strășeni
+ak3g3f4Hînceşti
+an1g2l4Floreşti
+angg194Drochia
+akig424Codru
+ameg1x4Bilicenii Vechi
+ajtg6i4Slobozia
+akeg3y3Ialoveni
+amcg263Sîngerei
+am6g0z3Fălești
+agwg2x3Vulcăneşti
+aj4g2h3Leova
+aocg0y3Briceni
+alag2n3Călăraşi
+ahig3n3Taraclia
+ai3g3f3Congaz
+an7g0l3Rîşcani
+aj9g3w3Cimişlia
+aksg293Nisporeni
+anfg3q3Camenca
+aipg4g2Basarabeasca
+ajig732Dnestrovsc
+ampg0g2Glodeni
+ajwg2d2Dancu
+aocfz82Briceni^Bălţi
+amng4h2Rezina
+akzg5e2Hryhoriopol
+ao0g0p2Donduşeni
+aoeg082Ocniţa
+alzg2k2Mîndreşti
+ajyg6a2Chiţcani
+aojg182Otaci
+ak8g582Anenii Noi
+aj7g6e1Ştefan Vodă
+akyg461Cricova
+ajtg781Pervomaisc
+ak9g6d1Blijnii Hutor
+akcg4h1Sîngera
+al5g501Criuleni
+akxg491Ciorescu
+alyg2s1Teleneşti
+amug401Şoldăneşti
+ai7g4g0Tvardița
+akug470Stăuceni
+aizg2z0Iargara
+aktg4s0Vadul lui Vodă
+§Djibouti||
+7u7h7vfDjibouti
+7u4h7rfBalbala
+7t0h6n7Ali Sabih
+§UK|Scotland|
+b97dk6fGlasgow
+b9fdn4fEdinburgh
+bcqdq6cAberdeen
+bavdnrbDundee
+b93djp9Paisley
+b8wdke9East Kilbride
+b9adm88Livingston
+b9rdme8Dunfermline
+b8vdkt8Meikle Earnock
+b8xdkt8Hamilton
+b9fdkx7Cumbernauld
+b9wdn87Kirkcaldy
+bdodka7Inverness
+baodmh7Perth
+b8hdji7Kilmarnock
+b6zdlz7Dumfries
+b82dj57Ayr
+b96dku7Coatbridge
+b9fdis7Greenock
+ba4dn76Glenrothes
+b9wdl26Stirling
+b97dky6Airdrie
+b9kdlh6Falkirk
+b8idj26Irvine
+b8zdkx6Motherwell
+b93dkb6Rutherglen
+b91dkg6Cambuslang
+b8xdl46Wishaw
+b9cdjz6Bearsden
+b8xdjz5Newton Mearns
+b9adjr5Clydebank
+be5dms5Elgin
+b9hdja5Vale of Leven
+b97djt5Renfrew
+b9bdka5Bishopbriggs
+bb4dot5Arbroath
+b9ednj5Musselburgh
+b9adlw5Bathgate
+b9wdlh4Alloa
+b9edjb4Dumbarton
+b92dku4Bellshill
+b9edkh4Kirkintilloch
+bdrdr24Peterhead
+bfqde94Isle of Lewis
+baido84Saint Andrews
+b97dnd4Bonnyrigg
+b8tdl44Dalserf
+b90djt4Barrhead
+b90dkn4Blantyre
+b8ydkm4High Blantyre
+bcodq74Nigg
+b93dn14Penicuik
+b9ldlo4Grangemouth
+b8ldix4Kilwinning
+b93dkq4Viewpark
+b9ddmd4Broxburn
+b93djg4Johnstone
+bbudht4Fort William
+b9adjn4Erskine
+b8tdkz3Larkhall
+b8adj23Troon
+b84dj63Prestwick
+b9mdly3Bo’ness
+bd4dpe3Inverurie
+b9ddiz3Port Glasgow
+bbcdnz3Forfar
+b8udld3Carluke
+b97dnk3Mayfield
+b9odmg3Rosyth
+b7ydo93Hawick
+b92dkw3Mossend
+b9ldiv3Helensburgh
+b9edk03Milngavie
+b9idm03Linlithgow
+b99dnh3Dalkeith
+b98dlq3Armadale
+be9dqe3Fraserburgh
+b8kdip3Saltcoats
+bcrdpo3Westhill
+b90dk33Giffnock
+b9vdmq3Cowdenbeath
+b9ednt3Tranent
+bbkdp53Montrose
+b97dls3Whitburn
+baydoh3Carnoustie
+bc8dpv3Stonehaven
+b90dii3Largs
+ba3dnm2Methil
+b6idi12Stranraer
+b8ldin2Ardrossan
+b9kdp12Dunbar
+b9gdim2Gourock
+bdydl82Nairn
+bdcdq92Ellon
+b8hdo72Galashiels
+be1dly2Forres
+b9idkq2Kilsyth
+b9ndmp2Dalgety Bay
+b9ndlf2Stenhousemuir
+b9mdld2Larbert
+b9gdnq2Prestonpans
+b8zdk42Clarkston
+ba3dl02Dunblane
+b8kdit2Stevenston
+bagdnn2Cupar
+b9idjc2Bonhill
+b9gdoa2Haddington
+b9jdmk2Queensferry
+ba4dno2Leven
+b9bdjp2Dalmuir
+b81dk52Cumnock
+bb7dmq2Blairgowrie and Rattray
+b8ndli2Lanark
+b6rdmy2Annan
+b9xdlc2Tullibody
+b95djj2Linwood
+b9ddkh2Lenzie
+be8dns2Buckie
+b8ldn52Peebles
+b92dlg2Shotts
+bawdo62Monifieth
+bcjdq32Portlethen
+b9fdib2Dunoon
+baqdgt2Oban
+b9mdl51Denny
+b9qdog1North Berwick
+b9bdmy1Colinton
+b8vdiz1Kilbirnie
+bfpde91Stornoway
+b8odkp1Strathaven
+bchdp31Banchory
+bgrdm71Thurso
+baldlc1Crieff
+bbldom1Brechin
+b94dhy1Isle of Bute
+bhudns1Kirkwall
+bgcdnf1Wick
+b8odjh1Stewarton
+bcmdq81Cove
+b9tdl51Bannockburn
+b9cdjq1Duntocher
+b9jdj91Alexandria
+b9cdko1Moodiesburn
+b8gdp91Kelso
+becdmw1Lossiemouth
+bl3dsu1Lerwick
+b99dkh1Stepps
+b7gdii1Girvan
+b9xdml1Kelty
+b9xdmt1Lochgelly
+b94dl11Chapelhall
+b9admt1Currie
+b92dl21Newarthill
+b97djd1Houston
+b90dkp1Bothwell
+b9qdn01Burntisland
+b98dn81Loanhead
+b95dnj1Gorebridge
+b9xdlj1Sauchie
+b8vdj41Beith
+bbfdno1Kirriemuir
+b98dmq1Balerno
+b72dm21Locharbriggs
+ba0dmr1Ballingry
+baedlp0Auchterarder
+b8bdo40Selkirk
+bcxdpy0Dyce
+b8zdl90Newmains
+beadk60Alness
+b93djj0Elderslie
+b9hdnr0Cockenzie
+b92dko0Uddingston
+b8rdiw0Dalry
+b8pdkx0Stonehouse
+b97dlx0Blackburn
+b92dkz0New Stevenston
+bdndkh0Westhill^Aberdeen
+be0djp0Dingwall
+b9zdl10Bridge of Allan
+b8zdjp0Neilston
+b9kdl70Bonnybridge
+b9ndmk0Inverkeithing
+b9zdlm0Tillicoultry
+b92dkz0Holytown
+bdudp60Turriff
+b8edhj0Isle of Arran
+b9jdlp0Polmont
+baqdmj0Scone
+b9ddjt0Faifley
+§USA|KY|Kentucky
+9w979sfLouisville
+9vj7dcdLexington
+9vp7dedLexington-Fayette
+9wp7i9dMeads
+9sr77w8Bowling Green
+9ux7618Owensboro
+9yk7d97Covington
+9uv7dv6Richmond
+9w57d46Georgetown
+9yc7cx6Florence
+9sf74z6Hopkinsville
+9v87d36Nicholasville
+9up79i6Elizabethtown
+9v474p6Henderson
+9w47c96Frankfort
+9w37ac5Jeffersontown
+9y67d65Independence
+9vz79i5Pleasure Ridge Park
+9t071w5Paducah
+9vv79h5Valley Station
+9v47995Radcliff
+9ww7ig5Ashland
+9w07a24Newburg
+9tp74y4Madisonville
+9rp72p4Murray
+9ye7d04Erlanger
+9vj7e64Winchester
+9w07a94Fern Creek
+9w97a24Saint Matthews
+9vy79z4Okolona
+9ul7cj4Danville
+9yk7df4Fort Thomas
+9yf7co4Burlington
+9w479m4Shively
+9yl7da4Newport
+9w57ba4Shelbyville
+9vy7a64Highview
+9ud7du3Berea
+9ss79d3Glasgow
+9vp7ad3Mount Washington
+9rt7523Fort Campbell North
+9v17al3Bardstown
+9vj79w3Shepherdsville
+9t17d03Somerset
+9wa7a83Lyndon
+9tq7ay3Campbellsville
+9vo7c63Lawrenceburg
+9rp7fg2Middlesboro
+9v97982Fort Knox
+9s271s2Mayfield
+9w57dz2Paris
+9w379j2Saint Dennis
+9vp7cn2Versailles
+9yc7cr2Oakbrook
+9y87dl2Alexandria
+9xc7fe2Maysville
+9s077i2Franklin
+9ye7d22Edgewood
+9wp7au2La Grange
+9yd7d02Elsmere
+9uw7cc2Harrodsburg
+9yi7d52Fort Mitchell
+9vv79s2Fairdale
+9t57eg2London
+9vr79z2Hillview
+9tq7711Oak Grove
+9yn7co1Francisville
+9w97ae1Middletown
+9tj75u1Morehead
+9yi7d11Villa Hills
+9rv7541Oak Grove^Clarksville
+9sn7ee1Corbin
+9x07i81Flatwoods
+9w47a31Buechel
+9vq7eu1Mount Sterling
+9yf7df1Highland Heights
+9sd76n1Russellville
+9w27g91Morehead^Meads
+9u47is1Pikeville
+9u478b1Leitchfield
+9yc7da1Taylor Mill
+9wn7dv1Cynthiana
+9ux76m1Knottsville
+9v67cu1Wilmore
+9t373w1Princeton
+9ye7dg1Cold Spring
+9sb7cb1Monticello
+9yj7cq1Hebron
+9yn7dc1Bellevue
+9tl7601Central City
+9wm7ao0Buckner
+9y77cs0Union
+9yh7d70Fort Wright
+9v17960Vine Grove
+9ud7b70Lebanon
+9w87ad0Douglass Hills
+9yn7dd0Dayton
+9th7gx0Hazard
+9s27e80Williamsburg
+§USA|MD|Maryland
+9z57z7fBaltimore
+9z07yk9Columbia
+9yt7xd9Germantown
+9yb7y18Silver Spring
+9zh7wz8Frederick
+9xa7ya8Waldorf
+9ys7z68Glen Burnie
+9yq7xk8Gaithersburg
+9yk7xp8Rockville
+9z37yo8Ellicott City
+9z17zg8Dundalk
+9ya7xu8Bethesda
+9y67yv8Bowie
+9zg7z88Towson
+9zt7zy7South Bel Air
+9yk7xx7Aspen Hill
+9yg7xy7Wheaton
+9zr8007Bel Air South
+9z97yz7Gwynn Oak
+9ye7xj7Potomac
+9yq7yy7Severn
+9yg7xs7North Bethesda
+9z37yv7Catonsville
+9ya7zj7Annapolis
+a047w47Hagerstown
+9z77zl7Essex
+9yv7yw6Hanover
+9z87yv6Woodlawn
+9yj7zd6Severna Park
+9yk7yy6Odenton
+9x87ya6Saint Charles
+9xp7ye6Clinton
+9xs7y76Oxon Hill-Glassmanor
+9zu7zx6North Bel Air
+9yr7xx6Olney
+9xx7yb6Suitland-Silver Hill
+9y87y56Chillum
+9x97yc6St. Charles
+9wk8206Salisbury
+9zd7yo6Randallstown
+9ya7ya6College Park
+9yu7xk6Montgomery Village
+9zd7yw6Pikesville
+9ze7ze6Parkville
+9zi7yq6Owings Mills
+9zv7zv6Bel Air North
+9zg7y96Eldersburg
+9zf7zg6Carney
+9yp7z56South Gate
+9zb7yr6Milford Mill
+9yx7yv6West Elkridge
+9zh7zm6Perry Hall
+9yc7yz5Crofton
+9ym7yj5Laurel
+9yj7yj5South Laurel
+9zn7yl5Reisterstown
+9xx7yc5Suitland
+9zi8035Edgewood
+9za7yw5Lochearn
+9z97zo5Middle River
+9yk7xe5North Potomac
+9yr7ye5Scaggsville
+9yo7zb5Pasadena
+9yc7yg5Greenbelt
+9zq7z45Hunt Valley
+9xj7y25Fort Washington
+9yk7y85Fairland
+9z17ys5Ilchester
+9yf7zi5Arnold
+9y57ye5Landover
+9zo7z45Cockeysville
+9z17yy4Arbutus
+a057t84Cumberland
+9yn7zk4Lake Shore
+9yq7zd4Green Haven
+9z87zg4Rosedale
+9xs7yd4Camp Springs
+9yb7y64Langley Park
+9xv7yt4Greater Upper Marlboro
+9zy7y44Westminster
+9y87y94Hyattsville
+9zd7ww4Ballenger Creek
+9y97yj4Lanham-Seabrook
+9yi7ya4Calverton
+9xs7y54Oxon Hill
+9ya7y34Takoma Park
+9yg7y54White Oak
+9xu7y44Glassmanor
+9y97yj4Seabrook
+9yr7xq4Redland
+9z97ze4Frankford
+9yf7yd4Beltsville
+9yu7z44Ferndale
+9xp80o4Easton
+9xv7y84Hillcrest Heights
+9yl7ym4Maryland City
+9ya7ze4Parole
+9zk7z74Lutherville-Timonium
+a0181d4Elkton
+9yx7yx4Elkridge
+9zr80g4Aberdeen
+9y87yd4East Riverdale
+9z57xk4Damascus
+9za7zk4Rossville
+9yn7y44Cloverly
+9yc7y74Adelphi
+9yk7y43Colesville
+9yz7z63Brooklyn Park
+9z07xc3Clarksburg
+9yi7xz3Glenmont
+9zv80n3Havre de Grace
+9yb7ym3Glenn Dale
+9y07yn3Kettering
+9y97yg3New Carrollton
+9z47zb3Canton
+9yt7zh3Riviera Beach
+9zh7zw3Joppatowne
+9yg7y23Kemp Mill
+9x480o3Cambridge
+9xx7yh3Forestville
+9zc7zg3Overlea
+9z77xa3Green Valley
+9yj7xe3Travilah
+9x97y33Bennsville
+9we7zh3California
+9wo8383Ocean Pines
+9wb7zn3Lexington Park
+9wj7zq3Chesapeake Ranch Estates-Drum Point
+9zj7z33Mays Chapel
+9y07yf3Walker Mill
+9y47yn2Mitchellville
+9y27yh2Summerfield
+9y27yl2Largo
+a027w02Halfway
+9xo7yn2Rosaryville
+9xf7y12Accokeek
+9wj7zq2Chesapeake Ranch Estates
+9yx7z32Linthicum
+9zu7zx2Bel Air
+9y97yi2Lanham
+9zk7z62Timonium
+9xz7yc2Coral Hills
+9y37yl2Lake Arbor
+9zc7zb2Hamilton Hills
+9y67yb2Bladensburg
+9xx7ys2Brock Hall
+9yz7z82Brooklyn
+9yc7xx2Chevy Chase
+9yg7xx2North Kensington
+9ze7zp2White Marsh
+9yp7yp2Fort George G Mead Junction
+9xv7yr2Marlboro Village
+9ze7xp2Mount Airy
+9yn7yu2Fort Meade
+9xn7y62Friendly
+9z97x52Urbana
+9x17y62La Plata
+9xp7yp2Marlton
+9y67zc2Edgewater
+9zr7zr2Fallston
+9zh7ys2Garrison
+9ym7xx2Leisure World
+9yg7zo2Cape Saint Claire
+9z07zn2Edgemere
+a067sr2Frostburg
+9zh7xa2Linganore
+9y67y82Mount Rainier
+9yd7xx2South Kensington
+9ym7xx2Rossmoor
+9z17z22Lansdowne
+9yn7yb2Burtonsville
+9y17zh2Mayo
+9z87z72Charles Village
+9y57zd1Londontowne
+9y47z51Davidsonville
+9ye7y31Four Corners
+9xt7y91Temple Hills
+9zc7yz1Glen
+9z17z51Cherry Hill
+9zc7yz1Cheswolde
+9z97z51Hampden
+9y87yb1Riverdale Park
+9xx7yn1Westphalia
+9xb7xx1Bryans Road
+9z57z61Downtown
+9yr7yq1Jessup
+9wi83g1Ocean City
+9yq7ym1Savage
+9yz7z41Baltimore Highlands
+a047wa1Robinwood
+9ya8011Stevensville
+9ym7xb1Darnestown
+9za7zt1Bowleys Quarters
+a067xn1Taneytown
+9xi7yj1Brandywine
+9yd7xz1Forest Glen
+9z37z71Riverside
+9yt7yf1Riverside^Baltimore
+9zi7z51Lutherville
+9y57yc1Cheverly
+a027wz1Thurmont
+9zn8081Riverside^Baltimore; 39.47, -76.24
+a007yj1Hampstead
+9y77yf1Woodlawn^Washington
+9y57yi1Glenarden
+9zb7zc1Waltherson
+9yb7yj1Goddard
+9z67z41Sandtown-Winchester
+9xy7yf1District Heights
+9z77wd1Brunswick
+9yf7y71Hillandale
+9zp7x51Walkersville
+9zb7zd1Glenham-Belhar
+9xw7y91Silver Hill
+9xh7zf1Chesapeake Beach
+9xw7zh0Shady Side
+9zg7x50Spring Ridge
+a097w40Fountainhead-Orchard Hills
+9z87z80Coldstream Homestead Montebello
+9yr7y30Ashton-Sandy Spring
+9xv7y90Marlow Heights
+9zc7za0Loch Raven
+9z67z60Mount Vernon
+9z57zb0Patterson Park Neighborhood
+a067yg0Manchester
+9yy7z40Pumphrey
+9zd7yy0Cross Country
+9z77z50Reservoir Hill
+9wg81y0Fruitland
+9yr7wy0Poolesville
+9yl7y00Layhill
+9yx80p0Chestertown
+9zd7zd0North Harford Road
+9wg8320Berlin
+9z47z90Fells Point
+9z97yz0Howard Park
+9zi7za0Hampton
+9z77z50Bolton Hill
+9y87yq0Fairwood
+9y77zh0Robinwood^Baltimore
+§USA|NM|New Mexico
+9ng5nrfAlbuquerque
+9fr5neaLas Cruces
+9nv5nq9Rio Rancho
+9o65nx9Enchanted Hills
+9p55pq9Santa Fe
+9ir5to7Roswell
+9s15je7Farmington
+9n95no7South Valley
+9lk5xb7Clovis
+9gu5xi6Hobbs
+9he5po6Alamogordo
+9g25uh6Carlsbad
+9op5hy5Gallup
+9ec5ny4Sunland Park
+9mp5nj4Los Lunas
+9ey5oh3Chaparral
+9fn5ko3Deming
+9ov5rq3Las Vegas
+9h85u03Artesia
+9pp5op3Los Alamos
+9kz5wz3Portales
+9hi5wx3Lovington
+9np5nu3North Valley
+9pz5pc2Española
+9h15j82Silver City
+9ew5nv2Anthony
+9nn5kf2Grants
+9o25o12Bernalillo
+9km5n32Socorro
+9nw5nv2Corrales
+9s75i32Shiprock
+9s15j01Kirtland
+9il5qh1Ruidoso
+9rz5k21Bloomfield
+9ma5ne1Belen
+9nf5hn1Zuni Pueblo
+9si5tw1Raton
+9sa5k11Aztec
+9op5pr1Eldorado at Santa Fe
+9i15m31Truth or Consequences
+9no5ns1Los Ranchos de Albuquerque
+9nn5nr1Lee Acres
+9ry5jw1Lee Acres^Albuquerque
+9r55qr0Taos
+9pj5p00White Rock
+9mh5ng0Los Chavez
+9np5vv0Tucumcari
+§Eritrea||
+84mgw5fAsmara
+85ugut9Keren
+§USA|WI|Wisconsin
+a9k73tfMilwaukee
+a9n6zodMadison
+ado73iaGreen Bay
+a8a742aKenosha
+a8p7469Racine
+acy72e9Appleton
+a9h72x8Waukesha
+aeh6tu8Eau Claire
+aca7228Oshkosh
+a8k70q8Janesville
+a9i73j8West Allis
+abo6uk7La Crosse
+abt6uj7North La Crosse
+abj74d7Sheboygan
+a9l73j7Wauwatosa
+abm72c7Fond du Lac
+a9e7397New Berlin
+aew6z17Wausau
+a9m7396Brookfield
+a9c73j6Greenfield
+a8370p6Beloit
+a9573g6Franklin
+a9y7386Menomonee Falls
+a9573y6Oak Creek
+ach74i6Manitowoc
+a9y7076Sun Prairie
+aan7326West Bend
+a9c6zh5Fitchburg
+ado6z75Stevens Point
+ajs6s65Superior
+a8m73y5Mount Pleasant
+acr72a5Neenah
+a977365Muskego
+adh73e5De Pere
+a8x73s5Caledonia
+a9z71j5Watertown
+aa273h5Mequon
+a9773y5South Milwaukee
+a8773r5Pleasant Prairie
+aa37394Germantown
+adq73b4Howard
+a9q6ze4Middleton
+ae36xj4Marshfield
+abw6uk4Onalaska
+a9c73y4Cudahy
+ada6yi4Wisconsin Rapids
+acs72b4Menasha
+adk73d4Ashwaubenon
+aaq7184Beaver Dam
+a9r7264Oconomowoc
+aeo6so4Menomonie
+ad072t4Kaukauna
+adg73s4Bellevue
+aem6qq4River Falls
+aep6z94Weston
+a8z71j3Whitewater
+aac72i3Hartford
+a9a73k3Greendale
+a9r73u3Whitefish Bay
+aeu6u53Chippewa Falls
+adk73i3Allouez
+aex6qc3Hudson
+a9p73v3Shorewood
+a9z6zi3Waunakee
+a987063Stoughton
+a9u73q3Glendale
+a8p6wo3Platteville
+a9f6zb3Verona
+a997183Fort Atkinson
+adi6za3Plover
+adz73g3Suamico
+aar6yq3Baraboo
+a9w73o3Brown Deer
+aaj73w3Port Washington
+aa67313Richfield
+aac73p3Grafton
+aaa73l3Cedarburg
+a877393Salem
+ab771j3Waupun
+acn74r3Two Rivers
+ad072o3Little Chute
+afa74l2Marinette
+a8c6z02Monroe
+a9t72y2Sussex
+a8k72s2Burlington
+aay6zi2Portage
+a996zq2Oregon
+a8j7222Elkhorn
+ac26vr2Sparta
+ac46ui2Holmen
+aax6y02Reedsburg
+a8g73t2Somers
+a9d73w2Saint Francis
+ac66wm2Tomah
+afi6yw2Merrill
+a9r72m2Hartland
+aee71v2Shawano
+aej75a2Sturgeon Bay
+aa56zu2DeForest
+afc6qy2New Richmond
+abj73m2Plymouth
+agf6t62Rice Lake
+a8f71s2Delavan
+adm7352Hobart
+a9h6zz2McFarland
+a9o72u2Pewaukee
+a9m6zv2Monona
+ajf6vk2Ashland
+a9h71b1Jefferson
+afe70d1Antigo
+abh7421Sheboygan Falls
+a8b72d1Lake Geneva
+a9a73f1Hales Corners
+a9372n1Mukwonago
+abs7181Ripon
+aei6z51Kronenwetter
+ags6zn1Rhinelander
+a9h6yq1Mount Horeb
+aeg6u01Altoona
+acv72m1Harrison
+a9m72g1Delafield
+adb71i1New London
+a8m73v1Sturtevant
+aac7331Jackson
+a9o7081Cottage Grove
+a9w73u1Fox Point
+acz72m1Kimberly
+aeo6u01Lake Hallie
+a9k73c1Elm Grove
+a8572v1Twin Lakes
+ad870j1Waupaca
+a9o7110Lake Mills
+a9l6uu0Prairie du Chien
+aer6yw0Rib Mountain
+a8u70y0Milton
+a8b7430Kenosha Streetcar
+a9070l0Edgerton
+ac570y0Berlin
+a8s72z0Waterford
+a8z7340Wind Lake
+aep6z20Rothschild
+a8u6zy0Evansville
+aad72r0Slinger
+a8z7300Tichigan
+aby6v00West Salem
+aad6wx0Richland Center
+abp7280North Fond du Lac
+§Kosovo||
+a8jfitfPristina
+a79fhmbPrizren
+a94fhzaMitrovicë
+a7qfgr9Gjakovë
+a7ofhv8Suva Reka
+a7pfis8Ferizaj
+a8ffi18Glogovac
+a7yfjn7Gjilan
+a86fgd7Deçan
+a8ifgd7Pejë
+a7kfjc7Vitina
+a8ufgx7Istok
+a7vfig6Shtime
+a97fiv6Podujeva
+a6rfhd6Dragash
+a8yfi96Vushtrri
+a7sfhd5Orahovac
+a88fho4Llazicë
+a9qfhs4Leposaviq
+a97fhw4Zvečan
+a8ifim4Kosovo Polje
+a97fhh3Zubin Potok
+a8lfij3Obiliq
+a7bfj22Kačanik
+a73fj62Hani i Elezit
+a8afjy2Kamenica
+a84fip2Lipljan
+a8efh62Klina
+a7cfif1Štrpce
+a8efjj1Novo Brdo
+a93fhw1Zhabari i Ultë
+a8afgd1Strellc i Epërm
+a7lfhl0Mamuša
+a88fge0Isniq
+a8rfhr0Srbica
+§Lithuania||
+b5xfu8fVilnius
+b6ifqfdKaunas
+b8rfiqbKlaipėda
+b9dfos9Šiauliai
+b8tfro9Panevėžys
+b6kfql8Dainava (Kaunas)
+b54fqs7Alytus
+b6lfqd7Šilainiai
+b6lfqh7Eiguliai
+b5zfuc7Antakalnis
+b61fu46Fabijoniškės
+b5yfum6Naujoji Vilnia
+b5zfu56Šeškinė
+b5kfov6Marijampolė
+b5ufu86Naujininkai
+b61fu26Pašilaičiai
+bagfm16Mazeikiai
+b5xfu26Karoliniškės
+b5vfu16Lazdynai
+b60fu26Justiniškės
+b5wfu75Naujamiestis
+b70frg5Jonava
+b86fv45Utena
+b6gfqf5Aleksotas
+b7lfql5Kėdainiai
+b5vfu55Vilkpėdė
+b9iflt5Telsiai
+b7hflx5Taurage
+b5yfty4Pilaitė
+b7hfsr4Ukmerge
+b9bfko4Plunge
+b9cfij4Palanga
+b8gfxg4Visaginas
+b99fj04Kretinga
+b8rfjf4Gargždai
+b92fpd4Radviliskis
+b7rfjo3Silute
+ba4fsr3Birzai
+b67fsi3Elektrėnai
+b42fqn3Druskininkai
+bagfnm3Naujoji Akmene
+b9gfv33Rokiškis
+b5wfto3Grigiškės
+ba8fpm3Joniškis
+b9kfnq2Kuršėnai
+b5wfub2Rasos
+b89ftq2Anykščiai
+b70fn82Jurbarkas
+b5sftl2Lentvaris
+b6afqb2Garliava
+b6ffrz2Kaišiadorys
+b7ufo82Raseiniai
+b5tfnz2Vilkaviskis
+b5sfqj2Prienai
+b94fte2Kupiskis
+b8jfnp2Kelmė
+b4mfsa1Varėna
+b6wftb1Širvintos
+b7efum1Molėtai
+b4vfuj1Šalčininkai
+b6qfvk1Pabradė
+b9qfrs1Pasvalys
+b8tfwx1Zarasai
+b63fp90Kazlų Rūda
+b5sfn80Kybartai
+b76fwo0Švenčionys
+b5sft90Trakai
+babfjt0Skuodas
+b6pfqg0Domeikava
+b7qfwo0Ignalina
+b6dfur0Nemenčinė
+§El Salvador||
+801709fSan Salvador
+80370edSoyapango
+7zg732cSan Miguel
+80v6z8bSanta Ana
+804709bMejicanos
+800700aSanta Tecla
+80d70aaApopa
+80470b8Delgado
+8046ys8Sonsonate
+7zy70a8San Marcos
+7z272c7Usulután
+§Portugal||
+9xld6lfLisbon|Lisboa
+a4bd83cPorto|Oporto
+a5fd8mcBraga
+9xnd6dbAmadora
+a1pd8mbCoimbra
+a0ed7jaLeiria
+9x0d7baSetúbal
+9grckzaFunchal|Madeira
+a2yda1aViseu
+9xod6baQueluz
+9xpd669Cacém
+a2xd7z9Aveiro
+a48d838Vila Nova de Gaia
+9sud9z8Faro
+9xsd628Algueirão
+9xvd6j8Loures
+a4xd998Felgueiras
+9xpd638Rio de Mouro
+9xrd6i8Odivelas
+9x5da28Évora
+9xbd6o7Amora
+9xcd6l7Corroios
+9xed6t7Barreiro
+9zmd7t7Monsanto
+a4ed887Rio Tinto
+9xid627São Domingos de Rana
+a1jd7e7Figueira da Foz
+9xpd6k7Lumiar
+a4dd847Paranhos
+a61d867Ponte de Lima
+9xpd6b7Olival
+a1qd8n7Santo António dos Olivais
+9wsd6q7Sesimbra
+a54d8y7Guimarães
+a2mdbt7Guarda
+a4id897Ermesinde
+a47d846Santo Ovídio
+9t6d8a6Portimão
+9xnd6f6Damaia
+9xnd6k6Cidade Universitária
+9xnd6g6Benfica
+9xid5u6Cascais
+a4kd826Maia
+a5td7h6Viana do Castelo
+9xmd6q6Marvila
+a65dd86Bragança
+9xhd656Oeiras
+9vlda66Beja
+a5ed7m6Esposende
+a4ad7z6Afurada de Baixo
+9xgd6k6Almada
+9xpd6p6Olivais
+9t2d7x6Lagos
+a0mdb76Castelo Branco
+9xld5v6Alcabideche
+a5ed8n6Bairro Novo
+a3xd806Espinho
+9gpcku6Câmara de Lobos
+9xnd6m6Alvalade
+9xbd6q6Arrentela
+9xjd736Montijo
+9xad6h6Charneca de Caparica
+a4cd876Campanhã
+9yzd7v6Santarém
+9svda86Olhão
+a4dd7x6Aldoar
+a4yd7o6Póvoa de Varzim
+a4fd7z6Senhora da Hora
+a0fd776Marinha Grande
+9xyd6u6Póvoa de Santa Iria
+a2ndbx6Sequeira
+9xnd685Massamá
+a4ed7v5Matosinhos
+a4ad8b5Gondomar
+a4hd865Águas Santas
+a4vd7p5Vila do Conde
+9zgd6m5Caldas da Rainha
+9xod6f5Alfornelos
+9gocky5São Martinho
+a48d7z5Canidelo
+9xsd5y5Sintra
+9xid675Paço de Arcos
+9gqckz5Santo António
+a4fd835São Mamede de Infesta
+9x5d6w5Quinta Do Conde
+9yld6a5Torres Vedras
+9szd9i5Quarteira
+a48d865Oliveira do Douro
+a4dd8b5Fânzeres
+9xjd5w5Estoril
+9xld6b5Carnaxide
+9t1d7w5Porto de Mós
+9xbd795Pinhal Novo
+9xjd5v5Monte Estoril
+9gpcl85Caniço
+9xmd6k5Sete Rios
+9xpd6g5Pontinha
+9xld6m5São Jorge de Arroios
+a4bd855Bomfim
+a69d8m5Arcos de Valdevez
+9xqd6q5Moscavide e Portela
+9xpd6q5Parque das Nações
+9z5dbd5Portalegre
+a45d815Valadares
+a4bd7z5Lordelo do Ouro
+9xkd6j5Campo De Ourique
+a3md8f5São João da Madeira
+9xfd6v5Lavradio
+a4ud895Bougado
+9yjd7d5Azambuja
+a4fd8e5Valongo
+a2vd815Vilar
+9xed6g5Caparica
+9xmd6m5Areeiro
+a3pd945Arouca
+9xqd6a5Belas
+9xed6l5Laranjeiro
+9xjd6c5Linda-a-Velha
+9xod6d5Falagueira
+a4ud885Trofa
+a4cd9p4Baião
+9szdab4Laranjeiro^Setúbal
+9xhd644Carcavelos
+9xid6j4Alcântara
+9xsd6n4Camarate
+9uubwp4Ponta Delgada
+9znd8h4Entroncamento
+a4gd8v4Paredes
+a6wd8g4Monção
+9xfd6k4Piedade
+a47dbo4Custoias
+9xid6d4Algés
+a00d8n4Tomar
+a5dd824Barcelos
+a4gd814São Tiago de Custoias
+a51d7p4Pedroso
+a47d854Vilar de Andorinho
+9xud6q4São João da Talha
+9x0d6z4Azeitão
+9xwd6q4Santa Iria da Azóia
+a3id814Ovar
+9y8d714Vila Franca de Xira
+9xpd6i4Carnide
+a4fd7u4Leça da Palmeira
+9t6d9q4Loulé
+9xdd714Moita
+9xrd6p4Sacavém
+a1wdb54Covilhã
+9xsd6h4Ramada
+a5ydb94Chaves
+a0wd814Pombal
+9sydaa4Quelfes
+a2sd7x4Ílhavo
+9xhd614Parede
+a1td8p4São Paulo de Frades
+a1td8m4Eiras
+a1fd8e4Condeixa-a-Nova
+9xld6e4Alfragide
+a4ad8e4São Pedro da Cova
+a4qdai4Vila Real
+9x5d7a4Palmela
+a55d9b4Fafe
+a5bd9t4Cabeceiras de Basto
+9xid6h4Belém
+a3pd8a4Feira
+a4hd814Leça do Bailio
+9xzd6s4Vialonga
+9xld6g4Buraca
+9t1d934Albufeira
+a4fd8a4Baguim do Monte
+9zvd724Alcobaça
+a4kd834Vermoim
+9zcd5y4Peniche
+9xnd6j4Campo Grande
+a1pd8i4São Martinho do Bispo
+a1pd8g4Ribeira de Frades
+a4kd8c4Alfena
+9t5dar4Tavira
+9zod8a3Torres Novas
+9xsd6j3Póvoa de Santo Adrião
+a2wd7t3Gafanha
+9xld6k3Campolide
+a45d823Vilar do Paraíso
+a4ed853Areosa
+a49d883Valbom
+9uubwz3Lagoa
+a42d813Arcozelo
+9xid6f3Ajuda
+a44d843Canelas
+9xcd6c3Costa de Caparica
+9z0d6q3Cadaval
+a6qd813Valenza
+9y6d7d3Samora Correia
+a4ud8g3Santo Tirso
+a4dd863Contumil
+a4bd873Azevedo
+9xcd6d3Costa da Caparica
+9xkd6n3Graça
+9xkd663Porto Salvo
+9znd983Abrantes
+a2xd813Esgueira
+9xdd6y3Alhos Vedros
+9t1d993Olhos de Água
+a4ld7z3Moreira
+9xdd973Montemor-o-Novo
+9vgd7d3Sines
+9xjd6m3Baixa
+9xld6q3Beato António
+a04d853Ourém
+9gwclf3Machico
+a4fd853Pedrouços
+a4ed933Perafita
+a59dc13Mirandela
+a44d823Azenha
+9y6d633Mafra
+9xmd6o3Bairro da Madre de Deus
+9xad6s3Aldeia de Paio Pires
+a24d9p3Tábua
+9zad763Rio Maior
+9xdbse3Angra do Heroísmo
+9xld683Barcarena
+a4id843Gueifães
+a4odb93Alijó
+a2qd8k3Águeda
+a1kd8n3Castelo Viegas
+a02d7z3Fátima
+a3gd8g3Oliveira de Azemeis
+9gpcl33Santa Maria Maior
+a5fd8i3Semelhe
+a5gd8k3Real
+a40d823São Félix da Marinha
+a28d9f3Santa Comba Dão
+a1qd9n3Arganil
+a47d893Avintes
+9tcdbe3Vila Real de Santo António
+9yxd813Almeirim
+a4id8n3Rebordosa
+a1gd933Lousã
+a3sd813Esmoriz
+a50d8b3Calendário
+a42d8p3Moreira^Porto
+9t1d9p3Almancil
+9xgd8i3Vendas Novas
+9yid943Santo André
+9zcd6k3Óbidos
+9t7da33São Brás de Alportel
+9xdd6h3Sobreda
+9xbd6x3Santo António da Charneca
+a3jd8d3Cucujães
+9z1d9r3Ponte de Sôr
+a4dd813Senhora do Porto
+a4bd7x3Foz do Douro
+9xtd6d2Caneças
+a4nd812Anta
+a46dab2Lamego
+9tbd8k2Silves
+a3zd862Grijó
+9yjdam2Vale da Amoreira
+9w2d872Grândola
+9xud6o2Unhos
+a44d812Gulpilhares
+a4wd982Margaride
+9vqd7m2Santo André^Setúbal
+a46d7z2Madalena
+9xqd6m2Charneca
+9ysd7l2Cartaxo
+a51d7m2Aver-o-Mar
+9xzd5w2São João das Lampas
+9yed722Carregado
+a43d8o2Melres
+a4yd8x2Caldas de Vizela
+a52d8t2Selho
+a3udau2Moimenta da Beira
+9t2d8h2Carvoeiro
+a48d852Sardão
+a2ud802Aradas
+a4jd8o2Lordelo
+9y4d6d2Venda do Pinheiro
+a5vd7k2Meadela
+9y0dc42Elvas
+a09d7b2Maceira
+a4dd842Ameal
+a1idb62Fundão
+9xod742Alcochete
+a4dd802Francos
+9xjd6m2Bairro Alto
+9xkd6l2Principe Real
+9y5d6a2Malveira
+a1od8k2Santa Clara
+a4md7s2Lavra
+9yhd6z2Alenquer
+a3ud892Lourosa
+a4id8v2Madalena^Porto
+a3sd892São João de Ver
+a2zda42Rio de Loba
+a51d8c2Vila Nova de Famalicão
+9xrd6f2Famões
+9grcl02São Roque
+9xld6m2Anjos
+9vydbb2Moura
+9xwdax2Estremoz
+9gqcks2Estreito de Câmara de Lobos
+a30da02Abraveses
+9sxdah2Fuzeta
+a4bd9u2Valadares^Porto
+a4gd7x2Guifões
+9wld8d2Alcácer do Sal
+9z0d652Lourinhã
+a5ed8i2Gondizalves
+9x5d762Quinta do Anjo
+a68dcj2Vinhais
+a4ed9d2Marco de Canavezes
+9xid682Caxias
+9xrd622Mem Martins
+9xmd6m2Campo Pequeno
+a00d6t2Nazaré
+9yad7j2Benavente
+a4fd8i2Campo
+a2sdag2Mangualde
+9xkd6a2Queijas
+9h4cl42Santana
+a2kd9k2Tondela
+9y8d8b2Coruche
+a3zd8a2Argoncilhe
+a4wd872Ribeirão
+a3vd8b2Fiães
+a4pd882Coronado
+9t7d8f2Estômbar
+a1ld7f2Tavarede
+a4ddcf2Torre de Moncorvo
+9zid732Benedita
+9t0dad2Moncarapacho
+9xid6g2Santa Maria de Belém
+a4xd8n2Aves
+a45d932Alpendurada
+a1ad812Soure
+9xtd6q2Bobadela
+9tid8z2São Bartolomeu de Messines
+a4md862Silva Escura
+9t2da32Estói
+a4gd8u2Castelões de Cepeda
+9xqdbe2Vila Viçosa
+9zad632Atouguia da Baleia
+a36d802Murtosa
+9xwd692Almargem
+9yedce2Campo Maior
+a38d882Beduido
+9xjd6j2Prazeres
+a5sd7n2Darque
+a4hd902Penafiel
+a2vd822Sol Posto
+a2vd822Quinta do Gato
+a51d951Serzedo
+9gscl81Camacha
+a4pd8u1Freamunde
+a31d8g1Albergaria-a-Velha
+9xmd6o1Chelas
+9z2d861Alpiarça
+a06d7i1Batalha
+9xsd5r1Colares
+a41d821Serzedo^Porto
+9uubws1Rosto de Cão
+a4bdbg1São João da Pesqueira
+a4vd891Ferreiros
+a54d8n1Joane
+a1ld7c1Buarcos
+a1dd8v1Miranda do Corvo
+9vmd7v1Santiago do Cacém
+a5ud8p1Sande
+9xfd6j1Pragal
+a2bd7q1Mira
+9v1bwy1Rabo de Peixe
+9ybd731Castanheira do Ribatejo
+a3hd8p1Vale de Cambra
+9y8d5u1Ericeira
+a4bd861Bonjoia
+a51d9x1Mondim de Basto
+a5adel1Miranda do Douro
+9zrdar1Nisa
+9u7d9m1Almodôvar
+9grcl21Nossa Senhora do Monte
+a23d851Cantanhede
+9zmd8k1Vila Nova da Barquinha
+a44dc61Vila Nova de Foz Côa
+a5bd7n1Apúlia e Fão
+9xid6f1Restelo
+9ukdaq1Mértola
+9t5d941Ferreiras
+a6bd8o1Mozelos
+9y5d6z1Alhandra
+9wrdb31Reguengos de Monsaraz
+a3vd811Silvalde
+9xtd6n1Apelação
+a2md8a1Oiã
+a2adal1Seia
+a47d8c1Jovim
+a57d8v1Ponte
+a3gd861Válega
+9uxbwm1Arrifes
+9ynd601Silveira
+a3od8e1Arrifana
+a4cd7z1Pinheiro Manso
+a4ed801Ramalde do Meio
+9t9d921Tunes
+a30d841Cacia
+a5cd8m1Arcos
+a4bd811Massarelos
+a4od8q1Paços de Ferreira
+a4nd9k1Amarante
+a3jd831São João
+a5hd8p1Gualtar
+a2dd8k1Arcos^Coimbra
+a4hd8j1Sobrado
+a5cd8h1Aveleda
+a4vd8o1Negrelos
+9yud871Fazendas de Almeirim
+9yrd661A dos Cunhados
+9vfdaw1Serpa
+9x2boh1Horta
+a5edco1Macedo de Cavaleiros
+a3dd871Avanca
+a4dd7z1Pereiro
+a28dal1São Romão
+9xrd6o1Prior Velho
+9xhd6l1Cacilhas
+a40d8d1Sandim
+a4kdbp1Carrazeda de Anciães
+9xld6l1São Sebastião da Pedreira
+a4nday1Sabrosa
+a48daz1Tabuaço
+a46d8e1Foz do Sousa
+9t6d8j1Lagoa^Setúbal
+a4kd7x1Pedras Rubras
+a43d851Perozinho
+a2jd8f1Oliveira do Bairro
+a4hd7x1Santa Cruz do Bispo
+a58d8h1Oliveira
+a2td8a1Eirol
+9yad6s1Arruda dos Vinhos
+9zxd771Aljubarrota
+9x2bor1Madalena^Funchal
+a4bd861Noeda
+a4sd9c1Vila Cova
+9h4cko1São Vicente
+9xlbst1Praia da Vitória
+a5gd7m1Marinhas
+a3vd8f1Lobão
+a4gd8l1Gandra
+a00d7i1Porto de Mós^Leiria
+9gtcld1Santa Cruz
+a4md7x1Vila Nova da Telha
+9t2d8s1Armação de Pêra
+9xxd5s1Fontanelas
+9yid611Cova da Moura
+a4sd9d1Vila da Lixa
+a2vd871Eixo
+9xrd6j1Olival Basto
+9y7d6g1Milharado
+9w5dac1Vidigueira
+9grckm1Ribeira Brava
+a1xd7z1Arazede
+a5cdac1Ribeira de Pena
+9tod7k1Aljezur
+9z3d6k0Bombarral
+a43d800Vila Nova da Telha^Porto
+9xddb10Redondo
+9ugd800Odemira
+a0rd770Vieira de Leiria
+9gqcl50São Gonçalo
+9yhd7u0Marinhais
+a0pd7e0Monte Real
+a5tdap0Boticas
+a5rd8q0Caldelas
+a58d8t0Taipas
+a0wda10Oleiros
+9t0d790Vila do Bispo
+a41d8a0Olival^Porto
+a5jd8l0Palmeira
+a1rd8j0Bairro do Loreto
+a3mdb70Sernancelhe
+a0kd9i0Sertã
+a39d8g0Branca
+a3vd870Lamas
+9grcl00Corujeira de Dentro
+a4zd8u0Moreira de Conegos
+9xfd6d0Trafaria
+a2bd9s0Carregal do Sal
+a3jd8h0São Roque^Porto
+a4wd8y0Barrosas
+a4jdaw0Vilela
+a1pd920Poiares
+a4nd830Santa Maria de Avioso
+a07d700Pataias
+a4dd810Bairro Silva Braga
+a38d9l0São Pedro do Sul
+9gpcl20Santa Luzia
+a4kd850Nogueira
+a3edb20Aguiar da Beira
+9zkd8d0Riachos
+a53d8y0Urgeses
+9tod880Monchique
+9xjd6m0São Mamede
+a4td8i0São Miguel do Couto
+a5gd870Galegos
+9xkd6m0Intendente
+a5jd8h0Merelim
+a43d7z0Miramar
+a3id8r0Macieira de Cambra
+9v8d9b0Aljustrel
+a3xd850Nogueira da Regedoura
+9xod6q0Cabo Ruivo
+a1kd8l0Assafarge
+a5odaz0Vidago
+a4nd7z0Gemunde
+a2td820Marco da Oliveirinha
+a2ud820Barro
+9t5d850Alvor
+a0fd7t0Caranguejeira
+9ypd6s0Ventosa
+a3tdbu0Mêda
+a4cd850Bela Vista
+9x0boa0Ribeira Grande
+a4ud7s0Árvore
+a3hdaj0Vila Nova de Paiva
+9yfd7l0Salvaterra de Magos
+9xdd6c0Quinta de Santo António
+9hxcmm0Camacha^Funchal
+a4dd860Cruz
+a1ld8i0Antanhol
+9tedbc0Castro Marim
+a14d7q0Louriçal
+a2ud8j0Valongo^Coimbra
+a56d8s0Brito
+a4cdad0Peso da Régua
+a5bd9s0Refojos de Basto
+9usbxd0Vila Franca do Campo
+a4nd7t0Angeiras
+9zid7i0Alcanede
+9t6d8c0Parchal
+a4dd7w0Nevogilde
+a5id910Póvoa de Lanhoso
+9yhd610Azinhaga
+a4cd7x0Paços
+a56d890Nine
+§USA|GA|Georgia
+9jr7dlfAtlanta
+9g67bxcColumbus
+9f47mqbSavannah
+9kc7geaAthens
+9jb7ctaSouth Fulton
+9k87dmaSandy Springs
+9ki7do9Roswell
+9h87fp9Macon
+9kj7e49Johns Creek
+9dq7e89Albany
+9gm7fp9Warner Robins
+9ko7dv8Alpharetta
+9kb7d58Marietta
+9k47d98Smyrna
+9bn7go8Valdosta
+9k27dq7Brookhaven
+9jn7eb7Stonecrest
+9kb7dr7Dunwoody
+9iz7kb7Augusta
+9kd7e27Peachtree Corners
+9la7f66Gainesville
+9kt7du6Milton
+9iq7cg6Newnan
+9jy7d26Mableton
+9l67bg6Rome
+9j47k06Martinez
+9jk7dg6East Point
+9is7d06Peachtree City
+9ml7bz6Dalton
+9ki7cy6Kennesaw
+9eh7lc6Hinesville
+9jr7eb6Redan
+9jr7cl6Douglasville
+9g57ku6Statesboro
+9kc7ep6Lawrenceville
+9kq7d86Woodstock
+9hs7bt6LaGrange
+9kg7ea6Duluth
+9j57jv6Evans
+9k57du5Chamblee
+9j67e15Stockbridge
+9k17e25Tucker
+9ja7bo5Carrollton
+9l47db5Canton
+9ix7e95McDonough
+9id7dy5Griffin
+9f87mb5Pooler
+9jp7dx5Candler-McAfee
+9kn7cs5Acworth
+9jt7du5Decatur
+9kr7el5Sugar Hill
+9jb7d65Union City
+9kx7cg4Cartersville
+9k27em4Snellville
+9je7dn4Forest Park
+9jy7dt4North Druid Hills
+9hw7gt4Milledgeville
+9bo7eq4Thomasville
+9kl7eh4Suwanee
+9bd7lh4St. Marys
+9ix7df4Fayetteville
+9dd7g14Tifton
+9jv7dt4North Decatur
+9ka7e34Norcross
+9bk7l34Kingsland
+9lu7c14Calhoun
+9ge7hq4Dublin
+9cj7ln4Brunswick
+9f37e14Americus
+9j97dj4Riverdale
+9jj7em4Conyers
+9jv7cu4Lithia Springs
+9g67ff4Perry
+9kf7fg4Winder
+9jr7dx4Belvedere Park
+9ew7n34Wilmington Island
+9jp7c43Villa Rica
+9k27cs3Powder Springs
+9jh7df3College Park
+9ju7dq3Druid Hills
+9cm7f93Moultrie
+9cp7j83Waycross
+9j97d23Fairburn
+9jc7f23Covington
+9cl7lv3Saint Simon Mills
+9ks7eo3Buford
+9jv7fh3Monroe
+9ix7jo3Grovetown
+9cj7lz3Saint Simons Island
+9k87cc3Dallas
+9k57ea3Lilburn
+9bu7d23Bainbridge
+9jx7e03Clarkston
+9eq7m63Richmond Hill
+9eu7md3Georgetown
+9dj7hv3Douglas
+9k07eb3Mountain Park
+9fr7cj3Cusseta
+9k07ey3Loganville
+9es7fa2Cordele
+9k67dw2Doraville
+9kx7da2Holly Springs
+9fi7j32Vidalia
+9jv7dy2Scottdale
+9ks7fv2Jefferson
+9fq7mc2Rincon
+9n37b62Fort Oglethorpe
+9bs7e42Cairo
+9kh7b62Cedartown
+9jn7dx2Panthersville
+9k27de2Vinings
+9dt7kj2Jesup
+9kr7fc2Braselton
+9hd7dr2Thomaston
+9e37gr2Fitzgerald
+9f77ml2Garden City
+9gf7ez2Fort Valley
+9cp7lq2Country Club Estates
+9ep7mv2Skidaway Island
+9m27gj2Toccoa
+9k87d62Fair Oaks
+9co7lk1Dock Junction
+9fb7mk1Port Wentworth
+9gn7fj1Centerville
+9kf7gb1Country Club Estates^Athens
+9kh7f51Auburn
+9gk7jb1Swainsboro
+9j07do1Irondale
+9jm7dt1Gresham Park
+9ir7dw1Hampton
+9ja7dq1Morrow
+9iz7d01Tyrone
+9me7b41LaFayette
+9jx7cx1Austell
+9ez7my1Whitemarsh Island
+9n37b41Fairview
+9l07g61Commerce
+9iz7iu1Thomson
+9kz7ev1Flowery Branch
+9ji7dj1Hapeville
+9ht7e81Barnesville
+9il7gd1Eatonton
+9iw7dt1Lovejoy
+9lx7eq1Dahlonega
+9jo7bh1Bremen
+9jg7dr1Conley
+9jx7e71Stone Mountain
+9dl7f41Sylvester
+9in7ed0Locust Grove
+9hm7hz0Sandersville
+9f37hq0McRae
+9l17ea0Cumming
+9hx7k60Waynesboro
+9fo7g50Hawkinsville
+9kf7ey0Dacula
+9ci7ga0Adel
+9fg7gy0Eastman
+9bn7k70Folkston
+9gp7fc0Byron
+9cr7e30Camilla
+9eq7kf0Glennville
+§USA|NE|Nebraska
+a4m6hifOmaha
+a3c6fhdLincoln
+a4a6hn8Bellevue
+a3p6au7Grand Island
+a3268s6Kearney
+a536fy5Fremont
+a2r6ap5Hastings
+a6r6de5Norfolk
+a486435North Platte
+a536dj5Columbus
+a4b6h84Papillion
+a4e6h94La Vista
+a6b5w13Scottsbluff
+a7z6g73South Sioux City
+a1v6f93Beatrice
+a4e6gx3Chalco
+a3a66y2Lexington
+a6y5y92Alliance
+a675w22Gering
+a4v6gm2Elkhorn
+a5e6gz1Blair
+a3j6cx1York
+a1o64h1McCook
+a306hq1Nebraska City
+a4q6gz1Hillsborough
+a3n6ea1Seward
+a2v6eo1Crete
+a4a5xy1Sidney
+a3x6ho1Plattsmouth
+a556ee1Schuyler
+a4h6h81Ralston
+a8z5xw0Chadron
+a7b6ei0Wayne
+a2c67z0Holdrege
+a4a6go0Gretna
+§USA|MO|Missouri
+9ym6laeKansas City
+9xb6xgdSt. Louis|Saint Louis
+9te6oubSpringfield
+9y76rjaColumbia
+9yl6lqaIndependence
+9ym6lwaEast Independence
+9y36lu9Lee's Summit
+9xt6w29O'Fallon
+a0h6kj9Saint Joseph
+9xq6wo8Saint Charles
+9ye6m48Blue Springs
+9xs6w97Saint Peters
+9xr6x47Florissant
+9t06lh7Joplin
+9xe6we7Chesterfield
+9x66rz7Jefferson City
+9tn6zc7Cape Girardeau
+9wv6x66Oakville
+9x66w66Wildwood
+9xt6vn6Wentzville
+9xe6x56University City
+9x86wh6Ballwin
+9z16lq6Liberty
+9yd6lm6Raytown
+9wz6x46Mehlville
+9x66wv5Kirkwood
+9xj6wt5Maryland Heights
+9yw6ld5Gladstone
+9xp6wz5Hazelwood
+9y16lf5Grandview
+9x76x05Webster Groves
+9xt6lf5Belton
+9xi6p15Sedalia
+9wr6wy5Arnold
+9xm6x55Ferguson
+9sw6ov5Nixa
+9xs6ln4Raymore
+9x36x34Affton
+9vf6t34Rolla
+9xo6nm4Warrensburg
+9xr6xe4Spanish Lake
+9xv6x74Old Jamestown
+9su6p34Ozark
+9xe6wu4Creve Coeur
+9x86wl4Manchester
+9uy6wu4Farmington
+a0b6u84Hannibal
+a1n6qu4Kirksville
+9s46wx4Poplar Bluff
+9x16x84Lemay
+9sg6z54Sikeston
+9x06x04Concord
+9t46oc4Republic
+9xi6x04Overland
+9xc6x44Clayton
+9ur6s03Fort Leonard Wood
+9tu6yx3Jackson
+9xk6xa3Jennings
+9uo6qm3Lebanon
+9xs6vt3Lake Saint Louis
+9ta6m13Carthage
+9x46v73Washington
+9zi6r83Moberly
+9ye6mc3Grain Valley
+9yo6p43Marshall
+9xl6wy3Saint Ann
+9xx6sl3Fulton
+9xp6vz3Dardenne Prairie
+9s16sv3West Plains
+9sf6lv3Neosho
+9w66ww3Festus
+9x46wy3Crestwood
+a236kh3Maryville
+9xp6wv3Bridgeton
+9yt6ss3Mexico
+9ya6va3Troy
+9za6m93Excelsior Springs
+9rs6p23Branson
+9t76lm3Webb City
+9x96wq3Town and Country
+9wt6v72Union
+9xm6xd2Bellefontaine Neighbors
+9uh6oj2Bolivar
+9qo6xu2Kennett
+9wy6w92Eureka
+9xd6lx2Harrisonville
+a0e6m82Cameron
+a0k6o52Chillicothe
+9zd6lw2Kearney
+9x76wd2Ellisville
+9zf6la2Smithville
+9xn6x32Berkeley
+9sl6n32Monett
+9wl6ni2Clinton
+9v56wk2Park Hills
+9wx6wn2Murphy
+9xd6wy2Ladue
+9x86wt2Des Peres
+9x26wv2Sunset Hills
+9xb6x42Richmond Heights
+9y96qe2Boonville
+9us6ye2Perryville
+9xr6m52Pleasant Hill
+9v46lx2Nevada
+9xt6uu2Warrenton
+9xa6x12Brentwood
+9s86y41Dexter
+9x96x41Maplewood
+9yd6mj1Oak Grove
+9xf6wy1Olivette
+9ta6lb1Carl Junction
+9xj6x21Saint Johns
+9x26wy1Sappington
+9sp6no1Aurora
+9ww6vy1Pacific
+9tq6px1Marshfield
+9w56us1Sullivan
+9vc6wg1Bonne Terre
+9x36wn1Valley Park
+9xr6x91Black Jack
+9xj6x11Saint John
+9vy6wg1De Soto
+9yw6l01Parkville
+9x76x21Shrewsbury
+9t46on1Battlefield
+9qj6yy1Caruthersville
+9x86wy1Glendale
+a1c6ny1Trenton
+9sk6zt0Charleston
+9wi6wx0Barnhart
+9wc6ww0Pevely
+9z46my0Richmond
+9xj6w30Weldon Spring
+9xx6ly0Greenwood
+9tn6oh0Willard
+a0e6r50Macon
+9xn6xg0Glasgow Village
+9za6uo0Bowling Green
+9v36rw0Waynesville
+9yc6n10Odessa
+9v56wk0Flat River
+a0y6kl0Savannah
+9xn6x70Dellwood
+§North Macedonia||
+a6ofjjeSkopje
+a71fkc9Kumanovo
+a4vfjv9Prilep
+a3zfja8Bitola
+a6qfjk8Čair
+a6pfi98Tetovo
+a6jfjq8Kisela Voda
+a5wfkh8Veles
+a64fi37Gostivar
+a5zflo7Shtip
+a58fh47Centar Župa
+a48fhs7Ohrid
+a6pfjb7Gjorče Petro
+a53fl57Kavadarci
+a4efhg6Struga
+a6rfjl6Butel
+a6gfm96Kochani
+a54fmw6Strumica
+a5bfi86Kičevo
+a74fjz5Lipkovo
+a6mfii5Zelino
+a6ofj95Saraj
+a5ofme5Radovis
+a6wfih5Tearce
+a78fm15Kriva Palanka
+a6sfjj5Šuto Orizare
+a4afmi5Gevgelija
+a58fld4Negotino
+a6gfjt4Studeničani
+a6cfmj4Vinica
+a5cfh04Debar
+a6cfi04Negotino^Skopje
+a6lfn94Delcevo
+a45fid4Resen
+a6nfjy4Ilinden
+a6lfia4Brvenica
+a6jfi54Kamenjane
+a6gfi44Bogovinje
+a5ufni3Berovo
+a6bfkz3Sveti Nikole
+a6rfjw3Arachinovo
+a6oflm3Probishtip
+a68fia3Cegrane
+a54fn53Bosilovo
+a57fmx3Vasilevo
+a5lfi63Zajas
+a52fnk3Novo Selo
+a6pfj73Kondovo
+a52fjl3Dolneni
+a6ifjs2Dračevo
+a6wflm2Kratovo
+a63fi32Dolna Banjica
+a6kfjj2Sopište
+a5lfh82Rostusa
+a6ufjl2Radishani
+a4nfh82Labunista
+a67fi12Vrapčište
+a4kfhc2Velesta
+a6yfje2Chucher-Sandevo
+a4gfmq2Bogdanci
+a4mfhk2Delogožda
+a6ifk22Ibraimovo
+a6sfi42Šipkovica
+a6rfic2Džepčište
+a6qfmr2Makedonska Kamenica
+a6vfio1Jegunovce
+a61fhw1Vrutok
+a4ufj91Krivogashtani
+a5bfiy0Makedonski Brod
+a4xfj10Krusevo
+§Canada|NS|Nova Scotia
+ae08zeeHalifax
+ai698uaSydney
+ae38zeaDartmouth
+aee8z47Lower Sackville
+ae18ze5Downtown Halifax
+ae18za5Halifax West End
+ae98z55Bedford
+ae48zj4Woodlawn
+adz8ze4Halifax South End
+ae38zo4Cole Harbour
+agm91z4New Glasgow
+aic99g4Glace Bay
+ae28z54Clayton Park West
+ae08z94Armdale
+ae38zb3Halifax North End
+ag19093Truro
+af88wu3Kentville
+aig98q3Sydney Mines
+ady8zo3Eastern Passage
+aei8za3Fall River
+adx8za2Spryfield
+ae38z82Rockingham
+ahb8xo2Amherst
+ae78z52Millview
+ae48zn2Forest Hills
+ada8ws2Bridgewater
+ae18z82Fairview
+ae48ze2Albro Lake
+ae18zh2Woodside
+ai498t1Membertou
+ae38zh1Manor Park
+ae68zc1Burnside
+ae08zc1Quinpool District
+ae68zh1Port Wallace
+abr8sc1Yarmouth
+aih9941New Waterford
+ae48zd1Harbourview
+aeu8zi1Enfield
+ae18zb1Westmount
+ae38zf1Downtown Dartmouth
+ady8zb1Williams Lake
+ae98yu1Hammonds Plains
+aei8z41Beaver Bank
+aid98n0North Sydney
+ae28yx0Timberlea
+ae38zb0Convoy Place
+ah595q0Princeville
+ae18zo0Willowdale
+aex8vn0Greenwood
+ae28z70Clayton Park
+ae08zj0Imperoyal
+ag290c0Bible Hill
+agq93s0Antigonish
+§USA|VA|Virginia
+9sd80yeVirginia Beach
+9sd803cNorfolk
+9sa805cChesapeake
+9ub7wucRichmond
+9y07xucArlington
+9sq7zpbNewport News
+9xs7xzbAlexandria
+9sw7zzbEast Hampton
+9sv7zxbHampton
+9tj7pyaRoanoke
+9sa7zv9Portsmouth Heights
+9sc8029Portsmouth
+9s17za9Suffolk
+9s07z99South Suffolk
+9tx7s69Lynchburg
+9xw7wx8Centreville
+9xc7x98Dale City
+9tw7s28West Lynchburg
+9y97x68Reston
+9wt7sx7Harrisonburg
+9yo7wk7Leesburg
+9y57xm7McLean
+9vn7u07Charlottesville
+9uf7wk7Tuckahoe
+9tf7on7Blacksburg
+9yg7wr7Ashburn
+9rn7rg7Danville
+9xn7ws7Manassas
+9xh7xa7Lake Ridge
+9xr7xd7Burke
+9xv7xk7Annandale
+9uh7x36Mechanicsville
+9xo7wj6Linton Hall
+9y07xa6Oakton
+9y57x06Oak Hill
+9tf7x06Petersburg
+9xr7xl6Springfield
+9xy7xl6West Falls Church
+9we7wu5Fredericksburg
+9yd7wx5Sterling
+9yv7uw5Winchester
+9tl7pn5Salem
+9tf7pr5Cave Spring
+9ul7wf5Short Pump
+9y97x15Herndon
+9vz7sd5Staunton
+9y47wq5South Riding
+9xx7x95Fairfax
+9xx7xr5Baileys Crossroads
+9y17wx5Chantilly
+9xu7xq5Lincolnia
+9xp7xi5West Springfield
+9tm7xb5Hopewell
+9t57on5Christiansburg
+9vr7sv5Waynesboro
+9ts7ww5Chester
+9xk7xr5Woodlawn
+9xr7xt4Rose Hill
+9y47xh4Tysons
+9x97x64Montclair
+9xi7xh4Lorton
+9u77wb4Midlothian
+9u17wt4Meadowbrook
+9xq7xp4Franconia
+9tj7wz4Colonial Heights
+9wv7vc4Culpeper
+9t57o64Radford
+9y27xj4Idylwood
+9ro7jp4Bristol
+9uk7wp4Laurel
+9y27xd4Vienna
+9u87wk4Bon Air
+9xl7wx4Buckhall
+9xr7wq4Sudley
+9y67xb4Wolf Trap
+9xl7xy4Fort Hunt
+9x57xd4Cherry Hill
+9xn7xw4Hybla Valley
+9xq7wt4Manassas Park
+9ub7x74Highland Springs
+9yc7xb4Great Falls
+9xz7xh4Merrifield
+9y47ut4Front Royal
+9tj7yx3Williamsburg
+9xq7wo3Bull Run
+9ue7wz3East Highland Park
+9un7wp3Glen Allen
+9tq7py3Hollins
+9xp7xw3Groveton
+9y07xn3Falls Church
+9rx7q53Martinsville
+9xt7xa3Kings Park West
+9tz7wb3Brandermill
+9xm7xm3Newington
+9xj7xu3Mount Vernon
+9ye7wo3Broadlands
+9to7ru3Timberlake
+9t47zx3Poquoson
+9xs7x73Fairfax Station
+9yc7x53Dranesville
+9uh7ws3Lakeside
+9yg7x23Sugarland Run
+9xs7wf3Gainesville
+9tz7s83Madison Heights
+9xr7xx3Huntington
+9yi7x52Lowes Island
+9yg7wz2Countryside
+9vc7uf2Lake Monticello
+9xj7vw2Warrenton
+9th7x72Fort Lee
+9ya7wm2Brambleton
+9uq7wf2Wyndham
+9y27xx2Rosslyn
+9xx7xo2Lake Barcroft
+9th7zi2Gloucester Point
+9xz7xo2Seven Corners
+9vn7sh2Stuarts Draft
+9yq7w52Purcellville
+9ts7rr2Forest
+9xk7wm2Bristow
+9sx7nm2Pulaski
+9y17xi2Dunn Loring
+9rw7yc2Franklin
+9xx7xg2Woodburn
+9y67wz2Floris
+9sq7z52Smithfield
+9tk7q22Vinton
+9x37x62Triangle
+9tm7u92Farmville
+9xz7x02Greenbriar
+9rz7ka2Abingdon
+9xp7w32New Baltimore
+9sn7ms2Wytheville
+9xq7wq2West Gate
+9u87x21Montrose
+9ry7su1South Boston
+9ug7wr1Dumbarton
+9vw7u41Hollymead
+9u87x81Sandston
+9xr7wv1Yorkshire
+9u67x61Fort Lee^Richmond
+9uw7ws1Ashland
+9vu7sn1Fishersville
+9xc7ww1Independent Hill
+9s07q01Collinsville
+9ty7w81Woodlake
+9xs7xk1North Springfield
+9uy7rc1Lexington
+9wh7w01Lake of the Woods
+9xx7xe1Mantua
+9xj7xp1Fort Belvoir
+9ru7n81Galax
+9xk7xg1Laurel Hill
+9wu7x11Aquia Harbour
+9tg7wx1Ettrick
+9ut7rl1Buena Vista
+9yb7uc1Strasburg
+9tp7r41Bedford
+9xr7xy1Belle Haven
+9ty7ww1Bellwood
+9y37xk1Pimmit Hills
+9yi7wp1Belmont
+9sb7ll1Marion
+9wm7sm1Bridgewater
+9u17ww0Bensley
+9uz7pt0Covington
+9sg7i50Big Stone Gap
+9xd7xb0Potomac Mills
+9vr7te0Crozet
+9t17kt0Richlands
+9rx7wm0Emporia
+9uj7wx0Chamberlayne
+9th7m90Bluefield
+9y07tx0Woodstock
+9x57x70Dumfries
+§South Sudan||
+7bhgbqeJuba
+7n1g0ldWinejok
+79dg98dYei
+7ohgbybMalakal
+7jeg1raWau
+7l2g1q9Kuacjok
+§Guinea-Bissau||
+7uycooeBissau
+7uzcom8Bairro Militar
+§Palestinian Territory||
+9eaglveEast Jerusalem
+9digjreGaza
+9d2gjbbKhān Yūnis
+9dlgjsbJabālyā
+9dlglhbHebron
+9figlxaNablus
+9cygj4aRafaḩ
+9dagjf8Dayr al Balaḩ
+9dngju8Bayt Lāhyā
+9e2glk8Battir
+§Slovakia||
+anrf7jeBratislava|Pressburg
+apbfj2cKošice
+anof7laPetržalka
+ao7fa89Nitra
+aq4fj09Prešov
+aqqfc29Žilina
+apefd79Banská Bystrica
+aoef8v8Trnava
+aptfa48Trenčín
+aqbfck7Martin
+aqafge7Poprad
+anrf7h7Staré Mesto
+aphfbr7Prievidza
+aoxfd77Zvolen
+aqgfb66Považská Bystrica
+anbfag6Nové Zámky
+apffkw6Michalovce
+anrf7e6Karlova Ves
+anvf7c6Dúbravka
+apyfh46Spišská Nová Ves
+anofaw6Komárno
+amofac6Komárno^Petržalka
+anyfbp6Levice
+apyfkw6Humenné
+aqxfj36Bardejov
+aqcfei6Liptovský Mikuláš
+anrf7d6Dlhé diely
+aozf9j5Piešťany
+aqbfdn5Ružomberok
+ao9fen5Lučenec
+ao5f7z5Pezinok
+aowfah5Topoľčany
+anpf7t5Podunajské Biskupice
+ap3fkc5Trebišov
+anbf8x5Dunajská Streda
+arcfc75Čadca
+aq3flj5Snina
+aq0fah5Dubnica nad Váhom
+aoeffm5Rimavská Sobota
+ap3fb25Partizánske
+anqf7t5Vrakuňa
+aptfk84Vranov nad Topľou
+anrf9o4Šaľa
+anyf8c4Senec
+aojf9g4Hlohovec
+apkfek4Brezno
+ap8f894Senica
+apgf9j4Nové Mesto nad Váhom
+aokf7a4Malacky
+aqpfdm4Dolný Kubín
+anxf764Devínska Nová Ves
+ap6fh24Rožňava
+aqgfax4Púchov
+aozfcd4Žiar nad Hronom
+apcfaq4Bánovce nad Bebravou
+apdfc44Handlová
+aqyfhh4Stará Ľubovňa
+apof7v4Skalica
+anvf994Galanta
+aqifgr4Kežmarok
+ao5f994Sereď
+aqyfc63Kysucké Nové Mesto
+aq6fh73Levoča
+aowfdy3Detva
+anff833Šamorín
+ao3f7b3Stupava
+aqefim3Sabinov
+aoffb43Zlaté Moravce
+aqqfbk3Bytča
+ap8ffw3Revúca
+aplf7o3Holíč
+apgf8t2Myjava
+anxfdr2Veľký Krtíš
+an4f9y2Kolárovo
+apxfaf2Nová Dubnica
+ap1fic2Moldava nad Bodvou
+aqzfjx2Svidník
+aqofk52Stropkov
+ao3ff22Fiľakovo
+aolfcj2Banská Štiavnica
+amrfc02Štúrovo
+anlfai2Šurany
+ao9f832Modra
+apzfh02Smižany
+ar2fec2Tvrdošín
+apvfi02Krompachy
+anwf822Bernolákovo
+apafk62Sečovce
+aovflc2Veľké Kapušany
+ao0fav2Vráble
+apif952Stará Turá
+amyf9d2Veľký Meder
+ankf7y1Dunajská Lužná
+anyf7v1Chorvátsky Grob - Čierna Voda
+anvf7d1Lamač
+aqafg51Svit
+aocfcy1Krupina
+ar9fe41Námestovo
+amzfaj1Hurbanovo
+aqffck1Vrútky
+aoifl21Kráľovský Chlmec
+aqafii1Jarovnice
+anvf7y1Ivanka pri Dunaji
+aoyfe91Hriňová
+ar8fbq1Turzovka
+aq8fes1Liptovský Hrádok
+ar4feh1Trstená
+anjfcn1Šahy
+aq8fiw1Veľký Šariš
+aoifbs1Nová Baňa
+aoifgh1Tornaľa
+aqnfgu1Spišská Belá
+aoxfff1Hnúšťa
+anhfbt1Želiezovce
+anzf811Chorvátsky Grob
+ar8fcb1Krásno nad Kysucou
+aqjfi81Lipany
+aq1fac1Nemšová
+apqfce1Turčianske Teplice
+ap1fj91Čaňa
+aqafax1Beluša
+ao1f7u1Svätý Jur
+apeflm0Sobrance
+apqfi60Gelnica
+aqdfbs0Rajec
+aqvfku0Medzilaborce
+arcfcg0Oščadnica
+aoofc00Žarnovica
+ap2f980Vrbové
+arcfc20Raková
+ar7fdl0Zákamenné
+anxf7t0Bratislava - Vajnory
+anmf7w0Rovinka
+aqrfgk0Lendak
+anwf900Sládkovičovo
+aq4fao0Ilava
+ao6f870Šenkvice
+an1f8u0Gabčíkovo
+arifci0Skalité
+aojfez0Poltár
+arhfe40Rabča
+apmfgl0Dobšiná
+anlfa70Tvrdošovce
+ao2f7z0Slovenský Grob
+an5fad0Nesvady
+apjfbn0Bojnice
+anbfar0Dvory nad Žitavou
+§Albania||
+a4tff2eTirana
+a4sfe1cDurrës
+a2ffe4aVlorë
+a47ffsaElbasan
+a6vfe79Shkodër
+a3qfeq8Lushnjë
+a33fff8Berat
+a34fed8Fier-Çifçi
+a2ufhq8Korçë
+a35fec8Fier
+a5bfez7Krujë
+a3mfhd7Pogradec
+a6wfgq6Kukës
+a3cffc6Kuçovë
+a4ffec6Kavajë
+a59fg65Bulqizë
+a1cffy5Gjirokastër
+a4efgg5Librazhd
+a2wfel5Patos Fshat
+a0sffk5Sarandë
+a4sfe74Rrashbull
+a62fek4Lezhë
+a58fes4Fushë-Krujë
+a41fev4Peqin
+a30fei4Patos
+a5tfgr3Peshkopi
+a3zffi3Cërrik
+a4vfed3Shijak
+a4yfea3Sukth
+a5ofer3Laç
+a4gfgi3Librazhd-Qendër
+a4ufeb3Xhafzotaj
+a1yffm3Tepelenë
+a3jfg23Gramsh
+a4yfew3Kamëz
+a5ffeo2Thumanë
+a3afez2Kutalli
+a54fev2Nikël
+a4zff32Zall-Herr
+a36ffe2Otllak
+a3affc2Perondi
+a46ffz2Shushicë
+a32ffd2Velabisht
+a45fh62Rajcë
+a5ifep2Mamurras
+a2vfe32Novoselë
+a1rfgj1Përmet
+a5lffl1Burrel
+a22fhg1Ersekë
+a5bfft1Klos
+a3aff41Poshnjë
+a2vfib1Bilisht
+a39ff81Ura Vajgurore
+a53fef1Manzë
+a44fen1Rrogozhinë
+a3tfep1Golem
+a65fef1Shëngjin
+a2lfek1Selenicë
+a61ff81Rrëshen
+a3wfe91Divjakë
+a36feq1Roskovec
+a6sffa1Pukë
+a41ffg1Papër
+a0zffu1Delvinë
+a43fh30Përrenjas
+a4cfgo0Hotolisht
+a3fffa0Kozarë
+a4lff50Petrelë
+a5dfgq0Shupenzë
+a33fel0Zharrëz
+a4mfem0Ndroq
+a5ffeg0Ishëm
+§Puerto Rico||
+8db8sdeSan Juan
+8d48s8cBayamón
+8d28ssbCarolina
+8c18qybPonce
+8db8qo9Arecibo
+8cn8sj9Caguas
+8d08sd9Guaynabo
+8cz8sn9Trujillo Alto
+8ck8pi9Mayagüez
+§Switzerland||
+allejreZürich|Zuerich
+aiced3cGeneva|Genève|Genf
+am4eh1bBasel
+aj8eefbLausanne
+akfegpaBern
+alzek8aWinterthur
+akpej39Luzern
+alqem19Sankt Gallen
+ahtekw8Lugano
+akyeg58Biel/Bienne
+alqejo8Zürich (Kreis 11)
+alkejm7Zürich (Kreis 3)
+almejk7Zürich (Kreis 9)
+ajveh67Thun
+aibel27Bellinzona
+akcegl7Köniz
+ak0efv6Fribourg
+akueez6La Chaux-de-Fonds
+amiejz6Schaffhausen
+alpejm6Zürich (Kreis 10)
+ak5emh6Chur
+al7eki6Rapperswil
+aljek86Uster
+aifegg6Sitten
+alleju6Zürich (Kreis 7)
+akjef96Neuchâtel
+akseiz6Emmen
+al1ejo6Zug
+ajyeeg6Yverdon-les-Bains
+aieecw6Vernier
+alnejq6Zürich (Kreis 6)
+aliejo6Zürich (Kreis 2)
+alnejl6Zürich (Kreis 9) / Altstetten
+aloeju5Zürich (Kreis 12)
+aibecz5Lancy
+almejo5Zürich (Kreis 4) / Aussersihl
+aizef75Montreux
+am4ekq5Frauenfeld
+aknej15Kriens
+alhekg5Wetzikon
+aluel55Wil
+ajiefm5Bulle
+alaejw5Horgen
+amdeli5Kreuzlingen
+alreju5Opfikon
+alneic5Aarau
+allejn5Zürich (Kreis 3) / Sihlfeld
+ajaeeb5Renens
+aloejc5Dietikon
+al4ejp4Baar
+am0ejq4Bülach
+aloejq4Zürich (Kreis 6) / Unterstrass
+am6eh94Riehen
+aj2ef04Vevey
+aloejy4Dübendorf
+aifecw4Meyrin
+aiaed24Carouge
+alvej34Baden
+alyeh34Reinach
+aljehy4Olten
+ai2efn4Martigny-Ville
+alvej54Wettingen
+am3egy4Allschwil
+alpejq4Zürich (Kreis 11) / Oerlikon
+alqejr4Zürich (Kreis 11) / Seebach
+aihefb4Monthey
+al7ekk4Jona
+aiaecy4Onex
+alqejn4Zürich (Kreis 11) / Affoltern
+aloejm4Zürich (Kreis 10) / Höngg
+alqelp4Gossau
+am0eh94Muttenz
+aiuedc4Nyon
+ailegy4Sierre
+al5egy4Solothurn
+al2eji4Cham
+allejl4Zürich (Kreis 9) / Albisrieden
+akqeh74Burgdorf
+am0ekd4Oberwinterthur (Kreis 2)
+alteju4Kloten
+aj7eei4Pully
+alxek84Stadt Winterthur (Kreis 1)
+akpeiy4Littau
+aliejp4Zürich (Kreis 2) / Wollishofen
+al3egk4Grenchen
+akxekb4Einsiedeln
+ai9ekg4Locarno
+alnels4Herisau
+aloejp4Zürich (Kreis 10) / Wipkingen
+ajyeh74Steffisburg
+aj7ee24Morges
+aljejs4Zürich (Kreis 8)
+alwekd4Seen (Kreis 3)
+alfejo4Adliswil
+akmek14Schwyz
+ahfeky3Mendrisio
+alkejn3Zürich (Kreis 3) / Alt-Wiedikon
+am0ehd3Pratteln
+am0em73Arbon
+al5ekc3Freienbach
+albek13Meilen
+al6eho3Langenthal
+am2eh13Binningen
+aljej03Wohlen
+aldejs3Thalwil
+al7ek33Wädenswil
+aktejg3Küssnacht
+aibed83Thônex
+akdegt3Muri
+almejn3Zürich (Kreis 4) / Hard
+alseld3Uzwil
+alwehh3Liestal
+aloejh3Schlieren
+alkege3Delémont
+alzek43Wülflingen (Kreis 6)
+ajoehd3Spiez
+akoel73Glarus
+akmej33Horw
+alcejh3Affoltern am Albis
+alkekf3Pfäffikon
+alqej93Spreitenbach
+alnejo3Zürich (Kreis 5)
+alpejw3Wallisellen
+aldei33Zofingen
+am0eh53Münchenstein
+akhegs3Ittigen
+algeju3Küsnacht
+aksej63Ebikon
+aiked43Versoix
+am3elu3Amriswil
+aloejv3Zürich (Kreis 12) / Hirzenbach
+alweit3Brugg
+aldekk3Hinwil
+akdeh03Worb
+alxekb3Mattenbach (Kreis 7)
+akregb2Lyss
+ak7eh02Münsingen
+ak0enc2Davos
+am3ehn2Rheinfelden
+aiyedf2Gland
+almemj2Altstätten
+alneiq2Lenzburg
+ai9ed02Plan-les-Ouates
+ajaeec2Prilly
+aj1ef22La Tour-de-Peilz
+aiced72Chêne-Bougeries
+alpejt2Zürich (Kreis 12) / Schwamendingen-Mitte
+akyejf2Rotkreuz
+aljek82Uster / Kirch-Uster
+al1emc2Buchs
+alfei12Oftringen
+almejp2Zürich (Kreis 4) / Langstrasse
+akaeix2Sarnen
+aj9ee82Ecublens
+am3eh62Birsfelden
+ainegs2Crans-Montana
+akqeer2Le Locle
+al5ek62Richterswil
+alzeh02Oberwil
+alveh42Aesch
+aioefc2Aigle
+alrek52Effretikon
+ajzefs2Villars-sur-Glâne
+amhejx2Neuhausen
+al1eij2Sursee
+ak2efa2Payerne
+allejs2Zürich (Kreis 7) / Hottingen
+alkejm2Zürich (Kreis 3) / Friesenberg
+alnejr2Zürich (Kreis 6) / Oberstrass
+almejp2Zürich (Kreis 5) / Gewerbeschule
+akqejo2Arth
+akmegp2Münchenbuchsee
+ai9ed62Veyrier
+aifed02Le Grand-Saconnex
+aiaecw2Bernex
+alpeli2Flawil
+alyeh02Therwil
+alaekm2Rüti
+am5ela2Weinfelden
+ak8ek02Altdorf
+am4ehs2Möhlin
+alleig2Suhr
+ak9egu2Belp
+alxeh62Arlesheim
+al4eh12Zuchwil
+al9ekd2Hombrechtikon
+alnejf2Urdorf
+aj3eg92Gstaad
+al8eks2Eschenbach
+akhegg2Wohlen^Bern
+akkegq2Zollikofen
+alkejv2Zürich (Kreis 7) / Witikon
+alvemb2Goldach
+al2eje2Hünenberg
+alwemd2Rorschach
+am5em22Romanshorn
+alzek82Veltheim (Kreis 5)
+akfeml2Landquart
+aleek52Egg
+aieega2Conthey
+akeehn2Langnau
+aj6eel2Lutry
+al3ekl2Lachen
+alwek62Töss (Kreis 4)
+aluem32Wittenbach
+al4ejl2Steinhausen
+akgej92Stans
+alkejp2Zürich (Kreis 2) / Enge
+al1ej12Hochdorf
+alpel42Kirchberg
+aleel92Wattwil
+ahbel32Chiasso
+alxej21Obersiggenthal
+akyejv1Unterägeri
+akkejy1Ingenbohl
+alnek31Hegnau
+aiced71Chêne-Bourg
+altej51Neuenhof
+alaek61Männedorf
+ailehw1Visp
+al2eh01Biberist
+alaeiq1Reinach^Zürich
+akwei71Willisau
+ai9el11Giubiasco
+al1ekt1Schübelbach
+alcegh1Moutier
+ajbeej1Epalinges
+algeml1Oberriet
+ajyefw1Marly
+alxekq1Aadorf
+alkeid1Oberentfelden
+aipei71Naters
+ahuekx1Pregassona
+alrejj1Regensdorf
+alfehx1Rothrist
+ajbee81Bussigny
+al2egh1Lengnau
+al4eke1Pfäffikon^Zürich
+ak5efz1Düdingen
+al1ekq1Siebnen
+alzejv1Embrach
+alsejz1Bassersdorf
+almejs1Zürich (Kreis 7) / Fluntern
+aldejq1Langnau am Albis
+al3ek81Wollerau
+aldejt1Thalwil / Dorfkern
+akfeml1Igis
+algehy1Aarburg
+ak3em91Domat
+alkejt1Zürich (Kreis 7) / Hirslanden
+akxeg41Nidau
+alweiu1Windisch
+alqefo1Porrentruy
+alremr1Au
+ajfeh91Frutigen
+aimeff1Ollon
+aiaekh1Minusio
+ahuehj1Zermatt
+ai0eg21Bagnes
+aj5eg61Saanen
+ajbeea1Crissier
+alneig1Buchs^Zürich
+alkeii1Gränichen
+aljej61Bremgarten
+akpej91Meggen
+ajaeee1Blécherette
+algejr1Kilchberg
+aluel01Sirnach
+albej61Muri^Zürich
+alweh61Dornach
+alveml1Thal
+akseil1Ruswil
+al2em81Grabs
+ahtekx1Viganello
+alyeiy1Untersiggenthal
+allehx1Trimbach
+allejq1Zürich (Kreis 1)
+akoeiq1Malters
+alzehg1Frenkendorf
+alqejy1Dietlikon / Dietlikon (Dorf)
+alaejw1Horgen / Horgen (Dorfkern)
+akpem81Sargans
+al4eh31Derendingen
+akiegu1Bolligen
+ai9ekc1Losone
+akueis1Neuenkirch
+aihefh1Bex
+alxeka1Mattenbach (Kreis 7) / Deutweg
+aijefb1Collombey
+ai6efr1Fully
+am0eh11Bottmingen
+aisekx1Biasca
+aluehp1Sissach
+algehd1Balsthal
+aliejt0Zollikon
+alpejj0Oberengstringen
+akdefs0Murten/Morat
+ahteku0Massagno
+ajkeef0Echallens
+al8ek80Stäfa
+aieecz0Les Avanchets
+akjef50Peseux
+alueht0Gelterkinden
+alnem30Teufen
+ajxeh10Uetendorf
+alhem50Appenzell
+alwel00Münchwilen
+alqegu0Laufen
+alreld0Oberuzwil
+alleke0Pfäffikon / Pfäffikon (Dorfkern)
+akrej80Adligenswil
+aihegf0Savièse
+alkejs0Zürich (Kreis 8) / Mühlebach
+al6eky0Uznach
+akheje0Buochs
+al3ehf0Herzogenbuchsee
+ajzeh40Heimberg
+alsej80Würenlos
+aljeix0Villmergen
+aj9ee90Chavannes
+akiej30Hergiswil
+al8eir0Menziken
+aibegb0Basse-Nendaz
+alnemu0Diepoldsau
+altems0Sankt Margrethen
+alzekc0Oberwinterthur (Kreis 2) / Guggenbühl
+alzekb0Oberwinterthur (Kreis 2) / Talacker
+akuej70Buchrain
+akteh20Kirchberg^Bern
+akpejr0Goldau
+al3ekk0Altendorf
+ajqef80Romont
+ajceef0Le Mont-sur-Lausanne
+aknegu0Urtenen
+aj3ef60Blonay
+alpeid0Küttigen
+akzefg0Saint-Imier
+akeeiz0Alpnach
+akaej00Kerns
+alpejs0Zürich (Kreis 12) / Saatlen
+aknehj0Sumiswald
+ajpeht0Unterseen
+altejp0Rümlang
+ajtee50Orbe
+aljek90Uster / Ober-Uster
+aj9ef60Châtel-Saint-Denis
+ai7ekd0Ascona
+ajoehv0Interlaken
+akleme0Bad Ragaz
+ak5ef10Estavayer-le-Lac
+allek40Greifensee
+alpejw0Wallisellen / Wallisellen-Ost
+aldejx0Herrliberg
+§USA|MN|Minnesota
+aey6oyeMinneapolis
+aeu6pfdSaint Paul
+aca6r5aRochester
+aek6ou9Bloomington
+ajy6s59Duluth
+af96oo9Brooklyn Park
+af16oe9Plymouth
+af76oe8Maple Grove
+aes6ps8Woodbury
+aeg6p78Eagan
+agk6mg8Saint Cloud
+ael6od8Eden Prairie
+afg6op8West Coon Rapids
+afc6ov8Coon Rapids
+afg6p18Blaine
+aed6ow8Burnsville
+ae16p08Lakeville
+aer6oa7Minnetonka
+ae96p27Apple Valley
+aep6op7Edina
+aeu6og7Minnetonka Mills
+aev6op7Saint Louis Park
+ak76f77Moorhead
+aco6mv7Mankato
+aev6po7Maplewood
+aeg6o77Shakopee
+aeo6ow6Richfield
+aej6pu6Cottage Grove
+af16p86Roseville
+ael6pk6Inver Grove Heights
+afn6ov6Andover
+af86or6Brooklyn Center
+aee6oq6Savage
+aeu6p16Longfellow Community
+aew6ps5Oakdale
+af96oy5Fridley
+acd6tg5Winona
+af86p95Shoreview
+afq6of5Ramsey
+acg6p15Owatonna
+aem6o75Chanhassen
+ae76oi5Prior Lake
+af86pn5White Bear Lake
+aef6o05Chaska
+abb6pr5Austin
+afu6o35Elk River
+afj6ok5Champlin
+ad16ox5Faribault
+aea6pb5Rosemount
+af36oo5Crystal
+ae06pa5Farmington
+aea6q35Hastings
+af76p45New Brighton
+af16op5Golden Valley
+afg6pf5Lino Lakes
+af46ol5New Hope
+adi6p84Northfield
+aep6pl4South Saint Paul
+af46oy4Columbia Heights
+afc6k04Willmar
+afs6pp4Forest Lake
+aes6pe4West Saint Paul
+af66q74Stillwater
+ab96on4Albert Lea
+aes6oe4Hopkins
+afk6ol4Anoka
+agq6mb4Sartell
+ads6qz4Red Wing
+afl6nu4Saint Michael
+alr6pu4Hibbing
+afp6oz4Ham Lake
+afh6n94Buffalo
+afr6o14Otsego
+alv6kg3Bemidji
+af36oq3Robbinsdale
+afg6pp3Hugo
+aep6lv3Hutchinson
+adh6hx3Marshall
+acp6mt3North Mankato
+agn6mf3Sauk Rapids
+ais6mc3Brainerd
+ad36lm3New Ulm
+afv6nh3Monticello
+aik6h43Fergus Falls
+af66ph3Vadnais Heights
+ab66ig3Worthington
+afa6p33Mounds View
+afj6o53Rogers
+ajs6r63Cloquet
+ael6nh3Waconia
+ahh6j23Alexandria
+afw6p43East Bethel
+af16pp3North Saint Paul
+aeo6pa3Mendota Heights
+ad46n03Saint Peter
+al86o73Grand Rapids
+afx6nl2Big Lake
+af36pf2Little Canada
+ab96lm2Fairmont
+agf6pq2North Branch
+af56p82Arden Hills
+ak16rs2Hermantown
+aeu6nt2Mound
+acg6o92Waseca
+ak26hr2Detroit Lakes
+ano6gu2Thief River Falls
+aem6nu2Victoria
+ahq6lw2Little Falls
+an56ei2East Grand Forks
+am06qy2Virginia
+agl6p22Cambridge
+afy6or2Oak Grove
+af06q02Lake Elmo
+af26p22Saint Anthony
+af76pt2Mahtomedi
+aex6o01Orono
+aiq6m31Baxter
+afy6po1Wyoming
+amp6fn1Crookston
+aeq6o11Shorewood
+adq6o21New Prague
+agk6ma1Waite Park
+afo6nv1Albertville
+ag36oo1Saint Francis
+aeu6no1Minnetrista
+ady6nj1Belle Plaine
+afd6lf1Litchfield
+agk6m01Saint Joseph
+afb6p01Spring Lake Park
+ap06oj1International Falls
+acb6qd1Kasson
+ae36nx1Jordan
+abu6r31Stewartville
+af46o21Medina
+af46nh1Delano
+aez6p70Falcon Heights
+afa6o50Corcoran
+aed6mh0Glencoe
+agd6oz0Isanti
+agn6hl0Morris
+ag86o10Zimmerman
+acb6qn0Byron
+aek6pp0Saint Paul Park
+aev6i40Montevideo
+afo6o90Dayton
+adq6js0Redwood Falls
+adh6rp0Lake City
+§Panama||
+7mz7r4ePanama City
+7n57r9dSan Miguelito
+7n47rcaJuan Díaz
+7lf7j19David
+7o07q29Colón
+7mu7qs9Arraiján
+7n97r28Las Cumbres
+7mo7qe8La Chorrera
+7n77rd7Pedregal
+7n97ri7Tocumen
+§USA|KS|Kansas
+9up6dmeWichita
+9ya6l1bOverland Park
+9yn6l5bKansas City
+9y06kmaOlathe
+9yh6i8aTopeka
+9y96jg9Lawrence
+9yg6kw8Shawnee
+9yu6fr8Manhattan
+9y76kv7Lenexa
+9xw6cv7Salina
+9vq6bz7Hutchinson
+9z76kc6Leavenworth
+9y96l66Leawood
+9uv6665Dodge City
+9vh63t5Garden City
+9wo6gu5Emporia
+9yf6f15Junction City
+9ub6dt5Derby
+9yb6l55Prairie Village
+9y06835Hays
+9xt6kb5Gardner
+9sw63o5Liberal
+9tx6ky4Pittsburg
+9vp6dl4Newton
+9wk69o4Great Bend
+9wl6cq3McPherson
+9v26ey3El Dorado
+9ur6e63Andover
+9xa6jd3Ottawa
+9tg6ek3Winfield
+9sy6eg3Arkansas City
+9z16ke3Lansing
+9ye6kz3Merriam
+9uc6dl3Haysville
+9zw6js2Atchison
+9tq6je2Parsons
+9sw6ie2Coffeyville
+9yf6l22Mission
+9up6em2Augusta
+9uo6iu2Chanute
+9te6i52Independence
+9tj6dj1Wellington
+9v46kx1Fort Scott
+9yn6f31Fort Riley North
+9v06do1Park City
+9yi6kg1Bonner Springs
+9v36dj1Valley Center
+9uk69q1Pratt
+9yg6l51Roeland Park
+9y46dz1Abilene
+9y66ju1Eudora
+9u36dw1Mulvane
+9ue62g1Ulysses
+9ya6k71De Soto
+9xm6kl1Spring Hill
+9x56kg0Paola
+9vc6j00Iola
+9zg63b0Colby
+9yq6ka0Basehor
+9yn6jv0Tonganoxie
+9zx6cq0Concordia
+§Estonia||
+bj4fsreTallinn
+bj3ft2aLasnamäe
+bg6fy99Tartu
+bj0fsk8Mustamäe
+bj4fss8Kesklinn
+bj5fsm8Põhja-Tallinn
+biyg2b8Narva
+bj2fsh7Haabersti
+bg7fs27Pärnu
+biyfsl7Nõmme
+bj0fzr6Kohtla-Järve
+bj2fsn6Kristiine
+bj7ft04Pirita
+bg4fv34Viljandi
+bj7fte4Maardu
+bivfx83Rakvere
+bftfmh3Kuressaare
+bj0g143Sillamäe
+benfz23Võru
+bggfsy3Tori
+beifwd3Valga
+biwg062Jõhvi
+biqfrt2Keila
+bhqfpe2Haapsalu
+bhlfuy1Paide
+bjbfsy1Haabneeme
+bj4fuo1Kuusalu
+bh7fxb1Jõgeva
+bizfsx1Peetri
+biyfso1Männiku
+bisfs70Saue
+bfqfxe0Elva
+bimfw40Tapa
+bivfsd0Laagri
+bixfty0Raasiku
+bhxfsv0Rapla
+bfafz70Põlva
+bhdfun0Türi
+§Namibia||
+57cf7geWindhoek
+5k8fex9Rundu
+568f0b9Walvis Bay
+570f0d7Swakopmund
+§UK|Wales|
+ax0dn6eCardiff
+axedl2dSwansea
+axbdnobNewport
+axidmf8Rhondda
+b1ddnp8Wrexham
+b1pdng8Buckley
+axedme8Tonypandy
+awsdmw8Barry
+ax3dm27Bridgend
+axkdkg7Llanelli
+axhdnm7Cwmbran
+axidlg7Neath
+axrdmm7Merthyr Tydfil
+ax4dm47Coity
+axmdnk6Pontypool
+axfdle6Briton Ferry
+axudn36Ebbw Vale
+b1sdnk6Deeside
+axcdmq6Pontypridd
+axndmf6Aberdare
+ax9dn26Caerphilly
+b21dln6Colwyn Bay
+b1wdnb5Flint
+b24dmb5Rhyl
+b1qdnl5Hawarden
+b19dni5Rhosllannerchrugog
+axvdkx5Ammanford
+awwdn75Penarth
+axddlu5Maesteg
+axjdks4Gorseinon
+axddne4Risca
+axkdl64Clydach
+b26dmj4Prestatyn
+azmdko4Aberystwyth
+b1vdkj4Bangor
+b1fdnh4Brymbo
+axidmy4Gelligaer
+ay2dk14Carmarthen
+ax0dlq4Porthcawl
+axjdn34Blackwood
+b24dld4Llandudno
+axwdn63Brynmawr
+axtdmz3Tredegar
+axwdi73Haverfordwest
+ax6dmn3Llantrisant
+awtdmb3Llantwit Major
+ax3dn23Whitchurch
+ax4dlq3Pyle
+axydnm3Abergavenny
+axndi13Milford Haven
+axkdn13Bargoed
+axhdmw3Nelson
+axidmt3Treharris
+axgdok3Chepstow
+b23dj53Holyhead
+ax5dn33Rhiwbina
+azwdmu3Newtown
+b20dm23Abergele
+axkdmm3Mountain Ash
+axpdnb2Abertillery
+axtdli2Ystalyfera
+axhdnb2Abercarn
+axxdoh2Monmouth
+ax6dm02Aberkenfig
+b1pdna2Mold
+axbdoc2Caldicot
+b1mdk52Caernarfon
+axldia2Pembroke Dock
+b22dld2Deganwy
+axadmh2Tonyrefail
+ax4dma2Pencoed
+axndks2Pontarddulais
+ax1dn22Llandaff
+axsdmv2Rhymney
+b1qdmi2Denbigh
+axkdk72Burry Port
+aybdml2Brecon
+axbdn42Bedwas
+ax7dmo2Beddau
+axidm92Treorchy
+axddnt2Caerleon
+awvdn31Dinas Powys
+axjdid1Pembroke
+axidmf1Ferndale
+axqdm91Hirwaun
+b1zdn11Holywell
+b0adn91Welshpool
+ax6dme1Brynna
+ax6dn51Thornhill
+axjdnb1Newbridge
+axcdmx1Abertridwr
+awrdmp1Rhoose
+axhdmr1Abercynon
+b1odnp1Broughton
+axkdna1Crumlin
+axado51Magor
+axado71Undy
+ax4dml0Pontyclun
+ax6dmg0Llanharan
+b1ddni0Coedpoeth
+axwdl90Brynamman
+axtdnf0Blaenavon
+b1jdms0Ruthin
+axhdmb0Pentre
+axrdly0Glyn-neath
+axedlk0Cwmafan
+az4dmm0Llandrindod Wells
+ayodj20Cardigan
+axodmn0Abercanaid
+axhdn10Hengoed
+b1hdnr0Gresford
+§USA|LA|Louisiana
+9976xseNew Orleans
+9ak6upcBaton Rouge
+9gd6nlcShreveport
+99a6xkbMetairie Terrace
+99a6xlbMetairie
+99y6seaLafayette
+99x6p49Lake Charles
+9gc6nn8Bossier City
+99b6xc8Kenner
+9gb6s47Monroe
+9cz6r77Alexandria
+9886w06Houma
+9926xq6Marrero
+99c6sy6New Iberia
+99j6wo6Laplace
+9av6v46Central
+9a46ym5Slidell
+9a66vb5Prairieville
+9936xx5Terrytown
+9gc6qo5Ruston
+9aq6wq4Hammond
+9926xs4Harvey
+9a06om4Sulphur
+98a6vx4Bayou Cane
+9ag6v84Shenandoah
+9e86pf4Natchitoches
+9936xv4Gretna
+9966y34Chalmette
+9at6s84Opelousas
+9b56us4Zachary
+98x6xp4Estelle
+98s6vq3Thibodaux
+9d06r93Pineville
+98z6wc3Bayou Boeuf
+9936vu3Grand Bayou Mobile Home Park
+9az6ur3Baker
+9986xe3River Ridge
+99x6rf3Crowley
+9gc6s13West Monroe
+9gm6ov3Minden
+98x6y13Belle Chasse
+9996s33Abbeville
+9ac6xt3Mandeville
+9956wz3Luling
+98y6xs3Woodmere
+99m6sh3Youngsville
+9bj6yf3Bogalusa
+98i6un3Morgan City
+9a66p53Moss Bluff
+9966x13Destrehan
+9gc6rx3Claiborne
+99r6sk3Broussard
+9996xl3Jefferson
+9bp6ov2DeRidder
+9h26sp2Bastrop
+9a06vg2Gonzales
+9ab6uu2Gardere
+9ap6ra2Eunice
+9906xx2Timberlane
+98l6wc2Raceland
+99y6qm2Jennings
+9ap6vc2Denham Springs
+9946xf2Waggaman
+9ao6xq2Covington
+9aq6ux2Merrydale
+99h6wh2Reserve
+9966xg2Harahan
+9c96p22Fort Polk South
+9a06s72Scott
+9a76y62Lacombe
+9a86sb2Carencro
+9936xm2Westwego
+9a36sq2Breaux Bridge
+9ac6uz2Oak Hills Place
+9976x42Saint Rose
+99z6rp1Rayne
+99u6ox1Prien
+99m6v91Donaldsonville
+9bm6qm1Oakdale
+9956xj1Bridge City
+97s6x61Galliano
+9856wy1Larose
+98s6tu1Franklin
+9b96rp1Ville Platte
+9ac6v11Village Saint George
+9ak6ws1Ponchatoula
+99z6yk1Eden Isle
+9g16up1Tallulah
+9ae6v61Old Jefferson
+9a56ul1Plaquemine
+98m6vr1Schriever
+9a26uy1Saint Gabriel
+9ci6oy1Leesville
+9ap6vm1Walker
+9gg6nz1Red Chute
+9ag6v01Inniswold
+99p6sx1Saint Martinville
+98h6ue1Patterson
+9826x21Cut Off
+9956y80Meraux
+98i6vt0Gray
+9ch6s90Marksville
+9936te0Jeanerette
+9av6uw0Brownsfield
+9gd6qh0Grambling
+9906vs0Chackbay
+9ap6v30Monticello
+9al6un0Port Allen
+9hp6od0Springhill
+§Lesotho||
+4okg0ceMaseru
+4prg1i8Maputsoe
+§USA|HI|Hawaii
+8l71pidHonolulu|Hawaii
+8l51pw7East Honolulu
+8lg1p67Pearl City
+8lg1p97Waiau-Pacific Palisades
+8la1ou7Makakilo / Kapolei / Honokai Hale
+8l91pg7Kalihi-Palama
+8gt1x77Hilo
+8lb1p97Joint Base Pearl Harbor Hickam
+8lc1pc7Aliamanu / Salt Lakes / Foster Village
+8lg1pu6Kailua
+8lf1p36Waipahu
+8lg1po6Kaneohe
+8l81pl6Makiki / Lower Punchbowl / Tantalus
+8l61py6Hawai’i Kai
+8la1pb6Airport
+8l51pl5McCully - Moiliili
+8ll1p25Mililani Town
+8k11td5Kahului
+8la1pj5Liliha - Kapalama
+8l51pl5Mō’ili’ili
+8l81po5Manoa
+8la1p15’Ewa Gentry
+8lr1p15Wahiawā-Whitmore
+8lo1p55Mililani Mauka
+8ld1ox5Makakilo-Makaīwa Hills-Kunia
+8jo1tf5Kīhei
+8l41po5Kaimukī
+8lc1pk5Kalihi Valley
+8lo1oz4Schofield-Wheeler
+8l51pk4Waikīkī
+8l41pn4Diamond Head / Kapahulu / Saint Louis Heights
+8l41pu4Niu Valley
+8lb1ov4Makakilo
+8lo1p54Mililani Mauka / Launani Valley
+8lq1p24Wahiawā
+8l81p34’Ewa Beach
+8lq1ox4Schofield Barracks
+8la1pl4Nuuanu - Punchbowl
+8l61pu4Kuliouou - Kalani Iki
+8m11pb4Koolauloa
+8la1ox4Kapolei Villages
+8lb1ov4Makakilo City
+8k11t94Wailuku
+8la1oy4Kapolei
+8lf1p13Royal Kunia
+8le1pc3Hālawa
+8lf1pa3Waimalu
+8le1pd3Hālawa Heights
+8lk1ol3Waianae
+8lf1op3Nānākuli
+8l71pq3Palolo
+8l61pi3Downtown
+8gk1uo3Kailua-Kona
+8k01ss3Lahaina
+8li1p43Waipio
+8gf1xj3Hawaiian Paradise Park
+8lg1p13Village Park
+8nc1lg2Kapa’a
+8gt1uq2Kalaoa
+8lk1pt2Marine Corps Base Hawaii - MCBH
+8li1om2Mā’ili
+8ld1pf2Moanalua
+8le1pb2’Aiea
+8k41tt2Haiku-Pauwela
+8hm1vl2Waimea
+8k51ta2Waihee-Waiehu
+8lk1pk2’Āhuimanu
+8k41ts2Ha'iku
+8gi1ut2Hōlualoa
+8l71p02Ocean Pointe
+8ln1oj2Mākaha
+8lb1p81Ford Island
+8jw1tq1Pukalani
+8ka1ss1Napili-Honokowai
+8jy1tt1Makawao
+8lb1pf1Moanalua Valley
+8lj1p91Pacific Palisades
+8la1p81Hickam Field
+8le1pd1Camp H.M. Smith
+8n21lb1Lihue
+8jr1tr1Kula
+8k21tj1Spreckelsville
+8le1pv1Keolu Hills
+8m51pc1Lā’ie
+8la1p01’Ewa Villages
+8n11kf1Kekaha-Waimea
+8jh1tg1Wailea
+8l51pu0Kuli’ou’ou
+8je1th0Wailea-Makena
+8l51pk0Ala Moana
+8lm1p30Waipi’o Acres
+8ld1p20West Loch Estates
+8lf1pc0’Aiea Heights
+8lb1pw0Waimanalo
+8la1pl0Dowsett Highlands
+8lc1oz0East Kapolei
+8m61oz0Sunset Beach-Pūpūkea
+8nb1la0Wailua Homesteads
+8l81pk0Pauoa
+8m51oy0Pupukea
+8le1p10Robinson Heights
+8l91ph0Farrington
+8le1pu0Enchanted Lake
+8l61pl0Punahou
+§UK|Northern Ireland|
+b5odfjdBelfast
+b6sdbp9Londonderry County Borough
+b6sdbp9Derry
+b5gdf89Lisburn
+b5udfl8Newtownabbey
+b5udg98Bangor
+b59de98Craigavon
+b5ldfo8Castlereagh
+b56de46Portadown
+b5ndg76Newtownards
+b60dfv6Carrickfergus
+b6edek6Ballymena
+b4idee5Newry
+b75ddh5Coleraine
+b5odbq5Omagh
+b60der4Antrim
+b6ddfu4Larne
+b4zdek4Banbridge
+b4zddh3Armagh
+b4zdas3Enniskillen
+b6adb93Strabane
+b5ndfw3Dundonald
+b5sdfu3Holywood
+b5edd73Dungannon
+b6xdcp3Limavady
+b5sdd93Cookstown
+b4xdg42Downpatrick
+b6zddx2Ballymoney
+b63dfc2Ballyclare
+b5jdg22Comber
+b63ddn2Magherafelt
+b7addd2Portstewart
+b5gdfn1Carryduff
+b4adem1Warrenpoint
+b4mdfn1Newcastle
+b5sdgm1Donaghadee
+b7cddj1Portrush
+b55dex1Dromore
+b46dfc1Kilkeel
+b5idde1Coalisland
+b54dfm0Ballynahinch
+b5fdba0Dromore^Belfast
+b7cdeo0Ballycastle
+b5wdfm0Jordanstown
+b63dei0Randalstown
+b5qder0Crumlin
+b5ydfp0Greenisland
+§Qatar||
+8w9hv5dDoha
+8w9huudAr Rayyān
+8wmhv3cLusail
+8w5hv89Al Maţār al ’Atīq
+8w7hv58Al Manşūrah
+8x2hv08Az̧ Z̧a’āyin
+§Gambia||
+7zcclodSerekunda
+7yvclr9Brikama
+7zbcln8Bununka Kunda
+7z9cll8Sukuta
+§Costa Rica||
+7pl7egdSan José
+7pr7hc8Limón
+7pr7eb8San Francisco
+§USA|AK|Alaska
+bo22bmdAnchorage
+by42ho6Fairbanks
+bfy3im6Juneau
+boc2cj5Eagle River
+by02i74Badger
+bov2cg3Knik-Fairview
+by62hg3College
+bp22cw2Wasilla
+bch3g32Sitka
+bp52d92Lakes
+b7q3qb2Ketchikan
+bp72cx2Tanaina
+blu27r1Kalifornsky
+bm727u1Kenai
+bp62cg1Meadow Lakes
+bp42dt1Palmer
+bo62cd1Elmendorf Air Force Base
+bmv1eo1Bethel
+bej24n1Kodiak
+bm62980Sterling
+bp12dg0Gateway
+bjo2710Homer
+§Papua New Guinea||
+67op8rdPort Moresby
+6fcp8c9Lae
+§USA|NJ|New Jersey
+a3685zdNewark
+a35868dJersey City
+a3o85zbPaterson
+a2y85vaElizabeth
+a2k85baEdison
+a1q84e9Trenton
+a0z85w9Toms River
+a3i8609Clifton
+a0x83c9Camden
+a1a8629Brick
+a3i8638Passaic
+a0x83l8Cherry Hill
+a3a86e8Union City
+a2z8658Bayonne
+a278648Middletown
+a3985w8East Orange
+a3c86f8North Bergen
+a3585t8Irvington
+9zp83l8Vineland
+9zl83l8South Vineland
+a3p85o8Wayne
+a2h8578New Brunswick
+a3285q8Union
+a2i85c8Piscataway
+a0i8428Jackson
+a1e85u8Lakewood
+a3686d8Hoboken
+a3b86f8West New York
+a2j85p7Perth Amboy
+a2v85b7Plainfield
+a3i8597Parsippany
+a3d85x7Bloomfield
+a2b85a7East Brunswick
+a3c85s7West Orange
+a2e85g7Sayreville
+a3l86c7Hackensack
+a2s84n7Bridgewater
+a2d8547North Brunswick
+a0c83r7Sicklerville
+a2f85j7Sayreville Junction
+a398617Kearny
+a2u85s7Linden
+a0x83z7Mount Laurel
+a2085r7Marlboro
+a3m86e7Teaneck
+a3f85v7Montclair
+9zc85a7Atlantic City
+a2g84p6Hillsborough
+a0h83a6Sewell
+a3b8616Belleville
+a3h86j6Fort Lee
+a1v8486Ewing
+a1083i6Pennsauken
+a3985t6Orange
+a3q8636Fair Lawn
+a3k8656Garfield
+a178416Willingboro
+a1y86h6Long Branch
+a2y85h6Westfield
+a2384m6Princeton
+a2t85o6Rahway
+a3l86j6Englewood
+9zg83k5Millville
+a3c85l5Livingston
+a3p86g5Bergenfield
+a3e8605Nutley
+a3q8685Paramus
+a4985f5West Milford
+a1r84l5Mercerville-Hamilton Square
+a3h84u5Randolph
+a3u8645Ridgewood
+9zj8315Bridgeton
+a3585p5Maplewood
+a3e86h5Cliffside Park
+a3k8685Lodi
+a0x84d5Vincentown
+a2q85b5South Plainfield
+a2q85t5Carteret
+a458625Mahwah
+a2985f5Old Bridge
+a2y85d5Scotch Plains
+a2985h5South Old Bridge
+a2y85m5Cranford
+a3285t5Hillside
+a2v8595North Plainfield
+a2i8535Somerset
+a3485g5Summit
+a2x85q5Roselle
+a3384x5Basking Ridge
+9zf8505Pleasantville
+a3h86g5Palisades Park
+a0v8614Bayville
+a3m8644Elmwood Park
+a3485m4Millburn
+a3d8644Lyndhurst
+a3z84o4Sparta
+a2o85o4Woodbridge
+a0a83d4Glassboro
+a3b86a4Secaucus
+a0z83p4Maple Shade
+a3r8614Hawthorne
+a2q85k4Iselin
+a3f8654Rutherford
+a3c8544Morristown
+a1c8694Point Pleasant
+a3k84w4Dover
+a3q86g4Dumont
+a2p85m4Colonia
+a1y8664Tinton Falls
+a0m83o4Lindenwold
+a3785q4South Orange
+a3x85z4Wyckoff
+a2q85n4Avenel
+a3q86e4New Milford
+a3l8544Denville
+a2d85d4South River
+a3q84l4Hopatcong Hills
+a0e85o4Ocean Acres
+a3885a4Madison
+a3b8634North Arlington
+a1q86f4Asbury Park
+a0983o4Williamstown
+a378604Harrison
+a2t8504Warren Township
+a2l85k4Fords
+a428624Ramsey
+a3p86k3Tenafly
+a1483p3Cinnaminson
+a2v85l3Clark
+a048483Hammonton
+a0s83r3Springdale
+a318353Phillipsburg
+a3p84m3Hopatcong
+a3d86g3Fairview
+a3285k3Springfield
+a2i85a3Highland Park
+a1183s3Moorestown-Lenola
+a2o84n3Bradley Gardens
+a308583Berkeley Heights
+a0y83n3Cherry Hill Mall
+a3986e3Weehawken
+a0w83h3Collingswood
+a2p8533Middlesex
+a2m85g3Metuchen
+a2184w3Princeton Meadows
+a2y85q3Roselle Park
+a1s85m3West Freehold
+a3f85s3Verona
+a2c84y3Franklin Park
+a1s84j3Mercerville
+a3x85q3Oakland
+a3785j3Short Hills
+a3m8673Saddle Brook
+a3i86e3Ridgefield Park
+a3c85f3Hanover
+a1085o3Holiday City-Berkeley
+a1r84n3Hamilton Square
+a118473Lumberton
+a3l85x3Woodland Park
+a3285c3New Providence
+a3h85t3Cedar Grove
+a4785r3Ringwood
+a0h83z3Atco
+a1y86b3Eatontown
+a3i8683Hasbrouck Heights
+a2386a3Red Bank
+a2p84r3Somerville
+a3e85g3East Hanover
+a3f86i3Edgewater
+a3s8633Glen Rock
+a2s84w3Martinsville
+a1u85p3Freehold
+a058283Pennsville
+a4085n3Wanaque
+a3b85d3Florham Park
+a3h8653Wallington
+a3p86c3River Edge
+a3b86g3Guttenberg
+a3h85w3Upper Montclair
+a0r83f3Bellmawr
+a0t83k3Haddonfield
+a3f86f3Ridgefield
+a0u83s3Greentree
+9z484v3Ocean City
+a0t83c3Gloucester City
+a2385n3Robertsville
+a3v86d3Westwood
+a1184u3Browns Mills
+a0y85x3Beachwood
+a3x85n3Pompton Lakes
+a3n85v2Totowa
+a3h86c2Little Ferry
+a3y85v2Franklin Lakes
+a138492Mount Holly
+a0p83o2Echelon
+9z884t2Somers Point
+a3j85v2Little Falls
+a3w86c2Hillsdale
+a0i83p2Pine Hill
+a2p84y2Bound Brook
+9za8542Ventnor City
+a2m84t2Manville
+a3o85m2Lincoln Park
+a3w85f2Kinnelon
+a1x85z2Colts Neck
+a0t83w2Marlton
+a3x8642Waldwick
+a0o8392Woodbury
+a3y84m2Lake Mohawk
+a2c8632Keansburg
+a1b8422Burlington
+a3m86a2Maywood
+a3h8452Hackettstown
+a3w86f2River Vale
+a1n84i2White Horse
+9yf83u2Villas
+a3k85e2Lake Hiawatha
+a2a84w2Kendall Park
+a3f85y2Brookdale
+a3i86h2Leonia
+9zh85g2Brigantine
+a3f8662East Rutherford
+a3j84o2Succasunna
+a3r84q2Lake Hopatcong
+a3685e2Chatham
+a3j84f2Budd Lake
+a4086c2Park Ridge
+a0d83b2Pitman
+a2985t2Matawan
+a2g85n2South Amboy
+a3o8512White Meadow Lake
+a3e85a2Whippany
+a3q86k2Cresskill
+a1b84g2Columbus
+a0t83h2Audubon
+a1485q2Pine Lake Park
+a2h8552East Franklin
+a3t86k2Closter
+a3s85x2North Haledon
+9zd84x2Northfield
+a0683f2Clayton
+9zu85e2Mystic Island
+a2785c2Spotswood
+a3q85x2Haledon
+a4186e2Montvale
+a3m85b2Boonton
+a3k86d2Bogota
+a0p83h2Runnemede
+a428662Upper Saddle River
+9zj8522Absecon
+a0q83n2Ashland
+a3h8672Wood-Ridge
+a3s86c2Oradell
+a3w85j2Bloomingdale
+a3085n2Kenilworth
+a3084n2Bedminster
+a3985k2Northfield^Newark
+a2p84p2Raritan
+a1x86e1West Long Branch
+a4284d1Newton
+a3g85o1Caldwell
+a0z85g1Crestwood Village
+a3484v1Bernardsville
+a1784q1Fort Dix
+a2i84n1Bloomingdale^Edison
+a3w85i1Butler
+a3u86d1Emerson
+a3d85w1Glen Ridge
+a2w85e1Fanwood
+a0j83v1Berlin
+a0s83i1Haddon Heights
+a1u8531Twin Rivers
+a2r8551Dunellen
+a1b83y1Edgewater Park
+a0b82d1Carneys Point
+a3v8621Midland Park
+a1583l1Palmyra
+a2885v1Strathmore
+9zp8561Smithville
+a1m84m1Yardville
+a2b85w1Keyport
+a2d85l1Madison Park
+9zo84u1Pomona
+a258511Dayton
+a3k85l1Fairfield
+a2e8581Milltown
+a0n83m1Stratford
+9za84u1Linwood
+a2586g1Rumson
+a2z85g1Mountainside
+a408631Allendale
+a0q83i1Barrington
+a3i85q1North Caldwell
+a3l84u1Wharton
+a2e85r1Laurence Harbor
+a1z85i1Yorketown
+a3883q1Washington
+a3m8511Rockaway
+a3n84l1Landing
+a3g8671Carlstadt
+a1g8621Ramtown
+9z98521Margate City
+a2s84r1Green Knoll
+a218641Lincroft
+a2486c1Fair Haven
+a238581Jamesburg
+a3x86h1Old Tappan
+a0n8301Paulsboro
+a3q85z1Prospect Park
+a3y8691Woodcliff Lake
+a2w8571Watchung
+a2286b1Little Silver
+a0x83u1Ramblewood
+a3e85n1Roseland
+a3w86k1Norwood
+a2784u0Heathcote
+a1h86b0Manasquan
+a1s84b0Prospect Park^Edison
+a2086e0Oceanport
+a1m86e0Belmar
+a0w83p0Kingston Estates
+a2o84u0Finderne
+a2d85y0Union Beach
+a3e8540Morris Plains
+a3n8680Rochelle Park
+a1v8500Hightstown
+a0o83m0Somerdale
+a3l86l0Englewood Cliffs
+9yk8460Cape May Court House
+a3p84p0Mount Arlington
+a0o85x0Forked River
+9yb8470Wildwood
+a3s86k0Demarest
+a2685s0Morganville
+a3a84s0Mendham
+§Slovenia||
+ahxf0bdLjubljana
+ajcf3h9Maribor
+aiff2e6Celje
+aigezw6Kranj
+agjey55Koper
+ah8f255Novo Mesto
+aisf1z5Velenje
+aiyf434Ptuj
+ai7f1t4Trbovlje
+aiff0l3Kamnik
+aizez23Jesenice
+ai6f0j3Domžale
+ahoexx3Nova Gorica
+ai9ezr3Škofja Loka
+agiexy3Izola
+ajmf4x3Murska Sobota
+ah5ezi2Postojna
+ahkezj2Logatec
+ajof3h2Šentilj v Slov. Goricah
+ahoezp2Vrhnika
+agsf1a2Kočevje
+aivf391Slovenska Bistrica
+aj7f1w1Slovenj Gradec
+ahof0q1Grosuplje
+ajaf1l1Ravne na Koroškem
+ahof311Krško
+ahjf3b1Brežice
+ahheyn1Ajdovščina
+ahyf161Litija
+ai5f1o1Zagorje ob Savi
+ai9f0h1Mengeš
+agfexs1Lucija
+agzeyj1Sežana
+ahseyz1Idrija
+aiqeze1Radovljica
+ai7f1w0Hrastnik
+aglf270Črnomelj
+ai6f010Medvode
+aitez80Bled
+aigf3g0Rogaška Slatina
+§Canada|SK|Saskatchewan
+ayt5npdSaskatoon
+au55tecRegina
+ayq5ns8Nutana Sector
+ayu5nm8Confederation
+ayu5ny7University Heights
+ayr5nx7Lakewood
+ayt5np6Core Neighbourhoods
+b1s5q76Prince Albert
+ayw5ns6Lawson
+au05qv6Moose Jaw
+au35tm6Arcola East
+b0m5j64North Battleford
+au55tl4Dewdney East
+ato5kk4Swift Current
+ayo5nu4Stonebridge
+awa5zd4Yorkton
+au15tb3Harbour Landing
+aua5ta3Walsh Acres-Lakeridge-Garden Ridge
+au15td3Albert Park
+ayt5nq3Central Business District
+aqh5xy3Estevan
+azc5nz2Warman
+arz5vj2Weyburn
+ayy5nu2Silverwood Heights
+ayx5nz2Evergreen
+az85np2Martensville
+ayv5nk2Hampton Village
+ayt5ni2Blairmore
+au65td2North Central
+ayv5o12Willowgrove
+au65ta2Rosemont-Mount Royal
+ays5o22Holmwood
+au85t72Prairie View
+ayr5nx2Wildwood
+ayq5nw1Lakeview
+au45ti1Al Ritchie
+ayp5o11Rosewood
+ayu5ni1Confederation Park
+au35te1Lakeview^Regina
+aua5t81Twin Lakes
+au85tf1Northeast Regina
+au55td1Cathedral
+au85td1Coronation Park
+au25tf1Hillsdale
+au05tf1Whitmore Park
+ays5nq1Nutana
+ays5nx1College Park
+au95td1Argyle Park
+ayv5nj1Dundonald
+ayu5nx1Forest Grove
+b0v5te0Melfort
+ayu5nw0Sutherland
+b725rk0La Ronge
+au95t80Sherwood-McCarthy
+ayt5ng0Kensington
+ays5nj0Fairhaven
+ays5nh0Parkridge
+ayu5nm0Mount Royal
+ayr5o00Briarwood
+ayx5nu0Lawson Heights
+au95tf0Uplands
+b4d5it0Meadow Lake
+ayt5nz0Arbor Creek
+ayw5nx0Silverspring
+ayt5nm0Pleasant Hill
+§Botswana||
+51jfvzcGaborone
+5b7g0faFrancistown
+51lfvv9Mogoditshane
+5eifp29Maun
+527fuu9Molepolole
+57tfy78Serowe
+51hfw58Tlokweng
+57dfzd7Palapye
+526fwn7Mochudi
+§Montenegro||
+a7wfdicPodgorica|Titograd
+a8tfcm8Nikšić
+a7xfbi4Herceg Novi
+aagfds4Pljevlja
+a7hfcc4Budva
+a6xfd24Bar
+a9kfev4Bijelo Polje
+a7rfcj4Cetinje
+a90ff73Berane
+a6hfde2Ulcinj
+a8zfg12Rožaje
+a7wfbx1Tivat
+a7xfc50Dobrota
+a7ufc50Kotor
+a87fd70Danilovgrad
+§USA|ID|Idaho
+ab54x8cBoise
+ab54wp9Meridian
+aay4w89Nampa
+aar58t8Idaho Falls
+a9357n8Pocatello
+aba4vv7Caldwell
+amg4vm7Coeur d'Alene
+a885227Twin Falls
+aiy4uy6Lewiston
+aiu4v26Lewiston Orchards
+amk4v56Post Falls
+abr59h5Rexburg
+ajt4v05Moscow
+abe4wt5Eagle
+a8p5a75Conda
+aat4wm4Kuna
+aar58z3Ammon
+a9857l3Chubbuck
+amp4vl3Hayden
+a9t4yn3Mountain Home
+a9z57y3Blackfoot
+ab64x43Garden City
+a8o51w3Jerome
+a8653x2Burley
+aaw52g2Hailey
+ao44w91Sandpoint
+abd4wf1Star
+amt4va1Rathdrum
+acg4v71Payette
+abf4w21Middleton
+abv4we1Emmett
+a8e5480Rupert
+acx4v30Weiser
+a6y5980Preston
+ac94v80Fruitland
+§Guyana||
+7gw9egcGeorgetown
+§Bahamas||
+8vm7x6cNassau
+§Suriname||
+7eb9mrcParamaribo
+§USA|UT|Utah
+a38597cSalt Lake City
+a3158waWest Valley City
+a1r59uaProvo
+a2t592aWest Jordan
+a1y59r9Orem
+a2q59b9Sandy Hills
+a2r5989Sandy
+a4i58z9Ogden
+a4258z9Layton
+9t254i9Saint George
+a2o5938South Jordan
+a315988Millcreek
+a2z5928Taylorsville
+a2759b8Lehi
+a5y59d7Logan
+a2z5977Murray
+a2k59a7Draper
+a3l5987Bountiful
+a2k5927Riverton
+a2459m6Pleasant Grove
+a4c58t6Roy
+a1f59v6Spanish Fork
+a2o5916South Jordan Heights
+a2y58w6Kearns
+a2u59f6Cottonwood Heights
+a2l5826Tooele
+a2t5966Midvale
+a1l59z6Springville
+a2z59e6Holladay
+a2j58t6Herriman
+a4758t6Clearfield
+a405926Kaysville
+9uo55y6Cedar City
+a2659g6American Fork
+a4558q5Syracuse
+a1z58v5Eagle Mountain
+a3358m5Magna
+a235965Saratoga Springs
+a345975South Salt Lake
+9t554p5Washington
+a3u5975Farmington
+a4a58r5Clinton
+a3259f5East Millcreek
+a3h5954North Salt Lake
+a1859n4Payson
+a5b58u4Brigham City
+a4r5904North Ogden
+a2b59h4Highland
+a4f58z4South Ogden
+a3o5994Centerville
+9ta55b4Hurricane
+a4g58r3West Haven
+a2v58t3Oquirrh
+a3j5973Woods Cross
+a2e5fr3Vernal
+a2h5922Bluffdale
+a2259o2Lindon
+a6859d2Smithfield
+a1259h2Santaquin
+a4858o2West Point
+a2959k2Cedar Hills
+a2d59i2Alpine
+a6159g2North Logan
+a3359e2Canyon Rim
+a2s57m2Grantsville
+a4s58x2Pleasant View
+a1h5a22Mapleton
+a2j5aj2Heber City
+a4d58y2Washington Terrace
+a4e58w2Riverdale
+a005c72Price
+a2s59d2Little Cottonwood Creek Valley
+a5v58f2Tremonton
+a4c58k2Hooper
+a2x5aa2Park City
+a5n59b1Hyrum
+9t95481Ivins
+a3759z1Summit Park
+9xp58o1Richfield
+a1959t1Salem
+a5v59e1Providence
+a1y5eh1Roosevelt
+a495931South Weber
+9zc5a11Ephraim
+9t554b1Santa Clara
+a3159h1Mount Olympus
+a4q58t1Farr West
+a5r59d1Nibley
+a4q58n1Plain City
+9ux5621Enoch
+a4o58x1Harrisville
+a3z5961Fruit Heights
+a315a60Snyderville
+a0b59c0Nephi
+a3l5960West Bountiful
+a2p59a0White City
+9x55fp0Moab
+a4a58t0Sunset
+a2w5820Stansbury park
+§USA|AL|Alabama
+9mh77hcHuntsville
+9j476wcBirmingham
+9fx78acMontgomery
+9b973gbMobile
+9i974raTuscaloosa
+9it76v9Hoover
+9cq7at8Dothan
+9gl7ak8Auburn
+9m576e8Decatur
+9me7717Madison
+9mo74g7Florence
+9g77bw6Phenix City
+9kh7936Gadsden
+9mp74j6East Florence
+9g677u6Prattville
+9ix76x6Vestavia Hills
+9ic76u6Alabaster
+9gp7au6Opelika
+9d079i5Enterprise
+9is76h5Bessemer
+9iz76w5Homewood
+9mo76f5Athens
+9b073u5Daphne
+9ib74q5Northport
+9jq77b5Dixiana
+9ih76v5Pelham
+9be73c5Prichard
+9ji79l5Anniston
+9l778j5Albertville
+9jd79l5Oxford
+9je77f5Trussville
+9j27715Mountain Brook
+9g176a4Selma
+9ed7974Troy
+9as73u4Fairhope
+9ii76s4Helena
+9az7334Tillmans Corner
+9ah74g4Foley
+9jh7784Center Point
+9ix76c4Hueytown
+9iw78t4Talladega
+9kx76s4Cullman
+9g87844Millbrook
+9mb7913Scottsboro
+9de7a43Ozark
+9hi7993Alexander City
+9lo76i3Hartselle
+9lo79w3Fort Payne
+9jz75k3Jasper
+9bm73d3Saraland
+9ji76v3Gardendale
+9mi74h3Muscle Shoals
+9jb78b3Pell City
+9hy7713Calera
+9i578f3Sylacauga
+9el7bh3Eufaula
+9jb77r3Moody
+9j67753Irondale
+9jx79s3Jacksonville
+9im77d3Chelsea
+9j777m3Leeds
+9a174e3Gulf Shores
+9j176l2Fairfield
+9jm79k2Saks
+9j176f2Pleasant Grove
+9j976m2Forestdale
+9c674z2Atmore
+9lv74b2Russellville
+9l078n2Boaz
+9jm77g2Clay
+9kb7902Rainbow City
+9h67be2Valley
+9bs7472Bay Minette
+9ml74e2Sheffield
+9cz77s2Andalusia
+9jc76x2Fultondale
+9h877d2Clanton
+9g279z2Tuskegee
+9is7762Meadowbrook
+9k87922Southside
+9mh74e2Tuscumbia
+9lg78b2Guntersville
+9lc77q2Arab
+9fo78u2Pike Road
+9b773s2Spanish Fort
+9ge78j1Wetumpka
+9iv7781Lake Purdy
+9ef77e1Greenville
+9jl7781Pinson
+9gc7401Demopolis
+9ku73l1Hamilton
+9iw7791Brook Highland
+9cw78e1Opp
+9hy76q1Montevallo
+9kb77t1Oneonta
+9jd78s1Lincoln
+9hb7bd1Lanett
+9ll7631Danville
+9ja76z1Tarrant
+9bp73e1Satsuma
+9av7321Theodore
+9dl75g1Monroeville
+9mt77j1Meridianville
+9i37av1Roanoke
+9bg73d1Chickasaw
+9ki78v1Attalla
+9av74d1Robertsdale
+9a574r0Orange Beach
+9jh77c0Grayson Valley
+9ms77o0Moores Mill
+9cf7650Brewton
+9ge7bm0Smiths Station
+9iy7730Cahaba Heights
+9mu7710Harvest
+9iy76l0Midfield
+9kc79b0Glencoe
+9cz79x0Daleville
+9ig7850Childersburg
+9lt79j0Rainsville
+§USA|IA|Iowa
+a5k6nzcDes Moines
+a6p6tgaCedar Rapids
+a5c6weaDavenport
+a826g89Sioux City
+a5q6tr9Iowa City
+a816ri8Waterloo
+a6r6ny8Ames
+a5i6np8West Des Moines
+a4m6hq8Council Bluffs
+a826w68Dubuque
+a5x6nz8Ankeny
+a5n6np7Urbandale
+a856r77Cedar Falls
+a6r6tk6Marion
+a5c6wk6Bettendorf
+a6t6px5Marshalltown
+a9v6p45Mason City
+a686xh5Clinton
+a3d6ux5Burlington
+a826mf5Fort Dodge
+a3y6rb5Ottumwa
+a526v45Muscatine
+a5r6nq5Johnston
+a5s6tm4Coralville
+a5l6n74Waukee
+a5o6oe4Altoona
+a5z6tk4North Liberty
+a4w6o44Indianola
+a5k6no4Clive
+a5u6pj4Newton
+a6u6n83Boone
+a4q6qo3Oskaloosa
+a9u6jq3Spencer
+a8g6jj2Storm Lake
+a2v6uc2Fort Madison
+a5t6nh2Grimes
+a286u62Keokuk
+a516pw2Pella
+a586ns2Norwalk
+a8p6r42Waverly
+a6v6kh2Carroll
+a3x6sk2Fairfield
+a8v6gv2Le Mars
+a5i6o82Pleasant Hill
+a5y6qg2Grinnell
+a3s6to2Mount Pleasant
+a6q6j42Denison
+a686ml2Perry
+aaa6t11Decorah
+a426lw1Creston
+a7z6ne1Webster City
+a9u6om1Clear Lake
+a9o6gu1Sioux Center
+a9n6ql1Charles City
+a4q6tb1Washington
+a4s6pd1Knoxville
+a6s6tc1Hiawatha
+a506k31Atlantic
+a6q6of1Nevada
+a5q6we1Eldridge
+a9h6h61Orange City
+a8j6sp1Oelwein
+a7z6sr1Independence
+aak6kl1Estherville
+a6v6w51Maquoketa
+a6x6n20Centerville
+a3x6jh0Red Oak
+a9n6m90Algona
+a6z6uf0Anamosa
+a366k00Clarinda
+a356q10Centerville^Des Moines
+a836vx0Asbury
+a416i20Glenwood
+a666wi0De Witt
+a846oz0Iowa Falls
+a4t6mv0Winterset
+a756se0Vinton
+a9y6hq0Sheldon
+a806ty0Manchester
+a8r6il0Cherokee
+a396j30Shenandoah
+aam6ju0Spirit Lake
+a5p6j70Harlan
+§USA|AR|Arkansas
+9mj6rncLittle Rock
+9ob6ls9Fort Smith
+9q66mg9Fayetteville
+9qj6mj9Springdale
+9pk6w29Jonesboro
+9ml6rp8North Little Rock
+9nh6r88Conway
+9qx6mk8Rogers
+9l36sg7Pine Bluff
+9r16mb7Bentonville
+9lu6pi6Hot Springs
+9m06qt6Benton
+9mq6ru6Sherwood
+9iw6ms6Texarkana
+9o06pb6Russellville
+9mv6s56Jacksonville
+9rc6m55Bella Vista
+9q66wm5Paragould
+9n56se5Cabot
+9nn6xi5West Memphis
+9nx6t65Searcy
+9og6lx5Van Buren
+9m46r34Bryant
+9i96ql4El Dorado
+9mv6rc4Maumelle
+9qj6le4Siloam Springs
+9pt6y83Blytheville
+9n96vt3Forrest City
+9qn6pd3Harrison
+9mb6po3Hot Springs Village
+9qy6rd3Mountain Home
+9nt6xg3Marion
+9r06m33Centerton
+9if6p03Magnolia
+9ja6q53Camden
+9lx6wd3Helena-West Helena
+9lg6q72Malvern
+9ks6pj2Arkadelphia
+9pd6tg2Batesville
+9jj6o12Hope
+9jf6t12Monticello
+9oj6od2Clarksville
+9nu6m62Greenwood
+9lu6tp2Stuttgart
+9qq6mj2Lowell
+9nu6vt2Wynne
+9nf6ss2Beebe
+9ow6ug1Newport
+9lz6w81West Helena
+9p76y31Osceola
+9ol6sd1Heber Springs
+9p36wl1Trumann
+9lz6ri1East End
+9nn6qe1Morrilton
+9kk6ly1De Queen
+9q46m71Farmington
+9qq6vb1Pocahontas
+9jd6sa0Warren
+9m36m80Mena
+9ok6ma0Alma
+9lx6wd0Helena
+9r06o30Berryville
+9nv6rd0Greenbrier
+9r96mk0Pea Ridge
+9i16sk0Crossett
+9py6m00Prairie Grove
+9l76s70White Hall
+§Cyprus||
+9npggncNicosia|Lefkosia
+9mcgfsbLimassol
+9n0ghf8Larnaca
+9nnggl8Stróvolos
+9nkgia7Famagusta
+9nkggl7Káto Lakatámeia
+9mmge26Paphos
+9o6ggk5Kyrenia
+9nsgfn5Mórfou
+9megfn5Káto Polemídia
+9n3ghb5Aradíppou
+9nnggs5Aglantziá
+9nogi44Égkomi
+9n9gim4Protaras
+9mggfw4Germasógeia
+9ncghn3Pérgamos
+9npggm3Ágios Dométios
+9naggu3Dáli
+9ncgie3Paralímni
+9njggu2Géri
+9mkge52Geroskipou
+9njgf91Léfka
+9mdgfk1Ýpsonas
+9mwghb1Dhromolaxia
+9mbgfh1Kolossi
+9moge11Chlórakas
+9negic1Derýneia
+9n6gi11Xylofágou
+9mpge20Emba
+9nfggk0Tséri
+9n4ghf0Livádia
+9owgji0Rizokárpaso
+9o6gg50Lápithos
+9negh60Athíenou
+9mtgha0Kíti
+§Western Sahara||
+91ecvdcLaayoune
+8rscnoaDakhla
+§USA|RI|Rhode Island
+a668dncProvidence
+a5u8dm9Warwick
+a628dk9Cranston
+a6c8dq8Pawtucket
+a658dr7East Providence
+a6o8dd7Woonsocket
+a5u8cw6Coventry
+a6l8dl6Cumberland
+a698dh6North Providence
+a558dc6South Kingstown
+a5u8dc6West Warwick
+a668dd6Johnston
+a5f8dh5North Kingstown
+a598dx5Newport
+a5s8e15Bristol
+a6g8d95Smithfield
+a6g8dl5Lincoln
+a6d8dp4Central Falls
+a4y8ch4Westerly
+a5k8e34Portsmouth
+a5f8dz4Middletown
+a5y8dx4Barrington
+a558dj4Narragansett
+a5q8di3East Greenwich
+a5c8dz3Newport East
+a6f8dp3Valley Falls
+a5x8e03Warren
+a6l8d93North Smithfield
+a678d53North Scituate
+a6b8d92Greenville
+a558de2Wakefield-Peacedale
+a4y8d02Charlestown
+a568cm2Hopkinton
+a6l8dh1Cumberland Hill
+a5n8e71Tiverton
+a588dc1Kingston
+a5i8da1Exeter
+a5o8cy1West Greenwich
+a5a8dr0Jamestown
+§Bahrain||
+8yyhslbAl Muharraq
+8yvhsjbManama
+8ykhsbaMadīnat Ḩamad
+8ylhsgaAr Rifā’
+8ynhsm8Sitrah
+8yuhsf8Jidd Ḩafş
+8yfhsa8Dār Kulayb
+§Equatorial Guinea||
+736en5bBata
+78gekebMalabo
+§USA|SD|South Dakota
+aay6fbbSioux Falls
+acg5x99Rapid City
+aga6af5Aberdeen
+ad36f45Brookings
+aeq6e85Watertown
+abf6bp4Mitchell
+a936dg3Yankton
+ad96593Pierre
+ad86b73Huron
+adl5vi3Spearfish
+a8u6er2Vermillion
+ab36fr2Brandon
+acj5xp2Box Elder
+ace5xh2Rapid Valley
+acm5xo1Ellsworth Air Force Base
+ac96e91Madison
+add5wh1Sturgis
+ae35vj0Belle Fourche
+aan6fe0Harrisburg
+§Mauritius||
+5e0ibqbPort Louis
+5dmiboaVacoas
+5dtibnaBeau Bassin-Rose Hill
+5dkibt9Curepipe
+5dqibo9Quatre Bornes
+§Reunion||
+5c0i61bSaint-Denis
+5bni5jaSaint-Paul
+5aqi649Saint-Pierre
+5awi689Le Tampon
+5bsi6l8Saint-André
+5avi5x8Saint-Louis
+§USA|MS|Mississippi
+9fq6xibJackson
+9ad70j8Gulfport
+9ag70j8West Gulfport
+9n76xz7Southaven
+9d16zz7Hattiesburg
+9ag7137Biloxi
+9fw71m7Meridian
+9n46yh6Olive Branch
+9l671m6Tupelo
+9it6v26Greenville
+9n46xx5Horn Lake
+9fn6xn5Pearl
+9g66xo5Madison
+9ix71a5Starkville
+9fu6x45Clinton
+9g36xn5Ridgeland
+9fn6y15Brandon
+9j272d5Columbus
+9fv6vk5Vicksburg
+9lh6zc5Oxford
+9ad7205Pascagoula
+9e170f4Laurel
+9af71v4Gautier
+9ah7194Ocean Springs
+9l06wf4Clarksdale
+9ab70d4Long Beach
+9mq6y14Hernando
+9j46xi4Greenwood
+9do6u44Natchez
+9n17243Corinth
+9gl6xw3Canton
+9ah7233Moss Point
+9b26yz3Carriere
+9jt6yj3Grenada
+9cs6wr3McComb
+9dq6ws3Brookhaven
+9jq6w03Cleveland
+9fe6xb3Byram
+9aj7133D'Iberville
+9ha6wv3Yazoo City
+9jd71r2West Point
+9d37022Petal
+9at6yw2Picayune
+9ix6w62Indianola
+9a76zv2Bay Saint Louis
+9lt70r2New Albany
+9ma71z2Booneville
+9fr6xm2Flowood
+9af6zs2Diamondhead
+9m66y31Senatobia
+9d06y21Holly Springs
+9ak7151Saint Martin
+9ml6zj1Holly Springs^New South Memphis
+9h170g1Philadelphia
+9lb6y61Batesville
+9hu6z51Kosciusko
+9aj7181Gulf Hills
+9fk6xk1Richland
+9ke7271Amory
+9a56zq1Waveland
+9i070m1Louisville
+9ct6yg1Columbia
+9at7151Latimer
+9l570s1Pontotoc
+9d06zq1West Hattiesburg
+9au71n1Vancleave
+9af71g0Gulf Park Estates
+9fw6zh0Forest
+9a87030Pass Christian
+9jz7220Aberdeen
+9mh70x0Ripley
+9li71o0Saltillo
+§Timor Leste||
+6a8nktbDili
+§USA|CT|Connecticut
+a4e88pbBridgeport
+a4r89faNew Haven
+a4187qaStamford
+a4a87qaNorth Stamford
+a608a3aHartford
+a5g893aWaterbury
+a488839Norwalk
+a4z87z9Danbury
+a478849East Norwalk
+a5q89u9New Britain
+a6089y8West Hartford
+a5r89d8Bristol
+a5e89r8Meriden
+a5089i8Hamden
+a4a88i8Fairfield
+a4n89d8West Haven
+a4i8927Milford
+a4e88v7Stratford
+a4i8927City of Milford (balance)
+a628ab7East Hartford
+a5g8a77Middletown
+a6m8ad7Enfield
+a5k89k7Southington
+a4s88z7Shelton
+a5c8bs7Norwich
+a4k88o6Trumbull
+a6688u6West Torrington
+a6488w6Torrington
+a5v8ab6Glastonbury
+a598936Naugatuck
+a628ak6Manchester
+a5u8a06Newington
+a5a89i6Cheshire
+a4o89q6Branford
+a4o89l6East Haven
+a698a86Windsor
+a4w8bq5New London
+a5v8a75Wethersfield
+a618bd5Mansfield City
+a4a8885Westport
+a5w89p5Farmington
+a668aa5South Windsor
+a4z89m5North Haven
+a5u8bk5Windham
+a4p8a45Guilford
+a6789z5Bloomfield
+a4487x5Darien
+a588bl4Montville Center
+a5888n4Southbury
+a4b87v4New Canaan
+a4u8bm4Waterford
+a4o8ac4Madison
+a6589p4Avon
+a4v8904Ansonia
+a5589q4Wallingford Center
+a4g8804Wilton
+a5v8bf4Willimantic
+a5689q4Wallingford
+a5r89m4Plainville
+a688cd4Killingly Center
+a5k8994Wolcott
+a508904Seymour
+a5s8c84Plainfield
+a658bb4Storrs
+a548bz4Ledyard
+a6b8az3Tolland
+a6e8ap3Ellington
+a4t89v3North Branford
+a5787v3New Fairfield
+a4o8953Orange
+a5k8a73Cromwell
+a3z87h3Greenwich
+a4s88z3Derby
+a6h8a93Windsor Locks
+a5r8933Plymouth
+a6m8b73Stafford
+a5388w3Oxford
+a6e88v2Winchester Center
+a4p8ay2Old Saybrook
+a5e88n2Woodbury
+a4x8832Bethel
+a5a89a2Prospect
+a6k8ce2Thompson
+a4v8972Woodbridge
+a5q8az2Hebron
+a4v8bs2Groton
+a5j88z2Oakville
+a558aq2East Haddam
+a4z8bt2Conning Towers-Nautilus Park
+a6o8ac2Thompsonville
+a5o89v2Kensington
+a3z87m2Riverside
+a6g8921Winsted
+a6k8af1Southwood Acres
+a4o87u1Ridgefield
+a4l88e1Easton
+a6b8ar1Rockville
+a5u8ac1Glastonbury Center
+a6g8c91Putnam
+a5d88v1Middlebury
+a3z87k1Cos Cob
+a3y87o1Old Greenwich
+a5i8831New Milford
+a4w8ag1Killingworth
+a5h8a81Portland
+a6c89r0Simsbury Center
+a4o89q0Branford Center
+a5a89i0Cheshire Village
+a4y8ch0Pawcatuck
+a6p8ag0Sherwood Manor
+a5s8970Terryville
+§USA|SC|South Carolina
+9kg7mxbColumbia
+9h27pzaCharleston
+9h97pvaNorth Charleston
+9h37q69Mount Pleasant
+9n07mx8Rock Hill
+9mt7j58Greenville
+9hq7pa7Summerville
+9k87ou7Sumter
+9hm7pp7Goose Creek
+9ff7nq7Hilton Head Island
+9l07qg6Florence
+9n37kf6Spartanburg
+9fi7np6Hilton Head
+9jl7sv6Myrtle Beach
+9j87l06Aiken
+9n27jl6Greer
+9lu7if5Anderson
+9mm7jd5Mauldin
+9l07js5Greenwood
+9j27kb5North Augusta
+9n07je5Taylors
+9kk7mq5Saint Andrews
+9k07sf5Conway
+9mr7ik5Easley
+9mi7jj5Simpsonville
+9my7jb4Wade Hampton
+9ke7mc4Lexington
+9jk7sk4Socastee
+9hg7pq4Hanahan
+9fk7ne4Bluffton
+9kf7mt4West Columbia
+9jy7tg4North Myrtle Beach
+9mc7hw4Clemson
+9kl7ml4Seven Oaks
+9mx7iy3Berea
+9mo7j23Gantt
+9mo7jl3Five Forks
+9km7n43Dentsville
+9hn7ph3Ladson
+9n97n53Fort Mill
+9kd7mt3Cayce
+9j17ne3Orangeburg
+9g37nx3Beaufort
+9kg7ru3Red Hill
+9jy7si3Red Hill^Wilmington
+9nf7l73Gaffney
+9fy7nv3Port Royal
+9kp7mi3Irmo
+9mt7iz3Parker
+9ki7n12Forest Acres
+9l77la2Newberry
+9ke7mm2Oak Grove
+9i87pr2Moncks Corner
+9k97mc2Red Bank
+9na7mx2Tega Cay
+9km7n72Woodfield
+9jb7sj2Garden City
+9lu7k72Laurens
+9iq7rr2Georgetown
+9k37tn2Little River
+9mg7nn2Lancaster
+9nj7mw2Lake Wylie
+9lr7kk2Clinton
+9m67qo2Bennettsville
+9md7jo2Fountain Inn
+9md7hl2Seneca
+9hs7pf2Sangaree
+9nd7ka2Boiling Springs
+9ju7n32Oak Grove^Columbia
+9mg7la2Union
+9n77mc1York
+9mw7j21Sans Souci
+9lh7pl1Hartsville
+9mn7iv1Powdersville
+9j77sg1Murrells Inlet
+9l37nv1Lugoff
+9l57o31Camden
+9g47ns1Burton
+9k37qg1Lake City
+9ky7rg1Marion
+9lm7rj1Dillon
+9mr7j01Welcome
+9lx7ia1Centerville
+9na7kb1Valley Falls
+9lr7id1Homeland Park
+9la7q41Darlington
+9gw7pw1James Island
+9g57nm1Laurel Bay
+9j57ke0Belvedere
+9me7q40Cheraw
+9nj7md0Clover
+9me7mf0Chester
+9ks7ma0Lake Murray of Richland
+9k77li0Batesburg-Leesville
+9fp7ms0Hardeeville
+9ho7pb0Centerville^North Charleston
+9hf7nx0Walterboro
+9ky7j60Abbeville
+9mg7i20Central
+9me7iy0Piedmont
+9i27lt0Boiling Springs^Columbia
+§Cabo Verde||
+83hc2pbPraia
+88xbym8Mindelo
+§Curacao||
+7vo8knaWillemstad
+§Iceland||
+bw6c76aReykjavík
+bw3c757Kópavogur
+bvzc726Hafnarfjörður
+bvsc5c4Reykjanesbær
+c0gchr4Akureyri
+bvsc5c4Keflavík
+bw9c7q3Mosfellsbær
+bw1c743Garðabær
+bvlc9o2Selfoss
+bwoc6p1Akranes
+§USA|ND|North Dakota
+ak86f5aFargo
+ak16429Bismarck
+an56eh8Grand Forks
+anz62m7Minot
+ak76eu6West Fargo
+anr5w65Williston
+ak85yh5Dickinson
+ak363r5Mandan
+akb69t4Jamestown
+aij6fn1Wahpeton
+ann69d1Devils Lake
+ams5x41Watford City
+akc6bs1Valley City
+aoi62i0Minot Air Force Base
+§USA|MT|Montana
+ah65imaBillings
+ak753d8Missoula
+aly5au8Great Falls
+agw5bk7Bozeman
+ahs57f6Butte
+ajf58s6Helena
+anw52h5Kalispell
+aov5fc2Havre
+ai556a2Anaconda
+aix5q02Miles City
+aji5942Helena Valley Southeast
+ah65b62Belgrade
+ajm58q1Helena Valley West Central
+anz52k1Evergreen
+agu5cw1Livingston
+aoh52e1Whitefish
+agv5hv1Laurel
+amk5uo1Sidney
+aha5iv1Lockwood
+akq5g11Lewistown
+akv5t50Glendive
+ak65370Orchard Homes
+aod52u0Columbia Falls
+§Eswatini||
+4wegb6aManzini
+4wwgah9Mbabane
+§Canada|NL|Newfoundland and Labrador
+am49tlaSt. John's
+aly9ss5Conception Bay South
+am19t45Paradise
+am09te5Mount Pearl
+apz9f14Corner Brook
+apx9le3Grand Falls-Windsor
+aq09oa3Gander
+am49tl2Downtown St. John's
+amf9tj1Torbay
+b2298f1Happy Valley-Goose Bay
+b138q51Labrador City
+ant9q41Clarenville
+aly9tc1Pearlgate
+aov9da1Stephenville
+am39th1Mundy Pond
+am79tl1Mount Cashel
+am89s21Bay Roberts
+alz9tg1Kilbride
+am59tk0Rabbittown
+alx9ta0Southlands
+aql9gh0Deer Lake
+am09t80Donovans
+al19mt0Marystown
+am69tk0Churchill Park
+§USA|NH|New Hampshire
+a9g8djaManchester
+a8t8dh9Nashua
+aa18da7Concord
+aa48da7East Concord
+a958dx6Derry Village
+aa08f56Dover
+aaa8eu6Rochester
+a8v8e86Salem
+a938df5Merrimack
+a998b85Keene
+a948dv5Derry
+a9o8fg5Portsmouth
+a9b8dc5Bedford
+aax8dh4Laconia
+ab88bb3Lebanon
+a8w8dy3Windham
+aai8b13Claremont
+a8p8dw3Pelham
+aa68f53Somersworth
+a938dr3Londonderry
+a9t8ez2Durham
+a9a8f82Hampton
+adj8e92Berlin
+a9e8ex2Exeter
+a908cz2Milford
+a958f52Seabrook
+a938ea2Hampstead
+abe8b72Hanover
+a9p8cr2Weare
+aao8cz2Franklin
+aa28en2Barrington
+a9s8dd2Bow Bog
+a908dg2Litchfield
+a908ej1Plaistow
+aaz8dn1Gilford
+a8q8d51Hollis
+a9v8di1Pembroke
+a8s8dk1Hudson
+a938b81Swanzey
+a9l8f21Stratham Station
+a908ed1Atkinson
+a9a8en1Kingston
+a8r8bz1Rindge
+a998e90Sandown
+a9z8cw0Hopkinton
+a9j8dk0South Hooksett
+a9t8dj0Suncook
+a9o8ey0Newmarket
+a8r8cf0New Ipswich
+a9h8ff0Rye
+a9c8e20Chester
+a9g8dt0Auburn
+aan8d50Northfield
+abj8do0Moultonborough
+§Maldives||
+79mjk7aMale
+§Bhutan||
+92bkt09Thimphu
+§Barbados||
+7yf9ae9Bridgetown
+§New Caledonia||
+585qqd9Nouméa
+§Fiji||
+5jtrnv9Nasinu
+5jmrnn9Suva
+5l2rkx7Lautoka
+§Martinique||
+82k96d9Fort-de-France
+§Canada|NB|New Brunswick
+ai18w09Moncton
+afr8si8Saint John
+ahn8qt8Fredericton
+ahq8qw5Fredericton Northside
+ai08wb5Dieppe
+ahx8vy4Riverview
+ag68st4Quispamsis
+akn8u24Miramichi
+all8m74Edmundston
+ai68vp4Lutes Mountain
+afq8sg4Saint John West
+aft8sk3Saint John East
+ahl8x43Tantramar
+amp8te3Belle-Baie
+ai18w03Parkton
+ag28sr3Rothesay
+ama8tn3Bathurst
+ahq8qu2Nashwaaksis
+aid8vt2Maple Hills
+ahz8w32Gunningsville
+aj68oc2Carleton North
+aic8xc2Cap-Acadie
+ai28w52Lewisville
+ai48vv2Glen Cairn
+ahc8rc2Oromocto
+aim8wk2Beausoleil
+afr8si2Uptown Saint John
+ai48w22Humphrey
+ai28w02Central Moncton
+ai18w11Downtown Moncton
+ai08vy1Centennial Place
+aie8wq1Shediac
+ahc8qz1Sunbury-York South
+afa8qh1Eastern Charlotte
+aht8q51Central York
+and8qt1Campbellton
+ahy8w91Saint-Anselme
+aid8x21Beaubassin East
+ai28w61Downtown Dieppe
+afu8se1Millidgeville
+ajo8vk1Beaurivage
+amb8v71Hautes-Terres
+aho8qv1Town Plat
+ah88we1Fundy Albert
+ahq8qn1Douglas
+ai38ss0Grand Lake
+amx8wk0Île-de-Lamèque
+ai08w70Chartersville
+ai88oa0Woodstock
+ane8rk0Heron Bay
+ahb8tz0Butternut Valley
+afr8sg0North End
+ai48vv0Hildegarde
+ah08u10Sussex
+ag58u80Fundy-St. Martins
+akp8nu0Grand Falls
+aho8qw0Downtown Fredericton
+ag08s00Grand Bay-Westfield
+aiv8w20Champdoré
+ahg8qj0Hanwell
+ag48sr0Fairvale
+ahs8wp0Memramcook
+ai28wc0Lakeburn
+§Luxembourg||
+arted19Luxembourg
+ariecm6Esch-sur-Alzette
+argecx4Dudelange
+arsed33Bonnevoie-Sud
+artecz3Belair
+arued03Limpertsberg
+arsed13Gare
+arued32Kirchberg
+arred02Gasperich
+arjecg2Belvaux
+arjecp2Schifflange
+aryed11Walferdange
+arsecz1Hollerich
+arnec81Rodange
+arkecy1Bettembourg
+asjed31Diekirch
+aroecc1Pétange
+arved51Neudorf-Weimershof
+arsecy1Merl
+arued41Cents
+arkeci1Soleuvre
+ashecy1Ettelbruck
+aruecv1Strassen
+arqed20Howald
+artect0Bertrange
+arkecd0Differdange
+arfedo0Schengen
+arrecz0Cessange
+as0edw0Grevenmacher
+arvecq0Mamer
+§Comoros||
+61ih869Moroni
+§USA|DE|Delaware
+a0f8258Wilmington
+9ys8287Dover
+a0881l6Newark
+9zl81o4Middletown
+a0381u4Bear
+a0781n3Brookside
+a0081l3Glasgow
+a0j81q3Hockessin
+9z68203Smyrna
+a0e81q3Pike Creek Valley
+9y382h2Milford
+a0k82e2Claymont
+a0g81o1North Star
+a0d81q1Pike Creek
+a098221Wilmington Manor
+9xc81z1Seaford
+9xh82l1Georgetown
+a0e8201Elsmere
+a0f82a0Edgemoor
+a068240New Castle
+§Trinidad and Tobago||
+7r895e8Chaguanas
+7qk95b8Mon Repos
+7qk9598San Fernando
+§USA|ME|Maine
+aba8gu8Portland
+aci8gz6Lewiston
+aeg8kz6Bangor
+ab18gh5West Scarborough
+ab88gw5South Portland
+ab88go5South Portland Gardens
+aci8gx5Auburn
+aat8gb5Biddeford
+aao8ff5Sanford
+aau8gc4Saco
+ad38i64Augusta
+abc8gj4Westbrook
+adr8il4Waterville
+abz8hn4Brunswick
+a9x8fv3York Beach
+aac8fx2Wells Beach Station
+aeo8l92Orono
+acb8ha2Lisbon
+ac18i22North Bath
+aeg8l02Brewer
+ajo8n22Presque Isle
+aaw8gi2Old Orchard Beach
+abz8i22Bath
+ab88g42Buxton
+adq8ly1Ellsworth
+ak68n31Caribou
+adr8im1Winslow
+aet8lb1Old Town
+aay8fk1Waterboro
+aa38fb1South Berwick
+aci8k11Rockland
+abc8gc1Gorham
+adf8kb1Belfast
+a9v8fc1Eliot
+aed8ic1Skowhegan
+ac18hm1Topsham
+abo8h11Yarmouth
+acv8i60Gardiner
+acy8gu0Turner
+aaj8f70Lebanon
+ac48gs0New Gloucester
+ace8gh0Poland
+abo8hm0Harpswell Center
+aai8g20Kennebunk
+acy8g60Paris
+ai58nk0Houlton
+§Belize||
+8am7308Belize City
+§USA|WY|Wyoming
+a4a5su8Cheyenne
+a935op8Casper
+ad15qy6Gillette
+a4r5qp6Laramie
+a5j5go5Rock Springs
+aeg5mw4Sheridan
+a5d5fx3Green River
+a4n5bs3Evanston
+a9i5iy2Riverton
+aas5cc2Jackson
+adp5h22Cody
+a635m42Rawlins
+a8z5hz1Lander
+a6u5um1Torrington
+a8s5ra1Douglas
+aeb5hw1Powell
+a4i5sx0Ranchettes
+aca5k40Worland
+§Brunei||
+7blmra8Bandar Seri Begawan
+§French Guiana||
+7bq9un8Cayenne
+§Solomon Islands||
+67tq8b8Honiara
+§Mayotte||
+5yihdn8Mamoudzou
+§Guadeloupe||
+8779558Les Abymes
+§Sao Tome and Principe||
+6yyeep8São Tomé
+§Antigua and Barbuda||
+89k9487Saint John’s
+§U.S. Virgin Islands||
+8b98w57Saint Croix
+§USA|WV|West Virginia
+9wq7iz7Huntington
+9wj7l97Charleston
+9z37lg6Parkersburg
+a037pw6Morgantown
+a1a7ns5Wheeling
+a297oa4Weirton Heights
+a2a7o54Weirton
+9zp7pe4Fairmont
+9zm7vg4Martinsburg
+9uy7mh4Beckley
+9z47ou4Clarksburg
+9wt7kf3Teays Valley
+9wl7l23South Charleston
+9wn7ko3Saint Albans
+9z97lh2Vienna
+9tj7me2Bluefield
+9wq7kt2Cross Lanes
+a0w7nq2Moundsville
+9z57p22Bridgeport
+9vh7ml2Oak Hill
+a077q71Cheat Lake
+9wk7ky1Dunbar
+9y57q71Elkins
+9wp7ko1Nitro
+9wp7jc1Pea Ridge
+9wr7k61Hurricane
+9tt7mq1Princeton
+9z57vq1Charles Town
+9z67tk0Augusta
+9yb7p50Buckhannon
+9zk7sn0Keyser
+a047ne0New Martinsville
+a017q20Brookhaven
+9za7pq0Grafton
+§USA|VT|Vermont
+adk88n7Burlington
+adj88r4South Burlington
+adq88t4Colchester
+ab589b4Rutland
+adl88x2Essex Junction
+aba8b22Hartford
+a9488o2Bennington
+acs8am2Barre
+adg8912Williston
+acy8ae2Montpelier
+adf8by1St Johnsbury
+a918ag1Brattleboro
+adl88p1Winooski
+aeh8901Saint Albans
+aca88r1Middlebury (village)
+ade8by1Saint Johnsbury
+ads8aa0Morristown
+adn8bz0Lyndon
+a9z8an0Rockingham
+§Canada|PE|Prince Edward Island
+aif90n7Charlottetown
+aiv8yt3Summerside
+aie90s2Stratford
+aia9271Three Rivers
+aij90n1Sherwood
+aif90e1Cornwall
+aif90n0Downtown Charlottetown
+§Monaco||
+abiegm6Monaco
+abiegn4Monte-Carlo
+abhegm3La Condamine
+abjegn1La Rousse
+abhegl0Jardin Exotique
+§Malta||
+9pvf026San Pawl il-Baħar
+9pqf065Birkirkara
+9prf035Mosta
+9prf0a5Sliema
+9pof074Qormi
+9pof0e4Żabbar
+9prf043Naxxar
+9prf083San Ġwann
+9psf083Swieqi
+9psf093San Ġiljan
+9ppf083Imsida
+9pjf0d3Birżebbuġa
+9pnf0b3Fgura
+9pof003Rabat
+9prf093Gżira
+9pmf0d3Żejtun
+9pwezw3Mellieħa
+9ppf043Attard
+9pnf043Haz-Zebbug
+9pjf082Żurrieq
+9pmf0h2Marsaskala
+9pof082Ħamrun
+9pmf042Siġġiewi
+9pnf0a2Paola
+9pnf0c2Tarxien
+9ppf071Santa Venera
+9pqf0b1Valletta
+9q4ezk1Victoria
+9pmf091Luqa
+9ppf0d1Cospicua
+9pof090Marsa
+§Canada|YT|Yukon
+bmo3gv5Whitehorse
+§Jersey||
+aqndq65Saint Helier
+aqqdq20St Lawrence
+§Gibraltar||
+9qedh55Gibraltar
+9qedh43Reclamation Areas
+9qbdh50South District
+§Isle of Man||
+b4fdjk5Douglas
+b4wdjt1Ramsey
+b4mdiz0Peel
+§Andorra||
+a83e084Andorra la Vella
+a83e094les Escaldes
+a85e0e3Encamp
+a7ye052Sant Julià de Lòria
+a86e071la Massana
+§Canada|NT|Northwest Territories
+brh52b4Yellowknife
+§Guernsey||
+aredoy4Saint Peter Port
+arhdp02Vale Parish
+argdp02Saint Sampson
+§Faroe Islands||
+bq9dd73Tórshavn
+bqvddp0Klaksvík
+§Åland Islands||
+bkyffd2Mariehamn
+bl5ffm1Ytterby
+bl5ffd0Yomala
+§UK||
+9n6ghp2Dhekelia
+§San Marino||
+ac5euo2Serravalle
+ac6eup1Dogana
+ac2eum1Valdragone
+ac2eul1Borgo Maggiore
+§Canada|NU|Nunavut
+bv38lo1Iqaluit
+§Liechtenstein||
+al0emf1Schaan
+akvemh0Triesen
+akyemg0Vaduz`;export{l as PLACES};
