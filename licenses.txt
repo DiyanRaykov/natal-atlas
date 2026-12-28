@@ -44,7 +44,8 @@ Data
 ========================================================================
 Fonts (shortened to the characters that are used)
 
-- Forum. Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>,
+- Nebosvod: a shortened and renamed copy of the font Forum.
+  Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>,
   with Reserved Font Name "Forum".
 - Manrope. Copyright 2018 The Manrope Project Authors
   (https://github.com/googlefonts/manrope)
