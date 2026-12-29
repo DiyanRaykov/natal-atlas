@@ -1,8 +1,8 @@
 # Natal Atlas
 
-A web app for natal charts, transits, progressions, choosing a date, and reports, in English and Bulgarian. It is being reviewed and is not a finished product.
+A web app for wedding dates, natal charts, transits, progressions, choosing a date, and reports, in English and Bulgarian. It is being reviewed and is not a finished product.
 
-Уеб приложение за натална карта, транзити, прогресии, избор на дата и доклад, на български и английски. В момента се преглежда и не е завършен продукт.
+Уеб приложение за дата на сватба, натална карта, транзити, прогресии, избор на дата и доклад, на български и английски. В момента се преглежда и не е завършен продукт.
 
 Open it / Отворете го: https://diyanraykov.github.io/natal-atlas/
 
