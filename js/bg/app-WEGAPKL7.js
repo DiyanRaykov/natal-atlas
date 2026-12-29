@@ -39,7 +39,7 @@ import"./chunk-OOJM4CTU.js";var a=`<header><div class="hd">
         <h1>Натална карта</h1>
         <p class="lead">Въведете дата, час и място на раждане. Позициите се изчисляват астрономически, с точност до части от градуса.</p>
         
-        <div class="chips" id="profiles"></div>
+        <div class="saved" id="profiles" hidden><label for="nSaved">Запазени профили</label><select id="nSaved"><option value="" disabled hidden>Изберете запазен профил</option></select><button type="button" id="nDel" aria-label="Изтрий избрания профил" disabled>Изтрий</button></div>
         <p class="hint" id="pUndo" role="status"></p>
         <div class="mtools" role="group" aria-label="Още"><button type="button" data-p="natalForm" aria-expanded="false" aria-controls="natalForm">Рождени данни</button><button type="button" data-p="natalObjs" aria-expanded="false" aria-controls="natalObjs">Обекти</button><button type="button" data-p="natalStars" aria-expanded="false" aria-controls="natalStars">Звезди</button></div>
         <form class="card mp" id="natalForm" autocomplete="off"></form>
@@ -184,4 +184,4 @@ import"./chunk-OOJM4CTU.js";var a=`<header><div class="hd">
 </main>
 <footer>Natal Atlas · изчисленията се правят изцяло в браузъра, нищо не се изпраща навън.</footer>
 <nav class="tabbar" aria-label="Основни раздели" data-nav><a href="#wedding"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14.5" r="5.5"/><circle cx="15" cy="14.5" r="5.5"/><path d="M13 4h4l1.4 1.8L15 9l-3.4-3.2Z" fill="currentColor" stroke="none"/></svg>Сватба</a><a href="#natal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg>Карта</a><a href="#transits"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 3a9 9 0 0 1 9 9M12 21a9 9 0 0 1-9-9"/><circle cx="18.4" cy="5.6" r="1.6" fill="currentColor" stroke="none"/><circle cx="5.6" cy="18.4" r="1.6" fill="currentColor" stroke="none"/></svg>Транзити</a><a href="#dates"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/><path d="M12 17.6l-2.3-2.2a1.5 1.5 0 0 1 2.3-1.9 1.5 1.5 0 0 1 2.3 1.9Z" fill="currentColor" stroke="none"/></svg>Дата</a><a href="#report"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>Доклад</a><a href="#preferences"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>Настройки</a></nav>
-`;document.body.innerHTML=a;document.documentElement.classList.remove("lbg");import("./main-FWZBVS5X.js");
+`;document.body.innerHTML=a;document.documentElement.classList.remove("lbg");import("./main-UHKFY4GZ.js");
