@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Natal Atlas",
  "short_name": "Natal Atlas",
- "description": "Natal chart, combined Western and Vedic analysis, transits and progressions, choosing a date, and a full report. Also works offline.",
+ "description": "Natal chart, transits and progressions, choosing a date, and a full report. Also works offline.",
  "lang": "en",
  "dir": "ltr",
  "start_url": "./",
