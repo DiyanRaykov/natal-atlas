@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Natal Atlas",
  "short_name": "Natal Atlas",
- "description": "The best wedding date and hour for two people, natal chart, synastry, transits and progressions, choosing a date, and a full report. Also works offline.",
+ "description": "Choosing the best date and hour for a wedding, a business, or a contract, natal chart, synastry, transits and progressions, and a full report. Also works offline.",
  "lang": "en",
  "dir": "ltr",
  "start_url": "./",
